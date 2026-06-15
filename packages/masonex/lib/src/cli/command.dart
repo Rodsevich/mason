@@ -247,7 +247,8 @@ abstract class MasonexCommand extends Command<int> {
           (m) => BrickYaml.fromJson(m!),
         ).copyWith(path: filePath);
         bricks.add(brickYaml);
-      } on ParsedYamlException catch (e) {
+      } on ParsedYamlException catch (e, st) {
+        logger.err(st.toString());
         throw BrickYamlParseException(
           'Malformed ${BrickYaml.file} at ${file.path}\n${e.message}',
         );

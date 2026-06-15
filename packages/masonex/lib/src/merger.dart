@@ -70,7 +70,13 @@ class JsonMerger extends Merger {
       return merged;
     }
     if (existing is List && incoming is List) {
-      return [...existing, ...incoming];
+      final merged = [...existing];
+      for (final item in incoming) {
+        if (!merged.any((e) => const DeepCollectionEquality().equals(e, item))) {
+          merged.add(item);
+        }
+      }
+      return merged;
     }
     return incoming;
   }
@@ -135,7 +141,14 @@ class YamlMerger extends Merger {
         try {
           final existing = _getNestedValue(editor, currentPath);
           if (existing is YamlList) {
-            final mergedList = [...existing.nodes, ...valueNode.nodes];
+            final mergedList = [...existing.nodes];
+            for (final node in valueNode.nodes) {
+              final exists = existing.nodes.any((existingNode) =>
+                  const DeepCollectionEquality().equals(existingNode.value, node.value));
+              if (!exists) {
+                mergedList.add(node);
+              }
+            }
             editor.update(currentPath, _toYamlNode(mergedList));
             continue;
           }
@@ -214,7 +227,13 @@ class YamlMerger extends Merger {
       return merged;
     }
     if (existing is List && incoming is List) {
-      return [...existing, ...incoming];
+      final merged = [...existing];
+      for (final item in incoming) {
+        if (!merged.any((e) => const DeepCollectionEquality().equals(e, item))) {
+          merged.add(item);
+        }
+      }
+      return merged;
     }
     return incoming;
   }

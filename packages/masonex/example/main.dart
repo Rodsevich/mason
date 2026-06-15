@@ -5,7 +5,7 @@ import 'package:masonex/masonex.dart';
 Future<void> main() async {
   final brick = Brick.git(
     const GitPath(
-      'https://github.com/felangel/masonex.git',
+      'https://github.com/Rodsevich/mason.git',
       path: 'bricks/greeting',
     ),
   );
