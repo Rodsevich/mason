@@ -1,0 +1,380 @@
+{
+  "nodes": [
+    {
+      "id": "file:packages/masonex/test/cli/commands/add_test.dart",
+      "type": "file",
+      "name": "add_test.dart",
+      "filePath": "packages/masonex/test/cli/commands/add_test.dart",
+      "summary": "Suite de tests del comando `add` del CLI de masonex; verifica la incorporacion de bricks locales y globales, manejo de errores y resolucion de ubicaciones usando mocks de Logger y PubUpdater.",
+      "tags": ["test", "cli", "command", "add-brick"],
+      "complexity": "complex",
+      "languageNotes": "Test de integracion del CLI que usa mocktail para mockear Logger, Progress y PubUpdater, y un entorno de fixtures aislado."
+    },
+    {
+      "id": "file:packages/masonex/test/cli/commands/build_test.dart",
+      "type": "file",
+      "name": "build_test.dart",
+      "filePath": "packages/masonex/test/cli/commands/build_test.dart",
+      "summary": "Suite de tests minima del comando `build` del CLI de masonex que valida el comportamiento basico del runner con mocks de Logger y PubUpdater.",
+      "tags": ["test", "cli", "command", "build"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/test/cli/commands/bundle_test.dart",
+      "type": "file",
+      "name": "bundle_test.dart",
+      "filePath": "packages/masonex/test/cli/commands/bundle_test.dart",
+      "summary": "Suite de tests del comando `bundle` que verifica el empaquetado de bricks en formatos universal y dart, validando contenidos generados contra fixtures.",
+      "tags": ["test", "cli", "command", "bundle"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:packages/masonex/test/cli/commands/cache_test.dart",
+      "type": "file",
+      "name": "cache_test.dart",
+      "filePath": "packages/masonex/test/cli/commands/cache_test.dart",
+      "summary": "Suite de tests del comando `cache` (y su subcomando clear) que valida la limpieza del cache de bricks del CLI.",
+      "tags": ["test", "cli", "command", "cache"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/masonex/test/cli/commands/get_test.dart",
+      "type": "file",
+      "name": "get_test.dart",
+      "filePath": "packages/masonex/test/cli/commands/get_test.dart",
+      "summary": "Suite de tests del comando `get` que verifica la resolucion e instalacion de dependencias de bricks declaradas en masonex.yaml.",
+      "tags": ["test", "cli", "command", "get"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:packages/masonex/test/cli/commands/init_test.dart",
+      "type": "file",
+      "name": "init_test.dart",
+      "filePath": "packages/masonex/test/cli/commands/init_test.dart",
+      "summary": "Suite de tests del comando `init` que valida la inicializacion de un proyecto masonex y la creacion del archivo masonex.yaml.",
+      "tags": ["test", "cli", "command", "init"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/masonex/test/cli/commands/list_test.dart",
+      "type": "file",
+      "name": "list_test.dart",
+      "filePath": "packages/masonex/test/cli/commands/list_test.dart",
+      "summary": "Suite de tests del comando `list` que verifica el listado e impresion formateada de los bricks instalados local y globalmente.",
+      "tags": ["test", "cli", "command", "list"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/masonex/test/cli/commands/login_test.dart",
+      "type": "file",
+      "name": "login_test.dart",
+      "filePath": "packages/masonex/test/cli/commands/login_test.dart",
+      "summary": "Suite de tests del comando `login` que valida la autenticacion contra la API de mason usando un MasonApi mockeado.",
+      "tags": ["test", "cli", "command", "authentication"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/masonex/test/cli/commands/logout_test.dart",
+      "type": "file",
+      "name": "logout_test.dart",
+      "filePath": "packages/masonex/test/cli/commands/logout_test.dart",
+      "summary": "Suite de tests del comando `logout` que valida el cierre de sesion y la limpieza de credenciales mediante un MasonApi mockeado.",
+      "tags": ["test", "cli", "command", "authentication"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/masonex/test/cli/commands/make_test.dart",
+      "type": "file",
+      "name": "make_test.dart",
+      "filePath": "packages/masonex/test/cli/commands/make_test.dart",
+      "summary": "Suite de tests exhaustiva del comando `make` que cubre la generacion de codigo desde bricks, manejo de variables, conflictos de archivos, hooks y resolucion de prompts interactivos.",
+      "tags": ["test", "cli", "command", "make", "code-generation"],
+      "complexity": "complex",
+      "languageNotes": "Archivo de test extenso (>1600 lineas) que mockea ArgResults, Logger, Progress y ProcessSignal para cubrir multiples escenarios de generacion."
+    },
+    {
+      "id": "file:packages/masonex/test/cli/commands/new_test.dart",
+      "type": "file",
+      "name": "new_test.dart",
+      "filePath": "packages/masonex/test/cli/commands/new_test.dart",
+      "summary": "Suite de tests del comando `new` que valida la creacion de un nuevo brick con su estructura de directorios y archivo brick.yaml.",
+      "tags": ["test", "cli", "command", "new-brick"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/masonex/test/cli/commands/placeholder_test.dart",
+      "type": "file",
+      "name": "placeholder_test.dart",
+      "filePath": "packages/masonex/test/cli/commands/placeholder_test.dart",
+      "summary": "Suite de tests del comando `placeholder` (render y check) que valida el preprocesamiento de placeholders en codigo Dart de plantillas.",
+      "tags": ["test", "cli", "command", "placeholder"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/masonex/test/cli/commands/publish_test.dart",
+      "type": "file",
+      "name": "publish_test.dart",
+      "filePath": "packages/masonex/test/cli/commands/publish_test.dart",
+      "summary": "Suite de tests del comando `publish` que verifica la publicacion de bricks en el registry mason, incluyendo validacion de tamano y autenticacion mediante mocks.",
+      "tags": ["test", "cli", "command", "publish"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:packages/masonex/test/cli/commands/remove_test.dart",
+      "type": "file",
+      "name": "remove_test.dart",
+      "filePath": "packages/masonex/test/cli/commands/remove_test.dart",
+      "summary": "Suite de tests del comando `remove` que valida la eliminacion de bricks locales y globales del proyecto masonex.",
+      "tags": ["test", "cli", "command", "remove-brick"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/masonex/test/cli/commands/search_test.dart",
+      "type": "file",
+      "name": "search_test.dart",
+      "filePath": "packages/masonex/test/cli/commands/search_test.dart",
+      "summary": "Suite de tests del comando `search` que valida la busqueda de bricks en el registry mason y el formateo de resultados, usando un MasonApi mockeado.",
+      "tags": ["test", "cli", "command", "search"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/masonex/test/cli/commands/unbundle_test.dart",
+      "type": "file",
+      "name": "unbundle_test.dart",
+      "filePath": "packages/masonex/test/cli/commands/unbundle_test.dart",
+      "summary": "Suite de tests del comando `unbundle` que verifica la extraccion de bricks desde bundles universales y dart de vuelta a su estructura de archivos.",
+      "tags": ["test", "cli", "command", "unbundle"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/masonex/test/cli/commands/update_test.dart",
+      "type": "file",
+      "name": "update_test.dart",
+      "filePath": "packages/masonex/test/cli/commands/update_test.dart",
+      "summary": "Suite de tests del comando `update` que valida la actualizacion de bricks instalados a versiones mas recientes.",
+      "tags": ["test", "cli", "command", "update"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/masonex/test/cli/commands/upgrade_test.dart",
+      "type": "file",
+      "name": "upgrade_test.dart",
+      "filePath": "packages/masonex/test/cli/commands/upgrade_test.dart",
+      "summary": "Suite de tests del comando `upgrade` que verifica la actualizacion de la propia herramienta masonex mediante PubUpdater mockeado.",
+      "tags": ["test", "cli", "command", "upgrade"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/masonex/test/cli/ensure_build_test.dart",
+      "type": "file",
+      "name": "ensure_build_test.dart",
+      "filePath": "packages/masonex/test/cli/ensure_build_test.dart",
+      "summary": "Test que usa build_verify para asegurar que los archivos generados por build_runner (.g.dart) esten actualizados respecto al codigo fuente.",
+      "tags": ["test", "build-system", "code-generation", "verification"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/test/cli/helpers/directories_deep_equal.dart",
+      "type": "file",
+      "name": "directories_deep_equal.dart",
+      "filePath": "packages/masonex/test/cli/helpers/directories_deep_equal.dart",
+      "summary": "Helper de tests que compara recursivamente el contenido de dos directorios normalizando saltos de linea y separadores, usado para verificar la salida de generacion de bricks.",
+      "tags": ["test", "utility", "helper", "comparison"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/masonex/test/cli/helpers/helpers.dart",
+      "type": "file",
+      "name": "helpers.dart",
+      "filePath": "packages/masonex/test/cli/helpers/helpers.dart",
+      "summary": "Archivo barrel que reexporta los helpers de tests del CLI (comparacion de directorios, override de print y setup de entorno).",
+      "tags": ["test", "barrel", "helper", "entry-point"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/test/cli/helpers/override_print.dart",
+      "type": "file",
+      "name": "override_print.dart",
+      "filePath": "packages/masonex/test/cli/helpers/override_print.dart",
+      "summary": "Helper de tests que sobrescribe la funcion `print` dentro de una zona para capturar la salida estandar durante la ejecucion de tests del CLI.",
+      "tags": ["test", "utility", "helper", "io"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/test/cli/helpers/set_up_testing_environment.dart",
+      "type": "file",
+      "name": "set_up_testing_environment.dart",
+      "filePath": "packages/masonex/test/cli/helpers/set_up_testing_environment.dart",
+      "summary": "Helper de tests que prepara un entorno de fixtures aislado, resolviendo la ruta de fixtures y limpiando el directorio de trabajo antes de cada test.",
+      "tags": ["test", "utility", "helper", "fixtures"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/test/cli/mason_generator_test.dart",
+      "type": "file",
+      "name": "mason_generator_test.dart",
+      "filePath": "packages/masonex/test/cli/mason_generator_test.dart",
+      "summary": "Suite de tests del MasonexGenerator que verifica la construccion de generadores desde bundles (`fromBundle`) y la generacion de archivos a partir de plantillas.",
+      "tags": ["test", "cli", "generator", "code-generation"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/masonex/test/cli/src/command_runner_test.dart",
+      "type": "file",
+      "name": "command_runner_test.dart",
+      "filePath": "packages/masonex/test/cli/src/command_runner_test.dart",
+      "summary": "Suite de tests del MasonexCommandRunner que valida el parseo de flags globales (version, verbose), la deteccion de actualizaciones y el despacho de comandos.",
+      "tags": ["test", "cli", "command-runner", "entry-point"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:packages/masonex/test/cli/helpers/directories_deep_equal.dart:directoriesDeepEqual",
+      "type": "function",
+      "name": "directoriesDeepEqual",
+      "filePath": "packages/masonex/test/cli/helpers/directories_deep_equal.dart",
+      "lineRange": [8, 53],
+      "summary": "Compara dos directorios de forma recursiva: ordena sus archivos, normaliza el contenido textual (saltos de linea y separadores de ruta) y cae a comparacion binaria para archivos no textuales, con soporte de archivos ignorados.",
+      "tags": ["utility", "comparison", "test", "filesystem"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:packages/masonex/test/cli/helpers/set_up_testing_environment.dart:testFixturesPath",
+      "type": "function",
+      "name": "testFixturesPath",
+      "filePath": "packages/masonex/test/cli/helpers/set_up_testing_environment.dart",
+      "lineRange": [5, 12],
+      "summary": "Resuelve la ruta del directorio de fixtures de tests a partir del directorio de trabajo actual, aplicando un sufijo opcional.",
+      "tags": ["utility", "helper", "test", "fixtures"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:packages/masonex/test/cli/helpers/set_up_testing_environment.dart:setUpTestingEnvironment",
+      "type": "function",
+      "name": "setUpTestingEnvironment",
+      "filePath": "packages/masonex/test/cli/helpers/set_up_testing_environment.dart",
+      "lineRange": [14, 25],
+      "summary": "Prepara un entorno de tests aislado: recrea el directorio de fixtures, lo establece como cwd y elimina cualquier bricks.json residual.",
+      "tags": ["utility", "helper", "test", "fixtures"],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {"source": "file:packages/masonex/test/cli/commands/add_test.dart", "target": "file:packages/masonex/lib/masonex.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/commands/add_test.dart", "target": "file:packages/masonex/lib/src/cli/command.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/commands/add_test.dart", "target": "file:packages/masonex/lib/src/cli/command_runner.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/commands/add_test.dart", "target": "file:packages/masonex/test/helpers/get_brick_path.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/commands/add_test.dart", "target": "file:packages/masonex/test/cli/helpers/helpers.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/lib/src/cli/commands/add.dart", "target": "file:packages/masonex/test/cli/commands/add_test.dart", "type": "tested_by", "direction": "forward", "weight": 0.5},
+
+    {"source": "file:packages/masonex/test/cli/commands/build_test.dart", "target": "file:packages/masonex/lib/masonex.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/commands/build_test.dart", "target": "file:packages/masonex/lib/src/cli/command_runner.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/lib/src/cli/commands/build.dart", "target": "file:packages/masonex/test/cli/commands/build_test.dart", "type": "tested_by", "direction": "forward", "weight": 0.5},
+
+    {"source": "file:packages/masonex/test/cli/commands/bundle_test.dart", "target": "file:packages/masonex/lib/masonex.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/commands/bundle_test.dart", "target": "file:packages/masonex/lib/src/cli/command_runner.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/commands/bundle_test.dart", "target": "file:packages/masonex/test/helpers/get_brick_path.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/commands/bundle_test.dart", "target": "file:packages/masonex/test/cli/helpers/helpers.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/lib/src/cli/commands/bundle.dart", "target": "file:packages/masonex/test/cli/commands/bundle_test.dart", "type": "tested_by", "direction": "forward", "weight": 0.5},
+
+    {"source": "file:packages/masonex/test/cli/commands/cache_test.dart", "target": "file:packages/masonex/lib/masonex.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/commands/cache_test.dart", "target": "file:packages/masonex/lib/src/cli/command_runner.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/commands/cache_test.dart", "target": "file:packages/masonex/test/helpers/get_brick_path.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/commands/cache_test.dart", "target": "file:packages/masonex/test/cli/helpers/helpers.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/lib/src/cli/commands/cache.dart", "target": "file:packages/masonex/test/cli/commands/cache_test.dart", "type": "tested_by", "direction": "forward", "weight": 0.5},
+
+    {"source": "file:packages/masonex/test/cli/commands/get_test.dart", "target": "file:packages/masonex/lib/masonex.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/commands/get_test.dart", "target": "file:packages/masonex/lib/src/cli/command.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/commands/get_test.dart", "target": "file:packages/masonex/lib/src/cli/command_runner.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/commands/get_test.dart", "target": "file:packages/masonex/test/helpers/get_brick_path.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/commands/get_test.dart", "target": "file:packages/masonex/test/cli/helpers/helpers.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/lib/src/cli/commands/get.dart", "target": "file:packages/masonex/test/cli/commands/get_test.dart", "type": "tested_by", "direction": "forward", "weight": 0.5},
+
+    {"source": "file:packages/masonex/test/cli/commands/init_test.dart", "target": "file:packages/masonex/lib/masonex.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/commands/init_test.dart", "target": "file:packages/masonex/lib/src/cli/command_runner.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/commands/init_test.dart", "target": "file:packages/masonex/test/cli/helpers/helpers.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/lib/src/cli/commands/init.dart", "target": "file:packages/masonex/test/cli/commands/init_test.dart", "type": "tested_by", "direction": "forward", "weight": 0.5},
+
+    {"source": "file:packages/masonex/test/cli/commands/list_test.dart", "target": "file:packages/masonex/lib/masonex.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/commands/list_test.dart", "target": "file:packages/masonex/lib/src/cli/command_runner.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/commands/list_test.dart", "target": "file:packages/masonex/test/helpers/get_brick_path.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/commands/list_test.dart", "target": "file:packages/masonex/test/cli/helpers/helpers.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/lib/src/cli/commands/list.dart", "target": "file:packages/masonex/test/cli/commands/list_test.dart", "type": "tested_by", "direction": "forward", "weight": 0.5},
+
+    {"source": "file:packages/masonex/test/cli/commands/login_test.dart", "target": "file:packages/masonex/lib/masonex.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/commands/login_test.dart", "target": "file:packages/masonex/lib/src/cli/commands/commands.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/lib/src/cli/commands/login.dart", "target": "file:packages/masonex/test/cli/commands/login_test.dart", "type": "tested_by", "direction": "forward", "weight": 0.5},
+
+    {"source": "file:packages/masonex/test/cli/commands/logout_test.dart", "target": "file:packages/masonex/lib/masonex.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/commands/logout_test.dart", "target": "file:packages/masonex/lib/src/cli/commands/commands.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/lib/src/cli/commands/logout.dart", "target": "file:packages/masonex/test/cli/commands/logout_test.dart", "type": "tested_by", "direction": "forward", "weight": 0.5},
+
+    {"source": "file:packages/masonex/test/cli/commands/make_test.dart", "target": "file:packages/masonex/lib/masonex.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/commands/make_test.dart", "target": "file:packages/masonex/lib/src/cli/command.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/commands/make_test.dart", "target": "file:packages/masonex/lib/src/cli/command_runner.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/commands/make_test.dart", "target": "file:packages/masonex/lib/src/cli/commands/commands.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/commands/make_test.dart", "target": "file:packages/masonex/test/helpers/get_brick_path.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/commands/make_test.dart", "target": "file:packages/masonex/test/cli/helpers/helpers.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/lib/src/cli/commands/make.dart", "target": "file:packages/masonex/test/cli/commands/make_test.dart", "type": "tested_by", "direction": "forward", "weight": 0.5},
+
+    {"source": "file:packages/masonex/test/cli/commands/new_test.dart", "target": "file:packages/masonex/lib/masonex.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/commands/new_test.dart", "target": "file:packages/masonex/lib/src/cli/command_runner.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/commands/new_test.dart", "target": "file:packages/masonex/test/cli/helpers/helpers.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/lib/src/cli/commands/new.dart", "target": "file:packages/masonex/test/cli/commands/new_test.dart", "type": "tested_by", "direction": "forward", "weight": 0.5},
+
+    {"source": "file:packages/masonex/test/cli/commands/placeholder_test.dart", "target": "file:packages/masonex/lib/masonex.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/commands/placeholder_test.dart", "target": "file:packages/masonex/lib/src/cli/command_runner.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/commands/placeholder_test.dart", "target": "file:packages/masonex/test/cli/helpers/helpers.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/lib/src/cli/commands/placeholder.dart", "target": "file:packages/masonex/test/cli/commands/placeholder_test.dart", "type": "tested_by", "direction": "forward", "weight": 0.5},
+
+    {"source": "file:packages/masonex/test/cli/commands/publish_test.dart", "target": "file:packages/masonex/lib/masonex.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/commands/publish_test.dart", "target": "file:packages/masonex/lib/src/cli/commands/commands.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/commands/publish_test.dart", "target": "file:packages/masonex/test/helpers/get_brick_path.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/commands/publish_test.dart", "target": "file:packages/masonex/test/cli/helpers/helpers.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/lib/src/cli/commands/publish.dart", "target": "file:packages/masonex/test/cli/commands/publish_test.dart", "type": "tested_by", "direction": "forward", "weight": 0.5},
+
+    {"source": "file:packages/masonex/test/cli/commands/remove_test.dart", "target": "file:packages/masonex/lib/masonex.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/commands/remove_test.dart", "target": "file:packages/masonex/lib/src/cli/command_runner.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/commands/remove_test.dart", "target": "file:packages/masonex/test/cli/helpers/helpers.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/lib/src/cli/commands/remove.dart", "target": "file:packages/masonex/test/cli/commands/remove_test.dart", "type": "tested_by", "direction": "forward", "weight": 0.5},
+
+    {"source": "file:packages/masonex/test/cli/commands/search_test.dart", "target": "file:packages/masonex/lib/masonex.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/commands/search_test.dart", "target": "file:packages/masonex/lib/src/cli/commands/commands.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/lib/src/cli/commands/search.dart", "target": "file:packages/masonex/test/cli/commands/search_test.dart", "type": "tested_by", "direction": "forward", "weight": 0.5},
+
+    {"source": "file:packages/masonex/test/cli/commands/unbundle_test.dart", "target": "file:packages/masonex/lib/masonex.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/commands/unbundle_test.dart", "target": "file:packages/masonex/lib/src/cli/command_runner.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/commands/unbundle_test.dart", "target": "file:packages/masonex/test/helpers/get_brick_path.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/commands/unbundle_test.dart", "target": "file:packages/masonex/test/cli/helpers/helpers.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/lib/src/cli/commands/unbundle.dart", "target": "file:packages/masonex/test/cli/commands/unbundle_test.dart", "type": "tested_by", "direction": "forward", "weight": 0.5},
+
+    {"source": "file:packages/masonex/test/cli/commands/update_test.dart", "target": "file:packages/masonex/lib/masonex.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/commands/update_test.dart", "target": "file:packages/masonex/lib/src/cli/command_runner.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/lib/src/cli/commands/update.dart", "target": "file:packages/masonex/test/cli/commands/update_test.dart", "type": "tested_by", "direction": "forward", "weight": 0.5},
+
+    {"source": "file:packages/masonex/test/cli/commands/upgrade_test.dart", "target": "file:packages/masonex/lib/masonex.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/commands/upgrade_test.dart", "target": "file:packages/masonex/lib/src/cli/command_runner.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/commands/upgrade_test.dart", "target": "file:packages/masonex/test/helpers/get_brick_path.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/commands/upgrade_test.dart", "target": "file:packages/masonex/test/cli/helpers/helpers.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/lib/src/cli/commands/upgrade.dart", "target": "file:packages/masonex/test/cli/commands/upgrade_test.dart", "type": "tested_by", "direction": "forward", "weight": 0.5},
+
+    {"source": "file:packages/masonex/test/cli/mason_generator_test.dart", "target": "file:packages/masonex/lib/masonex.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/mason_generator_test.dart", "target": "file:packages/masonex/test/cli/bundles/bundles.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/lib/src/generator.dart", "target": "file:packages/masonex/test/cli/mason_generator_test.dart", "type": "tested_by", "direction": "forward", "weight": 0.5},
+
+    {"source": "file:packages/masonex/test/cli/src/command_runner_test.dart", "target": "file:packages/masonex/lib/masonex.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/src/command_runner_test.dart", "target": "file:packages/masonex/lib/src/cli/command_runner.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/src/command_runner_test.dart", "target": "file:packages/masonex/test/cli/helpers/helpers.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/lib/src/cli/command_runner.dart", "target": "file:packages/masonex/test/cli/src/command_runner_test.dart", "type": "tested_by", "direction": "forward", "weight": 0.5},
+
+    {"source": "file:packages/masonex/test/cli/helpers/helpers.dart", "target": "file:packages/masonex/test/cli/helpers/directories_deep_equal.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/helpers/helpers.dart", "target": "file:packages/masonex/test/cli/helpers/override_print.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:packages/masonex/test/cli/helpers/helpers.dart", "target": "file:packages/masonex/test/cli/helpers/set_up_testing_environment.dart", "type": "imports", "direction": "forward", "weight": 0.7},
+
+    {"source": "file:packages/masonex/test/cli/helpers/directories_deep_equal.dart", "target": "function:packages/masonex/test/cli/helpers/directories_deep_equal.dart:directoriesDeepEqual", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:packages/masonex/test/cli/helpers/directories_deep_equal.dart", "target": "function:packages/masonex/test/cli/helpers/directories_deep_equal.dart:directoriesDeepEqual", "type": "exports", "direction": "forward", "weight": 0.8},
+    {"source": "file:packages/masonex/test/cli/helpers/set_up_testing_environment.dart", "target": "function:packages/masonex/test/cli/helpers/set_up_testing_environment.dart:testFixturesPath", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:packages/masonex/test/cli/helpers/set_up_testing_environment.dart", "target": "function:packages/masonex/test/cli/helpers/set_up_testing_environment.dart:testFixturesPath", "type": "exports", "direction": "forward", "weight": 0.8},
+    {"source": "file:packages/masonex/test/cli/helpers/set_up_testing_environment.dart", "target": "function:packages/masonex/test/cli/helpers/set_up_testing_environment.dart:setUpTestingEnvironment", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:packages/masonex/test/cli/helpers/set_up_testing_environment.dart", "target": "function:packages/masonex/test/cli/helpers/set_up_testing_environment.dart:setUpTestingEnvironment", "type": "exports", "direction": "forward", "weight": 0.8}
+  ]
+}

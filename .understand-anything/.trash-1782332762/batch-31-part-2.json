@@ -1,0 +1,1141 @@
+{
+  "nodes": [
+    {
+      "id": "file:packages/masonex/lib/src/ai/envelope/envelope_serializer.dart",
+      "type": "file",
+      "name": "envelope_serializer.dart",
+      "filePath": "packages/masonex/lib/src/ai/envelope/envelope_serializer.dart",
+      "summary": "Serializa un Envelope a un documento XML estructurado (meta, contenidos del brick, archivo actual, contexto circundante, tag y tarea) listo para enviarse como prompt al modelo de IA.",
+      "tags": [
+        "serialization",
+        "ai",
+        "envelope",
+        "xml"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:packages/masonex/lib/src/ai/envelope/envelope_serializer.dart:EnvelopeSerializer",
+      "type": "class",
+      "name": "EnvelopeSerializer",
+      "filePath": "packages/masonex/lib/src/ai/envelope/envelope_serializer.dart",
+      "lineRange": [
+        10,
+        171
+      ],
+      "summary": "Convierte un Envelope en XML mediante secciones dedicadas (meta, brick, archivo actual, contexto, resoluciones previas, tarea) con escapado de atributos, texto y CDATA.",
+      "tags": [
+        "serialization",
+        "ai",
+        "xml",
+        "envelope"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/ai/envelope/inline_detector.dart",
+      "type": "file",
+      "name": "inline_detector.dart",
+      "filePath": "packages/masonex/lib/src/ai/envelope/inline_detector.dart",
+      "summary": "Determina si un tag de IA esta en posicion inline dentro del codigo y extrae las lineas circundantes (antes y despues) para dar contexto al modelo.",
+      "tags": [
+        "utility",
+        "ai",
+        "parsing",
+        "context"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:packages/masonex/lib/src/ai/envelope/inline_detector.dart:InlineDetector",
+      "type": "class",
+      "name": "InlineDetector",
+      "filePath": "packages/masonex/lib/src/ai/envelope/inline_detector.dart",
+      "lineRange": [
+        9,
+        75
+      ],
+      "summary": "Analiza el codigo fuente alrededor de un tag para decidir si es inline (solo whitespace hasta el salto de linea) y devolver las lineas previas y posteriores como contexto.",
+      "tags": [
+        "utility",
+        "ai",
+        "parsing",
+        "context"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/ai/envelope/privacy.dart",
+      "type": "file",
+      "name": "privacy.dart",
+      "filePath": "packages/masonex/lib/src/ai/envelope/privacy.dart",
+      "summary": "Compila patrones glob de privacidad en expresiones regulares para excluir archivos sensibles del contexto enviado al proveedor de IA.",
+      "tags": [
+        "utility",
+        "security",
+        "ai",
+        "validation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/masonex/lib/src/ai/envelope/privacy.dart:PrivacyMatcher",
+      "type": "class",
+      "name": "PrivacyMatcher",
+      "filePath": "packages/masonex/lib/src/ai/envelope/privacy.dart",
+      "lineRange": [
+        20,
+        58
+      ],
+      "summary": "Compila una lista de patrones glob a regex y evalua si una ruta relativa debe excluirse del contexto de IA por motivos de privacidad.",
+      "tags": [
+        "utility",
+        "security",
+        "ai"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/ai/errors.dart",
+      "type": "file",
+      "name": "errors.dart",
+      "filePath": "packages/masonex/lib/src/ai/errors.dart",
+      "summary": "Jerarquia de excepciones del subsistema de IA (sintaxis, validacion, contrato de salida, proveedor no disponible, auth, timeout, overflow de contexto, cancelacion) derivada de AiException.",
+      "tags": [
+        "error-handling",
+        "type-definition",
+        "ai",
+        "exception"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:packages/masonex/lib/src/ai/errors.dart:AiException",
+      "type": "class",
+      "name": "AiException",
+      "filePath": "packages/masonex/lib/src/ai/errors.dart",
+      "lineRange": [
+        6,
+        8
+      ],
+      "summary": "Clase base de todas las excepciones del subsistema de IA, extiende la excepcion general MasonexException.",
+      "tags": [
+        "error-handling",
+        "exception",
+        "ai"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/ai/filter_registry/builtin_filters.dart",
+      "type": "file",
+      "name": "builtin_filters.dart",
+      "filePath": "packages/masonex/lib/src/ai/filter_registry/builtin_filters.dart",
+      "summary": "Construye el FilterRegistry por defecto registrando los post-procesadores integrados (upper, lower y todas las variantes de recase mediante ReCase).",
+      "tags": [
+        "factory",
+        "filter",
+        "registry",
+        "ai"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:packages/masonex/lib/src/ai/filter_registry/builtin_filters.dart:buildDefaultFilterRegistry",
+      "type": "function",
+      "name": "buildDefaultFilterRegistry",
+      "filePath": "packages/masonex/lib/src/ai/filter_registry/builtin_filters.dart",
+      "lineRange": [
+        13,
+        30
+      ],
+      "summary": "Crea un FilterRegistry y registra los filtros de post-procesamiento integrados (case transforms y trim) usados para normalizar la salida de la IA.",
+      "tags": [
+        "factory",
+        "filter",
+        "registry"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/ai/filter_registry/filter_registry.dart",
+      "type": "file",
+      "name": "filter_registry.dart",
+      "filePath": "packages/masonex/lib/src/ai/filter_registry/filter_registry.dart",
+      "summary": "Registro mutable de filtros de post-procesamiento por nombre, con operaciones de registro, busqueda, comprobacion de existencia y listado.",
+      "tags": [
+        "registry",
+        "filter",
+        "data-model",
+        "ai"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/masonex/lib/src/ai/filter_registry/filter_registry.dart:FilterRegistry",
+      "type": "class",
+      "name": "FilterRegistry",
+      "filePath": "packages/masonex/lib/src/ai/filter_registry/filter_registry.dart",
+      "lineRange": [
+        14,
+        28
+      ],
+      "summary": "Mapa de funciones de filtro indexadas por nombre con metodos register, lookup, has y names para gestionar los post-procesadores aplicables a la salida de IA.",
+      "tags": [
+        "registry",
+        "filter",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/ai/i18n.dart",
+      "type": "file",
+      "name": "i18n.dart",
+      "filePath": "packages/masonex/lib/src/ai/i18n.dart",
+      "summary": "Tabla de internacionalizacion del subsistema de IA que selecciona el idioma (es/en) desde el entorno y resuelve cadenas con interpolacion de parametros.",
+      "tags": [
+        "utility",
+        "i18n",
+        "localization",
+        "ai"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/masonex/lib/src/ai/i18n.dart:AiI18n",
+      "type": "class",
+      "name": "AiI18n",
+      "filePath": "packages/masonex/lib/src/ai/i18n.dart",
+      "lineRange": [
+        12,
+        73
+      ],
+      "summary": "Proveedor de traducciones del subsistema de IA: detecta el locale via fromEnv y traduce claves con sustitucion de parametros mediante tr.",
+      "tags": [
+        "utility",
+        "i18n",
+        "localization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/ai/integration.dart",
+      "type": "file",
+      "name": "integration.dart",
+      "filePath": "packages/masonex/lib/src/ai/integration.dart",
+      "summary": "Punto de integracion del subsistema de IA con el renderizado de plantillas: define AiRenderOptions/AiRenderResult, selecciona el proveedor y ejecuta la pasada de IA (runAiPass) sobre una fuente.",
+      "tags": [
+        "service",
+        "ai",
+        "integration",
+        "orchestration"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:packages/masonex/lib/src/ai/integration.dart:AiRenderOptions",
+      "type": "class",
+      "name": "AiRenderOptions",
+      "filePath": "packages/masonex/lib/src/ai/integration.dart",
+      "lineRange": [
+        21,
+        118
+      ],
+      "summary": "Opciones inmutables de la pasada de IA (deshabilitado, refresco, cache, concurrencia, proveedor, contexto del brick, presupuesto de tokens) con un metodo copyWith.",
+      "tags": [
+        "data-model",
+        "ai",
+        "configuration"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:packages/masonex/lib/src/ai/integration.dart:runAiPass",
+      "type": "function",
+      "name": "runAiPass",
+      "filePath": "packages/masonex/lib/src/ai/integration.dart",
+      "lineRange": [
+        153,
+        233
+      ],
+      "summary": "Ejecuta la pasada de IA sobre una fuente: construye los filtros, recolecta llamadas diferidas, selecciona proveedor, arma el BrickContext y resuelve los tags via AiFilter/AiOrchestrator.",
+      "tags": [
+        "service",
+        "ai",
+        "orchestration",
+        "integration"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:packages/masonex/lib/src/ai/integration.dart:_selectProvider",
+      "type": "function",
+      "name": "_selectProvider",
+      "filePath": "packages/masonex/lib/src/ai/integration.dart",
+      "lineRange": [
+        242,
+        265
+      ],
+      "summary": "Selecciona el proveedor de IA segun las opciones (mock, override o configuracion por defecto), cargando la config y construyendo el adapter o lanzando errores si no esta disponible.",
+      "tags": [
+        "factory",
+        "ai",
+        "provider"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/ai/orchestrator/orchestrator.dart",
+      "type": "file",
+      "name": "orchestrator.dart",
+      "filePath": "packages/masonex/lib/src/ai/orchestrator/orchestrator.dart",
+      "summary": "Orquestador central que resuelve en paralelo (Pool) cada AiTagRequest: consulta cache, construye y serializa el envelope, invoca al proveedor con reintentos, valida y post-procesa la salida.",
+      "tags": [
+        "service",
+        "ai",
+        "orchestration",
+        "concurrency"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:packages/masonex/lib/src/ai/orchestrator/orchestrator.dart:AiOrchestrator",
+      "type": "class",
+      "name": "AiOrchestrator",
+      "filePath": "packages/masonex/lib/src/ai/orchestrator/orchestrator.dart",
+      "lineRange": [
+        79,
+        333
+      ],
+      "summary": "Coordina la resolucion de todas las peticiones de IA: paraleliza con un Pool, cachea outputs, arma envelopes, reintenta invocaciones del proveedor, valida contra el contrato y aplica post-procesado.",
+      "tags": [
+        "service",
+        "ai",
+        "orchestration",
+        "concurrency"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:packages/masonex/lib/src/ai/orchestrator/orchestrator.dart:ResolutionResult",
+      "type": "class",
+      "name": "ResolutionResult",
+      "filePath": "packages/masonex/lib/src/ai/orchestrator/orchestrator.dart",
+      "lineRange": [
+        53,
+        71
+      ],
+      "summary": "Resultado inmutable de resolver una peticion de IA: valor, si provino de cache, proveedor, modelo reportado, duracion y reintentos.",
+      "tags": [
+        "data-model",
+        "ai",
+        "type-definition"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/masonex/lib/src/ai/orchestrator/orchestrator.dart:OrchestratorOptions",
+      "type": "class",
+      "name": "OrchestratorOptions",
+      "filePath": "packages/masonex/lib/src/ai/orchestrator/orchestrator.dart",
+      "lineRange": [
+        26,
+        45
+      ],
+      "summary": "Opciones del orquestador: concurrencia, refresco de IA, deshabilitar cache, glob de refresco y presupuesto de tokens.",
+      "tags": [
+        "data-model",
+        "ai",
+        "configuration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/ai/pipeline/ai_tag_request.dart",
+      "type": "file",
+      "name": "ai_tag_request.dart",
+      "filePath": "packages/masonex/lib/src/ai/pipeline/ai_tag_request.dart",
+      "summary": "Modelo mutable que representa una peticion de tag {{ai ...}}: ubicacion, prompt, nodo de pipeline parseado y campos de resultado (valor resuelto, reintentos, cache, duracion).",
+      "tags": [
+        "data-model",
+        "ai",
+        "type-definition",
+        "pipeline"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/masonex/lib/src/ai/pipeline/ai_tag_request.dart:AiTagRequest",
+      "type": "class",
+      "name": "AiTagRequest",
+      "filePath": "packages/masonex/lib/src/ai/pipeline/ai_tag_request.dart",
+      "lineRange": [
+        11,
+        66
+      ],
+      "summary": "Estructura que captura una peticion de tag de IA con su identidad, posicion en el archivo, prompt, nodo de pipeline y los campos que se rellenan tras su resolucion.",
+      "tags": [
+        "data-model",
+        "ai",
+        "pipeline"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/ai/pipeline/parser.dart",
+      "type": "file",
+      "name": "parser.dart",
+      "filePath": "packages/masonex/lib/src/ai/pipeline/parser.dart",
+      "summary": "Parser recursivo descendente que analiza la sintaxis extendida de los tags {{ai ...}} produciendo un FilterPipelineNode con su head, cadena de filtros y argumentos tipados (string, int, lista, rango, regex, duracion).",
+      "tags": [
+        "parser",
+        "ai",
+        "pipeline",
+        "tokenizer"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Parser manual basado en posicion (_pos) con metodos de bajo nivel para leer literales, identificadores, numeros, duraciones y regex; emite AiSyntaxError con el texto original ante errores."
+    },
+    {
+      "id": "class:packages/masonex/lib/src/ai/pipeline/parser.dart:PipelineParser",
+      "type": "class",
+      "name": "PipelineParser",
+      "filePath": "packages/masonex/lib/src/ai/pipeline/parser.dart",
+      "lineRange": [
+        32,
+        534
+      ],
+      "summary": "Parser recursivo descendente del contenido de un tag de IA: parsea el head (literal o variable), la cadena de filtros con sintaxis pipe o punto, y sus argumentos a valores tipados PipelineValue.",
+      "tags": [
+        "parser",
+        "ai",
+        "pipeline",
+        "tokenizer"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:packages/masonex/lib/src/ai/pipeline/parser.dart:parse",
+      "type": "function",
+      "name": "parse",
+      "filePath": "packages/masonex/lib/src/ai/pipeline/parser.dart",
+      "lineRange": [
+        45,
+        95
+      ],
+      "summary": "Punto de entrada del parser: consume el head y la secuencia de filtros (pipe o punto) y construye el FilterPipelineNode resultante.",
+      "tags": [
+        "parser",
+        "ai",
+        "pipeline"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:packages/masonex/lib/src/ai/pipeline/parser.dart:_parseFilterArgs",
+      "type": "function",
+      "name": "_parseFilterArgs",
+      "filePath": "packages/masonex/lib/src/ai/pipeline/parser.dart",
+      "lineRange": [
+        171,
+        246
+      ],
+      "summary": "Parsea los argumentos posicionales y nombrados de una llamada de filtro, validando duplicados y orden, y produce un FilterCall.",
+      "tags": [
+        "parser",
+        "ai",
+        "pipeline"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:packages/masonex/lib/src/ai/pipeline/parser.dart:_parseValue",
+      "type": "function",
+      "name": "_parseValue",
+      "filePath": "packages/masonex/lib/src/ai/pipeline/parser.dart",
+      "lineRange": [
+        247,
+        282
+      ],
+      "summary": "Despacha el parseo de un valor de argumento al tipo correspondiente (string, lista, regex, rango, numero/duracion, booleano o identificador) segun el caracter actual.",
+      "tags": [
+        "parser",
+        "ai",
+        "pipeline"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/ai/pipeline/pipeline_node.dart",
+      "type": "file",
+      "name": "pipeline_node.dart",
+      "filePath": "packages/masonex/lib/src/ai/pipeline/pipeline_node.dart",
+      "summary": "Modelo AST del pipeline de filtros de los tags de IA: la jerarquia sellada PipelineValue (string, int, double, bool, duration, identifier, list, range, regex), FilterCall y FilterPipelineNode con su reconstruccion a sintaxis.",
+      "tags": [
+        "data-model",
+        "ai",
+        "pipeline",
+        "type-definition"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Usa una sealed class (PipelineValue) de Dart 3 con multiples subclases para representar de forma exhaustiva los valores tipados de los argumentos de filtro."
+    },
+    {
+      "id": "class:packages/masonex/lib/src/ai/pipeline/pipeline_node.dart:PipelineValue",
+      "type": "class",
+      "name": "PipelineValue",
+      "filePath": "packages/masonex/lib/src/ai/pipeline/pipeline_node.dart",
+      "lineRange": [
+        9,
+        15
+      ],
+      "summary": "Clase sellada base de todos los valores tipados de argumentos del pipeline de filtros; define la API toSyntax para reconstruir la sintaxis original.",
+      "tags": [
+        "data-model",
+        "ai",
+        "type-definition",
+        "pipeline"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/masonex/lib/src/ai/pipeline/pipeline_node.dart:FilterCall",
+      "type": "class",
+      "name": "FilterCall",
+      "filePath": "packages/masonex/lib/src/ai/pipeline/pipeline_node.dart",
+      "lineRange": [
+        136,
+        162
+      ],
+      "summary": "Representa una llamada a un filtro con su nombre y argumentos posicionales/nombrados (PipelineValue), capaz de reconstruir su sintaxis textual.",
+      "tags": [
+        "data-model",
+        "ai",
+        "pipeline"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:packages/masonex/lib/src/ai/pipeline/pipeline_node.dart:FilterPipelineNode",
+      "type": "class",
+      "name": "FilterPipelineNode",
+      "filePath": "packages/masonex/lib/src/ai/pipeline/pipeline_node.dart",
+      "lineRange": [
+        164,
+        201
+      ],
+      "summary": "Nodo raiz del AST de un tag de IA que agrupa el head (literal o variable) y la cadena ordenada de FilterCall, con reconstruccion a la sintaxis del tag.",
+      "tags": [
+        "data-model",
+        "ai",
+        "pipeline"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:packages/masonex/lib/src/ai/envelope/envelope_serializer.dart",
+      "target": "class:packages/masonex/lib/src/ai/envelope/envelope_serializer.dart:EnvelopeSerializer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/envelope/envelope_serializer.dart",
+      "target": "class:packages/masonex/lib/src/ai/envelope/envelope_serializer.dart:EnvelopeSerializer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/envelope/envelope_serializer.dart",
+      "target": "file:packages/masonex/lib/src/ai/envelope/envelope.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "class:packages/masonex/lib/src/ai/envelope/envelope_serializer.dart:EnvelopeSerializer",
+      "target": "class:packages/masonex/lib/src/ai/envelope/envelope.dart:Envelope",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/envelope/inline_detector.dart",
+      "target": "class:packages/masonex/lib/src/ai/envelope/inline_detector.dart:InlineDetector",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/envelope/inline_detector.dart",
+      "target": "class:packages/masonex/lib/src/ai/envelope/inline_detector.dart:InlineDetector",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/envelope/privacy.dart",
+      "target": "class:packages/masonex/lib/src/ai/envelope/privacy.dart:PrivacyMatcher",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/envelope/privacy.dart",
+      "target": "class:packages/masonex/lib/src/ai/envelope/privacy.dart:PrivacyMatcher",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/errors.dart",
+      "target": "class:packages/masonex/lib/src/ai/errors.dart:AiException",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/errors.dart",
+      "target": "class:packages/masonex/lib/src/ai/errors.dart:AiException",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/errors.dart",
+      "target": "file:packages/masonex/lib/src/exception.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/filter_registry/builtin_filters.dart",
+      "target": "function:packages/masonex/lib/src/ai/filter_registry/builtin_filters.dart:buildDefaultFilterRegistry",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/filter_registry/builtin_filters.dart",
+      "target": "function:packages/masonex/lib/src/ai/filter_registry/builtin_filters.dart:buildDefaultFilterRegistry",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/filter_registry/builtin_filters.dart",
+      "target": "file:packages/masonex/lib/src/ai/filter_registry/filter_registry.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/filter_registry/builtin_filters.dart",
+      "target": "file:packages/masonex/lib/src/recase.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:packages/masonex/lib/src/ai/filter_registry/builtin_filters.dart:buildDefaultFilterRegistry",
+      "target": "class:packages/masonex/lib/src/ai/filter_registry/filter_registry.dart:FilterRegistry",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/filter_registry/filter_registry.dart",
+      "target": "class:packages/masonex/lib/src/ai/filter_registry/filter_registry.dart:FilterRegistry",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/filter_registry/filter_registry.dart",
+      "target": "class:packages/masonex/lib/src/ai/filter_registry/filter_registry.dart:FilterRegistry",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/filter_registry/filter_registry.dart",
+      "target": "file:packages/masonex/lib/src/ai/pipeline/pipeline_node.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/i18n.dart",
+      "target": "class:packages/masonex/lib/src/ai/i18n.dart:AiI18n",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/i18n.dart",
+      "target": "class:packages/masonex/lib/src/ai/i18n.dart:AiI18n",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/integration.dart",
+      "target": "class:packages/masonex/lib/src/ai/integration.dart:AiRenderOptions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/integration.dart",
+      "target": "function:packages/masonex/lib/src/ai/integration.dart:runAiPass",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/integration.dart",
+      "target": "function:packages/masonex/lib/src/ai/integration.dart:_selectProvider",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/integration.dart",
+      "target": "class:packages/masonex/lib/src/ai/integration.dart:AiRenderOptions",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/integration.dart",
+      "target": "function:packages/masonex/lib/src/ai/integration.dart:runAiPass",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/integration.dart",
+      "target": "file:packages/masonex/lib/src/ai/ai_filter.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/integration.dart",
+      "target": "file:packages/masonex/lib/src/ai/cache/cache.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/integration.dart",
+      "target": "file:packages/masonex/lib/src/ai/cache/trace.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/integration.dart",
+      "target": "file:packages/masonex/lib/src/ai/compat_filters.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/integration.dart",
+      "target": "file:packages/masonex/lib/src/ai/envelope/envelope.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/integration.dart",
+      "target": "file:packages/masonex/lib/src/ai/errors.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/integration.dart",
+      "target": "file:packages/masonex/lib/src/ai/orchestrator/orchestrator.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/integration.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/adapter.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/integration.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/builtin/mock.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/integration.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/config_yaml.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/integration.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/registry.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:packages/masonex/lib/src/ai/integration.dart:runAiPass",
+      "target": "function:packages/masonex/lib/src/ai/compat_filters.dart:buildLegacyCompatFilters",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:packages/masonex/lib/src/ai/integration.dart:runAiPass",
+      "target": "class:packages/masonex/lib/src/ai/ai_filter.dart:AiFilter",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "function:packages/masonex/lib/src/ai/integration.dart:runAiPass",
+      "target": "class:packages/masonex/lib/src/ai/orchestrator/orchestrator.dart:OrchestratorOptions",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "function:packages/masonex/lib/src/ai/integration.dart:_selectProvider",
+      "target": "class:packages/masonex/lib/src/ai/errors.dart:AiException",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/orchestrator/orchestrator.dart",
+      "target": "class:packages/masonex/lib/src/ai/orchestrator/orchestrator.dart:AiOrchestrator",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/orchestrator/orchestrator.dart",
+      "target": "class:packages/masonex/lib/src/ai/orchestrator/orchestrator.dart:ResolutionResult",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/orchestrator/orchestrator.dart",
+      "target": "class:packages/masonex/lib/src/ai/orchestrator/orchestrator.dart:OrchestratorOptions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/orchestrator/orchestrator.dart",
+      "target": "class:packages/masonex/lib/src/ai/orchestrator/orchestrator.dart:AiOrchestrator",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/orchestrator/orchestrator.dart",
+      "target": "file:packages/masonex/lib/src/ai/cache/cache.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/orchestrator/orchestrator.dart",
+      "target": "file:packages/masonex/lib/src/ai/cache/keys.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/orchestrator/orchestrator.dart",
+      "target": "file:packages/masonex/lib/src/ai/cache/trace.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/orchestrator/orchestrator.dart",
+      "target": "file:packages/masonex/lib/src/ai/envelope/envelope.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/orchestrator/orchestrator.dart",
+      "target": "file:packages/masonex/lib/src/ai/envelope/envelope_builder.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/orchestrator/orchestrator.dart",
+      "target": "file:packages/masonex/lib/src/ai/envelope/envelope_serializer.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/orchestrator/orchestrator.dart",
+      "target": "file:packages/masonex/lib/src/ai/errors.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/orchestrator/orchestrator.dart",
+      "target": "file:packages/masonex/lib/src/ai/filter_registry/builtin_filters.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/orchestrator/orchestrator.dart",
+      "target": "file:packages/masonex/lib/src/ai/filter_registry/filter_registry.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/orchestrator/orchestrator.dart",
+      "target": "file:packages/masonex/lib/src/ai/pipeline/ai_tag_request.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/orchestrator/orchestrator.dart",
+      "target": "file:packages/masonex/lib/src/ai/pipeline/pipeline_node.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/orchestrator/orchestrator.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/adapter.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/orchestrator/orchestrator.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/invocation.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/orchestrator/orchestrator.dart",
+      "target": "file:packages/masonex/lib/src/ai/system_prompt.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/orchestrator/orchestrator.dart",
+      "target": "file:packages/masonex/lib/src/ai/validation/post_processors.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/orchestrator/orchestrator.dart",
+      "target": "file:packages/masonex/lib/src/ai/validation/validators.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "class:packages/masonex/lib/src/ai/orchestrator/orchestrator.dart:AiOrchestrator",
+      "target": "class:packages/masonex/lib/src/ai/envelope/envelope_builder.dart:EnvelopeBuilder",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "class:packages/masonex/lib/src/ai/orchestrator/orchestrator.dart:AiOrchestrator",
+      "target": "class:packages/masonex/lib/src/ai/envelope/envelope_serializer.dart:EnvelopeSerializer",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "class:packages/masonex/lib/src/ai/orchestrator/orchestrator.dart:AiOrchestrator",
+      "target": "function:packages/masonex/lib/src/ai/cache/keys.dart:computeCacheKey",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "class:packages/masonex/lib/src/ai/orchestrator/orchestrator.dart:AiOrchestrator",
+      "target": "class:packages/masonex/lib/src/ai/cache/cache.dart:AiCache",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "class:packages/masonex/lib/src/ai/orchestrator/orchestrator.dart:AiOrchestrator",
+      "target": "class:packages/masonex/lib/src/ai/cache/trace.dart:AiTrace",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/pipeline/ai_tag_request.dart",
+      "target": "class:packages/masonex/lib/src/ai/pipeline/ai_tag_request.dart:AiTagRequest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/pipeline/ai_tag_request.dart",
+      "target": "class:packages/masonex/lib/src/ai/pipeline/ai_tag_request.dart:AiTagRequest",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/pipeline/ai_tag_request.dart",
+      "target": "file:packages/masonex/lib/src/ai/pipeline/pipeline_node.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/pipeline/parser.dart",
+      "target": "class:packages/masonex/lib/src/ai/pipeline/parser.dart:PipelineParser",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/pipeline/parser.dart",
+      "target": "function:packages/masonex/lib/src/ai/pipeline/parser.dart:parse",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/pipeline/parser.dart",
+      "target": "function:packages/masonex/lib/src/ai/pipeline/parser.dart:_parseFilterArgs",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/pipeline/parser.dart",
+      "target": "function:packages/masonex/lib/src/ai/pipeline/parser.dart:_parseValue",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/pipeline/parser.dart",
+      "target": "class:packages/masonex/lib/src/ai/pipeline/parser.dart:PipelineParser",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/pipeline/parser.dart",
+      "target": "file:packages/masonex/lib/src/ai/errors.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/pipeline/parser.dart",
+      "target": "file:packages/masonex/lib/src/ai/pipeline/pipeline_node.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "class:packages/masonex/lib/src/ai/pipeline/parser.dart:PipelineParser",
+      "target": "class:packages/masonex/lib/src/ai/pipeline/pipeline_node.dart:FilterPipelineNode",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "class:packages/masonex/lib/src/ai/pipeline/parser.dart:PipelineParser",
+      "target": "class:packages/masonex/lib/src/ai/pipeline/pipeline_node.dart:FilterCall",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/pipeline/pipeline_node.dart",
+      "target": "class:packages/masonex/lib/src/ai/pipeline/pipeline_node.dart:PipelineValue",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/pipeline/pipeline_node.dart",
+      "target": "class:packages/masonex/lib/src/ai/pipeline/pipeline_node.dart:FilterCall",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/pipeline/pipeline_node.dart",
+      "target": "class:packages/masonex/lib/src/ai/pipeline/pipeline_node.dart:FilterPipelineNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/pipeline/pipeline_node.dart",
+      "target": "class:packages/masonex/lib/src/ai/pipeline/pipeline_node.dart:PipelineValue",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/pipeline/pipeline_node.dart",
+      "target": "class:packages/masonex/lib/src/ai/pipeline/pipeline_node.dart:FilterCall",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/pipeline/pipeline_node.dart",
+      "target": "class:packages/masonex/lib/src/ai/pipeline/pipeline_node.dart:FilterPipelineNode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "class:packages/masonex/lib/src/ai/pipeline/pipeline_node.dart:FilterPipelineNode",
+      "target": "class:packages/masonex/lib/src/ai/pipeline/pipeline_node.dart:FilterCall",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "class:packages/masonex/lib/src/ai/pipeline/pipeline_node.dart:FilterCall",
+      "target": "class:packages/masonex/lib/src/ai/pipeline/pipeline_node.dart:PipelineValue",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

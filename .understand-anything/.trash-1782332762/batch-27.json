@@ -1,0 +1,407 @@
+{
+  "nodes": [
+    {
+      "id": "document:bricks/bio/__brick__/ABOUT.md",
+      "type": "document",
+      "name": "ABOUT.md",
+      "filePath": "bricks/bio/__brick__/ABOUT.md",
+      "summary": "Plantilla del brick 'bio' que renderiza una biografía a partir de las variables name, age e isDeveloper definidas en brick.yaml.",
+      "tags": ["brick-template", "documentation", "mustache", "example"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:bricks/bio/brick.yaml",
+      "type": "config",
+      "name": "brick.yaml",
+      "filePath": "bricks/bio/brick.yaml",
+      "summary": "Manifiesto del brick 'bio' que declara variables de tipo string, number y boolean (name, age, isDeveloper) con sus prompts y valores por defecto.",
+      "tags": ["brick-manifest", "configuration", "example", "template-vars"],
+      "complexity": "simple",
+      "languageNotes": "Demuestra los tres tipos de variable básicos de mason (string, number, boolean) con prompt y default por variable."
+    },
+    {
+      "id": "document:bricks/documentation/__brick__/CHANGELOG.md",
+      "type": "document",
+      "name": "CHANGELOG.md",
+      "filePath": "bricks/documentation/__brick__/CHANGELOG.md",
+      "summary": "Plantilla de CHANGELOG generada por el brick 'documentation', con una entrada inicial de versión 1.0.0.",
+      "tags": ["brick-template", "documentation", "changelog", "example"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:bricks/documentation/__brick__/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "bricks/documentation/__brick__/README.md",
+      "summary": "Plantilla de README del brick 'documentation' que interpola name y description y usa el lambda built-in titleCase de mustachex.",
+      "tags": ["brick-template", "documentation", "mustache", "lambda"],
+      "complexity": "simple",
+      "languageNotes": "Usa la seccion lambda {{#titleCase}}...{{/titleCase}} de mustachex para transformar texto durante el renderizado."
+    },
+    {
+      "id": "config:bricks/documentation/brick.yaml",
+      "type": "config",
+      "name": "brick.yaml",
+      "filePath": "bricks/documentation/brick.yaml",
+      "summary": "Manifiesto del brick 'documentation' que define las variables string name, description y author para generar archivos Markdown de documentacion.",
+      "tags": ["brick-manifest", "configuration", "example", "template-vars"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:bricks/favorite_color/__brick__/color.md",
+      "type": "document",
+      "name": "color.md",
+      "filePath": "bricks/favorite_color/__brick__/color.md",
+      "summary": "Plantilla del brick 'favorite_color' que renderiza el color elegido por el usuario a partir de la variable enum 'color'.",
+      "tags": ["brick-template", "documentation", "mustache", "example"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:bricks/favorite_color/brick.yaml",
+      "type": "config",
+      "name": "brick.yaml",
+      "filePath": "bricks/favorite_color/brick.yaml",
+      "summary": "Manifiesto del brick 'favorite_color' que declara una variable de tipo enum 'color' con valores acotados (red, green, blue).",
+      "tags": ["brick-manifest", "configuration", "enum", "example"],
+      "complexity": "simple",
+      "languageNotes": "Demuestra el tipo de variable enum de mason, que restringe la entrada a un conjunto cerrado de valores."
+    },
+    {
+      "id": "document:bricks/favorite_languages/__brick__/languages.md",
+      "type": "document",
+      "name": "languages.md",
+      "filePath": "bricks/favorite_languages/__brick__/languages.md",
+      "summary": "Plantilla del brick 'favorite_languages' que itera sobre la variable de tipo list 'languages' para renderizar los lenguajes favoritos del usuario.",
+      "tags": ["brick-template", "documentation", "mustache", "iteration"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:bricks/favorite_languages/brick.yaml",
+      "type": "config",
+      "name": "brick.yaml",
+      "filePath": "bricks/favorite_languages/brick.yaml",
+      "summary": "Manifiesto del brick 'favorite_languages' que declara una variable de tipo list 'languages' para capturar multiples valores de entrada libre.",
+      "tags": ["brick-manifest", "configuration", "list", "example"],
+      "complexity": "simple",
+      "languageNotes": "Demuestra el tipo de variable list de mason, que recolecta una coleccion de entradas de texto libre."
+    },
+    {
+      "id": "file:bricks/flavors/__brick__/main_{{#flavors}}{{{.}}}{{/flavors}}.dart",
+      "type": "file",
+      "name": "main_{{#flavors}}{{{.}}}{{/flavors}}.dart",
+      "filePath": "bricks/flavors/__brick__/main_{{#flavors}}{{{.}}}{{/flavors}}.dart",
+      "summary": "Plantilla Dart del brick 'flavors' con nombre de archivo dinamico: se genera un main por cada flavor seleccionado interpolando la variable de array 'flavors'.",
+      "tags": ["brick-template", "dart", "dynamic-filename", "mustache"],
+      "complexity": "simple",
+      "languageNotes": "El nombre de archivo contiene una seccion mustache {{#flavors}}{{{.}}}{{/flavors}}, lo que produce un archivo de salida por cada valor del array seleccionado."
+    },
+    {
+      "id": "function:bricks/flavors/__brick__/main_{{#flavors}}{{{.}}}{{/flavors}}.dart:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "bricks/flavors/__brick__/main_{{#flavors}}{{{.}}}{{/flavors}}.dart",
+      "lineRange": [1, 1],
+      "summary": "Punto de entrada Dart generado que imprime el flavor activo usando una seccion mustache embebida en un comentario para mantener el codigo valido antes del renderizado.",
+      "tags": ["entry-point", "dart", "mustache", "example"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:bricks/flavors/__brick__/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "bricks/flavors/__brick__/README.md",
+      "summary": "README de la plantilla del brick 'flavors' que documenta los flavors generados a partir de la variable de array correspondiente.",
+      "tags": ["brick-template", "documentation", "mustache", "example"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:bricks/flavors/brick.yaml",
+      "type": "config",
+      "name": "brick.yaml",
+      "filePath": "bricks/flavors/brick.yaml",
+      "summary": "Manifiesto del brick 'flavors' que declara una variable de tipo array con valores permitidos (development, integration, staging, production) y defaults preseleccionados.",
+      "tags": ["brick-manifest", "configuration", "array", "example"],
+      "complexity": "simple",
+      "languageNotes": "Demuestra el tipo de variable array de mason, que combina seleccion multiple acotada (values) con un subconjunto por defecto (defaults)."
+    },
+    {
+      "id": "document:bricks/greeting/__brick__/GREETINGS.md",
+      "type": "document",
+      "name": "GREETINGS.md",
+      "filePath": "bricks/greeting/__brick__/GREETINGS.md",
+      "summary": "Plantilla del brick 'greeting' que renderiza un saludo basico durante la generacion del brick.",
+      "tags": ["brick-template", "documentation", "mustache", "example"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:bricks/hello_world/__brick__/{{~ common_footer.md }}",
+      "type": "file",
+      "name": "{{~ common_footer.md }}",
+      "filePath": "bricks/hello_world/__brick__/{{~ common_footer.md }}",
+      "summary": "Definicion de partial mustache (sintaxis {{~ }}) del brick 'hello_world' que aporta el pie de pagina reutilizable incluido por HELLO.md.",
+      "tags": ["brick-template", "mustache", "partial", "example"],
+      "complexity": "simple",
+      "languageNotes": "La sintaxis {{~ nombre }} en el nombre de archivo declara un partial mustachex que no se emite como archivo sino que se inyecta donde se referencia con {{> nombre }}."
+    },
+    {
+      "id": "file:bricks/hello_world/__brick__/{{~ common_header.md }}",
+      "type": "file",
+      "name": "{{~ common_header.md }}",
+      "filePath": "bricks/hello_world/__brick__/{{~ common_header.md }}",
+      "summary": "Definicion de partial mustache (sintaxis {{~ }}) del brick 'hello_world' que aporta el encabezado reutilizable, interpolando la variable name, incluido por HELLO.md.",
+      "tags": ["brick-template", "mustache", "partial", "example"],
+      "complexity": "simple",
+      "languageNotes": "La sintaxis {{~ nombre }} declara un partial reutilizable; aqui ademas interpola {{name}} dentro del encabezado."
+    },
+    {
+      "id": "document:bricks/hello_world/__brick__/HELLO.md",
+      "type": "document",
+      "name": "HELLO.md",
+      "filePath": "bricks/hello_world/__brick__/HELLO.md",
+      "summary": "Plantilla principal del brick 'hello_world' que compone el encabezado y el pie de pagina mediante inclusiones de partials {{> }} alrededor de un saludo con la variable name.",
+      "tags": ["brick-template", "documentation", "mustache", "partial"],
+      "complexity": "simple",
+      "languageNotes": "Usa {{> common_header.md }} y {{> common_footer.md }} para incluir los partials definidos con la sintaxis {{~ }}."
+    },
+    {
+      "id": "config:bricks/hello_world/brick.yaml",
+      "type": "config",
+      "name": "brick.yaml",
+      "filePath": "bricks/hello_world/brick.yaml",
+      "summary": "Manifiesto del brick 'hello_world' que declara la unica variable string 'name' para el ejemplo basico de saludo con partials.",
+      "tags": ["brick-manifest", "configuration", "example", "template-vars"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:bricks/hello/__brick__/HELLO.md",
+      "type": "document",
+      "name": "HELLO.md",
+      "filePath": "bricks/hello/__brick__/HELLO.md",
+      "summary": "Plantilla minima del brick 'hello' que genera un archivo de saludo sin variables, usada como caso de prueba basico.",
+      "tags": ["brick-template", "documentation", "example", "minimal"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:bricks/hooks/__brick__/hooks.md",
+      "type": "document",
+      "name": "hooks.md",
+      "filePath": "bricks/hooks/__brick__/hooks.md",
+      "summary": "Plantilla del brick 'hooks' que genera un archivo Markdown acompañando la demostracion de los hooks pre_gen y post_gen.",
+      "tags": ["brick-template", "documentation", "hook", "example"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:bricks/hooks/brick.yaml",
+      "type": "config",
+      "name": "brick.yaml",
+      "filePath": "bricks/hooks/brick.yaml",
+      "summary": "Manifiesto del brick 'hooks' que declara la variable string 'name' usada por los hooks de generacion para escribir archivos de salida.",
+      "tags": ["brick-manifest", "configuration", "hook", "example"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:bricks/hooks/hooks/post_gen.dart",
+      "type": "file",
+      "name": "post_gen.dart",
+      "filePath": "bricks/hooks/hooks/post_gen.dart",
+      "summary": "Hook post-generacion del brick 'hooks' que escribe un archivo .post_gen.txt con la variable name tras renderizar la plantilla.",
+      "tags": ["hook", "dart", "post-gen", "example"],
+      "complexity": "simple",
+      "languageNotes": "Implementa el contrato de hook de masonex: una funcion run(HookContext context) que accede a context.vars."
+    },
+    {
+      "id": "function:bricks/hooks/hooks/post_gen.dart:run",
+      "type": "function",
+      "name": "run",
+      "filePath": "bricks/hooks/hooks/post_gen.dart",
+      "lineRange": [4, 4],
+      "summary": "Punto de entrada del hook post-generacion que crea el archivo .post_gen.txt escribiendo el valor de context.vars['name'].",
+      "tags": ["hook", "entry-point", "dart", "post-gen"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:bricks/hooks/hooks/pre_gen.dart",
+      "type": "file",
+      "name": "pre_gen.dart",
+      "filePath": "bricks/hooks/hooks/pre_gen.dart",
+      "summary": "Hook pre-generacion del brick 'hooks' que escribe un archivo .pre_gen.txt con la variable name antes de renderizar la plantilla.",
+      "tags": ["hook", "dart", "pre-gen", "example"],
+      "complexity": "simple",
+      "languageNotes": "Implementa el contrato de hook de masonex: una funcion run(HookContext context) ejecutada antes de la generacion."
+    },
+    {
+      "id": "function:bricks/hooks/hooks/pre_gen.dart:run",
+      "type": "function",
+      "name": "run",
+      "filePath": "bricks/hooks/hooks/pre_gen.dart",
+      "lineRange": [4, 4],
+      "summary": "Punto de entrada del hook pre-generacion que crea el archivo .pre_gen.txt escribiendo el valor de context.vars['name'].",
+      "tags": ["hook", "entry-point", "dart", "pre-gen"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:bricks/hooks/hooks/pubspec.yaml",
+      "type": "config",
+      "name": "pubspec.yaml",
+      "filePath": "bricks/hooks/hooks/pubspec.yaml",
+      "summary": "Pubspec del paquete de hooks del brick 'hooks' que depende de masonex y sobreescribe masonex, mustachex y mason_logger con rutas locales del monorepo.",
+      "tags": ["configuration", "dart", "dependencies", "hook"],
+      "complexity": "simple",
+      "languageNotes": "Usa dependency_overrides con rutas relativas a packages/ para resolver los paquetes locales del monorepo melos durante el desarrollo."
+    },
+    {
+      "id": "document:bricks/legacy/__brick__/GREETINGS.md",
+      "type": "document",
+      "name": "GREETINGS.md",
+      "filePath": "bricks/legacy/__brick__/GREETINGS.md",
+      "summary": "Plantilla del brick 'legacy' que renderiza un saludo usando el formato antiguo de declaracion de variables (lista simple) en brick.yaml.",
+      "tags": ["brick-template", "documentation", "legacy", "example"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:bricks/legacy/brick.yaml",
+      "type": "config",
+      "name": "brick.yaml",
+      "filePath": "bricks/legacy/brick.yaml",
+      "summary": "Manifiesto del brick 'legacy' que usa la sintaxis antigua de vars como lista simple de nombres, manteniendo compatibilidad con bricks heredados.",
+      "tags": ["brick-manifest", "configuration", "legacy", "example"],
+      "complexity": "simple",
+      "languageNotes": "Demuestra el formato legacy de mason donde vars es una lista de nombres en lugar de un mapa con tipos y prompts."
+    }
+  ],
+  "edges": [
+    {
+      "source": "config:bricks/bio/brick.yaml",
+      "target": "document:bricks/bio/__brick__/ABOUT.md",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:bricks/documentation/brick.yaml",
+      "target": "document:bricks/documentation/__brick__/README.md",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:bricks/documentation/brick.yaml",
+      "target": "document:bricks/documentation/__brick__/CHANGELOG.md",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:bricks/favorite_color/brick.yaml",
+      "target": "document:bricks/favorite_color/__brick__/color.md",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:bricks/favorite_languages/brick.yaml",
+      "target": "document:bricks/favorite_languages/__brick__/languages.md",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:bricks/flavors/brick.yaml",
+      "target": "file:bricks/flavors/__brick__/main_{{#flavors}}{{{.}}}{{/flavors}}.dart",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:bricks/flavors/brick.yaml",
+      "target": "document:bricks/flavors/__brick__/README.md",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:bricks/flavors/__brick__/main_{{#flavors}}{{{.}}}{{/flavors}}.dart",
+      "target": "function:bricks/flavors/__brick__/main_{{#flavors}}{{{.}}}{{/flavors}}.dart:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "config:bricks/hello_world/brick.yaml",
+      "target": "document:bricks/hello_world/__brick__/HELLO.md",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "document:bricks/hello_world/__brick__/HELLO.md",
+      "target": "file:bricks/hello_world/__brick__/{{~ common_header.md }}",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "document:bricks/hello_world/__brick__/HELLO.md",
+      "target": "file:bricks/hello_world/__brick__/{{~ common_footer.md }}",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:bricks/hooks/brick.yaml",
+      "target": "document:bricks/hooks/__brick__/hooks.md",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:bricks/hooks/hooks/post_gen.dart",
+      "target": "function:bricks/hooks/hooks/post_gen.dart:run",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:bricks/hooks/hooks/post_gen.dart",
+      "target": "function:bricks/hooks/hooks/post_gen.dart:run",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:bricks/hooks/hooks/pre_gen.dart",
+      "target": "function:bricks/hooks/hooks/pre_gen.dart:run",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:bricks/hooks/hooks/pre_gen.dart",
+      "target": "function:bricks/hooks/hooks/pre_gen.dart:run",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "config:bricks/hooks/hooks/pubspec.yaml",
+      "target": "file:bricks/hooks/hooks/pre_gen.dart",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:bricks/hooks/hooks/pubspec.yaml",
+      "target": "file:bricks/hooks/hooks/post_gen.dart",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:bricks/legacy/brick.yaml",
+      "target": "document:bricks/legacy/__brick__/GREETINGS.md",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

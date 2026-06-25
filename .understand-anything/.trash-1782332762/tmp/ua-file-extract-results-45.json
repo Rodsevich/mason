@@ -1,0 +1,5644 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 10,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "packages/mustachex/test/filters/section_iteration_test.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 105,
+      "nonEmptyLines": 96,
+      "functions": [
+        {
+          "name": "_RecordingDeferred",
+          "startLine": 7,
+          "endLine": 7,
+          "params": [
+            "responder"
+          ]
+        },
+        {
+          "name": "name",
+          "startLine": 11,
+          "endLine": 11,
+          "params": []
+        },
+        {
+          "name": "deferred",
+          "startLine": 13,
+          "endLine": 13,
+          "params": []
+        },
+        {
+          "name": "fulfill",
+          "startLine": 16,
+          "endLine": 16,
+          "params": [
+            "calls"
+          ]
+        },
+        {
+          "name": "main",
+          "startLine": 21,
+          "endLine": 21,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "_RecordingDeferred",
+          "startLine": 6,
+          "endLine": 19,
+          "methods": [
+            "_RecordingDeferred",
+            "name",
+            "deferred",
+            "fulfill"
+          ],
+          "properties": [
+            "responder"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "name",
+          "line": 11,
+          "isDefault": false
+        },
+        {
+          "name": "deferred",
+          "line": 13,
+          "isDefault": false
+        },
+        {
+          "name": "fulfill",
+          "line": 16,
+          "isDefault": false
+        },
+        {
+          "name": "main",
+          "line": 21,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "fulfill",
+          "callee": "responder",
+          "lineNumber": 17
+        },
+        {
+          "caller": "main",
+          "callee": "group",
+          "lineNumber": 22
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 23
+        },
+        {
+          "caller": "main",
+          "callee": "_RecordingDeferred",
+          "lineNumber": 25
+        },
+        {
+          "caller": "main",
+          "callee": "Template",
+          "lineNumber": 26
+        },
+        {
+          "caller": "main",
+          "callee": "collectDeferredCalls",
+          "lineNumber": 27
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 30
+        },
+        {
+          "caller": "main",
+          "callee": "hasLength",
+          "lineNumber": 30
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 31
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 32
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 34
+        },
+        {
+          "caller": "main",
+          "callee": "isNot",
+          "lineNumber": 34
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 34
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 37
+        },
+        {
+          "caller": "main",
+          "callee": "_RecordingDeferred",
+          "lineNumber": 44
+        },
+        {
+          "caller": "main",
+          "callee": "Template",
+          "lineNumber": 47
+        },
+        {
+          "caller": "main",
+          "callee": "collectDeferredCalls",
+          "lineNumber": 52
+        },
+        {
+          "caller": "main",
+          "callee": "fulfill",
+          "lineNumber": 53
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 54
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 55
+        },
+        {
+          "caller": "main",
+          "callee": "trim",
+          "lineNumber": 56
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 62
+        },
+        {
+          "caller": "main",
+          "callee": "_RecordingDeferred",
+          "lineNumber": 65
+        },
+        {
+          "caller": "main",
+          "callee": "toUpperCase",
+          "lineNumber": 65
+        },
+        {
+          "caller": "main",
+          "callee": "Template",
+          "lineNumber": 66
+        },
+        {
+          "caller": "main",
+          "callee": "collectDeferredCalls",
+          "lineNumber": 67
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 73
+        },
+        {
+          "caller": "main",
+          "callee": "map",
+          "lineNumber": 73
+        },
+        {
+          "caller": "main",
+          "callee": "toList",
+          "lineNumber": 73
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 79
+        },
+        {
+          "caller": "main",
+          "callee": "_RecordingDeferred",
+          "lineNumber": 82
+        },
+        {
+          "caller": "main",
+          "callee": "Template",
+          "lineNumber": 83
+        },
+        {
+          "caller": "main",
+          "callee": "collectDeferredCalls",
+          "lineNumber": 84
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 87
+        },
+        {
+          "caller": "main",
+          "callee": "map",
+          "lineNumber": 88
+        },
+        {
+          "caller": "main",
+          "callee": "toList",
+          "lineNumber": 88
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 93
+        },
+        {
+          "caller": "main",
+          "callee": "_RecordingDeferred",
+          "lineNumber": 95
+        },
+        {
+          "caller": "main",
+          "callee": "Template",
+          "lineNumber": 96
+        },
+        {
+          "caller": "main",
+          "callee": "collectDeferredCalls",
+          "lineNumber": 97
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 98
+        },
+        {
+          "caller": "main",
+          "callee": "hasLength",
+          "lineNumber": 98
+        },
+        {
+          "caller": "main",
+          "callee": "collectDeferredCalls",
+          "lineNumber": 99
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 102
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 5,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "packages/mustachex/test/mustache_template/all.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 9,
+      "nonEmptyLines": 8,
+      "functions": [
+        {
+          "name": "main",
+          "startLine": 5,
+          "endLine": 5,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "main",
+          "line": 5,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "main",
+          "callee": "main",
+          "lineNumber": 6
+        },
+        {
+          "caller": "main",
+          "callee": "main",
+          "lineNumber": 7
+        },
+        {
+          "caller": "main",
+          "callee": "main",
+          "lineNumber": 8
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "packages/mustachex/test/mustache_template/download-spec.sh",
+      "language": "shell",
+      "fileCategory": "script",
+      "totalLines": 1,
+      "nonEmptyLines": 1,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "packages/mustachex/test/mustache_template/mustache_specs.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 116,
+      "nonEmptyLines": 103,
+      "functions": [
+        {
+          "name": "render",
+          "startLine": 15,
+          "endLine": 15,
+          "params": [
+            "source",
+            "values",
+            "partial"
+          ]
+        },
+        {
+          "name": "main",
+          "startLine": 26,
+          "endLine": 26,
+          "params": []
+        },
+        {
+          "name": "defineTests",
+          "startLine": 30,
+          "endLine": 30,
+          "params": []
+        },
+        {
+          "name": "_defineGroupFromFile",
+          "startLine": 43,
+          "endLine": 43,
+          "params": [
+            "filename",
+            "text"
+          ]
+        },
+        {
+          "name": "shouldRun",
+          "startLine": 83,
+          "endLine": 83,
+          "params": [
+            "filename"
+          ]
+        },
+        {
+          "name": "_dummyCallableWithState",
+          "startLine": 91,
+          "endLine": 91,
+          "params": []
+        },
+        {
+          "name": "wrapLambda",
+          "startLine": 99,
+          "endLine": 99,
+          "params": [
+            "f"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "render",
+          "line": 15,
+          "isDefault": false
+        },
+        {
+          "name": "main",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "defineTests",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "shouldRun",
+          "line": 83,
+          "isDefault": false
+        },
+        {
+          "name": "wrapLambda",
+          "line": 99,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "render",
+          "callee": "partial",
+          "lineNumber": 18
+        },
+        {
+          "caller": "render",
+          "callee": "Template",
+          "lineNumber": 20
+        },
+        {
+          "caller": "render",
+          "callee": "Template",
+          "lineNumber": 22
+        },
+        {
+          "caller": "render",
+          "callee": "renderString",
+          "lineNumber": 23
+        },
+        {
+          "caller": "main",
+          "callee": "defineTests",
+          "lineNumber": 27
+        },
+        {
+          "caller": "defineTests",
+          "callee": "Directory",
+          "lineNumber": 31
+        },
+        {
+          "caller": "defineTests",
+          "callee": "listSync",
+          "lineNumber": 32
+        },
+        {
+          "caller": "defineTests",
+          "callee": "forEach",
+          "lineNumber": 32
+        },
+        {
+          "caller": "defineTests",
+          "callee": "shouldRun",
+          "lineNumber": 35
+        },
+        {
+          "caller": "defineTests",
+          "callee": "readAsStringSync",
+          "lineNumber": 36
+        },
+        {
+          "caller": "defineTests",
+          "callee": "_defineGroupFromFile",
+          "lineNumber": 37
+        },
+        {
+          "caller": "_defineGroupFromFile",
+          "callee": "decode",
+          "lineNumber": 44
+        },
+        {
+          "caller": "_defineGroupFromFile",
+          "callee": "substring",
+          "lineNumber": 46
+        },
+        {
+          "caller": "_defineGroupFromFile",
+          "callee": "lastIndexOf",
+          "lineNumber": 46
+        },
+        {
+          "caller": "_defineGroupFromFile",
+          "callee": "group",
+          "lineNumber": 47
+        },
+        {
+          "caller": "_defineGroupFromFile",
+          "callee": "forEach",
+          "lineNumber": 48
+        },
+        {
+          "caller": "_defineGroupFromFile",
+          "callee": "StringBuffer",
+          "lineNumber": 49
+        },
+        {
+          "caller": "_defineGroupFromFile",
+          "callee": "write",
+          "lineNumber": 50
+        },
+        {
+          "caller": "_defineGroupFromFile",
+          "callee": "write",
+          "lineNumber": 51
+        },
+        {
+          "caller": "_defineGroupFromFile",
+          "callee": "replaceAll",
+          "lineNumber": 55
+        },
+        {
+          "caller": "_defineGroupFromFile",
+          "callee": "replaceAll",
+          "lineNumber": 55
+        },
+        {
+          "caller": "_defineGroupFromFile",
+          "callee": "StringBuffer",
+          "lineNumber": 57
+        },
+        {
+          "caller": "_defineGroupFromFile",
+          "callee": "write",
+          "lineNumber": 71
+        },
+        {
+          "caller": "_defineGroupFromFile",
+          "callee": "write",
+          "lineNumber": 73
+        },
+        {
+          "caller": "_defineGroupFromFile",
+          "callee": "test",
+          "lineNumber": 75
+        },
+        {
+          "caller": "_defineGroupFromFile",
+          "callee": "toString",
+          "lineNumber": 76
+        },
+        {
+          "caller": "_defineGroupFromFile",
+          "callee": "expect",
+          "lineNumber": 77
+        },
+        {
+          "caller": "_defineGroupFromFile",
+          "callee": "render",
+          "lineNumber": 77
+        },
+        {
+          "caller": "_defineGroupFromFile",
+          "callee": "toString",
+          "lineNumber": 78
+        },
+        {
+          "caller": "shouldRun",
+          "callee": "endsWith",
+          "lineNumber": 85
+        },
+        {
+          "caller": "_dummyCallableWithState",
+          "callee": "toString",
+          "lineNumber": 95
+        },
+        {
+          "caller": "wrapLambda",
+          "callee": "renderSource",
+          "lineNumber": 100
+        },
+        {
+          "caller": "wrapLambda",
+          "callee": "f",
+          "lineNumber": 100
+        },
+        {
+          "caller": "wrapLambda",
+          "callee": "toString",
+          "lineNumber": 100
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 7,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "packages/mustachex/test/mustache_template/mustache_test.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 765,
+      "nonEmptyLines": 672,
+      "functions": [
+        {
+          "name": "parse",
+          "startLine": 19,
+          "endLine": 19,
+          "params": [
+            "source",
+            "lenient"
+          ]
+        },
+        {
+          "name": "NestedVarClass",
+          "startLine": 24,
+          "endLine": 24,
+          "params": [
+            "foo"
+          ]
+        },
+        {
+          "name": "NestedSectionClass",
+          "startLine": 29,
+          "endLine": 29,
+          "params": [
+            "v"
+          ]
+        },
+        {
+          "name": "SectionClass",
+          "startLine": 34,
+          "endLine": 34,
+          "params": [
+            "section"
+          ]
+        },
+        {
+          "name": "myMethod",
+          "startLine": 38,
+          "endLine": 38,
+          "params": [
+            "value"
+          ]
+        },
+        {
+          "name": "main",
+          "startLine": 41,
+          "endLine": 41,
+          "params": []
+        },
+        {
+          "name": "renderFail",
+          "startLine": 751,
+          "endLine": 751,
+          "params": [
+            "source",
+            "values"
+          ]
+        },
+        {
+          "name": "expectFail",
+          "startLine": 760,
+          "endLine": 760,
+          "params": [
+            "ex",
+            "line",
+            "column",
+            "msgStartsWith"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "NestedVarClass",
+          "startLine": 22,
+          "endLine": 25,
+          "methods": [
+            "NestedVarClass"
+          ],
+          "properties": [
+            "foo"
+          ]
+        },
+        {
+          "name": "NestedSectionClass",
+          "startLine": 27,
+          "endLine": 30,
+          "methods": [
+            "NestedSectionClass"
+          ],
+          "properties": [
+            "v"
+          ]
+        },
+        {
+          "name": "SectionClass",
+          "startLine": 32,
+          "endLine": 35,
+          "methods": [
+            "SectionClass"
+          ],
+          "properties": [
+            "section"
+          ]
+        },
+        {
+          "name": "ClassWithOptionalParamMethod",
+          "startLine": 37,
+          "endLine": 39,
+          "methods": [
+            "myMethod"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "parse",
+          "line": 19,
+          "isDefault": false
+        },
+        {
+          "name": "NestedVarClass",
+          "line": 24,
+          "isDefault": false
+        },
+        {
+          "name": "NestedVarClass",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "NestedSectionClass",
+          "line": 29,
+          "isDefault": false
+        },
+        {
+          "name": "NestedSectionClass",
+          "line": 27,
+          "isDefault": false
+        },
+        {
+          "name": "SectionClass",
+          "line": 34,
+          "isDefault": false
+        },
+        {
+          "name": "SectionClass",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "myMethod",
+          "line": 38,
+          "isDefault": false
+        },
+        {
+          "name": "ClassWithOptionalParamMethod",
+          "line": 37,
+          "isDefault": false
+        },
+        {
+          "name": "main",
+          "line": 41,
+          "isDefault": false
+        },
+        {
+          "name": "renderFail",
+          "line": 751,
+          "isDefault": false
+        },
+        {
+          "name": "expectFail",
+          "line": 760,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "parse",
+          "callee": "Template",
+          "lineNumber": 20
+        },
+        {
+          "caller": "main",
+          "callee": "group",
+          "lineNumber": 42
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 43
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 44
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 44
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 45
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 45
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 47
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 48
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 48
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 49
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 49
+        },
+        {
+          "caller": "main",
+          "callee": "group",
+          "lineNumber": 52
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 53
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 54
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 54
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 57
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 57
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 59
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 60
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 60
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 66
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 66
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 68
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 69
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 70
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 71
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 71
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 73
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 74
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 75
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 76
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 76
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 78
+        },
+        {
+          "caller": "main",
+          "callee": "renderFail",
+          "lineNumber": 79
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 80
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 81
+        },
+        {
+          "caller": "main",
+          "callee": "startsWith",
+          "lineNumber": 81
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 83
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 84
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 85
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 86
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 86
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 89
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 91
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 91
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 92
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 92
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 95
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 96
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 98
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 107
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 107
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 110
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 111
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 112
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 112
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 115
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 116
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 117
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 117
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 120
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 121
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 122
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 122
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 125
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 126
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 127
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 127
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 130
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 131
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 132
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 132
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 135
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 136
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 137
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 137
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 140
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 141
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 142
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 142
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 145
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 146
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 147
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 147
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 150
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 153
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 154
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 155
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 155
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 158
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 159
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 160
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 160
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 163
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 164
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 165
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 165
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 168
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 169
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 170
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 170
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 173
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 176
+        },
+        {
+          "caller": "render",
+          "callee": "expect",
+          "lineNumber": 177
+        },
+        {
+          "caller": "render",
+          "callee": "parse",
+          "lineNumber": 178
+        },
+        {
+          "caller": "render",
+          "callee": "renderString",
+          "lineNumber": 178
+        },
+        {
+          "caller": "render",
+          "callee": "equals",
+          "lineNumber": 178
+        },
+        {
+          "caller": "main",
+          "callee": "render",
+          "lineNumber": 180
+        },
+        {
+          "caller": "main",
+          "callee": "render",
+          "lineNumber": 182
+        },
+        {
+          "caller": "main",
+          "callee": "render",
+          "lineNumber": 191
+        },
+        {
+          "caller": "main",
+          "callee": "render",
+          "lineNumber": 200
+        },
+        {
+          "caller": "main",
+          "callee": "render",
+          "lineNumber": 209
+        },
+        {
+          "caller": "main",
+          "callee": "render",
+          "lineNumber": 217
+        },
+        {
+          "caller": "main",
+          "callee": "render",
+          "lineNumber": 219
+        },
+        {
+          "caller": "main",
+          "callee": "render",
+          "lineNumber": 221
+        },
+        {
+          "caller": "main",
+          "callee": "render",
+          "lineNumber": 223
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 232
+        },
+        {
+          "caller": "main",
+          "callee": "Template",
+          "lineNumber": 233
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 234
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 234
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 234
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 237
+        },
+        {
+          "caller": "main",
+          "callee": "Template",
+          "lineNumber": 238
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 239
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 239
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 242
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 243
+        },
+        {
+          "caller": "main",
+          "callee": "Template",
+          "lineNumber": 243
+        },
+        {
+          "caller": "main",
+          "callee": "group",
+          "lineNumber": 247
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 248
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 249
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 249
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 252
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 252
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 254
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 255
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 255
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 261
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 261
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 263
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 265
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 265
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 266
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 266
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 268
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 269
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 270
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 271
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 271
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 273
+        },
+        {
+          "caller": "main",
+          "callee": "renderFail",
+          "lineNumber": 274
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 275
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 276
+        },
+        {
+          "caller": "main",
+          "callee": "startsWith",
+          "lineNumber": 276
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 278
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 279
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 280
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 281
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 281
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 283
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 285
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 285
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 286
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 286
+        },
+        {
+          "caller": "main",
+          "callee": "group",
+          "lineNumber": 290
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 291
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 292
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 292
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 293
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 293
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 296
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 297
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 297
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 298
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 298
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 301
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 302
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 302
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 303
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 303
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 306
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 307
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 307
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 308
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 308
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 311
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 312
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 312
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 313
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 313
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 316
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 317
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 317
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 318
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 318
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 321
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 322
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 322
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 323
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 323
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 326
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 327
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 327
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 328
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 328
+        },
+        {
+          "caller": "main",
+          "callee": "group",
+          "lineNumber": 332
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 333
+        },
+        {
+          "caller": "main",
+          "callee": "renderFail",
+          "lineNumber": 335
+        },
+        {
+          "caller": "main",
+          "callee": "expectFail",
+          "lineNumber": 338
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 341
+        },
+        {
+          "caller": "main",
+          "callee": "renderFail",
+          "lineNumber": 343
+        },
+        {
+          "caller": "main",
+          "callee": "expectFail",
+          "lineNumber": 346
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 349
+        },
+        {
+          "caller": "main",
+          "callee": "renderFail",
+          "lineNumber": 351
+        },
+        {
+          "caller": "main",
+          "callee": "expectFail",
+          "lineNumber": 354
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 357
+        },
+        {
+          "caller": "main",
+          "callee": "renderFail",
+          "lineNumber": 359
+        },
+        {
+          "caller": "main",
+          "callee": "expectFail",
+          "lineNumber": 362
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 365
+        },
+        {
+          "caller": "main",
+          "callee": "renderFail",
+          "lineNumber": 367
+        },
+        {
+          "caller": "main",
+          "callee": "expectFail",
+          "lineNumber": 370
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 373
+        },
+        {
+          "caller": "main",
+          "callee": "renderFail",
+          "lineNumber": 375
+        },
+        {
+          "caller": "main",
+          "callee": "expectFail",
+          "lineNumber": 376
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 380
+        },
+        {
+          "caller": "main",
+          "callee": "Template",
+          "lineNumber": 381
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 382
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 385
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 385
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 388
+        },
+        {
+          "caller": "main",
+          "callee": "renderFail",
+          "lineNumber": 390
+        },
+        {
+          "caller": "main",
+          "callee": "expectFail",
+          "lineNumber": 391
+        },
+        {
+          "caller": "main",
+          "callee": "group",
+          "lineNumber": 395
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 396
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 398
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 399
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 402
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 402
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 405
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 407
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 408
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 411
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 411
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 414
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 415
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 416
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 419
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 419
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 422
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 423
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 424
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 425
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 425
+        },
+        {
+          "caller": "main",
+          "callee": "group",
+          "lineNumber": 436
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 437
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 438
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 438
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 439
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 439
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 441
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 442
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 442
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 443
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 443
+        },
+        {
+          "caller": "main",
+          "callee": "group",
+          "lineNumber": 447
+        },
+        {
+          "caller": "_partialTest",
+          "callee": "Template",
+          "lineNumber": 453
+        },
+        {
+          "caller": "_partialTest",
+          "callee": "resolver",
+          "lineNumber": 456
+        },
+        {
+          "caller": "_partialTest",
+          "callee": "renderString",
+          "lineNumber": 457
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 460
+        },
+        {
+          "caller": "main",
+          "callee": "_partialTest",
+          "lineNumber": 461
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 463
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 466
+        },
+        {
+          "caller": "main",
+          "callee": "_partialTest",
+          "lineNumber": 469
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 472
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 475
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 478
+        },
+        {
+          "caller": "main",
+          "callee": "_partialTest",
+          "lineNumber": 479
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 482
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 482
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 485
+        },
+        {
+          "caller": "main",
+          "callee": "_partialTest",
+          "lineNumber": 486
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 492
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 492
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 495
+        },
+        {
+          "caller": "main",
+          "callee": "_partialTest",
+          "lineNumber": 496
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 505
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 505
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 508
+        },
+        {
+          "caller": "main",
+          "callee": "_partialTest",
+          "lineNumber": 509
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 512
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 512
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 515
+        },
+        {
+          "caller": "main",
+          "callee": "_partialTest",
+          "lineNumber": 516
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 522
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 522
+        },
+        {
+          "caller": "main",
+          "callee": "group",
+          "lineNumber": 526
+        },
+        {
+          "caller": "_lambdaTest",
+          "callee": "expect",
+          "lineNumber": 527
+        },
+        {
+          "caller": "_lambdaTest",
+          "callee": "parse",
+          "lineNumber": 528
+        },
+        {
+          "caller": "_lambdaTest",
+          "callee": "renderString",
+          "lineNumber": 528
+        },
+        {
+          "caller": "_lambdaTest",
+          "callee": "equals",
+          "lineNumber": 528
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 530
+        },
+        {
+          "caller": "main",
+          "callee": "_lambdaTest",
+          "lineNumber": 531
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 537
+        },
+        {
+          "caller": "main",
+          "callee": "_lambdaTest",
+          "lineNumber": 538
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 544
+        },
+        {
+          "caller": "main",
+          "callee": "_lambdaTest",
+          "lineNumber": 545
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 547
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 552
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 556
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 556
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 556
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 556
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 559
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 562
+        },
+        {
+          "caller": "main",
+          "callee": "toLowerCase",
+          "lineNumber": 562
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 566
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 566
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 566
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 566
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 569
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 573
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 573
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 573
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 573
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 576
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 580
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 580
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 580
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 580
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 583
+        },
+        {
+          "caller": "main",
+          "callee": "renderSource",
+          "lineNumber": 592
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 597
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 597
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 597
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 597
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 600
+        },
+        {
+          "caller": "main",
+          "callee": "renderSource",
+          "lineNumber": 610
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 616
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 616
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 616
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 616
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 619
+        },
+        {
+          "caller": "main",
+          "callee": "Template",
+          "lineNumber": 620
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 621
+        },
+        {
+          "caller": "main",
+          "callee": "lookup",
+          "lineNumber": 621
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 622
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 622
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 625
+        },
+        {
+          "caller": "main",
+          "callee": "Template",
+          "lineNumber": 626
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 628
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 629
+        },
+        {
+          "caller": "main",
+          "callee": "lookup",
+          "lineNumber": 629
+        },
+        {
+          "caller": "main",
+          "callee": "throwsA",
+          "lineNumber": 629
+        },
+        {
+          "caller": "main",
+          "callee": "isA",
+          "lineNumber": 629
+        },
+        {
+          "caller": "main",
+          "callee": "group",
+          "lineNumber": 633
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 634
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 635
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 635
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 636
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 636
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 638
+        },
+        {
+          "caller": "main",
+          "callee": "Template",
+          "lineNumber": 639
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 640
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 641
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 641
+        },
+        {
+          "caller": "main",
+          "callee": "group",
+          "lineNumber": 645
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 646
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 647
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 647
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 650
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 650
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 652
+        },
+        {
+          "caller": "main",
+          "callee": "renderFail",
+          "lineNumber": 653
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 656
+        },
+        {
+          "caller": "main",
+          "callee": "isA",
+          "lineNumber": 656
+        },
+        {
+          "caller": "main",
+          "callee": "group",
+          "lineNumber": 660
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 661
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 662
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 662
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 663
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 663
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 666
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 667
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 667
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 668
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 668
+        },
+        {
+          "caller": "main",
+          "callee": "group",
+          "lineNumber": 672
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 673
+        },
+        {
+          "caller": "main",
+          "callee": "Template",
+          "lineNumber": 674
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 675
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 676
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 676
+        },
+        {
+          "caller": "main",
+          "callee": "group",
+          "lineNumber": 680
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 681
+        },
+        {
+          "caller": "main",
+          "callee": "write",
+          "lineNumber": 685
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 689
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 689
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 689
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 689
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 692
+        },
+        {
+          "caller": "main",
+          "callee": "render",
+          "lineNumber": 697
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 701
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 701
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 701
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 701
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 704
+        },
+        {
+          "caller": "main",
+          "callee": "render",
+          "lineNumber": 708
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 712
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 712
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 712
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 712
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 715
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 719
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 723
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 723
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 723
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 723
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 726
+        },
+        {
+          "caller": "main",
+          "callee": "write",
+          "lineNumber": 730
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 735
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 735
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 735
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 735
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 738
+        },
+        {
+          "caller": "main",
+          "callee": "renderSource",
+          "lineNumber": 742
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 746
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 746
+        },
+        {
+          "caller": "main",
+          "callee": "renderString",
+          "lineNumber": 746
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 746
+        },
+        {
+          "caller": "renderFail",
+          "callee": "parse",
+          "lineNumber": 753
+        },
+        {
+          "caller": "renderFail",
+          "callee": "renderString",
+          "lineNumber": 753
+        },
+        {
+          "caller": "expectFail",
+          "callee": "expect",
+          "lineNumber": 761
+        },
+        {
+          "caller": "expectFail",
+          "callee": "expect",
+          "lineNumber": 762
+        },
+        {
+          "caller": "expectFail",
+          "callee": "equals",
+          "lineNumber": 762
+        },
+        {
+          "caller": "expectFail",
+          "callee": "expect",
+          "lineNumber": 763
+        },
+        {
+          "caller": "expectFail",
+          "callee": "equals",
+          "lineNumber": 763
+        },
+        {
+          "caller": "expectFail",
+          "callee": "expect",
+          "lineNumber": 764
+        },
+        {
+          "caller": "expectFail",
+          "callee": "startsWith",
+          "lineNumber": 764
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 12,
+        "functionCount": 8,
+        "classCount": 4
+      }
+    },
+    {
+      "path": "packages/mustachex/test/mustache_template/no_spec/whitespace.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 52,
+      "nonEmptyLines": 39,
+      "functions": [
+        {
+          "name": "render",
+          "startLine": 4,
+          "endLine": 7,
+          "params": [
+            "source",
+            "values"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "render",
+          "callee": "mustache.to_html",
+          "lineNumber": 5
+        },
+        {
+          "caller": "render",
+          "callee": "sys.puts",
+          "lineNumber": 6
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "packages/mustachex/test/mustache_template/no_spec/whitespace.py",
+      "language": "python",
+      "fileCategory": "code",
+      "totalLines": 49,
+      "nonEmptyLines": 37,
+      "functions": [
+        {
+          "name": "render",
+          "startLine": 3,
+          "endLine": 4,
+          "params": [
+            "source",
+            "values"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "render",
+          "line": 3,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "render",
+          "callee": "pystache.render",
+          "lineNumber": 4
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "packages/mustachex/test/mustache_template/parser_test.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 434,
+      "nonEmptyLines": 400,
+      "functions": [
+        {
+          "name": "main",
+          "startLine": 8,
+          "endLine": 8,
+          "params": []
+        },
+        {
+          "name": "nodeEqual",
+          "startLine": 391,
+          "endLine": 391,
+          "params": [
+            "a",
+            "b"
+          ]
+        },
+        {
+          "name": "tokenEqual",
+          "startLine": 415,
+          "endLine": 415,
+          "params": [
+            "a",
+            "b"
+          ]
+        },
+        {
+          "name": "expectTokens",
+          "startLine": 422,
+          "endLine": 422,
+          "params": [
+            "a",
+            "b"
+          ]
+        },
+        {
+          "name": "expectNodes",
+          "startLine": 429,
+          "endLine": 429,
+          "params": [
+            "a",
+            "b"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "main",
+          "line": 8,
+          "isDefault": false
+        },
+        {
+          "name": "nodeEqual",
+          "line": 391,
+          "isDefault": false
+        },
+        {
+          "name": "tokenEqual",
+          "line": 415,
+          "isDefault": false
+        },
+        {
+          "name": "expectTokens",
+          "line": 422,
+          "isDefault": false
+        },
+        {
+          "name": "expectNodes",
+          "line": 429,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "main",
+          "callee": "group",
+          "lineNumber": 9
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 10
+        },
+        {
+          "caller": "main",
+          "callee": "Scanner",
+          "lineNumber": 12
+        },
+        {
+          "caller": "main",
+          "callee": "scan",
+          "lineNumber": 13
+        },
+        {
+          "caller": "main",
+          "callee": "expectTokens",
+          "lineNumber": 14
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 14
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 17
+        },
+        {
+          "caller": "main",
+          "callee": "Scanner",
+          "lineNumber": 19
+        },
+        {
+          "caller": "main",
+          "callee": "scan",
+          "lineNumber": 20
+        },
+        {
+          "caller": "main",
+          "callee": "expectTokens",
+          "lineNumber": 21
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 22
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 23
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 24
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 25
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 26
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 30
+        },
+        {
+          "caller": "main",
+          "callee": "Scanner",
+          "lineNumber": 32
+        },
+        {
+          "caller": "main",
+          "callee": "scan",
+          "lineNumber": 33
+        },
+        {
+          "caller": "main",
+          "callee": "expectTokens",
+          "lineNumber": 34
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 35
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 36
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 37
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 38
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 39
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 40
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 41
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 45
+        },
+        {
+          "caller": "main",
+          "callee": "Scanner",
+          "lineNumber": 47
+        },
+        {
+          "caller": "main",
+          "callee": "scan",
+          "lineNumber": 48
+        },
+        {
+          "caller": "main",
+          "callee": "expectTokens",
+          "lineNumber": 49
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 50
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 51
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 52
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 53
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 54
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 55
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 56
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 57
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 58
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 62
+        },
+        {
+          "caller": "main",
+          "callee": "Scanner",
+          "lineNumber": 64
+        },
+        {
+          "caller": "main",
+          "callee": "scan",
+          "lineNumber": 65
+        },
+        {
+          "caller": "main",
+          "callee": "expectTokens",
+          "lineNumber": 66
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 67
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 68
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 69
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 70
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 71
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 72
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 73
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 74
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 75
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 79
+        },
+        {
+          "caller": "main",
+          "callee": "Scanner",
+          "lineNumber": 81
+        },
+        {
+          "caller": "main",
+          "callee": "scan",
+          "lineNumber": 82
+        },
+        {
+          "caller": "main",
+          "callee": "expectTokens",
+          "lineNumber": 83
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 84
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 85
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 86
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 87
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 88
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 92
+        },
+        {
+          "caller": "main",
+          "callee": "Scanner",
+          "lineNumber": 94
+        },
+        {
+          "caller": "main",
+          "callee": "scan",
+          "lineNumber": 95
+        },
+        {
+          "caller": "main",
+          "callee": "expectTokens",
+          "lineNumber": 96
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 97
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 98
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 99
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 100
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 101
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 102
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 103
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 107
+        },
+        {
+          "caller": "main",
+          "callee": "Scanner",
+          "lineNumber": 109
+        },
+        {
+          "caller": "main",
+          "callee": "scan",
+          "lineNumber": 110
+        },
+        {
+          "caller": "main",
+          "callee": "expectTokens",
+          "lineNumber": 111
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 112
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 113
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 114
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 118
+        },
+        {
+          "caller": "main",
+          "callee": "Scanner",
+          "lineNumber": 120
+        },
+        {
+          "caller": "main",
+          "callee": "scan",
+          "lineNumber": 121
+        },
+        {
+          "caller": "main",
+          "callee": "expectTokens",
+          "lineNumber": 122
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 123
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 124
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 125
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 126
+        },
+        {
+          "caller": "main",
+          "callee": "group",
+          "lineNumber": 131
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 132
+        },
+        {
+          "caller": "main",
+          "callee": "Parser",
+          "lineNumber": 134
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 135
+        },
+        {
+          "caller": "main",
+          "callee": "expectNodes",
+          "lineNumber": 136
+        },
+        {
+          "caller": "main",
+          "callee": "TextNode",
+          "lineNumber": 137
+        },
+        {
+          "caller": "main",
+          "callee": "VariableNode",
+          "lineNumber": 138
+        },
+        {
+          "caller": "main",
+          "callee": "TextNode",
+          "lineNumber": 139
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 143
+        },
+        {
+          "caller": "main",
+          "callee": "Parser",
+          "lineNumber": 145
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 146
+        },
+        {
+          "caller": "main",
+          "callee": "expectNodes",
+          "lineNumber": 147
+        },
+        {
+          "caller": "main",
+          "callee": "TextNode",
+          "lineNumber": 148
+        },
+        {
+          "caller": "main",
+          "callee": "VariableNode",
+          "lineNumber": 149
+        },
+        {
+          "caller": "main",
+          "callee": "TextNode",
+          "lineNumber": 150
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 154
+        },
+        {
+          "caller": "main",
+          "callee": "Parser",
+          "lineNumber": 156
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 157
+        },
+        {
+          "caller": "main",
+          "callee": "expectNodes",
+          "lineNumber": 158
+        },
+        {
+          "caller": "main",
+          "callee": "TextNode",
+          "lineNumber": 159
+        },
+        {
+          "caller": "main",
+          "callee": "SectionNode",
+          "lineNumber": 160
+        },
+        {
+          "caller": "main",
+          "callee": "TextNode",
+          "lineNumber": 161
+        },
+        {
+          "caller": "main",
+          "callee": "expectNodes",
+          "lineNumber": 163
+        },
+        {
+          "caller": "main",
+          "callee": "TextNode",
+          "lineNumber": 164
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 167
+        },
+        {
+          "caller": "main",
+          "callee": "Parser",
+          "lineNumber": 169
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 170
+        },
+        {
+          "caller": "main",
+          "callee": "expectNodes",
+          "lineNumber": 171
+        },
+        {
+          "caller": "main",
+          "callee": "TextNode",
+          "lineNumber": 172
+        },
+        {
+          "caller": "main",
+          "callee": "SectionNode",
+          "lineNumber": 173
+        },
+        {
+          "caller": "main",
+          "callee": "TextNode",
+          "lineNumber": 174
+        },
+        {
+          "caller": "main",
+          "callee": "expectNodes",
+          "lineNumber": 176
+        },
+        {
+          "caller": "main",
+          "callee": "TextNode",
+          "lineNumber": 177
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 180
+        },
+        {
+          "caller": "main",
+          "callee": "Parser",
+          "lineNumber": 182
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 183
+        },
+        {
+          "caller": "main",
+          "callee": "expectNodes",
+          "lineNumber": 184
+        },
+        {
+          "caller": "main",
+          "callee": "TextNode",
+          "lineNumber": 185
+        },
+        {
+          "caller": "main",
+          "callee": "SectionNode",
+          "lineNumber": 186
+        },
+        {
+          "caller": "main",
+          "callee": "SectionNode",
+          "lineNumber": 187
+        },
+        {
+          "caller": "main",
+          "callee": "TextNode",
+          "lineNumber": 188
+        },
+        {
+          "caller": "main",
+          "callee": "expectNodes",
+          "lineNumber": 190
+        },
+        {
+          "caller": "main",
+          "callee": "TextNode",
+          "lineNumber": 191
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 194
+        },
+        {
+          "caller": "main",
+          "callee": "Parser",
+          "lineNumber": 196
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 197
+        },
+        {
+          "caller": "main",
+          "callee": "expectNodes",
+          "lineNumber": 198
+        },
+        {
+          "caller": "main",
+          "callee": "SectionNode",
+          "lineNumber": 199
+        },
+        {
+          "caller": "main",
+          "callee": "TextNode",
+          "lineNumber": 199
+        },
+        {
+          "caller": "main",
+          "callee": "expectNodes",
+          "lineNumber": 200
+        },
+        {
+          "caller": "main",
+          "callee": "TextNode",
+          "lineNumber": 201
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 204
+        },
+        {
+          "caller": "main",
+          "callee": "Parser",
+          "lineNumber": 206
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 207
+        },
+        {
+          "caller": "main",
+          "callee": "expectNodes",
+          "lineNumber": 208
+        },
+        {
+          "caller": "main",
+          "callee": "SectionNode",
+          "lineNumber": 208
+        },
+        {
+          "caller": "main",
+          "callee": "expectNodes",
+          "lineNumber": 209
+        },
+        {
+          "caller": "main",
+          "callee": "TextNode",
+          "lineNumber": 210
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 213
+        },
+        {
+          "caller": "main",
+          "callee": "Parser",
+          "lineNumber": 215
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 216
+        },
+        {
+          "caller": "main",
+          "callee": "expectNodes",
+          "lineNumber": 217
+        },
+        {
+          "caller": "main",
+          "callee": "TextNode",
+          "lineNumber": 218
+        },
+        {
+          "caller": "main",
+          "callee": "VariableNode",
+          "lineNumber": 219
+        },
+        {
+          "caller": "main",
+          "callee": "TextNode",
+          "lineNumber": 220
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 224
+        },
+        {
+          "caller": "main",
+          "callee": "Parser",
+          "lineNumber": 226
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 227
+        },
+        {
+          "caller": "main",
+          "callee": "expectNodes",
+          "lineNumber": 228
+        },
+        {
+          "caller": "main",
+          "callee": "TextNode",
+          "lineNumber": 229
+        },
+        {
+          "caller": "main",
+          "callee": "SectionNode",
+          "lineNumber": 230
+        },
+        {
+          "caller": "main",
+          "callee": "TextNode",
+          "lineNumber": 231
+        },
+        {
+          "caller": "main",
+          "callee": "expectNodes",
+          "lineNumber": 233
+        },
+        {
+          "caller": "main",
+          "callee": "TextNode",
+          "lineNumber": 234
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 237
+        },
+        {
+          "caller": "main",
+          "callee": "Parser",
+          "lineNumber": 239
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 240
+        },
+        {
+          "caller": "main",
+          "callee": "expectNodes",
+          "lineNumber": 241
+        },
+        {
+          "caller": "main",
+          "callee": "TextNode",
+          "lineNumber": 242
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 246
+        },
+        {
+          "caller": "main",
+          "callee": "Parser",
+          "lineNumber": 248
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 249
+        },
+        {
+          "caller": "main",
+          "callee": "expectNodes",
+          "lineNumber": 250
+        },
+        {
+          "caller": "main",
+          "callee": "TextNode",
+          "lineNumber": 251
+        },
+        {
+          "caller": "main",
+          "callee": "PartialNode",
+          "lineNumber": 252
+        },
+        {
+          "caller": "main",
+          "callee": "TextNode",
+          "lineNumber": 253
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 257
+        },
+        {
+          "caller": "main",
+          "callee": "Parser",
+          "lineNumber": 259
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 260
+        },
+        {
+          "caller": "main",
+          "callee": "expectNodes",
+          "lineNumber": 261
+        },
+        {
+          "caller": "main",
+          "callee": "TextNode",
+          "lineNumber": 262
+        },
+        {
+          "caller": "main",
+          "callee": "SectionNode",
+          "lineNumber": 263
+        },
+        {
+          "caller": "main",
+          "callee": "TextNode",
+          "lineNumber": 264
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 266
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 266
+        },
+        {
+          "caller": "main",
+          "callee": "expectNodes",
+          "lineNumber": 267
+        },
+        {
+          "caller": "main",
+          "callee": "TextNode",
+          "lineNumber": 267
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 270
+        },
+        {
+          "caller": "main",
+          "callee": "Parser",
+          "lineNumber": 273
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 274
+        },
+        {
+          "caller": "main",
+          "callee": "expectNodes",
+          "lineNumber": 275
+        },
+        {
+          "caller": "main",
+          "callee": "TextNode",
+          "lineNumber": 276
+        },
+        {
+          "caller": "main",
+          "callee": "VariableNode",
+          "lineNumber": 277
+        },
+        {
+          "caller": "main",
+          "callee": "TextNode",
+          "lineNumber": 278
+        },
+        {
+          "caller": "main",
+          "callee": "VariableNode",
+          "lineNumber": 279
+        },
+        {
+          "caller": "main",
+          "callee": "TextNode",
+          "lineNumber": 280
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 284
+        },
+        {
+          "caller": "main",
+          "callee": "Parser",
+          "lineNumber": 286
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 288
+        },
+        {
+          "caller": "main",
+          "callee": "fail",
+          "lineNumber": 289
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 291
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 295
+        },
+        {
+          "caller": "main",
+          "callee": "Parser",
+          "lineNumber": 297
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 298
+        },
+        {
+          "caller": "main",
+          "callee": "expectNodes",
+          "lineNumber": 299
+        },
+        {
+          "caller": "main",
+          "callee": "VariableNode",
+          "lineNumber": 300
+        },
+        {
+          "caller": "main",
+          "callee": "TextNode",
+          "lineNumber": 301
+        },
+        {
+          "caller": "main",
+          "callee": "VariableNode",
+          "lineNumber": 302
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 306
+        },
+        {
+          "caller": "main",
+          "callee": "TextNode",
+          "lineNumber": 307
+        },
+        {
+          "caller": "main",
+          "callee": "toString",
+          "lineNumber": 307
+        },
+        {
+          "caller": "main",
+          "callee": "VariableNode",
+          "lineNumber": 308
+        },
+        {
+          "caller": "main",
+          "callee": "toString",
+          "lineNumber": 308
+        },
+        {
+          "caller": "main",
+          "callee": "PartialNode",
+          "lineNumber": 309
+        },
+        {
+          "caller": "main",
+          "callee": "toString",
+          "lineNumber": 309
+        },
+        {
+          "caller": "main",
+          "callee": "SectionNode",
+          "lineNumber": 310
+        },
+        {
+          "caller": "main",
+          "callee": "toString",
+          "lineNumber": 310
+        },
+        {
+          "caller": "main",
+          "callee": "Token",
+          "lineNumber": 311
+        },
+        {
+          "caller": "main",
+          "callee": "toString",
+          "lineNumber": 311
+        },
+        {
+          "caller": "main",
+          "callee": "toString",
+          "lineNumber": 312
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 315
+        },
+        {
+          "caller": "main",
+          "callee": "TemplateException",
+          "lineNumber": 318
+        },
+        {
+          "caller": "main",
+          "callee": "toString",
+          "lineNumber": 319
+        },
+        {
+          "caller": "parseFail",
+          "callee": "Parser",
+          "lineNumber": 324
+        },
+        {
+          "caller": "parseFail",
+          "callee": "parse",
+          "lineNumber": 325
+        },
+        {
+          "caller": "parseFail",
+          "callee": "fail",
+          "lineNumber": 326
+        },
+        {
+          "caller": "parseFail",
+          "callee": "print",
+          "lineNumber": 329
+        },
+        {
+          "caller": "parseFail",
+          "callee": "print",
+          "lineNumber": 330
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 336
+        },
+        {
+          "caller": "expectTemplateEx",
+          "callee": "expect",
+          "lineNumber": 337
+        },
+        {
+          "caller": "main",
+          "callee": "expectTemplateEx",
+          "lineNumber": 339
+        },
+        {
+          "caller": "main",
+          "callee": "parseFail",
+          "lineNumber": 339
+        },
+        {
+          "caller": "main",
+          "callee": "expectTemplateEx",
+          "lineNumber": 340
+        },
+        {
+          "caller": "main",
+          "callee": "parseFail",
+          "lineNumber": 340
+        },
+        {
+          "caller": "main",
+          "callee": "expectTemplateEx",
+          "lineNumber": 341
+        },
+        {
+          "caller": "main",
+          "callee": "parseFail",
+          "lineNumber": 341
+        },
+        {
+          "caller": "main",
+          "callee": "expectTemplateEx",
+          "lineNumber": 342
+        },
+        {
+          "caller": "main",
+          "callee": "parseFail",
+          "lineNumber": 342
+        },
+        {
+          "caller": "main",
+          "callee": "expectTemplateEx",
+          "lineNumber": 343
+        },
+        {
+          "caller": "main",
+          "callee": "parseFail",
+          "lineNumber": 343
+        },
+        {
+          "caller": "main",
+          "callee": "expectTemplateEx",
+          "lineNumber": 344
+        },
+        {
+          "caller": "main",
+          "callee": "parseFail",
+          "lineNumber": 344
+        },
+        {
+          "caller": "main",
+          "callee": "expectTemplateEx",
+          "lineNumber": 345
+        },
+        {
+          "caller": "main",
+          "callee": "parseFail",
+          "lineNumber": 345
+        },
+        {
+          "caller": "main",
+          "callee": "expectTemplateEx",
+          "lineNumber": 346
+        },
+        {
+          "caller": "main",
+          "callee": "parseFail",
+          "lineNumber": 346
+        },
+        {
+          "caller": "main",
+          "callee": "expectTemplateEx",
+          "lineNumber": 347
+        },
+        {
+          "caller": "main",
+          "callee": "parseFail",
+          "lineNumber": 347
+        },
+        {
+          "caller": "main",
+          "callee": "expectTemplateEx",
+          "lineNumber": 348
+        },
+        {
+          "caller": "main",
+          "callee": "parseFail",
+          "lineNumber": 348
+        },
+        {
+          "caller": "main",
+          "callee": "expectTemplateEx",
+          "lineNumber": 349
+        },
+        {
+          "caller": "main",
+          "callee": "parseFail",
+          "lineNumber": 349
+        },
+        {
+          "caller": "main",
+          "callee": "expectTemplateEx",
+          "lineNumber": 350
+        },
+        {
+          "caller": "main",
+          "callee": "parseFail",
+          "lineNumber": 350
+        },
+        {
+          "caller": "main",
+          "callee": "expectTemplateEx",
+          "lineNumber": 351
+        },
+        {
+          "caller": "main",
+          "callee": "parseFail",
+          "lineNumber": 351
+        },
+        {
+          "caller": "main",
+          "callee": "expectTemplateEx",
+          "lineNumber": 352
+        },
+        {
+          "caller": "main",
+          "callee": "parseFail",
+          "lineNumber": 352
+        },
+        {
+          "caller": "main",
+          "callee": "expectTemplateEx",
+          "lineNumber": 353
+        },
+        {
+          "caller": "main",
+          "callee": "parseFail",
+          "lineNumber": 353
+        },
+        {
+          "caller": "main",
+          "callee": "expectTemplateEx",
+          "lineNumber": 354
+        },
+        {
+          "caller": "main",
+          "callee": "parseFail",
+          "lineNumber": 354
+        },
+        {
+          "caller": "main",
+          "callee": "expectTemplateEx",
+          "lineNumber": 355
+        },
+        {
+          "caller": "main",
+          "callee": "parseFail",
+          "lineNumber": 355
+        },
+        {
+          "caller": "main",
+          "callee": "expectTemplateEx",
+          "lineNumber": 356
+        },
+        {
+          "caller": "main",
+          "callee": "parseFail",
+          "lineNumber": 356
+        },
+        {
+          "caller": "main",
+          "callee": "expectTemplateEx",
+          "lineNumber": 357
+        },
+        {
+          "caller": "main",
+          "callee": "parseFail",
+          "lineNumber": 357
+        },
+        {
+          "caller": "main",
+          "callee": "expectTemplateEx",
+          "lineNumber": 358
+        },
+        {
+          "caller": "main",
+          "callee": "parseFail",
+          "lineNumber": 358
+        },
+        {
+          "caller": "main",
+          "callee": "expectTemplateEx",
+          "lineNumber": 359
+        },
+        {
+          "caller": "main",
+          "callee": "parseFail",
+          "lineNumber": 359
+        },
+        {
+          "caller": "main",
+          "callee": "expectTemplateEx",
+          "lineNumber": 360
+        },
+        {
+          "caller": "main",
+          "callee": "parseFail",
+          "lineNumber": 360
+        },
+        {
+          "caller": "main",
+          "callee": "expectTemplateEx",
+          "lineNumber": 361
+        },
+        {
+          "caller": "main",
+          "callee": "parseFail",
+          "lineNumber": 361
+        },
+        {
+          "caller": "main",
+          "callee": "expectTemplateEx",
+          "lineNumber": 362
+        },
+        {
+          "caller": "main",
+          "callee": "parseFail",
+          "lineNumber": 362
+        },
+        {
+          "caller": "main",
+          "callee": "expectTemplateEx",
+          "lineNumber": 363
+        },
+        {
+          "caller": "main",
+          "callee": "parseFail",
+          "lineNumber": 363
+        },
+        {
+          "caller": "main",
+          "callee": "expectTemplateEx",
+          "lineNumber": 364
+        },
+        {
+          "caller": "main",
+          "callee": "parseFail",
+          "lineNumber": 364
+        },
+        {
+          "caller": "main",
+          "callee": "expectTemplateEx",
+          "lineNumber": 365
+        },
+        {
+          "caller": "main",
+          "callee": "parseFail",
+          "lineNumber": 365
+        },
+        {
+          "caller": "main",
+          "callee": "expectTemplateEx",
+          "lineNumber": 366
+        },
+        {
+          "caller": "main",
+          "callee": "parseFail",
+          "lineNumber": 366
+        },
+        {
+          "caller": "main",
+          "callee": "expectTemplateEx",
+          "lineNumber": 367
+        },
+        {
+          "caller": "main",
+          "callee": "parseFail",
+          "lineNumber": 367
+        },
+        {
+          "caller": "main",
+          "callee": "expectTemplateEx",
+          "lineNumber": 368
+        },
+        {
+          "caller": "main",
+          "callee": "parseFail",
+          "lineNumber": 368
+        },
+        {
+          "caller": "main",
+          "callee": "expectTemplateEx",
+          "lineNumber": 369
+        },
+        {
+          "caller": "main",
+          "callee": "parseFail",
+          "lineNumber": 369
+        },
+        {
+          "caller": "main",
+          "callee": "expectTemplateEx",
+          "lineNumber": 370
+        },
+        {
+          "caller": "main",
+          "callee": "parseFail",
+          "lineNumber": 370
+        },
+        {
+          "caller": "main",
+          "callee": "expectTemplateEx",
+          "lineNumber": 371
+        },
+        {
+          "caller": "main",
+          "callee": "parseFail",
+          "lineNumber": 371
+        },
+        {
+          "caller": "main",
+          "callee": "expectTemplateEx",
+          "lineNumber": 372
+        },
+        {
+          "caller": "main",
+          "callee": "parseFail",
+          "lineNumber": 372
+        },
+        {
+          "caller": "main",
+          "callee": "expectTemplateEx",
+          "lineNumber": 373
+        },
+        {
+          "caller": "main",
+          "callee": "parseFail",
+          "lineNumber": 373
+        },
+        {
+          "caller": "main",
+          "callee": "expectTemplateEx",
+          "lineNumber": 374
+        },
+        {
+          "caller": "main",
+          "callee": "parseFail",
+          "lineNumber": 374
+        },
+        {
+          "caller": "main",
+          "callee": "expectTemplateEx",
+          "lineNumber": 375
+        },
+        {
+          "caller": "main",
+          "callee": "parseFail",
+          "lineNumber": 375
+        },
+        {
+          "caller": "main",
+          "callee": "expectTemplateEx",
+          "lineNumber": 377
+        },
+        {
+          "caller": "main",
+          "callee": "parseFail",
+          "lineNumber": 377
+        },
+        {
+          "caller": "main",
+          "callee": "expectTemplateEx",
+          "lineNumber": 378
+        },
+        {
+          "caller": "main",
+          "callee": "parseFail",
+          "lineNumber": 378
+        },
+        {
+          "caller": "main",
+          "callee": "expectTemplateEx",
+          "lineNumber": 379
+        },
+        {
+          "caller": "main",
+          "callee": "parseFail",
+          "lineNumber": 379
+        },
+        {
+          "caller": "main",
+          "callee": "expectTemplateEx",
+          "lineNumber": 380
+        },
+        {
+          "caller": "main",
+          "callee": "parseFail",
+          "lineNumber": 380
+        },
+        {
+          "caller": "main",
+          "callee": "expectTemplateEx",
+          "lineNumber": 381
+        },
+        {
+          "caller": "main",
+          "callee": "parseFail",
+          "lineNumber": 381
+        },
+        {
+          "caller": "main",
+          "callee": "expectTemplateEx",
+          "lineNumber": 382
+        },
+        {
+          "caller": "main",
+          "callee": "parseFail",
+          "lineNumber": 382
+        },
+        {
+          "caller": "main",
+          "callee": "expectTemplateEx",
+          "lineNumber": 383
+        },
+        {
+          "caller": "main",
+          "callee": "parseFail",
+          "lineNumber": 383
+        },
+        {
+          "caller": "main",
+          "callee": "expectTemplateEx",
+          "lineNumber": 384
+        },
+        {
+          "caller": "main",
+          "callee": "parseFail",
+          "lineNumber": 384
+        },
+        {
+          "caller": "main",
+          "callee": "expectTemplateEx",
+          "lineNumber": 385
+        },
+        {
+          "caller": "main",
+          "callee": "parseFail",
+          "lineNumber": 385
+        },
+        {
+          "caller": "main",
+          "callee": "expectTemplateEx",
+          "lineNumber": 386
+        },
+        {
+          "caller": "main",
+          "callee": "parseFail",
+          "lineNumber": 386
+        },
+        {
+          "caller": "expectTokens",
+          "callee": "expect",
+          "lineNumber": 423
+        },
+        {
+          "caller": "expectTokens",
+          "callee": "equals",
+          "lineNumber": 423
+        },
+        {
+          "caller": "expectTokens",
+          "callee": "expect",
+          "lineNumber": 425
+        },
+        {
+          "caller": "expectTokens",
+          "callee": "tokenEqual",
+          "lineNumber": 425
+        },
+        {
+          "caller": "expectNodes",
+          "callee": "expect",
+          "lineNumber": 430
+        },
+        {
+          "caller": "expectNodes",
+          "callee": "equals",
+          "lineNumber": 430
+        },
+        {
+          "caller": "expectNodes",
+          "callee": "expect",
+          "lineNumber": 432
+        },
+        {
+          "caller": "expectNodes",
+          "callee": "nodeEqual",
+          "lineNumber": 432
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 5,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "packages/mustachex/test/mustachex_test.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 290,
+      "nonEmptyLines": 278,
+      "functions": [
+        {
+          "name": "main",
+          "startLine": 6,
+          "endLine": 6,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "main",
+          "line": 6,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "main",
+          "callee": "group",
+          "lineNumber": 7
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 8
+        },
+        {
+          "caller": "main",
+          "callee": "MustachexProcessor",
+          "lineNumber": 23
+        },
+        {
+          "caller": "main",
+          "callee": "process",
+          "lineNumber": 25
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 26
+        },
+        {
+          "caller": "main",
+          "callee": "contains",
+          "lineNumber": 26
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 33
+        },
+        {
+          "caller": "main",
+          "callee": "contains",
+          "lineNumber": 33
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 37
+        },
+        {
+          "caller": "main",
+          "callee": "process",
+          "lineNumber": 37
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 38
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 40
+        },
+        {
+          "caller": "main",
+          "callee": "MustachexProcessor",
+          "lineNumber": 57
+        },
+        {
+          "caller": "main",
+          "callee": "process",
+          "lineNumber": 58
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 59
+        },
+        {
+          "caller": "main",
+          "callee": "contains",
+          "lineNumber": 59
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 60
+        },
+        {
+          "caller": "main",
+          "callee": "isNot",
+          "lineNumber": 60
+        },
+        {
+          "caller": "main",
+          "callee": "contains",
+          "lineNumber": 60
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 61
+        },
+        {
+          "caller": "main",
+          "callee": "isNot",
+          "lineNumber": 61
+        },
+        {
+          "caller": "main",
+          "callee": "contains",
+          "lineNumber": 61
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 62
+        },
+        {
+          "caller": "main",
+          "callee": "contains",
+          "lineNumber": 62
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 64
+        },
+        {
+          "caller": "main",
+          "callee": "MustachexProcessor",
+          "lineNumber": 72
+        },
+        {
+          "caller": "main",
+          "callee": "MustachexProcessor",
+          "lineNumber": 75
+        },
+        {
+          "caller": "main",
+          "callee": "process",
+          "lineNumber": 77
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 78
+        },
+        {
+          "caller": "main",
+          "callee": "process",
+          "lineNumber": 78
+        },
+        {
+          "caller": "main",
+          "callee": "throwsA",
+          "lineNumber": 79
+        },
+        {
+          "caller": "main",
+          "callee": "isA",
+          "lineNumber": 79
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 80
+        },
+        {
+          "caller": "main",
+          "callee": "contains",
+          "lineNumber": 80
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 81
+        },
+        {
+          "caller": "main",
+          "callee": "contains",
+          "lineNumber": 81
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 82
+        },
+        {
+          "caller": "main",
+          "callee": "process",
+          "lineNumber": 82
+        },
+        {
+          "caller": "main",
+          "callee": "throwsA",
+          "lineNumber": 83
+        },
+        {
+          "caller": "main",
+          "callee": "isA",
+          "lineNumber": 83
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 85
+        },
+        {
+          "caller": "main",
+          "callee": "MustachexProcessor",
+          "lineNumber": 92
+        },
+        {
+          "caller": "main",
+          "callee": "process",
+          "lineNumber": 94
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 95
+        },
+        {
+          "caller": "main",
+          "callee": "contains",
+          "lineNumber": 95
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 96
+        },
+        {
+          "caller": "main",
+          "callee": "contains",
+          "lineNumber": 96
+        },
+        {
+          "caller": "main",
+          "callee": "process",
+          "lineNumber": 98
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 99
+        },
+        {
+          "caller": "main",
+          "callee": "isNot",
+          "lineNumber": 99
+        },
+        {
+          "caller": "main",
+          "callee": "contains",
+          "lineNumber": 99
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 100
+        },
+        {
+          "caller": "main",
+          "callee": "isNot",
+          "lineNumber": 100
+        },
+        {
+          "caller": "main",
+          "callee": "contains",
+          "lineNumber": 100
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 102
+        },
+        {
+          "caller": "main",
+          "callee": "MustachexProcessor",
+          "lineNumber": 109
+        },
+        {
+          "caller": "main",
+          "callee": "process",
+          "lineNumber": 110
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 111
+        },
+        {
+          "caller": "main",
+          "callee": "contains",
+          "lineNumber": 111
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 112
+        },
+        {
+          "caller": "main",
+          "callee": "contains",
+          "lineNumber": 112
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 113
+        },
+        {
+          "caller": "main",
+          "callee": "contains",
+          "lineNumber": 113
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 114
+        },
+        {
+          "caller": "main",
+          "callee": "contains",
+          "lineNumber": 114
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 115
+        },
+        {
+          "caller": "main",
+          "callee": "contains",
+          "lineNumber": 115
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 116
+        },
+        {
+          "caller": "main",
+          "callee": "contains",
+          "lineNumber": 116
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 118
+        },
+        {
+          "caller": "main",
+          "callee": "VariablesResolver",
+          "lineNumber": 148
+        },
+        {
+          "caller": "main",
+          "callee": "MustachexProcessor",
+          "lineNumber": 149
+        },
+        {
+          "caller": "main",
+          "callee": "process",
+          "lineNumber": 167
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 168
+        },
+        {
+          "caller": "main",
+          "callee": "contains",
+          "lineNumber": 168
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 169
+        },
+        {
+          "caller": "main",
+          "callee": "contains",
+          "lineNumber": 169
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 171
+        },
+        {
+          "caller": "main",
+          "callee": "contains",
+          "lineNumber": 171
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 174
+        },
+        {
+          "caller": "main",
+          "callee": "contains",
+          "lineNumber": 174
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 175
+        },
+        {
+          "caller": "main",
+          "callee": "contains",
+          "lineNumber": 175
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 176
+        },
+        {
+          "caller": "main",
+          "callee": "contains",
+          "lineNumber": 176
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 177
+        },
+        {
+          "caller": "main",
+          "callee": "contains",
+          "lineNumber": 177
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 179
+        },
+        {
+          "caller": "main",
+          "callee": "contains",
+          "lineNumber": 180
+        },
+        {
+          "caller": "main",
+          "callee": "RegExp",
+          "lineNumber": 180
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 182
+        },
+        {
+          "caller": "main",
+          "callee": "MustachexProcessor",
+          "lineNumber": 193
+        },
+        {
+          "caller": "main",
+          "callee": "VariablesResolver",
+          "lineNumber": 193
+        },
+        {
+          "caller": "main",
+          "callee": "process",
+          "lineNumber": 202
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 206
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 207
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 208
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 209
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 210
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 211
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 212
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 213
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 213
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 214
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 214
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 215
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 215
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 216
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 216
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 218
+        },
+        {
+          "caller": "main",
+          "callee": "MustachexProcessor",
+          "lineNumber": 224
+        },
+        {
+          "caller": "main",
+          "callee": "process",
+          "lineNumber": 226
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 227
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 229
+        },
+        {
+          "caller": "main",
+          "callee": "MustachexProcessor",
+          "lineNumber": 234
+        },
+        {
+          "caller": "main",
+          "callee": "process",
+          "lineNumber": 236
+        },
+        {
+          "caller": "main",
+          "callee": "process",
+          "lineNumber": 238
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 239
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 240
+        },
+        {
+          "caller": "main",
+          "callee": "group",
+          "lineNumber": 243
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 244
+        },
+        {
+          "caller": "main",
+          "callee": "fromList",
+          "lineNumber": 246
+        },
+        {
+          "caller": "main",
+          "callee": "MustachexProcessor",
+          "lineNumber": 248
+        },
+        {
+          "caller": "main",
+          "callee": "processBytes",
+          "lineNumber": 249
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 250
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 250
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 253
+        },
+        {
+          "caller": "main",
+          "callee": "fromList",
+          "lineNumber": 254
+        },
+        {
+          "caller": "main",
+          "callee": "MustachexProcessor",
+          "lineNumber": 255
+        },
+        {
+          "caller": "main",
+          "callee": "processBytes",
+          "lineNumber": 257
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 261
+        },
+        {
+          "caller": "main",
+          "callee": "sublist",
+          "lineNumber": 261
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 261
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 262
+        },
+        {
+          "caller": "main",
+          "callee": "sublist",
+          "lineNumber": 262
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 263
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 264
+        },
+        {
+          "caller": "main",
+          "callee": "sublist",
+          "lineNumber": 265
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 265
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 268
+        },
+        {
+          "caller": "main",
+          "callee": "MustachexProcessor",
+          "lineNumber": 270
+        },
+        {
+          "caller": "main",
+          "callee": "processBytes",
+          "lineNumber": 271
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 272
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 272
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 275
+        },
+        {
+          "caller": "main",
+          "callee": "MustachexProcessor",
+          "lineNumber": 277
+        },
+        {
+          "caller": "main",
+          "callee": "processBytes",
+          "lineNumber": 278
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 279
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 279
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 282
+        },
+        {
+          "caller": "main",
+          "callee": "MustachexProcessor",
+          "lineNumber": 284
+        },
+        {
+          "caller": "main",
+          "callee": "process",
+          "lineNumber": 285
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 286
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 286
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "tool/verify_pub_score.sh",
+      "language": "shell",
+      "fileCategory": "script",
+      "totalLines": 16,
+      "nonEmptyLines": 15,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    }
+  ]
+}

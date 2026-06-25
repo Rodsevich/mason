@@ -1,0 +1,56 @@
+{
+  "nodes": [
+    {
+      "id": "document:apps/example/05_in_file_generation/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "apps/example/05_in_file_generation/README.md",
+      "summary": "Documentación del ejemplo 05 que explica la generación in-file de masonex: las annotations @GenerateBefore/@GenerateAfter/@GenerationMerge, el builder de build_runner que produce inFileGenerations.json y el prefijo de filename %id% para inyectar snippets de un brick en archivos Dart existentes.",
+      "tags": ["documentation", "entry-point", "example", "code-generation"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:apps/example/05_in_file_generation/build.yaml",
+      "type": "config",
+      "name": "build.yaml",
+      "filePath": "apps/example/05_in_file_generation/build.yaml",
+      "summary": "Configuración de build_runner que habilita explícitamente el inFileGenerationBuilder de package:masonex/builders.dart, escaneando el paquete raíz para producir lib/inFileGenerations.json a partir de las annotations encontradas.",
+      "tags": ["configuration", "build-system", "code-generation", "build-runner"],
+      "complexity": "simple",
+      "languageNotes": "Configuración de build_runner de Dart: declara un builder factory con build_extensions ($lib$ → inFileGenerations.json) y auto_apply en el root_package."
+    },
+    {
+      "id": "config:apps/example/05_in_file_generation/pubspec.yaml",
+      "type": "config",
+      "name": "pubspec.yaml",
+      "filePath": "apps/example/05_in_file_generation/pubspec.yaml",
+      "summary": "Manifiesto del paquete de ejemplo taskflow_in_file_generation_example que depende de masonex y build_runner, con dependency_overrides apuntando a los paquetes locales del monorepo (masonex, mustachex, mason_api, mason_logger).",
+      "tags": ["configuration", "dependencies", "package-manifest", "example"],
+      "complexity": "simple",
+      "languageNotes": "pubspec.yaml de Dart con dependency_overrides por path para consumir los paquetes del monorepo en lugar de versiones publicadas."
+    }
+  ],
+  "edges": [
+    {
+      "source": "config:apps/example/05_in_file_generation/build.yaml",
+      "target": "config:apps/example/05_in_file_generation/pubspec.yaml",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "document:apps/example/05_in_file_generation/README.md",
+      "target": "config:apps/example/05_in_file_generation/build.yaml",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:apps/example/05_in_file_generation/README.md",
+      "target": "config:apps/example/05_in_file_generation/pubspec.yaml",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

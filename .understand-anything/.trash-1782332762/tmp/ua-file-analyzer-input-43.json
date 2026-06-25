@@ -1,0 +1,182 @@
+{
+  "projectRoot": "/Users/nicolas.rodsevich/src/mason",
+  "batchFiles": [
+    {
+      "path": "packages/masonex/test/src/mason_yaml_test.dart",
+      "language": "dart",
+      "sizeLines": 100,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/masonex/test/src/merger_test.dart",
+      "language": "dart",
+      "sizeLines": 420,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/masonex/test/src/placeholder/preprocessor_test.dart",
+      "language": "dart",
+      "sizeLines": 280,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/masonex/test/src/render_test.dart",
+      "language": "dart",
+      "sizeLines": 504,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/masonex/test/src/string_case_extensions_test.dart",
+      "language": "dart",
+      "sizeLines": 130,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/masonex/test/src/yaml_encode_test.dart",
+      "language": "dart",
+      "sizeLines": 117,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/masonex/todos/todos.json",
+      "language": "json",
+      "sizeLines": 0,
+      "fileCategory": "config"
+    },
+    {
+      "path": "packages/masonex/tool/generate_test_bundles.dart",
+      "language": "dart",
+      "sizeLines": 117,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/masonex/tool/migrate_fixtures.dart",
+      "language": "dart",
+      "sizeLines": 76,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/mcp_masonex/bin/mcp_masonex.dart",
+      "language": "dart",
+      "sizeLines": 77,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/mcp_masonex/example/claude_desktop_config.json",
+      "language": "json",
+      "sizeLines": 14,
+      "fileCategory": "config"
+    },
+    {
+      "path": "packages/mcp_masonex/example/README.md",
+      "language": "markdown",
+      "sizeLines": 79,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "packages/mcp_masonex/lib/mcp_masonex.dart",
+      "language": "dart",
+      "sizeLines": 7,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/mcp_masonex/lib/src/runner/masonex_runner.dart",
+      "language": "dart",
+      "sizeLines": 155,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/mcp_masonex/lib/src/schema/common.dart",
+      "language": "dart",
+      "sizeLines": 141,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/mcp_masonex/lib/src/server.dart",
+      "language": "dart",
+      "sizeLines": 40,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/mcp_masonex/lib/src/tools/ai.dart",
+      "language": "dart",
+      "sizeLines": 259,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/mcp_masonex/lib/src/tools/auth.dart",
+      "language": "dart",
+      "sizeLines": 34,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/mcp_masonex/lib/src/tools/bricks.dart",
+      "language": "dart",
+      "sizeLines": 388,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/mcp_masonex/lib/src/tools/build.dart",
+      "language": "dart",
+      "sizeLines": 31,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/mcp_masonex/lib/src/tools/bundle.dart",
+      "language": "dart",
+      "sizeLines": 204,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/mcp_masonex/lib/src/tools/make.dart",
+      "language": "dart",
+      "sizeLines": 197,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/mcp_masonex/lib/src/tools/meta.dart",
+      "language": "dart",
+      "sizeLines": 43,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/mcp_masonex/test/masonex_runner_test.dart",
+      "language": "dart",
+      "sizeLines": 67,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/mcp_masonex/test/tools_smoke_test.dart",
+      "language": "dart",
+      "sizeLines": 51,
+      "fileCategory": "code"
+    }
+  ],
+  "batchImportData": {
+    "packages/masonex/test/src/mason_yaml_test.dart": [],
+    "packages/masonex/test/src/merger_test.dart": [],
+    "packages/masonex/test/src/placeholder/preprocessor_test.dart": [],
+    "packages/masonex/test/src/render_test.dart": [],
+    "packages/masonex/test/src/string_case_extensions_test.dart": [],
+    "packages/masonex/test/src/yaml_encode_test.dart": [],
+    "packages/masonex/todos/todos.json": [],
+    "packages/masonex/tool/generate_test_bundles.dart": [],
+    "packages/masonex/tool/migrate_fixtures.dart": [],
+    "packages/mcp_masonex/bin/mcp_masonex.dart": [],
+    "packages/mcp_masonex/example/claude_desktop_config.json": [],
+    "packages/mcp_masonex/example/README.md": [],
+    "packages/mcp_masonex/lib/mcp_masonex.dart": [],
+    "packages/mcp_masonex/lib/src/runner/masonex_runner.dart": [],
+    "packages/mcp_masonex/lib/src/schema/common.dart": [],
+    "packages/mcp_masonex/lib/src/server.dart": [],
+    "packages/mcp_masonex/lib/src/tools/ai.dart": [],
+    "packages/mcp_masonex/lib/src/tools/auth.dart": [],
+    "packages/mcp_masonex/lib/src/tools/bricks.dart": [],
+    "packages/mcp_masonex/lib/src/tools/build.dart": [],
+    "packages/mcp_masonex/lib/src/tools/bundle.dart": [],
+    "packages/mcp_masonex/lib/src/tools/make.dart": [],
+    "packages/mcp_masonex/lib/src/tools/meta.dart": [],
+    "packages/mcp_masonex/test/masonex_runner_test.dart": [],
+    "packages/mcp_masonex/test/tools_smoke_test.dart": []
+  }
+}

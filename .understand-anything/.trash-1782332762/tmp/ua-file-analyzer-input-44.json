@@ -1,0 +1,182 @@
+{
+  "projectRoot": "/Users/nicolas.rodsevich/src/mason",
+  "batchFiles": [
+    {
+      "path": "packages/mustachex/example/mustachex_example.dart",
+      "language": "dart",
+      "sizeLines": 67,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/mustachex/lib/mustache_template.dart",
+      "language": "dart",
+      "sizeLines": 1,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/mustachex/lib/mustache.dart",
+      "language": "dart",
+      "sizeLines": 2,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/mustachex/lib/mustachex.dart",
+      "language": "dart",
+      "sizeLines": 23,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/mustachex/lib/src/filters/filter_call.dart",
+      "language": "dart",
+      "sizeLines": 29,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/mustachex/lib/src/filters/mustachex_filter.dart",
+      "language": "dart",
+      "sizeLines": 163,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/mustachex/lib/src/filters/pipeline_parser.dart",
+      "language": "dart",
+      "sizeLines": 546,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/mustachex/lib/src/filters/pipeline_value.dart",
+      "language": "dart",
+      "sizeLines": 154,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/mustachex/lib/src/interfaces.dart",
+      "language": "dart",
+      "sizeLines": 3,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/mustachex/lib/src/mustache_template/deferred_collector.dart",
+      "language": "dart",
+      "sizeLines": 224,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/mustachex/lib/src/mustache_template/lambda_context.dart",
+      "language": "dart",
+      "sizeLines": 116,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/mustachex/lib/src/mustache_template/node.dart",
+      "language": "dart",
+      "sizeLines": 135,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/mustachex/lib/src/mustache_template/parser.dart",
+      "language": "dart",
+      "sizeLines": 397,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/mustachex/lib/src/mustache_template/renderer.dart",
+      "language": "dart",
+      "sizeLines": 575,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/mustachex/lib/src/mustache_template/scanner.dart",
+      "language": "dart",
+      "sizeLines": 403,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/mustachex/lib/src/mustache_template/template_exception.dart",
+      "language": "dart",
+      "sizeLines": 119,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/mustachex/lib/src/mustache_template/template.dart",
+      "language": "dart",
+      "sizeLines": 130,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/mustachex/lib/src/mustache_template/token.dart",
+      "language": "dart",
+      "sizeLines": 35,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/mustachex/lib/src/mustachex_exceptions.dart",
+      "language": "dart",
+      "sizeLines": 176,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/mustachex/lib/src/mustachex_processor.dart",
+      "language": "dart",
+      "sizeLines": 573,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/mustachex/lib/src/variable_recase_decomposer.dart",
+      "language": "dart",
+      "sizeLines": 28,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/mustachex/lib/src/variables_resolver.dart",
+      "language": "dart",
+      "sizeLines": 288,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/mustachex/test/filters/filter_pipeline_test.dart",
+      "language": "dart",
+      "sizeLines": 152,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/mustachex/test/filters/filter_types_test.dart",
+      "language": "dart",
+      "sizeLines": 138,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/mustachex/test/filters/pipeline_value_test.dart",
+      "language": "dart",
+      "sizeLines": 160,
+      "fileCategory": "code"
+    }
+  ],
+  "batchImportData": {
+    "packages/mustachex/example/mustachex_example.dart": [],
+    "packages/mustachex/lib/mustache_template.dart": [],
+    "packages/mustachex/lib/mustache.dart": [],
+    "packages/mustachex/lib/mustachex.dart": [],
+    "packages/mustachex/lib/src/filters/filter_call.dart": [],
+    "packages/mustachex/lib/src/filters/mustachex_filter.dart": [],
+    "packages/mustachex/lib/src/filters/pipeline_parser.dart": [],
+    "packages/mustachex/lib/src/filters/pipeline_value.dart": [],
+    "packages/mustachex/lib/src/interfaces.dart": [],
+    "packages/mustachex/lib/src/mustache_template/deferred_collector.dart": [],
+    "packages/mustachex/lib/src/mustache_template/lambda_context.dart": [],
+    "packages/mustachex/lib/src/mustache_template/node.dart": [],
+    "packages/mustachex/lib/src/mustache_template/parser.dart": [],
+    "packages/mustachex/lib/src/mustache_template/renderer.dart": [],
+    "packages/mustachex/lib/src/mustache_template/scanner.dart": [],
+    "packages/mustachex/lib/src/mustache_template/template_exception.dart": [],
+    "packages/mustachex/lib/src/mustache_template/template.dart": [],
+    "packages/mustachex/lib/src/mustache_template/token.dart": [],
+    "packages/mustachex/lib/src/mustachex_exceptions.dart": [],
+    "packages/mustachex/lib/src/mustachex_processor.dart": [],
+    "packages/mustachex/lib/src/variable_recase_decomposer.dart": [],
+    "packages/mustachex/lib/src/variables_resolver.dart": [],
+    "packages/mustachex/test/filters/filter_pipeline_test.dart": [],
+    "packages/mustachex/test/filters/filter_types_test.dart": [],
+    "packages/mustachex/test/filters/pipeline_value_test.dart": []
+  }
+}

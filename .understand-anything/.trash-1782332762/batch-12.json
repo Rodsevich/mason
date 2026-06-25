@@ -1,0 +1,71 @@
+{
+  "nodes": [
+    {
+      "id": "document:extensions/vscode/CHANGELOG.md",
+      "type": "document",
+      "name": "CHANGELOG.md",
+      "filePath": "extensions/vscode/CHANGELOG.md",
+      "summary": "Registro de cambios de la extensión de VSCode para Mason, documentando 13 versiones (de la 0.1.0 a la 0.1.12) con las funcionalidades y correcciones de cada release.",
+      "tags": ["documentation", "changelog", "release-notes", "versioning"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:extensions/vscode/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "extensions/vscode/README.md",
+      "summary": "Documentación introductoria de la extensión de Mason para VSCode que enumera sus funcionalidades: inicializar Mason, gestionar bricks locales y globales, y validación de esquemas YAML para mason.yaml y brick.yaml.",
+      "tags": ["documentation", "entry-point", "overview", "vscode-extension"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:extensions/vscode/package.json",
+      "type": "config",
+      "name": "package.json",
+      "filePath": "extensions/vscode/package.json",
+      "summary": "Manifiesto de la extensión de VSCode para Mason que declara el entry point (dist/extension.js), 8 comandos (init, new-brick, add/make/remove de bricks locales y globales), validación de esquemas YAML, menús contextuales y el pipeline de build con webpack y TypeScript.",
+      "tags": ["configuration", "vscode-extension", "manifest", "build-system", "entry-point"],
+      "complexity": "moderate",
+      "languageNotes": "Manifiesto estándar de extensión de VSCode: usa activationEvents basados en workspaceContains, contributes para comandos/menús/validación YAML, y extensionDependencies para depender de redhat.vscode-yaml."
+    },
+    {
+      "id": "config:extensions/vscode/tsconfig.json",
+      "type": "config",
+      "name": "tsconfig.json",
+      "filePath": "extensions/vscode/tsconfig.json",
+      "summary": "Configuración del compilador TypeScript para la extensión de VSCode, que define las opciones de compilación de los archivos fuente del directorio src.",
+      "tags": ["configuration", "typescript", "build-system"],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "config:extensions/vscode/package.json",
+      "target": "file:extensions/vscode/src/extension.ts",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:extensions/vscode/tsconfig.json",
+      "target": "file:extensions/vscode/src/extension.ts",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "document:extensions/vscode/README.md",
+      "target": "file:extensions/vscode/src/extension.ts",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:extensions/vscode/CHANGELOG.md",
+      "target": "config:extensions/vscode/package.json",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

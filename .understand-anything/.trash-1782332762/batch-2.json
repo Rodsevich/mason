@@ -1,0 +1,350 @@
+{
+  "nodes": [
+    {
+      "id": "file:extensions/vscode/src/commands/make-brick.ts",
+      "type": "file",
+      "name": "make-brick.ts",
+      "filePath": "extensions/vscode/src/commands/make-brick.ts",
+      "summary": "Implementa los comandos de la extensión de VS Code para generar (make) un brick local o global, solicitando interactivamente al usuario el nombre del brick y los valores de cada variable definida en brick.yaml antes de invocar 'mason make'.",
+      "tags": ["api-handler", "vscode-extension", "command", "user-prompt", "code-generation"],
+      "complexity": "complex",
+      "languageNotes": "Usa la API de prompts de VS Code (showQuickPick, showInputBox) con una función dispatcher promptForValue que ramifica según el tipo de variable (string, boolean, enum, array, list)."
+    },
+    {
+      "id": "function:extensions/vscode/src/commands/make-brick.ts:makeLocalBrick",
+      "type": "function",
+      "name": "makeLocalBrick",
+      "filePath": "extensions/vscode/src/commands/make-brick.ts",
+      "lineRange": [10, 65],
+      "summary": "Comando exportado que genera un brick en el directorio local objetivo: valida el directorio, lee bricks.json, solicita nombre y variables del brick, y ejecuta 'mason make' con las variables recolectadas.",
+      "tags": ["command", "api-handler", "code-generation", "user-prompt"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:extensions/vscode/src/commands/make-brick.ts:makeGlobalBrick",
+      "type": "function",
+      "name": "makeGlobalBrick",
+      "filePath": "extensions/vscode/src/commands/make-brick.ts",
+      "lineRange": [67, 124],
+      "summary": "Comando exportado que genera un brick desde el registro global de mason: resuelve el directorio raíz global, lee bricks.json, solicita nombre y variables, y ejecuta 'mason make'.",
+      "tags": ["command", "api-handler", "code-generation", "user-prompt"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:extensions/vscode/src/commands/make-brick.ts:getBricksJson",
+      "type": "function",
+      "name": "getBricksJson",
+      "filePath": "extensions/vscode/src/commands/make-brick.ts",
+      "lineRange": [134, 147],
+      "summary": "Lee y parsea el archivo bricks.json desde el directorio de trabajo dado, devolviendo el mapa de bricks disponibles o undefined si no existe.",
+      "tags": ["utility", "serialization", "file-io"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:extensions/vscode/src/commands/make-brick.ts:promptForValue",
+      "type": "function",
+      "name": "promptForValue",
+      "filePath": "extensions/vscode/src/commands/make-brick.ts",
+      "lineRange": [149, 174],
+      "summary": "Dispatcher que selecciona el prompt apropiado según el tipo de variable del brick (string, boolean, enum, array, list) y devuelve el valor introducido por el usuario.",
+      "tags": ["utility", "user-prompt", "validation"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:extensions/vscode/src/commands/make-brick.ts:promptForPrimitive",
+      "type": "function",
+      "name": "promptForPrimitive",
+      "filePath": "extensions/vscode/src/commands/make-brick.ts",
+      "lineRange": [176, 191],
+      "summary": "Solicita al usuario un valor primitivo (string o número) mediante un input box de VS Code, con un valor por defecto opcional.",
+      "tags": ["utility", "user-prompt"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:extensions/vscode/src/commands/make-brick.ts:promptForEnum",
+      "type": "function",
+      "name": "promptForEnum",
+      "filePath": "extensions/vscode/src/commands/make-brick.ts",
+      "lineRange": [204, 220],
+      "summary": "Presenta un quick pick con las opciones de un enum del brick y devuelve la selección del usuario.",
+      "tags": ["utility", "user-prompt"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:extensions/vscode/src/commands/make-brick.ts:promptForArray",
+      "type": "function",
+      "name": "promptForArray",
+      "filePath": "extensions/vscode/src/commands/make-brick.ts",
+      "lineRange": [222, 237],
+      "summary": "Presenta un quick pick de selección múltiple para una variable de tipo array y devuelve los valores elegidos serializados como JSON.",
+      "tags": ["utility", "user-prompt", "serialization"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:extensions/vscode/src/commands/make-brick.ts:promptForList",
+      "type": "function",
+      "name": "promptForList",
+      "filePath": "extensions/vscode/src/commands/make-brick.ts",
+      "lineRange": [239, 251],
+      "summary": "Solicita una lista mediante un input box separado por un delimitador y devuelve los elementos recortados serializados como JSON.",
+      "tags": ["utility", "user-prompt", "serialization"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:extensions/vscode/src/commands/make-brick.ts:_rootDir",
+      "type": "function",
+      "name": "_rootDir",
+      "filePath": "extensions/vscode/src/commands/make-brick.ts",
+      "lineRange": [253, 270],
+      "summary": "Resuelve la ruta del directorio raíz de bricks globales de mason según la plataforma, comprobando la existencia de la ubicación correspondiente.",
+      "tags": ["utility", "filesystem", "configuration"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:extensions/vscode/src/commands/new-brick.ts",
+      "type": "file",
+      "name": "new-brick.ts",
+      "filePath": "extensions/vscode/src/commands/new-brick.ts",
+      "summary": "Implementa el comando de la extensión de VS Code para crear un nuevo brick: solicita el directorio objetivo, el nombre del brick y si incluir hooks, y luego invoca 'mason new'.",
+      "tags": ["api-handler", "vscode-extension", "command", "user-prompt", "scaffolding"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:extensions/vscode/src/commands/new-brick.ts:newBrick",
+      "type": "function",
+      "name": "newBrick",
+      "filePath": "extensions/vscode/src/commands/new-brick.ts",
+      "lineRange": [7, 34],
+      "summary": "Comando exportado que crea un nuevo brick: valida el directorio objetivo, solicita nombre y opción de hooks, y ejecuta 'mason new' en una terminal.",
+      "tags": ["command", "api-handler", "scaffolding", "user-prompt"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:extensions/vscode/src/mason/is-mason-installed.ts",
+      "type": "file",
+      "name": "is-mason-installed.ts",
+      "filePath": "extensions/vscode/src/mason/is-mason-installed.ts",
+      "summary": "Detecta si la CLI de mason está instalada ejecutando 'mason --version' y resolviendo según el resultado del proceso.",
+      "tags": ["utility", "validation", "process-exec"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:extensions/vscode/src/mason/mason-exec.ts",
+      "type": "file",
+      "name": "mason-exec.ts",
+      "filePath": "extensions/vscode/src/mason/mason-exec.ts",
+      "summary": "Envoltura para ejecutar comandos de mason desde la extensión: masonExec corre comandos de forma silenciosa mientras masonSpawn los lanza en una terminal de VS Code, ambos verificando primero la instalación de mason.",
+      "tags": ["service", "process-exec", "vscode-extension", "wrapper"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:extensions/vscode/src/mason/mason-exec.ts:masonExec",
+      "type": "function",
+      "name": "masonExec",
+      "filePath": "extensions/vscode/src/mason/mason-exec.ts",
+      "lineRange": [7, 17],
+      "summary": "Ejecuta un comando de mason de forma programática mediante exec tras comprobar que mason está instalado; muestra una advertencia si no lo está.",
+      "tags": ["service", "process-exec", "wrapper"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:extensions/vscode/src/mason/mason-exec.ts:masonSpawn",
+      "type": "function",
+      "name": "masonSpawn",
+      "filePath": "extensions/vscode/src/mason/mason-exec.ts",
+      "lineRange": [19, 31],
+      "summary": "Lanza un comando de mason en una terminal dedicada de VS Code (reutilizable), comprobando previamente la instalación de mason.",
+      "tags": ["service", "process-exec", "vscode-extension"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:extensions/vscode/src/mason/mason-exec.ts:showMissingInstallationWarning",
+      "type": "function",
+      "name": "showMissingInstallationWarning",
+      "filePath": "extensions/vscode/src/mason/mason-exec.ts",
+      "lineRange": [33, 48],
+      "summary": "Muestra un mensaje de advertencia en VS Code cuando no se encuentra mason instalado y ofrece abrir las instrucciones de instalación en el navegador.",
+      "tags": ["utility", "user-prompt", "vscode-extension"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:extensions/vscode/src/utils/index.ts",
+      "type": "file",
+      "name": "index.ts",
+      "filePath": "extensions/vscode/src/utils/index.ts",
+      "summary": "Barrel file que reexporta las utilidades del módulo: exec y prompt-for-target-directory.",
+      "tags": ["barrel", "entry-point", "utility"],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:extensions/vscode/src/commands/make-brick.ts",
+      "target": "file:extensions/vscode/src/mason/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:extensions/vscode/src/commands/make-brick.ts",
+      "target": "file:extensions/vscode/src/utils/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:extensions/vscode/src/commands/new-brick.ts",
+      "target": "file:extensions/vscode/src/mason/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:extensions/vscode/src/commands/new-brick.ts",
+      "target": "file:extensions/vscode/src/utils/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:extensions/vscode/src/mason/is-mason-installed.ts",
+      "target": "file:extensions/vscode/src/utils/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:extensions/vscode/src/mason/mason-exec.ts",
+      "target": "file:extensions/vscode/src/utils/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:extensions/vscode/src/commands/make-brick.ts",
+      "target": "function:extensions/vscode/src/commands/make-brick.ts:makeLocalBrick",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:extensions/vscode/src/commands/make-brick.ts",
+      "target": "function:extensions/vscode/src/commands/make-brick.ts:makeGlobalBrick",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:extensions/vscode/src/commands/make-brick.ts",
+      "target": "function:extensions/vscode/src/commands/make-brick.ts:getBricksJson",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:extensions/vscode/src/commands/make-brick.ts",
+      "target": "function:extensions/vscode/src/commands/make-brick.ts:promptForValue",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:extensions/vscode/src/commands/make-brick.ts",
+      "target": "function:extensions/vscode/src/commands/make-brick.ts:promptForPrimitive",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:extensions/vscode/src/commands/make-brick.ts",
+      "target": "function:extensions/vscode/src/commands/make-brick.ts:promptForEnum",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:extensions/vscode/src/commands/make-brick.ts",
+      "target": "function:extensions/vscode/src/commands/make-brick.ts:promptForArray",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:extensions/vscode/src/commands/make-brick.ts",
+      "target": "function:extensions/vscode/src/commands/make-brick.ts:promptForList",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:extensions/vscode/src/commands/make-brick.ts",
+      "target": "function:extensions/vscode/src/commands/make-brick.ts:_rootDir",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:extensions/vscode/src/commands/make-brick.ts",
+      "target": "function:extensions/vscode/src/commands/make-brick.ts:makeLocalBrick",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:extensions/vscode/src/commands/make-brick.ts",
+      "target": "function:extensions/vscode/src/commands/make-brick.ts:makeGlobalBrick",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:extensions/vscode/src/commands/new-brick.ts",
+      "target": "function:extensions/vscode/src/commands/new-brick.ts:newBrick",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:extensions/vscode/src/commands/new-brick.ts",
+      "target": "function:extensions/vscode/src/commands/new-brick.ts:newBrick",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:extensions/vscode/src/mason/mason-exec.ts",
+      "target": "function:extensions/vscode/src/mason/mason-exec.ts:masonExec",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:extensions/vscode/src/mason/mason-exec.ts",
+      "target": "function:extensions/vscode/src/mason/mason-exec.ts:masonSpawn",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:extensions/vscode/src/mason/mason-exec.ts",
+      "target": "function:extensions/vscode/src/mason/mason-exec.ts:showMissingInstallationWarning",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:extensions/vscode/src/mason/mason-exec.ts",
+      "target": "function:extensions/vscode/src/mason/mason-exec.ts:masonExec",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:extensions/vscode/src/mason/mason-exec.ts",
+      "target": "function:extensions/vscode/src/mason/mason-exec.ts:masonSpawn",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

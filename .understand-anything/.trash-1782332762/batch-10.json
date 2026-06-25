@@ -1,0 +1,48 @@
+{
+  "nodes": [
+    {
+      "id": "config:bricks/greeting/brick.yaml",
+      "type": "config",
+      "name": "brick.yaml",
+      "filePath": "bricks/greeting/brick.yaml",
+      "summary": "Manifiesto del brick de ejemplo 'greeting' que declara nombre, descripcion, version y una variable 'name' de tipo string (con prompt y valor por defecto 'Dash') usada al renderizar la plantilla.",
+      "tags": ["configuration", "brick-manifest", "template", "example"],
+      "complexity": "simple",
+      "languageNotes": "Define la seccion 'vars' propia de Mason, donde cada variable especifica type, description, default y prompt para la generacion interactiva."
+    },
+    {
+      "id": "document:bricks/greeting/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "bricks/greeting/README.md",
+      "summary": "Documentacion introductoria del brick 'greeting' generada por la CLI de Mason, con una seccion de inicio rapido y enlaces a recursos oficiales para crear plantillas.",
+      "tags": ["documentation", "entry-point", "example", "overview"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:bricks/greeting/CHANGELOG.md",
+      "type": "document",
+      "name": "CHANGELOG.md",
+      "filePath": "bricks/greeting/CHANGELOG.md",
+      "summary": "Registro de cambios del brick de ejemplo 'greeting' con una unica entrada para la version inicial 0.1.0+1.",
+      "tags": ["documentation", "changelog", "example"],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "document:bricks/greeting/README.md",
+      "target": "config:bricks/greeting/brick.yaml",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:bricks/greeting/CHANGELOG.md",
+      "target": "config:bricks/greeting/brick.yaml",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

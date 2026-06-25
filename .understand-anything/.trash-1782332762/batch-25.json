@@ -1,0 +1,550 @@
+{
+  "nodes": [
+    {
+      "id": "document:.agent/rules.md",
+      "type": "document",
+      "name": "rules.md",
+      "filePath": ".agent/rules.md",
+      "summary": "Documento con reglas y directrices definidas por el usuario para guiar el comportamiento de asistentes de IA en el proyecto.",
+      "tags": ["documentation", "guidelines", "ai-rules"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:.github/CODEOWNERS",
+      "type": "file",
+      "name": "CODEOWNERS",
+      "filePath": ".github/CODEOWNERS",
+      "summary": "Archivo de GitHub que define los propietarios de código responsables de revisar cambios en el repositorio.",
+      "tags": ["configuration", "github", "code-review"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:.understand-anything/.understandignore",
+      "type": "file",
+      "name": ".understandignore",
+      "filePath": ".understand-anything/.understandignore",
+      "summary": "Lista de patrones de exclusión que indican a la herramienta Understand-Anything qué archivos y directorios ignorar durante el análisis.",
+      "tags": ["configuration", "ignore-rules", "tooling"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:.understand-anything/config.json",
+      "type": "config",
+      "name": "config.json",
+      "filePath": ".understand-anything/config.json",
+      "summary": "Configuración de la herramienta Understand-Anything que fija el idioma de salida (outputLanguage) del análisis del proyecto.",
+      "tags": ["configuration", "tooling", "json"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:apps/example/01_basic_brick/__brick__/lib/{{name.snakeCase()}}.dart",
+      "type": "file",
+      "name": "{{name.snakeCase()}}.dart",
+      "filePath": "apps/example/01_basic_brick/__brick__/lib/{{name.snakeCase()}}.dart",
+      "summary": "Plantilla Dart del brick básico que genera una clase Task simple; demuestra la sustitución de variables en el nombre de archivo y en el contenido.",
+      "tags": ["data-model", "brick-template", "example", "dart"],
+      "complexity": "simple",
+      "languageNotes": "El nombre del archivo usa el lambda mustachex 'name.snakeCase()' para derivar el nombre del archivo generado a partir de la variable del brick."
+    },
+    {
+      "id": "class:apps/example/01_basic_brick/__brick__/lib/{{name.snakeCase()}}.dart:Task",
+      "type": "class",
+      "name": "Task",
+      "filePath": "apps/example/01_basic_brick/__brick__/lib/{{name.snakeCase()}}.dart",
+      "lineRange": [7, 15],
+      "summary": "Clase modelo de ejemplo con campos id y title y un override de toString, generada por el brick básico.",
+      "tags": ["data-model", "example", "dart"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:apps/example/01_basic_brick/brick.yaml",
+      "type": "config",
+      "name": "brick.yaml",
+      "filePath": "apps/example/01_basic_brick/brick.yaml",
+      "summary": "Manifiesto del brick básico que declara nombre, versión, entorno y las variables usadas para renderizar la plantilla Task.",
+      "tags": ["configuration", "brick-manifest", "example", "yaml"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:apps/example/01_basic_brick/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "apps/example/01_basic_brick/README.md",
+      "summary": "Guía del ejemplo de brick mínimo que explica las funcionalidades demostradas, cómo ejecutarlo y la salida esperada.",
+      "tags": ["documentation", "example", "tutorial"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:apps/example/02_variable_types/__brick__/lib/{{projectName.snakeCase()}}_config.dart",
+      "type": "file",
+      "name": "{{projectName.snakeCase()}}_config.dart",
+      "filePath": "apps/example/02_variable_types/__brick__/lib/{{projectName.snakeCase()}}_config.dart",
+      "summary": "Plantilla Dart que genera una clase de configuración y un enum Storage; demuestra los distintos tipos de variables (string, number, boolean, enum, list) soportados por mason.",
+      "tags": ["data-model", "brick-template", "example", "dart"],
+      "complexity": "simple",
+      "languageNotes": "Ilustra el uso de variables tipadas del brick (boolean, enum, list) inyectadas en el contenido generado."
+    },
+    {
+      "id": "class:apps/example/02_variable_types/__brick__/lib/{{projectName.snakeCase()}}_config.dart:ProjectConfig",
+      "type": "class",
+      "name": "ProjectConfig",
+      "filePath": "apps/example/02_variable_types/__brick__/lib/{{projectName.snakeCase()}}_config.dart",
+      "lineRange": [9, 33],
+      "summary": "Clase de configuración generada que materializa los valores de las variables del brick (tipos string, número, booleano, enum y lista).",
+      "tags": ["data-model", "configuration", "example", "dart"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:apps/example/02_variable_types/brick.yaml",
+      "type": "config",
+      "name": "brick.yaml",
+      "filePath": "apps/example/02_variable_types/brick.yaml",
+      "summary": "Manifiesto del brick que declara variables de múltiples tipos (string, number, boolean, enum y list) para demostrar el sistema de variables de mason.",
+      "tags": ["configuration", "brick-manifest", "example", "yaml"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:apps/example/02_variable_types/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "apps/example/02_variable_types/README.md",
+      "summary": "Guía del ejemplo de tipos de variables que explica cómo declarar y usar variables tipadas en un brick, junto con instrucciones de ejecución y salida esperada.",
+      "tags": ["documentation", "example", "tutorial"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:apps/example/03_file_prefixes/__brick__/!.gitignore",
+      "type": "file",
+      "name": "!.gitignore",
+      "filePath": "apps/example/03_file_prefixes/__brick__/!.gitignore",
+      "summary": "Archivo de plantilla que usa el prefijo '!' de mason para forzar la escritura del archivo .gitignore aunque normalmente se ignoraría.",
+      "tags": ["brick-template", "file-prefix", "example", "gitignore"],
+      "complexity": "simple",
+      "languageNotes": "El prefijo '!' en el nombre indica a mason que escriba el archivo sin importar reglas de exclusión."
+    },
+    {
+      "id": "file:apps/example/03_file_prefixes/__brick__/?withReminders?lib/reminders.dart",
+      "type": "file",
+      "name": "?withReminders?lib/reminders.dart",
+      "filePath": "apps/example/03_file_prefixes/__brick__/?withReminders?lib/reminders.dart",
+      "summary": "Plantilla Dart con una clase Reminder cuya generación es condicional al prefijo '?withReminders?', escribiéndose solo si la variable es verdadera.",
+      "tags": ["data-model", "brick-template", "file-prefix", "example", "dart"],
+      "complexity": "simple",
+      "languageNotes": "El prefijo '?variable?' condiciona la generación del archivo al valor booleano de la variable del brick."
+    },
+    {
+      "id": "class:apps/example/03_file_prefixes/__brick__/?withReminders?lib/reminders.dart:Reminder",
+      "type": "class",
+      "name": "Reminder",
+      "filePath": "apps/example/03_file_prefixes/__brick__/?withReminders?lib/reminders.dart",
+      "lineRange": [4, 8],
+      "summary": "Clase modelo Reminder con campos taskId y remindAt, generada de forma condicional según el prefijo de archivo.",
+      "tags": ["data-model", "example", "dart"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:apps/example/03_file_prefixes/__brick__/*plugins*lib/plugins/{{item.snakeCase()}}_plugin.dart",
+      "type": "file",
+      "name": "*plugins*lib/plugins/{{item.snakeCase()}}_plugin.dart",
+      "filePath": "apps/example/03_file_prefixes/__brick__/*plugins*lib/plugins/{{item.snakeCase()}}_plugin.dart",
+      "summary": "Plantilla Dart con prefijo '*plugins*' que itera sobre una lista para generar un archivo de plugin por cada elemento, demostrando la generación múltiple de archivos.",
+      "tags": ["brick-template", "file-prefix", "example", "dart"],
+      "complexity": "simple",
+      "languageNotes": "El prefijo '*variable*' genera un archivo por cada elemento de la lista indicada en la variable del brick."
+    },
+    {
+      "id": "class:apps/example/03_file_prefixes/__brick__/*plugins*lib/plugins/{{item.snakeCase()}}_plugin.dart:ItemPlugin",
+      "type": "class",
+      "name": "ItemPlugin",
+      "filePath": "apps/example/03_file_prefixes/__brick__/*plugins*lib/plugins/{{item.snakeCase()}}_plugin.dart",
+      "lineRange": [9, 12],
+      "summary": "Clase de plugin generada por cada elemento de la lista, con un getter id que expone el identificador del elemento.",
+      "tags": ["example", "plugin", "dart"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:apps/example/03_file_prefixes/__brick__/>>>lib/tasks.dart",
+      "type": "file",
+      "name": ">>>lib/tasks.dart",
+      "filePath": "apps/example/03_file_prefixes/__brick__/>>>lib/tasks.dart",
+      "summary": "Plantilla Dart con el prefijo '>>>' de mason que ajusta la ruta de salida del archivo generado, demostrando el control de la ubicación de destino.",
+      "tags": ["brick-template", "file-prefix", "example", "dart"],
+      "complexity": "simple",
+      "languageNotes": "El prefijo '>>>' indica a mason cómo recortar/dirigir la ruta de salida del archivo generado."
+    },
+    {
+      "id": "config:apps/example/03_file_prefixes/brick.yaml",
+      "type": "config",
+      "name": "brick.yaml",
+      "filePath": "apps/example/03_file_prefixes/brick.yaml",
+      "summary": "Manifiesto del brick que demuestra los prefijos de nombre de archivo de mason ('!', '?', '*', '>>>') declarando las variables que los controlan.",
+      "tags": ["configuration", "brick-manifest", "example", "yaml"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:apps/example/03_file_prefixes/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "apps/example/03_file_prefixes/README.md",
+      "summary": "Guía del ejemplo de prefijos de filename que explica los prefijos '!', '?', '*' y '>>>' de mason, con instrucciones de ejecución y salida esperada.",
+      "tags": ["documentation", "example", "tutorial"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:apps/example/04_hooks/__brick__/lib/{{slug}}.dart",
+      "type": "file",
+      "name": "{{slug}}.dart",
+      "filePath": "apps/example/04_hooks/__brick__/lib/{{slug}}.dart",
+      "summary": "Plantilla Dart que genera una clase SlugTask usando la variable 'slug' computada por el hook pre_gen, mostrando cómo los hooks alimentan la plantilla.",
+      "tags": ["data-model", "brick-template", "example", "dart"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:apps/example/04_hooks/__brick__/lib/{{slug}}.dart:SlugTask",
+      "type": "class",
+      "name": "SlugTask",
+      "filePath": "apps/example/04_hooks/__brick__/lib/{{slug}}.dart",
+      "lineRange": [10, 16],
+      "summary": "Clase modelo generada cuyo nombre y contenido derivan del slug calculado por el hook pre_gen del brick.",
+      "tags": ["data-model", "example", "dart"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:apps/example/04_hooks/brick.yaml",
+      "type": "config",
+      "name": "brick.yaml",
+      "filePath": "apps/example/04_hooks/brick.yaml",
+      "summary": "Manifiesto del brick de ejemplo de hooks que declara las variables de entrada consumidas por los hooks pre_gen y post_gen.",
+      "tags": ["configuration", "brick-manifest", "example", "yaml"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:apps/example/04_hooks/hooks/post_gen.dart",
+      "type": "file",
+      "name": "post_gen.dart",
+      "filePath": "apps/example/04_hooks/hooks/post_gen.dart",
+      "summary": "Hook de post-generación que se ejecuta tras renderizar el brick: escribe un archivo adicional e informa éxito al usuario por consola.",
+      "tags": ["hook", "post-gen", "example", "dart"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:apps/example/04_hooks/hooks/post_gen.dart:run",
+      "type": "function",
+      "name": "run",
+      "filePath": "apps/example/04_hooks/hooks/post_gen.dart",
+      "lineRange": [9, 9],
+      "summary": "Punto de entrada del hook post_gen que recibe el HookContext, escribe un archivo de salida y notifica éxito.",
+      "tags": ["hook", "entry-point", "post-gen", "dart"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:apps/example/04_hooks/hooks/pre_gen.dart",
+      "type": "file",
+      "name": "pre_gen.dart",
+      "filePath": "apps/example/04_hooks/hooks/pre_gen.dart",
+      "summary": "Hook de pre-generación que deriva un 'slug' a partir de la entrada del usuario y añade variables computadas (slug y timestamp) al contexto del brick.",
+      "tags": ["hook", "pre-gen", "example", "dart"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:apps/example/04_hooks/hooks/pre_gen.dart:run",
+      "type": "function",
+      "name": "run",
+      "filePath": "apps/example/04_hooks/hooks/pre_gen.dart",
+      "lineRange": [7, 7],
+      "summary": "Punto de entrada del hook pre_gen que normaliza la entrada a un slug mediante expresiones regulares y agrega un timestamp UTC a las variables del contexto.",
+      "tags": ["hook", "entry-point", "pre-gen", "dart"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:apps/example/04_hooks/hooks/pubspec.yaml",
+      "type": "config",
+      "name": "pubspec.yaml",
+      "filePath": "apps/example/04_hooks/hooks/pubspec.yaml",
+      "summary": "Manifiesto de paquete Dart de los hooks del brick que declara el entorno SDK, las dependencias (mason) y los overrides necesarios para ejecutarlos.",
+      "tags": ["configuration", "pubspec", "dependencies", "yaml"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:apps/example/04_hooks/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "apps/example/04_hooks/README.md",
+      "summary": "Guía del ejemplo de hooks que explica el uso de pre_gen.dart y post_gen.dart, las funcionalidades que demuestran, cómo ejecutarlos y la salida esperada.",
+      "tags": ["documentation", "example", "tutorial"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:apps/example/05_in_file_generation/lib/task_registry.dart",
+      "type": "file",
+      "name": "task_registry.dart",
+      "filePath": "apps/example/05_in_file_generation/lib/task_registry.dart",
+      "summary": "Código de producción de ejemplo cuyas anotaciones en comentarios (@GenerateBefore, @GenerateAfter, @GenerationMerge) son leídas por inFileGenerationBuilder para tejer snippets de bricks en sitios concretos del archivo.",
+      "tags": ["in-file-generation", "registry", "example", "dart"],
+      "complexity": "simple",
+      "languageNotes": "Demuestra la generación dentro del propio archivo: las anotaciones embebidas en comentarios mantienen el archivo como Dart válido a la vez que son parseables por masonex."
+    },
+    {
+      "id": "class:apps/example/05_in_file_generation/lib/task_registry.dart:TaskRegistry",
+      "type": "class",
+      "name": "TaskRegistry",
+      "filePath": "apps/example/05_in_file_generation/lib/task_registry.dart",
+      "lineRange": [14, 30],
+      "summary": "Registro de plugins con constructor privado y un getter de solo lectura sobre la lista de plugins; contiene anotaciones de generación in-file para insertar imports, ids y factories.",
+      "tags": ["registry", "in-file-generation", "singleton", "dart"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:apps/example/05_in_file_generation/taskflow_plugin/__brick__/%plugin_register%.dart.mustache",
+      "type": "file",
+      "name": "%plugin_register%.dart.mustache",
+      "filePath": "apps/example/05_in_file_generation/taskflow_plugin/__brick__/%plugin_register%.dart.mustache",
+      "summary": "Snippet de plantilla mustache marcado con '%plugin_register%' que se inyecta en los sitios de anotación de generación in-file al renderizar el brick taskflow_plugin.",
+      "tags": ["brick-template", "in-file-generation", "example", "mustache"],
+      "complexity": "simple",
+      "languageNotes": "El marcador '%nombre%' en el filename identifica el snippet de generación in-file que se entreteje en el archivo destino."
+    },
+    {
+      "id": "config:apps/example/05_in_file_generation/taskflow_plugin/brick.yaml",
+      "type": "config",
+      "name": "brick.yaml",
+      "filePath": "apps/example/05_in_file_generation/taskflow_plugin/brick.yaml",
+      "summary": "Manifiesto del brick taskflow_plugin que declara las variables del snippet de generación in-file inyectado en task_registry.dart.",
+      "tags": ["configuration", "brick-manifest", "in-file-generation", "yaml"],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:apps/example/01_basic_brick/__brick__/lib/{{name.snakeCase()}}.dart",
+      "target": "class:apps/example/01_basic_brick/__brick__/lib/{{name.snakeCase()}}.dart:Task",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:apps/example/01_basic_brick/__brick__/lib/{{name.snakeCase()}}.dart",
+      "target": "class:apps/example/01_basic_brick/__brick__/lib/{{name.snakeCase()}}.dart:Task",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "document:apps/example/01_basic_brick/README.md",
+      "target": "config:apps/example/01_basic_brick/brick.yaml",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "config:apps/example/01_basic_brick/brick.yaml",
+      "target": "file:apps/example/01_basic_brick/__brick__/lib/{{name.snakeCase()}}.dart",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:apps/example/02_variable_types/__brick__/lib/{{projectName.snakeCase()}}_config.dart",
+      "target": "class:apps/example/02_variable_types/__brick__/lib/{{projectName.snakeCase()}}_config.dart:ProjectConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:apps/example/02_variable_types/__brick__/lib/{{projectName.snakeCase()}}_config.dart",
+      "target": "class:apps/example/02_variable_types/__brick__/lib/{{projectName.snakeCase()}}_config.dart:ProjectConfig",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "document:apps/example/02_variable_types/README.md",
+      "target": "config:apps/example/02_variable_types/brick.yaml",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "config:apps/example/02_variable_types/brick.yaml",
+      "target": "file:apps/example/02_variable_types/__brick__/lib/{{projectName.snakeCase()}}_config.dart",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:apps/example/03_file_prefixes/__brick__/?withReminders?lib/reminders.dart",
+      "target": "class:apps/example/03_file_prefixes/__brick__/?withReminders?lib/reminders.dart:Reminder",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:apps/example/03_file_prefixes/__brick__/?withReminders?lib/reminders.dart",
+      "target": "class:apps/example/03_file_prefixes/__brick__/?withReminders?lib/reminders.dart:Reminder",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/example/03_file_prefixes/__brick__/*plugins*lib/plugins/{{item.snakeCase()}}_plugin.dart",
+      "target": "class:apps/example/03_file_prefixes/__brick__/*plugins*lib/plugins/{{item.snakeCase()}}_plugin.dart:ItemPlugin",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:apps/example/03_file_prefixes/__brick__/*plugins*lib/plugins/{{item.snakeCase()}}_plugin.dart",
+      "target": "class:apps/example/03_file_prefixes/__brick__/*plugins*lib/plugins/{{item.snakeCase()}}_plugin.dart:ItemPlugin",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "document:apps/example/03_file_prefixes/README.md",
+      "target": "config:apps/example/03_file_prefixes/brick.yaml",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "config:apps/example/03_file_prefixes/brick.yaml",
+      "target": "file:apps/example/03_file_prefixes/__brick__/?withReminders?lib/reminders.dart",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:apps/example/03_file_prefixes/brick.yaml",
+      "target": "file:apps/example/03_file_prefixes/__brick__/*plugins*lib/plugins/{{item.snakeCase()}}_plugin.dart",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:apps/example/03_file_prefixes/brick.yaml",
+      "target": "file:apps/example/03_file_prefixes/__brick__/!.gitignore",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:apps/example/03_file_prefixes/brick.yaml",
+      "target": "file:apps/example/03_file_prefixes/__brick__/>>>lib/tasks.dart",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:apps/example/04_hooks/__brick__/lib/{{slug}}.dart",
+      "target": "class:apps/example/04_hooks/__brick__/lib/{{slug}}.dart:SlugTask",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:apps/example/04_hooks/__brick__/lib/{{slug}}.dart",
+      "target": "class:apps/example/04_hooks/__brick__/lib/{{slug}}.dart:SlugTask",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/example/04_hooks/hooks/post_gen.dart",
+      "target": "function:apps/example/04_hooks/hooks/post_gen.dart:run",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:apps/example/04_hooks/hooks/post_gen.dart",
+      "target": "function:apps/example/04_hooks/hooks/post_gen.dart:run",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/example/04_hooks/hooks/pre_gen.dart",
+      "target": "function:apps/example/04_hooks/hooks/pre_gen.dart:run",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:apps/example/04_hooks/hooks/pre_gen.dart",
+      "target": "function:apps/example/04_hooks/hooks/pre_gen.dart:run",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "config:apps/example/04_hooks/hooks/pubspec.yaml",
+      "target": "file:apps/example/04_hooks/hooks/pre_gen.dart",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:apps/example/04_hooks/hooks/pubspec.yaml",
+      "target": "file:apps/example/04_hooks/hooks/post_gen.dart",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:apps/example/04_hooks/hooks/pre_gen.dart",
+      "target": "file:apps/example/04_hooks/__brick__/lib/{{slug}}.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "document:apps/example/04_hooks/README.md",
+      "target": "file:apps/example/04_hooks/hooks/pre_gen.dart",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:apps/example/04_hooks/README.md",
+      "target": "file:apps/example/04_hooks/hooks/post_gen.dart",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "config:apps/example/04_hooks/brick.yaml",
+      "target": "file:apps/example/04_hooks/__brick__/lib/{{slug}}.dart",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:apps/example/05_in_file_generation/lib/task_registry.dart",
+      "target": "class:apps/example/05_in_file_generation/lib/task_registry.dart:TaskRegistry",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:apps/example/05_in_file_generation/lib/task_registry.dart",
+      "target": "class:apps/example/05_in_file_generation/lib/task_registry.dart:TaskRegistry",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/example/05_in_file_generation/taskflow_plugin/__brick__/%plugin_register%.dart.mustache",
+      "target": "file:apps/example/05_in_file_generation/lib/task_registry.dart",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "config:apps/example/05_in_file_generation/taskflow_plugin/brick.yaml",
+      "target": "file:apps/example/05_in_file_generation/taskflow_plugin/__brick__/%plugin_register%.dart.mustache",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

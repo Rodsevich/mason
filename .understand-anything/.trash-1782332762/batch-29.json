@@ -1,0 +1,743 @@
+{
+  "nodes": [
+    {
+      "id": "config:extensions/vscode/schema/brick.yaml.schema.json",
+      "type": "config",
+      "name": "brick.yaml.schema.json",
+      "filePath": "extensions/vscode/schema/brick.yaml.schema.json",
+      "summary": "Esquema JSON Schema que valida y autocompleta los archivos brick.yaml en el editor, definiendo propiedades como name, description, version, environment, vars y hooks.",
+      "tags": ["configuration", "json-schema", "schema-definition", "vscode-extension", "validation"],
+      "complexity": "moderate",
+      "languageNotes": "Usa $defs para reutilizar definiciones de tipos de variables del brick (string, number, boolean, enum, array, list)."
+    },
+    {
+      "id": "config:extensions/vscode/schema/mason.yaml.schema.json",
+      "type": "config",
+      "name": "mason.yaml.schema.json",
+      "filePath": "extensions/vscode/schema/mason.yaml.schema.json",
+      "summary": "Esquema JSON Schema que valida el archivo mason.yaml dentro del editor, describiendo la sección bricks con sus fuentes (path, git, registry).",
+      "tags": ["configuration", "json-schema", "schema-definition", "vscode-extension", "validation"],
+      "complexity": "simple",
+      "languageNotes": "Define en $defs las distintas formas de declarar una fuente de brick (ruta local, repositorio git o registro)."
+    },
+    {
+      "id": "file:extensions/vscode/src/mason/get-brick-yaml.ts",
+      "type": "file",
+      "name": "get-brick-yaml.ts",
+      "filePath": "extensions/vscode/src/mason/get-brick-yaml.ts",
+      "summary": "Utilidad que lee y parsea el archivo brick.yaml desde una ruta de brick, devolviendo su contenido como objeto JavaScript.",
+      "tags": ["utility", "vscode-extension", "serialization", "yaml"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:extensions/vscode/src/mason/mason-add.ts",
+      "type": "file",
+      "name": "mason-add.ts",
+      "filePath": "extensions/vscode/src/mason/mason-add.ts",
+      "summary": "Envoltorio del comando `mason add` que ejecuta la CLI mostrando progreso y mensajes de estado en la interfaz de VS Code.",
+      "tags": ["vscode-extension", "command", "cli-wrapper", "service"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:extensions/vscode/src/mason/mason-get.ts",
+      "type": "file",
+      "name": "mason-get.ts",
+      "filePath": "extensions/vscode/src/mason/mason-get.ts",
+      "summary": "Envoltorio del comando `mason get` que descarga las dependencias de bricks declaradas en mason.yaml con retroalimentación visual en VS Code.",
+      "tags": ["vscode-extension", "command", "cli-wrapper", "service"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:extensions/vscode/src/mason/mason-init.ts",
+      "type": "file",
+      "name": "mason-init.ts",
+      "filePath": "extensions/vscode/src/mason/mason-init.ts",
+      "summary": "Envoltorio del comando `mason init` que inicializa un proyecto mason en el directorio de trabajo mostrando progreso en VS Code.",
+      "tags": ["vscode-extension", "command", "cli-wrapper", "service"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:extensions/vscode/src/mason/mason-make.ts",
+      "type": "file",
+      "name": "mason-make.ts",
+      "filePath": "extensions/vscode/src/mason/mason-make.ts",
+      "summary": "Envoltorio del comando `mason make` que genera código a partir de un brick en el directorio destino usando masonSpawn y mostrando progreso en VS Code.",
+      "tags": ["vscode-extension", "command", "cli-wrapper", "service"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:extensions/vscode/src/mason/mason-new.ts",
+      "type": "file",
+      "name": "mason-new.ts",
+      "filePath": "extensions/vscode/src/mason/mason-new.ts",
+      "summary": "Envoltorio del comando `mason new` que crea un nuevo brick en el directorio destino, con opción de incluir hooks, mostrando progreso en VS Code.",
+      "tags": ["vscode-extension", "command", "cli-wrapper", "service"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:extensions/vscode/src/mason/mason-remove.ts",
+      "type": "file",
+      "name": "mason-remove.ts",
+      "filePath": "extensions/vscode/src/mason/mason-remove.ts",
+      "summary": "Envoltorio del comando `mason remove` que elimina un brick (local o global) validando primero que se haya indicado un nombre, con retroalimentación en VS Code.",
+      "tags": ["vscode-extension", "command", "cli-wrapper", "validation"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:extensions/vscode/src/utils/exec.ts",
+      "type": "file",
+      "name": "exec.ts",
+      "filePath": "extensions/vscode/src/utils/exec.ts",
+      "summary": "Utilidad que envuelve child_process.exec en una promesa para ejecutar comandos de shell de forma asíncrona desde la extensión.",
+      "tags": ["utility", "vscode-extension", "process", "async"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:extensions/vscode/src/utils/prompt-for-target-directory.ts",
+      "type": "file",
+      "name": "prompt-for-target-directory.ts",
+      "filePath": "extensions/vscode/src/utils/prompt-for-target-directory.ts",
+      "summary": "Utilidad que muestra un diálogo de selección de carpeta en VS Code y devuelve la ruta del directorio destino elegido por el usuario.",
+      "tags": ["utility", "vscode-extension", "ui", "prompt"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:extensions/vscode/webpack.config.js",
+      "type": "file",
+      "name": "webpack.config.js",
+      "filePath": "extensions/vscode/webpack.config.js",
+      "summary": "Configuración de Webpack que empaqueta la extensión de VS Code como un único bundle de Node.js, externalizando el módulo vscode.",
+      "tags": ["build-system", "configuration", "vscode-extension", "bundler"],
+      "complexity": "simple",
+      "languageNotes": "Marca `vscode` como external y apunta target a 'node' porque la extensión corre en el host de extensiones de VS Code, no en el navegador."
+    },
+    {
+      "id": "file:packages/mason_api/example/main.dart",
+      "type": "file",
+      "name": "main.dart",
+      "filePath": "packages/mason_api/example/main.dart",
+      "summary": "Ejemplo de uso del paquete mason_api que instancia MasonApi, inicia y cierra sesión, imprime el usuario actual y libera el cliente.",
+      "tags": ["example", "entry-point", "documentation"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/mason_api/lib/mason_api.dart",
+      "type": "file",
+      "name": "mason_api.dart",
+      "filePath": "packages/mason_api/lib/mason_api.dart",
+      "summary": "Punto de entrada público del paquete mason_api que reexporta la clase MasonApi y los modelos de datos.",
+      "tags": ["entry-point", "barrel", "exports", "library"],
+      "complexity": "simple",
+      "languageNotes": "Barrel de Dart que usa directivas `export` para exponer la API pública del paquete."
+    },
+    {
+      "id": "file:packages/mason_api/lib/src/jwt_decode.dart",
+      "type": "file",
+      "name": "jwt_decode.dart",
+      "filePath": "packages/mason_api/lib/src/jwt_decode.dart",
+      "summary": "Utilidad para decodificar los claims de un token JWT separando y deserializando su payload codificado en base64url.",
+      "tags": ["utility", "jwt", "security", "serialization"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/mason_api/lib/src/mason_api.dart",
+      "type": "file",
+      "name": "mason_api.dart",
+      "filePath": "packages/mason_api/lib/src/mason_api.dart",
+      "summary": "Núcleo del cliente HTTP de la API de brickhub.dev: gestiona login, logout, refresco de tokens, búsqueda y publicación de bricks, además de persistir credenciales en disco.",
+      "tags": ["service", "api-handler", "http-client", "authentication", "data-model"],
+      "complexity": "complex",
+      "languageNotes": "Define una jerarquía de excepciones específicas (MasonApiLoginFailure, MasonApiRefreshFailure, etc.) y una extension `on Credentials` para convertir credenciales a usuario y comprobar su expiración."
+    },
+    {
+      "id": "file:packages/mason_api/lib/src/models/brick_search_result.dart",
+      "type": "file",
+      "name": "brick_search_result.dart",
+      "filePath": "packages/mason_api/lib/src/models/brick_search_result.dart",
+      "summary": "Modelo de datos que representa un resultado de búsqueda de brick (nombre, descripción, publicador, versión, fecha y descargas) con deserialización desde JSON.",
+      "tags": ["data-model", "serialization", "json"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/mason_api/lib/src/models/brick_search_result.g.dart",
+      "type": "file",
+      "name": "brick_search_result.g.dart",
+      "filePath": "packages/mason_api/lib/src/models/brick_search_result.g.dart",
+      "summary": "Código generado por json_serializable que implementa la deserialización desde JSON del modelo BrickSearchResult.",
+      "tags": ["generated-code", "serialization", "json", "data-model"],
+      "complexity": "simple",
+      "languageNotes": "Archivo `.g.dart` autogenerado; no debe editarse manualmente."
+    },
+    {
+      "id": "file:packages/mason_api/lib/src/models/credentials.dart",
+      "type": "file",
+      "name": "credentials.dart",
+      "filePath": "packages/mason_api/lib/src/models/credentials.dart",
+      "summary": "Modelo de datos que encapsula las credenciales de autenticación (access token, refresh token, expiración y tipo de token) con (de)serialización JSON y construcción desde una respuesta de token.",
+      "tags": ["data-model", "serialization", "authentication", "json"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/mason_api/lib/src/models/credentials.g.dart",
+      "type": "file",
+      "name": "credentials.g.dart",
+      "filePath": "packages/mason_api/lib/src/models/credentials.g.dart",
+      "summary": "Código generado por json_serializable que implementa la serialización y deserialización JSON del modelo Credentials.",
+      "tags": ["generated-code", "serialization", "json", "data-model"],
+      "complexity": "simple",
+      "languageNotes": "Archivo `.g.dart` autogenerado; no debe editarse manualmente."
+    },
+    {
+      "id": "file:packages/mason_api/lib/src/models/error_response.dart",
+      "type": "file",
+      "name": "error_response.dart",
+      "filePath": "packages/mason_api/lib/src/models/error_response.dart",
+      "summary": "Modelo de datos que representa una respuesta de error de la API (código, mensaje y detalles) con deserialización desde JSON.",
+      "tags": ["data-model", "serialization", "error-handling", "json"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/mason_api/lib/src/models/error_response.g.dart",
+      "type": "file",
+      "name": "error_response.g.dart",
+      "filePath": "packages/mason_api/lib/src/models/error_response.g.dart",
+      "summary": "Código generado por json_serializable que implementa la deserialización desde JSON del modelo ErrorResponse.",
+      "tags": ["generated-code", "serialization", "json", "data-model"],
+      "complexity": "simple",
+      "languageNotes": "Archivo `.g.dart` autogenerado; no debe editarse manualmente."
+    },
+    {
+      "id": "file:packages/mason_api/lib/src/models/models.dart",
+      "type": "file",
+      "name": "models.dart",
+      "filePath": "packages/mason_api/lib/src/models/models.dart",
+      "summary": "Barrel que reexporta todos los modelos de datos del paquete mason_api (brick search result, credentials, error response y user).",
+      "tags": ["barrel", "exports", "data-model"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/mason_api/lib/src/models/user.dart",
+      "type": "file",
+      "name": "user.dart",
+      "filePath": "packages/mason_api/lib/src/models/user.dart",
+      "summary": "Modelo de datos inmutable que representa a un usuario autenticado con su email y el estado de verificación del correo.",
+      "tags": ["data-model", "type-definition", "authentication"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/mason_api/test/src/jwt_decode_test.dart",
+      "type": "file",
+      "name": "jwt_decode_test.dart",
+      "filePath": "packages/mason_api/test/src/jwt_decode_test.dart",
+      "summary": "Pruebas unitarias para Jwt.decodeClaims que verifican el manejo de tokens inválidos y la correcta decodificación de los claims de un token JWT válido.",
+      "tags": ["test", "jwt", "unit-test"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:extensions/vscode/src/mason/get-brick-yaml.ts:getBrickYaml",
+      "type": "function",
+      "name": "getBrickYaml",
+      "filePath": "extensions/vscode/src/mason/get-brick-yaml.ts",
+      "lineRange": [10, 20],
+      "summary": "Resuelve la ruta del archivo brick.yaml, comprueba su existencia y devuelve su contenido parseado desde YAML.",
+      "tags": ["utility", "yaml", "serialization"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:extensions/vscode/src/mason/mason-add.ts:masonAdd",
+      "type": "function",
+      "name": "masonAdd",
+      "filePath": "extensions/vscode/src/mason/mason-add.ts",
+      "lineRange": [4, 32],
+      "summary": "Ejecuta `mason add` mediante masonExec dentro de un indicador de progreso de VS Code y reporta éxito o error en la barra de estado.",
+      "tags": ["command", "cli-wrapper", "vscode-extension"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:extensions/vscode/src/mason/mason-get.ts:masonGet",
+      "type": "function",
+      "name": "masonGet",
+      "filePath": "extensions/vscode/src/mason/mason-get.ts",
+      "lineRange": [4, 21],
+      "summary": "Ejecuta `mason get` mediante masonExec dentro de un indicador de progreso de VS Code y reporta el resultado.",
+      "tags": ["command", "cli-wrapper", "vscode-extension"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:extensions/vscode/src/mason/mason-init.ts:masonInit",
+      "type": "function",
+      "name": "masonInit",
+      "filePath": "extensions/vscode/src/mason/mason-init.ts",
+      "lineRange": [4, 21],
+      "summary": "Ejecuta `mason init` mediante masonExec dentro de un indicador de progreso de VS Code y reporta el resultado.",
+      "tags": ["command", "cli-wrapper", "vscode-extension"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:extensions/vscode/src/mason/mason-make.ts:masonMake",
+      "type": "function",
+      "name": "masonMake",
+      "filePath": "extensions/vscode/src/mason/mason-make.ts",
+      "lineRange": [4, 32],
+      "summary": "Ejecuta `mason make` mediante masonSpawn para generar código de un brick en el directorio destino, mostrando progreso en VS Code.",
+      "tags": ["command", "cli-wrapper", "vscode-extension"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:extensions/vscode/src/mason/mason-new.ts:masonNew",
+      "type": "function",
+      "name": "masonNew",
+      "filePath": "extensions/vscode/src/mason/mason-new.ts",
+      "lineRange": [4, 32],
+      "summary": "Ejecuta `mason new` mediante masonExec para crear un nuevo brick en el directorio destino, con opción de hooks, mostrando progreso en VS Code.",
+      "tags": ["command", "cli-wrapper", "vscode-extension"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:extensions/vscode/src/mason/mason-remove.ts:masonRemove",
+      "type": "function",
+      "name": "masonRemove",
+      "filePath": "extensions/vscode/src/mason/mason-remove.ts",
+      "lineRange": [5, 38],
+      "summary": "Valida que se haya indicado un brick y ejecuta `mason remove` (local o global) mediante masonExec, reportando el resultado en VS Code.",
+      "tags": ["command", "cli-wrapper", "validation", "vscode-extension"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:extensions/vscode/src/utils/exec.ts:exec",
+      "type": "function",
+      "name": "exec",
+      "filePath": "extensions/vscode/src/utils/exec.ts",
+      "lineRange": [7, 15],
+      "summary": "Envuelve child_process.exec en una promesa que se resuelve con stdout o se rechaza con el error de ejecución.",
+      "tags": ["utility", "process", "async"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:extensions/vscode/src/utils/prompt-for-target-directory.ts:promptForTargetDirectory",
+      "type": "function",
+      "name": "promptForTargetDirectory",
+      "filePath": "extensions/vscode/src/utils/prompt-for-target-directory.ts",
+      "lineRange": [4, 17],
+      "summary": "Abre un diálogo de selección de carpeta en VS Code y resuelve con la ruta seleccionada o undefined si no se eligió ninguna.",
+      "tags": ["utility", "ui", "prompt"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/mason_api/lib/src/jwt_decode.dart:Jwt",
+      "type": "class",
+      "name": "Jwt",
+      "filePath": "packages/mason_api/lib/src/jwt_decode.dart",
+      "lineRange": [4, 14],
+      "summary": "Clase utilitaria que decodifica los claims de un token JWT dividiendo sus tres partes y deserializando el payload.",
+      "tags": ["jwt", "utility", "security", "serialization"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/mason_api/lib/src/mason_api.dart:MasonApi",
+      "type": "class",
+      "name": "MasonApi",
+      "filePath": "packages/mason_api/lib/src/mason_api.dart",
+      "lineRange": [62, 333],
+      "summary": "Cliente principal de la API de brickhub.dev que maneja autenticación (login/logout/refresh), búsqueda y publicación de bricks, y persiste las credenciales en el directorio de configuración de mason.",
+      "tags": ["service", "api-handler", "http-client", "authentication"],
+      "complexity": "complex",
+      "languageNotes": "Carga las credenciales al construirse y refresca automáticamente los tokens expirados antes de publicar."
+    },
+    {
+      "id": "class:packages/mason_api/lib/src/mason_api.dart:MasonApiException",
+      "type": "class",
+      "name": "MasonApiException",
+      "filePath": "packages/mason_api/lib/src/mason_api.dart",
+      "lineRange": [13, 25],
+      "summary": "Excepción base de la API de mason que transporta un mensaje y detalles opcionales, raíz de la jerarquía de fallos específicos.",
+      "tags": ["error-handling", "exception", "type-definition"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/mason_api/lib/src/models/brick_search_result.dart:BrickSearchResult",
+      "type": "class",
+      "name": "BrickSearchResult",
+      "filePath": "packages/mason_api/lib/src/models/brick_search_result.dart",
+      "lineRange": [9, 41],
+      "summary": "Modelo inmutable de un resultado de búsqueda de brick con nombre, descripción, publicador, versión, fecha de creación y número de descargas.",
+      "tags": ["data-model", "serialization", "json"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/mason_api/lib/src/models/credentials.dart:Credentials",
+      "type": "class",
+      "name": "Credentials",
+      "filePath": "packages/mason_api/lib/src/models/credentials.dart",
+      "lineRange": [9, 48],
+      "summary": "Modelo de credenciales de autenticación con tokens de acceso y refresco, fecha de expiración y tipo, construible desde una respuesta de token y (de)serializable a JSON.",
+      "tags": ["data-model", "serialization", "authentication", "json"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/mason_api/lib/src/models/error_response.dart:ErrorResponse",
+      "type": "class",
+      "name": "ErrorResponse",
+      "filePath": "packages/mason_api/lib/src/models/error_response.dart",
+      "lineRange": [9, 29],
+      "summary": "Modelo inmutable de una respuesta de error de la API con código, mensaje y detalles opcionales.",
+      "tags": ["data-model", "serialization", "error-handling", "json"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/mason_api/lib/src/models/user.dart:User",
+      "type": "class",
+      "name": "User",
+      "filePath": "packages/mason_api/lib/src/models/user.dart",
+      "lineRange": [4, 16],
+      "summary": "Modelo inmutable de un usuario autenticado con email y estado de verificación del correo.",
+      "tags": ["data-model", "type-definition", "authentication"],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:extensions/vscode/src/mason/get-brick-yaml.ts",
+      "target": "function:extensions/vscode/src/mason/get-brick-yaml.ts:getBrickYaml",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:extensions/vscode/src/mason/get-brick-yaml.ts",
+      "target": "function:extensions/vscode/src/mason/get-brick-yaml.ts:getBrickYaml",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:extensions/vscode/src/mason/mason-add.ts",
+      "target": "function:extensions/vscode/src/mason/mason-add.ts:masonAdd",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:extensions/vscode/src/mason/mason-add.ts",
+      "target": "function:extensions/vscode/src/mason/mason-add.ts:masonAdd",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:extensions/vscode/src/mason/mason-get.ts",
+      "target": "function:extensions/vscode/src/mason/mason-get.ts:masonGet",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:extensions/vscode/src/mason/mason-get.ts",
+      "target": "function:extensions/vscode/src/mason/mason-get.ts:masonGet",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:extensions/vscode/src/mason/mason-init.ts",
+      "target": "function:extensions/vscode/src/mason/mason-init.ts:masonInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:extensions/vscode/src/mason/mason-init.ts",
+      "target": "function:extensions/vscode/src/mason/mason-init.ts:masonInit",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:extensions/vscode/src/mason/mason-make.ts",
+      "target": "function:extensions/vscode/src/mason/mason-make.ts:masonMake",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:extensions/vscode/src/mason/mason-make.ts",
+      "target": "function:extensions/vscode/src/mason/mason-make.ts:masonMake",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:extensions/vscode/src/mason/mason-new.ts",
+      "target": "function:extensions/vscode/src/mason/mason-new.ts:masonNew",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:extensions/vscode/src/mason/mason-new.ts",
+      "target": "function:extensions/vscode/src/mason/mason-new.ts:masonNew",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:extensions/vscode/src/mason/mason-remove.ts",
+      "target": "function:extensions/vscode/src/mason/mason-remove.ts:masonRemove",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:extensions/vscode/src/mason/mason-remove.ts",
+      "target": "function:extensions/vscode/src/mason/mason-remove.ts:masonRemove",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:extensions/vscode/src/utils/exec.ts",
+      "target": "function:extensions/vscode/src/utils/exec.ts:exec",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:extensions/vscode/src/utils/exec.ts",
+      "target": "function:extensions/vscode/src/utils/exec.ts:exec",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:extensions/vscode/src/utils/prompt-for-target-directory.ts",
+      "target": "function:extensions/vscode/src/utils/prompt-for-target-directory.ts:promptForTargetDirectory",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:extensions/vscode/src/utils/prompt-for-target-directory.ts",
+      "target": "function:extensions/vscode/src/utils/prompt-for-target-directory.ts:promptForTargetDirectory",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "config:extensions/vscode/schema/brick.yaml.schema.json",
+      "target": "file:extensions/vscode/src/mason/get-brick-yaml.ts",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/mason_api/lib/src/jwt_decode.dart",
+      "target": "class:packages/mason_api/lib/src/jwt_decode.dart:Jwt",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/mason_api/lib/src/jwt_decode.dart",
+      "target": "class:packages/mason_api/lib/src/jwt_decode.dart:Jwt",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mason_api/lib/src/mason_api.dart",
+      "target": "class:packages/mason_api/lib/src/mason_api.dart:MasonApi",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/mason_api/lib/src/mason_api.dart",
+      "target": "class:packages/mason_api/lib/src/mason_api.dart:MasonApi",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mason_api/lib/src/mason_api.dart",
+      "target": "class:packages/mason_api/lib/src/mason_api.dart:MasonApiException",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/mason_api/lib/src/mason_api.dart",
+      "target": "class:packages/mason_api/lib/src/mason_api.dart:MasonApiException",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mason_api/lib/src/models/brick_search_result.dart",
+      "target": "class:packages/mason_api/lib/src/models/brick_search_result.dart:BrickSearchResult",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/mason_api/lib/src/models/brick_search_result.dart",
+      "target": "class:packages/mason_api/lib/src/models/brick_search_result.dart:BrickSearchResult",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mason_api/lib/src/models/credentials.dart",
+      "target": "class:packages/mason_api/lib/src/models/credentials.dart:Credentials",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/mason_api/lib/src/models/credentials.dart",
+      "target": "class:packages/mason_api/lib/src/models/credentials.dart:Credentials",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mason_api/lib/src/models/error_response.dart",
+      "target": "class:packages/mason_api/lib/src/models/error_response.dart:ErrorResponse",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/mason_api/lib/src/models/error_response.dart",
+      "target": "class:packages/mason_api/lib/src/models/error_response.dart:ErrorResponse",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mason_api/lib/src/models/user.dart",
+      "target": "class:packages/mason_api/lib/src/models/user.dart:User",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/mason_api/lib/src/models/user.dart",
+      "target": "class:packages/mason_api/lib/src/models/user.dart:User",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mason_api/lib/mason_api.dart",
+      "target": "file:packages/mason_api/lib/src/mason_api.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/mason_api/lib/mason_api.dart",
+      "target": "file:packages/mason_api/lib/src/models/models.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/mason_api/lib/src/mason_api.dart",
+      "target": "file:packages/mason_api/lib/src/jwt_decode.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/mason_api/lib/src/mason_api.dart",
+      "target": "file:packages/mason_api/lib/src/models/models.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/mason_api/lib/src/mason_api.dart",
+      "target": "file:packages/mason_api/lib/src/jwt_decode.dart",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mason_api/lib/src/models/models.dart",
+      "target": "file:packages/mason_api/lib/src/models/brick_search_result.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/mason_api/lib/src/models/models.dart",
+      "target": "file:packages/mason_api/lib/src/models/credentials.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/mason_api/lib/src/models/models.dart",
+      "target": "file:packages/mason_api/lib/src/models/error_response.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/mason_api/lib/src/models/models.dart",
+      "target": "file:packages/mason_api/lib/src/models/user.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/mason_api/example/main.dart",
+      "target": "file:packages/mason_api/lib/mason_api.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/mason_api/example/main.dart",
+      "target": "class:packages/mason_api/lib/src/mason_api.dart:MasonApi",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mason_api/lib/src/models/credentials.dart",
+      "target": "file:packages/mason_api/lib/src/models/credentials.g.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/mason_api/lib/src/models/brick_search_result.dart",
+      "target": "file:packages/mason_api/lib/src/models/brick_search_result.g.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/mason_api/lib/src/models/error_response.dart",
+      "target": "file:packages/mason_api/lib/src/models/error_response.g.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/mason_api/test/src/jwt_decode_test.dart",
+      "target": "file:packages/mason_api/lib/src/jwt_decode.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/mason_api/lib/src/jwt_decode.dart",
+      "target": "file:packages/mason_api/test/src/jwt_decode_test.dart",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

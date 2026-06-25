@@ -1,0 +1,816 @@
+{
+  "nodes": [
+    {
+      "id": "file:packages/masonex/lib/src/mason_bundle.dart",
+      "type": "file",
+      "name": "mason_bundle.dart",
+      "filePath": "packages/masonex/lib/src/mason_bundle.dart",
+      "summary": "Modelo de datos del bundle de un brick (`MasonexBundle` y `MasonexBundledFile`) con serialización JSON y soporte para bundles universales comprimidos con BZip2.",
+      "tags": [
+        "data-model",
+        "serialization",
+        "bundle"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/mason_bundle.g.dart",
+      "type": "file",
+      "name": "mason_bundle.g.dart",
+      "filePath": "packages/masonex/lib/src/mason_bundle.g.dart",
+      "summary": "Código generado por json_serializable con las funciones de (de)serialización JSON para `MasonexBundle` y `MasonexBundledFile`.",
+      "tags": [
+        "generated",
+        "serialization",
+        "data-model"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Archivo `part of 'mason_bundle.dart'` autogenerado por build_runner."
+    },
+    {
+      "id": "file:packages/masonex/lib/src/mason_lock_json.dart",
+      "type": "file",
+      "name": "mason_lock_json.dart",
+      "filePath": "packages/masonex/lib/src/mason_lock_json.dart",
+      "summary": "Modelo de datos del lockfile (`MasonexLockJson`) que registra las ubicaciones resueltas de los bricks instalados.",
+      "tags": [
+        "data-model",
+        "serialization",
+        "lockfile"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/mason_lock_json.g.dart",
+      "type": "file",
+      "name": "mason_lock_json.g.dart",
+      "filePath": "packages/masonex/lib/src/mason_lock_json.g.dart",
+      "summary": "Código generado por json_serializable con las funciones de (de)serialización JSON para `MasonexLockJson`.",
+      "tags": [
+        "generated",
+        "serialization",
+        "data-model"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Archivo `part of 'mason_lock_json.dart'` autogenerado por build_runner."
+    },
+    {
+      "id": "file:packages/masonex/lib/src/mason_yaml.dart",
+      "type": "file",
+      "name": "mason_yaml.dart",
+      "filePath": "packages/masonex/lib/src/mason_yaml.dart",
+      "summary": "Modelos de datos del archivo masonex.yaml (`MasonexYaml`, `BrickLocation`, `GitPath`) con serialización JSON y localización del yaml más cercano en el árbol de directorios.",
+      "tags": [
+        "data-model",
+        "serialization",
+        "configuration"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/mason_yaml.g.dart",
+      "type": "file",
+      "name": "mason_yaml.g.dart",
+      "filePath": "packages/masonex/lib/src/mason_yaml.g.dart",
+      "summary": "Código generado por json_serializable con las funciones de (de)serialización JSON para `MasonexYaml`, `BrickLocation` y `GitPath`.",
+      "tags": [
+        "generated",
+        "serialization",
+        "data-model"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Archivo `part of 'mason_yaml.dart'` autogenerado por build_runner."
+    },
+    {
+      "id": "file:packages/masonex/lib/src/merger.dart",
+      "type": "file",
+      "name": "merger.dart",
+      "filePath": "packages/masonex/lib/src/merger.dart",
+      "summary": "Estrategias de fusión de contenido de archivos (`AppendMerger`, `JsonMerger`, `YamlMerger`, `DartMerger`, `DartRecursiveMerger`) que combinan contenido existente con el generado según el tipo de archivo.",
+      "tags": [
+        "merger",
+        "strategy",
+        "ast",
+        "service"
+      ],
+      "complexity": "complex",
+      "languageNotes": "El `DartRecursiveMerger` usa el paquete analyzer para fusionar declaraciones Dart a nivel de AST; `YamlMerger` usa yaml_edit para fusión profunda preservando formato."
+    },
+    {
+      "id": "file:packages/masonex/lib/src/path.dart",
+      "type": "file",
+      "name": "path.dart",
+      "filePath": "packages/masonex/lib/src/path.dart",
+      "summary": "Helpers de normalización y canonicalización de rutas que unifican separadores a `/` sobre el paquete path.",
+      "tags": [
+        "utility",
+        "path",
+        "helper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/placeholder/edit.dart",
+      "type": "file",
+      "name": "edit.dart",
+      "filePath": "packages/masonex/lib/src/placeholder/edit.dart",
+      "summary": "Define el value object `Edit` (borrado/reemplazo por offset) y `applyEdits`, que aplica una lista de ediciones de texto sobre una fuente de forma ordenada y sin solapamientos.",
+      "tags": [
+        "placeholder",
+        "value-object",
+        "text-edit"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/placeholder/errors.dart",
+      "type": "file",
+      "name": "errors.dart",
+      "filePath": "packages/masonex/lib/src/placeholder/errors.dart",
+      "summary": "Define las excepciones específicas del subsistema de placeholders (`PlaceholderModeException`, `PlaceholderParseError`, `PlaceholderPragmaShapeError`).",
+      "tags": [
+        "placeholder",
+        "exception",
+        "error-handling"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/placeholder/inline_collector.dart",
+      "type": "file",
+      "name": "inline_collector.dart",
+      "filePath": "packages/masonex/lib/src/placeholder/inline_collector.dart",
+      "summary": "Recolector que detecta comentarios de placeholder inline adyacentes a tokens del AST Dart y genera las ediciones de reescritura correspondientes.",
+      "tags": [
+        "placeholder",
+        "ast",
+        "collector"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/placeholder/pragma_collector.dart",
+      "type": "file",
+      "name": "pragma_collector.dart",
+      "filePath": "packages/masonex/lib/src/placeholder/pragma_collector.dart",
+      "summary": "Recolector que procesa anotaciones `@pragma` de masonex en el AST Dart, extrae sus mapas de reescritura por scope y elimina las directivas de librería marcadas.",
+      "tags": [
+        "placeholder",
+        "ast",
+        "pragma",
+        "collector"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Usa un AstVisitor del paquete analyzer para visitar anotaciones y calcular scopes de reescritura por nodo."
+    },
+    {
+      "id": "class:packages/masonex/lib/src/mason_bundle.dart:MasonexBundle",
+      "type": "class",
+      "name": "MasonexBundle",
+      "filePath": "packages/masonex/lib/src/mason_bundle.dart",
+      "summary": "Modelo del bundle de un brick con serialización JSON y conversión hacia/desde bundles universales comprimidos.",
+      "tags": [
+        "data-model",
+        "serialization",
+        "bundle"
+      ],
+      "complexity": "complex",
+      "lineRange": [
+        39,
+        132
+      ]
+    },
+    {
+      "id": "function:packages/masonex/lib/src/mason_bundle.dart:fromUniversalBundle",
+      "type": "function",
+      "name": "fromUniversalBundle",
+      "filePath": "packages/masonex/lib/src/mason_bundle.dart",
+      "summary": "Decodifica un bundle universal comprimido con BZip2 en una instancia `MasonexBundle`.",
+      "tags": [
+        "serialization",
+        "bundle",
+        "deserialization"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        61,
+        70
+      ]
+    },
+    {
+      "id": "function:packages/masonex/lib/src/mason_bundle.dart:toUniversalBundle",
+      "type": "function",
+      "name": "toUniversalBundle",
+      "filePath": "packages/masonex/lib/src/mason_bundle.dart",
+      "summary": "Serializa el bundle a su representación binaria universal comprimida con BZip2.",
+      "tags": [
+        "serialization",
+        "bundle"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        125,
+        131
+      ]
+    },
+    {
+      "id": "class:packages/masonex/lib/src/mason_yaml.dart:MasonexYaml",
+      "type": "class",
+      "name": "MasonexYaml",
+      "filePath": "packages/masonex/lib/src/mason_yaml.dart",
+      "summary": "Modelo del archivo masonex.yaml que lista los bricks declarados y localiza el yaml más cercano en el árbol de directorios.",
+      "tags": [
+        "data-model",
+        "serialization",
+        "configuration"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        13,
+        48
+      ]
+    },
+    {
+      "id": "class:packages/masonex/lib/src/mason_yaml.dart:BrickLocation",
+      "type": "class",
+      "name": "BrickLocation",
+      "filePath": "packages/masonex/lib/src/mason_yaml.dart",
+      "summary": "Modelo de la ubicación declarada de un brick (ruta local, git o versión hospedada).",
+      "tags": [
+        "data-model",
+        "serialization"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        56,
+        81
+      ]
+    },
+    {
+      "id": "class:packages/masonex/lib/src/mason_yaml.dart:GitPath",
+      "type": "class",
+      "name": "GitPath",
+      "filePath": "packages/masonex/lib/src/mason_yaml.dart",
+      "summary": "Modelo de una ubicación de brick en un repositorio git (url, ruta y ref).",
+      "tags": [
+        "data-model",
+        "serialization",
+        "git"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        87,
+        109
+      ]
+    },
+    {
+      "id": "class:packages/masonex/lib/src/mason_lock_json.dart:MasonexLockJson",
+      "type": "class",
+      "name": "MasonexLockJson",
+      "filePath": "packages/masonex/lib/src/mason_lock_json.dart",
+      "summary": "Modelo del lockfile que mapea cada brick a su ubicación resuelta.",
+      "tags": [
+        "data-model",
+        "serialization",
+        "lockfile"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        10,
+        31
+      ]
+    },
+    {
+      "id": "class:packages/masonex/lib/src/merger.dart:Merger",
+      "type": "class",
+      "name": "Merger",
+      "filePath": "packages/masonex/lib/src/merger.dart",
+      "summary": "Interfaz/base de las estrategias de fusión que selecciona el merger adecuado según la extensión del archivo.",
+      "tags": [
+        "merger",
+        "strategy",
+        "factory"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        15,
+        34
+      ]
+    },
+    {
+      "id": "class:packages/masonex/lib/src/merger.dart:JsonMerger",
+      "type": "class",
+      "name": "JsonMerger",
+      "filePath": "packages/masonex/lib/src/merger.dart",
+      "summary": "Estrategia que fusiona recursivamente dos documentos JSON.",
+      "tags": [
+        "merger",
+        "json",
+        "strategy"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        49,
+        77
+      ]
+    },
+    {
+      "id": "class:packages/masonex/lib/src/merger.dart:YamlMerger",
+      "type": "class",
+      "name": "YamlMerger",
+      "filePath": "packages/masonex/lib/src/merger.dart",
+      "summary": "Estrategia que fusiona profundamente documentos YAML preservando formato mediante yaml_edit.",
+      "tags": [
+        "merger",
+        "yaml",
+        "strategy"
+      ],
+      "complexity": "complex",
+      "lineRange": [
+        83,
+        221
+      ]
+    },
+    {
+      "id": "class:packages/masonex/lib/src/merger.dart:DartMerger",
+      "type": "class",
+      "name": "DartMerger",
+      "filePath": "packages/masonex/lib/src/merger.dart",
+      "summary": "Base de fusión de código Dart que extrae y combina declaraciones de nivel superior usando el AST del analyzer.",
+      "tags": [
+        "merger",
+        "dart",
+        "ast",
+        "strategy"
+      ],
+      "complexity": "complex",
+      "lineRange": [
+        226,
+        319
+      ]
+    },
+    {
+      "id": "class:packages/masonex/lib/src/merger.dart:DartRecursiveMerger",
+      "type": "class",
+      "name": "DartRecursiveMerger",
+      "filePath": "packages/masonex/lib/src/merger.dart",
+      "summary": "Estrategia que fusiona archivos Dart a nivel de AST combinando declaraciones y variables sin duplicar.",
+      "tags": [
+        "merger",
+        "dart",
+        "ast",
+        "strategy"
+      ],
+      "complexity": "complex",
+      "lineRange": [
+        324,
+        417
+      ]
+    },
+    {
+      "id": "class:packages/masonex/lib/src/placeholder/edit.dart:Edit",
+      "type": "class",
+      "name": "Edit",
+      "filePath": "packages/masonex/lib/src/placeholder/edit.dart",
+      "summary": "Value object que representa una edición de texto (borrado o reemplazo) por offset y longitud.",
+      "tags": [
+        "value-object",
+        "text-edit"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        8,
+        27
+      ]
+    },
+    {
+      "id": "function:packages/masonex/lib/src/placeholder/edit.dart:applyEdits",
+      "type": "function",
+      "name": "applyEdits",
+      "filePath": "packages/masonex/lib/src/placeholder/edit.dart",
+      "summary": "Aplica una lista de ediciones sobre una fuente verificando que no se solapen y respetando el orden.",
+      "tags": [
+        "text-edit",
+        "utility"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        34,
+        58
+      ]
+    },
+    {
+      "id": "class:packages/masonex/lib/src/placeholder/inline_collector.dart:InlineCollector",
+      "type": "class",
+      "name": "InlineCollector",
+      "filePath": "packages/masonex/lib/src/placeholder/inline_collector.dart",
+      "summary": "Recorre el AST y los comentarios para detectar placeholders inline y producir sus ediciones de reescritura.",
+      "tags": [
+        "placeholder",
+        "ast",
+        "collector"
+      ],
+      "complexity": "complex",
+      "lineRange": [
+        19,
+        141
+      ]
+    },
+    {
+      "id": "class:packages/masonex/lib/src/placeholder/pragma_collector.dart:PragmaCollector",
+      "type": "class",
+      "name": "PragmaCollector",
+      "filePath": "packages/masonex/lib/src/placeholder/pragma_collector.dart",
+      "summary": "AstVisitor que recoge las anotaciones @pragma de masonex, extrae sus mapas de reescritura por scope y elimina las directivas marcadas.",
+      "tags": [
+        "placeholder",
+        "ast",
+        "pragma",
+        "collector"
+      ],
+      "complexity": "complex",
+      "lineRange": [
+        30,
+        329
+      ]
+    },
+    {
+      "id": "function:packages/masonex/lib/src/placeholder/pragma_collector.dart:applyPragmaRewrites",
+      "type": "function",
+      "name": "applyPragmaRewrites",
+      "filePath": "packages/masonex/lib/src/placeholder/pragma_collector.dart",
+      "summary": "Aplica los rewrites de pragma calculados generando las ediciones de texto correspondientes sobre la unidad.",
+      "tags": [
+        "placeholder",
+        "pragma",
+        "text-edit"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        300,
+        329
+      ]
+    },
+    {
+      "id": "class:packages/masonex/lib/src/placeholder/pragma_collector.dart:PragmaRewrite",
+      "type": "class",
+      "name": "PragmaRewrite",
+      "filePath": "packages/masonex/lib/src/placeholder/pragma_collector.dart",
+      "summary": "Estructura que describe una reescritura de pragma asociada a un scope (offset/end) y su mapa de valores.",
+      "tags": [
+        "data-model",
+        "pragma"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        12,
+        22
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:packages/masonex/lib/src/mason_bundle.dart",
+      "target": "class:packages/masonex/lib/src/mason_bundle.dart:MasonexBundle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/mason_bundle.dart",
+      "target": "class:packages/masonex/lib/src/mason_bundle.dart:MasonexBundle",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/mason_bundle.dart",
+      "target": "function:packages/masonex/lib/src/mason_bundle.dart:fromUniversalBundle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/mason_bundle.dart",
+      "target": "function:packages/masonex/lib/src/mason_bundle.dart:fromUniversalBundle",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/mason_bundle.dart",
+      "target": "function:packages/masonex/lib/src/mason_bundle.dart:toUniversalBundle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/mason_bundle.dart",
+      "target": "function:packages/masonex/lib/src/mason_bundle.dart:toUniversalBundle",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/mason_yaml.dart",
+      "target": "class:packages/masonex/lib/src/mason_yaml.dart:MasonexYaml",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/mason_yaml.dart",
+      "target": "class:packages/masonex/lib/src/mason_yaml.dart:MasonexYaml",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/mason_yaml.dart",
+      "target": "class:packages/masonex/lib/src/mason_yaml.dart:BrickLocation",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/mason_yaml.dart",
+      "target": "class:packages/masonex/lib/src/mason_yaml.dart:BrickLocation",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/mason_yaml.dart",
+      "target": "class:packages/masonex/lib/src/mason_yaml.dart:GitPath",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/mason_yaml.dart",
+      "target": "class:packages/masonex/lib/src/mason_yaml.dart:GitPath",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/mason_lock_json.dart",
+      "target": "class:packages/masonex/lib/src/mason_lock_json.dart:MasonexLockJson",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/mason_lock_json.dart",
+      "target": "class:packages/masonex/lib/src/mason_lock_json.dart:MasonexLockJson",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/merger.dart",
+      "target": "class:packages/masonex/lib/src/merger.dart:Merger",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/merger.dart",
+      "target": "class:packages/masonex/lib/src/merger.dart:Merger",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/merger.dart",
+      "target": "class:packages/masonex/lib/src/merger.dart:JsonMerger",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/merger.dart",
+      "target": "class:packages/masonex/lib/src/merger.dart:JsonMerger",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/merger.dart",
+      "target": "class:packages/masonex/lib/src/merger.dart:YamlMerger",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/merger.dart",
+      "target": "class:packages/masonex/lib/src/merger.dart:YamlMerger",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/merger.dart",
+      "target": "class:packages/masonex/lib/src/merger.dart:DartMerger",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/merger.dart",
+      "target": "class:packages/masonex/lib/src/merger.dart:DartMerger",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/merger.dart",
+      "target": "class:packages/masonex/lib/src/merger.dart:DartRecursiveMerger",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/merger.dart",
+      "target": "class:packages/masonex/lib/src/merger.dart:DartRecursiveMerger",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/placeholder/edit.dart",
+      "target": "class:packages/masonex/lib/src/placeholder/edit.dart:Edit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/placeholder/edit.dart",
+      "target": "class:packages/masonex/lib/src/placeholder/edit.dart:Edit",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/placeholder/edit.dart",
+      "target": "function:packages/masonex/lib/src/placeholder/edit.dart:applyEdits",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/placeholder/edit.dart",
+      "target": "function:packages/masonex/lib/src/placeholder/edit.dart:applyEdits",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/placeholder/inline_collector.dart",
+      "target": "class:packages/masonex/lib/src/placeholder/inline_collector.dart:InlineCollector",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/placeholder/inline_collector.dart",
+      "target": "class:packages/masonex/lib/src/placeholder/inline_collector.dart:InlineCollector",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/placeholder/pragma_collector.dart",
+      "target": "class:packages/masonex/lib/src/placeholder/pragma_collector.dart:PragmaCollector",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/placeholder/pragma_collector.dart",
+      "target": "class:packages/masonex/lib/src/placeholder/pragma_collector.dart:PragmaCollector",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/placeholder/pragma_collector.dart",
+      "target": "function:packages/masonex/lib/src/placeholder/pragma_collector.dart:applyPragmaRewrites",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/placeholder/pragma_collector.dart",
+      "target": "function:packages/masonex/lib/src/placeholder/pragma_collector.dart:applyPragmaRewrites",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/placeholder/pragma_collector.dart",
+      "target": "class:packages/masonex/lib/src/placeholder/pragma_collector.dart:PragmaRewrite",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/placeholder/pragma_collector.dart",
+      "target": "class:packages/masonex/lib/src/placeholder/pragma_collector.dart:PragmaRewrite",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/mason_bundle.dart",
+      "target": "file:packages/masonex/lib/src/brick_yaml.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/mason_bundle.dart",
+      "target": "file:packages/masonex/lib/src/mason_bundle.g.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/masonex/lib/src/mason_bundle.g.dart",
+      "target": "file:packages/masonex/lib/src/mason_bundle.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/masonex/lib/src/mason_lock_json.dart",
+      "target": "file:packages/masonex/lib/masonex.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/mason_lock_json.dart",
+      "target": "file:packages/masonex/lib/src/mason_lock_json.g.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/masonex/lib/src/mason_lock_json.g.dart",
+      "target": "file:packages/masonex/lib/src/mason_lock_json.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/masonex/lib/src/mason_yaml.dart",
+      "target": "file:packages/masonex/lib/src/mason_yaml.g.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/masonex/lib/src/mason_yaml.g.dart",
+      "target": "file:packages/masonex/lib/src/mason_yaml.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/masonex/lib/src/merger.dart",
+      "target": "file:packages/masonex/lib/src/yaml_encode.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/placeholder/errors.dart",
+      "target": "file:packages/masonex/lib/src/exception.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/placeholder/inline_collector.dart",
+      "target": "file:packages/masonex/lib/src/placeholder/edit.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/placeholder/pragma_collector.dart",
+      "target": "file:packages/masonex/lib/src/placeholder/edit.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/placeholder/pragma_collector.dart",
+      "target": "file:packages/masonex/lib/src/placeholder/errors.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

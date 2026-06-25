@@ -1,0 +1,200 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 3,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "packages/mcp_masonex/README.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 146,
+      "nonEmptyLines": 111,
+      "sections": [
+        {
+          "heading": "mcp_masonex",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Instalacion",
+          "level": 2,
+          "line": 18
+        },
+        {
+          "heading": "Conectarlo a un cliente",
+          "level": 2,
+          "line": 36
+        },
+        {
+          "heading": "Tools registradas",
+          "level": 2,
+          "line": 41
+        },
+        {
+          "heading": "Meta",
+          "level": 3,
+          "line": 47
+        },
+        {
+          "heading": "Workspace y bricks",
+          "level": 3,
+          "line": 54
+        },
+        {
+          "heading": "Generacion",
+          "level": 3,
+          "line": 66
+        },
+        {
+          "heading": "Empaquetado y publicacion",
+          "level": 3,
+          "line": 73
+        },
+        {
+          "heading": "In-file generation",
+          "level": 3,
+          "line": 81
+        },
+        {
+          "heading": "AI",
+          "level": 3,
+          "line": 87
+        },
+        {
+          "heading": "Auth",
+          "level": 3,
+          "line": 100
+        },
+        {
+          "heading": "Convenciones de salida",
+          "level": 2,
+          "line": 110
+        },
+        {
+          "heading": "Troubleshooting",
+          "level": 2,
+          "line": 121
+        },
+        {
+          "heading": "Diseño",
+          "level": 2,
+          "line": 134
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 14
+      }
+    },
+    {
+      "path": "packages/mcp_masonex/analysis_options.yaml",
+      "language": "yaml",
+      "fileCategory": "config",
+      "totalLines": 12,
+      "nonEmptyLines": 10,
+      "sections": [
+        {
+          "heading": "include",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "analyzer",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "linter",
+          "level": 1,
+          "line": 7
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 3
+      }
+    },
+    {
+      "path": "packages/mcp_masonex/pubspec.yaml",
+      "language": "yaml",
+      "fileCategory": "config",
+      "totalLines": 25,
+      "nonEmptyLines": 21,
+      "sections": [
+        {
+          "heading": "name",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "description",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "version",
+          "level": 1,
+          "line": 6
+        },
+        {
+          "heading": "publish_to",
+          "level": 1,
+          "line": 7
+        },
+        {
+          "heading": "homepage",
+          "level": 1,
+          "line": 8
+        },
+        {
+          "heading": "repository",
+          "level": 1,
+          "line": 9
+        },
+        {
+          "heading": "issue_tracker",
+          "level": 1,
+          "line": 10
+        },
+        {
+          "heading": "topics",
+          "level": 1,
+          "line": 11
+        },
+        {
+          "heading": "environment",
+          "level": 1,
+          "line": 13
+        },
+        {
+          "heading": "dependencies",
+          "level": 1,
+          "line": 16
+        },
+        {
+          "heading": "dev_dependencies",
+          "level": 1,
+          "line": 21
+        },
+        {
+          "heading": "executables",
+          "level": 1,
+          "line": 24
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 12
+      }
+    }
+  ]
+}

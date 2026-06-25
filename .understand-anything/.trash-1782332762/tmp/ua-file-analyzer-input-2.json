@@ -1,0 +1,27 @@
+{
+  "projectRoot": "/Users/nicolas.rodsevich/src/mason",
+  "batchFiles": [
+    {"path": "extensions/vscode/src/commands/make-brick.ts", "language": "typescript", "sizeLines": 270, "fileCategory": "code"},
+    {"path": "extensions/vscode/src/commands/new-brick.ts", "language": "typescript", "sizeLines": 48, "fileCategory": "code"},
+    {"path": "extensions/vscode/src/mason/is-mason-installed.ts", "language": "typescript", "sizeLines": 10, "fileCategory": "code"},
+    {"path": "extensions/vscode/src/mason/mason-exec.ts", "language": "typescript", "sizeLines": 48, "fileCategory": "code"},
+    {"path": "extensions/vscode/src/utils/index.ts", "language": "typescript", "sizeLines": 2, "fileCategory": "code"}
+  ],
+  "batchImportData": {
+    "extensions/vscode/src/commands/make-brick.ts": [
+      "extensions/vscode/src/mason/index.ts",
+      "extensions/vscode/src/utils/index.ts"
+    ],
+    "extensions/vscode/src/commands/new-brick.ts": [
+      "extensions/vscode/src/mason/index.ts",
+      "extensions/vscode/src/utils/index.ts"
+    ],
+    "extensions/vscode/src/mason/is-mason-installed.ts": [
+      "extensions/vscode/src/utils/index.ts"
+    ],
+    "extensions/vscode/src/mason/mason-exec.ts": [
+      "extensions/vscode/src/utils/index.ts"
+    ],
+    "extensions/vscode/src/utils/index.ts": []
+  }
+}

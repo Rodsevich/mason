@@ -1,0 +1,182 @@
+{
+  "projectRoot": "/Users/nicolas.rodsevich/src/mason",
+  "batchFiles": [
+    {
+      "path": "packages/masonex/test/cli/src/command_test.dart",
+      "language": "dart",
+      "sizeLines": 70,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/masonex/test/cli/src/install_brick_test.dart",
+      "language": "dart",
+      "sizeLines": 127,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/masonex/test/fixtures/add/greeting/GREETINGS.md",
+      "language": "markdown",
+      "sizeLines": 0,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "packages/masonex/test/fixtures/add/widget/cat.dart",
+      "language": "dart",
+      "sizeLines": 10,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/masonex/test/fixtures/basic/__brick__/.gitkeep",
+      "language": "unknown",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/masonex/test/fixtures/basic/brick.yaml",
+      "language": "yaml",
+      "sizeLines": 3,
+      "fileCategory": "config"
+    },
+    {
+      "path": "packages/masonex/test/fixtures/basic/hooks/post_gen.dart",
+      "language": "dart",
+      "sizeLines": 3,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/masonex/test/fixtures/basic/hooks/pre_gen.dart",
+      "language": "dart",
+      "sizeLines": 3,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/masonex/test/fixtures/basic/hooks/pubspec.yaml",
+      "language": "yaml",
+      "sizeLines": 14,
+      "fileCategory": "config"
+    },
+    {
+      "path": "packages/masonex/test/fixtures/compile_exception/brick.yaml",
+      "language": "yaml",
+      "sizeLines": 3,
+      "fileCategory": "config"
+    },
+    {
+      "path": "packages/masonex/test/fixtures/compile_exception/hooks/pre_gen.dart",
+      "language": "dart",
+      "sizeLines": 1,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/masonex/test/fixtures/compile_exception/hooks/pubspec.yaml",
+      "language": "yaml",
+      "sizeLines": 4,
+      "fileCategory": "config"
+    },
+    {
+      "path": "packages/masonex/test/fixtures/dependency_install_failure/__brick__/.gitkeep",
+      "language": "unknown",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/masonex/test/fixtures/dependency_install_failure/brick.yaml",
+      "language": "yaml",
+      "sizeLines": 3,
+      "fileCategory": "config"
+    },
+    {
+      "path": "packages/masonex/test/fixtures/dependency_install_failure/hooks/pre_gen.dart",
+      "language": "dart",
+      "sizeLines": 3,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/masonex/test/fixtures/dependency_install_failure/hooks/pubspec.yaml",
+      "language": "yaml",
+      "sizeLines": 16,
+      "fileCategory": "config"
+    },
+    {
+      "path": "packages/masonex/test/fixtures/empty/brick.yaml",
+      "language": "yaml",
+      "sizeLines": 3,
+      "fileCategory": "config"
+    },
+    {
+      "path": "packages/masonex/test/fixtures/execution_exception/__brick__/.gitkeep",
+      "language": "unknown",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/masonex/test/fixtures/execution_exception/brick.yaml",
+      "language": "yaml",
+      "sizeLines": 3,
+      "fileCategory": "config"
+    },
+    {
+      "path": "packages/masonex/test/fixtures/execution_exception/hooks/pre_gen.dart",
+      "language": "dart",
+      "sizeLines": 5,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/masonex/test/fixtures/execution_exception/hooks/pubspec.yaml",
+      "language": "yaml",
+      "sizeLines": 14,
+      "fileCategory": "config"
+    },
+    {
+      "path": "packages/masonex/test/fixtures/hooks/__brick__/hooks.md",
+      "language": "markdown",
+      "sizeLines": 0,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "packages/masonex/test/fixtures/hooks/brick.yaml",
+      "language": "yaml",
+      "sizeLines": 3,
+      "fileCategory": "config"
+    },
+    {
+      "path": "packages/masonex/test/fixtures/hooks/hooks/post_gen.dart",
+      "language": "dart",
+      "sizeLines": 7,
+      "fileCategory": "code"
+    },
+    {
+      "path": "packages/masonex/test/fixtures/hooks/hooks/pre_gen.dart",
+      "language": "dart",
+      "sizeLines": 7,
+      "fileCategory": "code"
+    }
+  ],
+  "batchImportData": {
+    "packages/masonex/test/cli/src/command_test.dart": [],
+    "packages/masonex/test/cli/src/install_brick_test.dart": [],
+    "packages/masonex/test/fixtures/add/greeting/GREETINGS.md": [],
+    "packages/masonex/test/fixtures/add/widget/cat.dart": [],
+    "packages/masonex/test/fixtures/basic/__brick__/.gitkeep": [],
+    "packages/masonex/test/fixtures/basic/brick.yaml": [],
+    "packages/masonex/test/fixtures/basic/hooks/post_gen.dart": [],
+    "packages/masonex/test/fixtures/basic/hooks/pre_gen.dart": [],
+    "packages/masonex/test/fixtures/basic/hooks/pubspec.yaml": [],
+    "packages/masonex/test/fixtures/compile_exception/brick.yaml": [],
+    "packages/masonex/test/fixtures/compile_exception/hooks/pre_gen.dart": [],
+    "packages/masonex/test/fixtures/compile_exception/hooks/pubspec.yaml": [],
+    "packages/masonex/test/fixtures/dependency_install_failure/__brick__/.gitkeep": [],
+    "packages/masonex/test/fixtures/dependency_install_failure/brick.yaml": [],
+    "packages/masonex/test/fixtures/dependency_install_failure/hooks/pre_gen.dart": [],
+    "packages/masonex/test/fixtures/dependency_install_failure/hooks/pubspec.yaml": [],
+    "packages/masonex/test/fixtures/empty/brick.yaml": [],
+    "packages/masonex/test/fixtures/execution_exception/__brick__/.gitkeep": [],
+    "packages/masonex/test/fixtures/execution_exception/brick.yaml": [],
+    "packages/masonex/test/fixtures/execution_exception/hooks/pre_gen.dart": [],
+    "packages/masonex/test/fixtures/execution_exception/hooks/pubspec.yaml": [],
+    "packages/masonex/test/fixtures/hooks/__brick__/hooks.md": [],
+    "packages/masonex/test/fixtures/hooks/brick.yaml": [],
+    "packages/masonex/test/fixtures/hooks/hooks/post_gen.dart": [],
+    "packages/masonex/test/fixtures/hooks/hooks/pre_gen.dart": []
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "projectRoot": "/Users/nicolas.rodsevich/src/mason",
+  "batchFiles": [
+    {"path": "extensions/vscode/src/commands/add-brick.ts", "language": "typescript", "sizeLines": 49, "fileCategory": "code"},
+    {"path": "extensions/vscode/src/commands/init.ts", "language": "typescript", "sizeLines": 22, "fileCategory": "code"},
+    {"path": "extensions/vscode/src/commands/remove-brick.ts", "language": "typescript", "sizeLines": 49, "fileCategory": "code"},
+    {"path": "extensions/vscode/src/events/on-file-saved.ts", "language": "typescript", "sizeLines": 10, "fileCategory": "code"},
+    {"path": "extensions/vscode/src/mason/index.ts", "language": "typescript", "sizeLines": 11, "fileCategory": "code"}
+  ],
+  "batchImportData": {
+    "extensions/vscode/src/commands/add-brick.ts": ["extensions/vscode/src/mason/index.ts"],
+    "extensions/vscode/src/commands/init.ts": ["extensions/vscode/src/mason/index.ts"],
+    "extensions/vscode/src/commands/remove-brick.ts": ["extensions/vscode/src/mason/index.ts"],
+    "extensions/vscode/src/events/on-file-saved.ts": ["extensions/vscode/src/mason/index.ts"],
+    "extensions/vscode/src/mason/index.ts": []
+  }
+}

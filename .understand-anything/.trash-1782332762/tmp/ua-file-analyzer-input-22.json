@@ -1,0 +1,13 @@
+{
+  "projectRoot": "/Users/nicolas.rodsevich/src/mason",
+  "batchFiles": [
+    {"path": "packages/masonex/test/fixtures/new/simple/hello_world/CHANGELOG.md", "language": "markdown", "sizeLines": 3, "fileCategory": "docs"},
+    {"path": "packages/masonex/test/fixtures/new/simple/hello_world/README.md", "language": "markdown", "sizeLines": 27, "fileCategory": "docs"},
+    {"path": "packages/masonex/test/fixtures/new/simple/hello_world/brick.yaml", "language": "yaml", "sizeLines": 33, "fileCategory": "config"}
+  ],
+  "batchImportData": {
+    "packages/masonex/test/fixtures/new/simple/hello_world/CHANGELOG.md": [],
+    "packages/masonex/test/fixtures/new/simple/hello_world/README.md": [],
+    "packages/masonex/test/fixtures/new/simple/hello_world/brick.yaml": []
+  }
+}

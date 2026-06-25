@@ -1,0 +1,31 @@
+{
+  "projectRoot": "/Users/nicolas.rodsevich/src/mason",
+  "batchFiles": [
+    {"path": "packages/masonex/test/fixtures/make/plugin/android_ios/ios/README.md", "language": "markdown", "sizeLines": 1, "fileCategory": "docs"},
+    {"path": "packages/masonex/test/fixtures/make/plugin/android_ios/Podfile", "language": "unknown", "sizeLines": 0, "fileCategory": "code"},
+    {"path": "packages/masonex/test/fixtures/make/plugin/android_ios/README.md", "language": "markdown", "sizeLines": 1, "fileCategory": "docs"},
+    {"path": "packages/masonex/test/fixtures/make/plugin/android_ios/tests/android_tests.dart", "language": "dart", "sizeLines": 3, "fileCategory": "code"},
+    {"path": "packages/masonex/test/fixtures/make/plugin/android_ios/tests/ios_tests.dart", "language": "dart", "sizeLines": 3, "fileCategory": "code"},
+    {"path": "packages/masonex/test/fixtures/make/plugin/android/android/README.md", "language": "markdown", "sizeLines": 1, "fileCategory": "docs"},
+    {"path": "packages/masonex/test/fixtures/make/plugin/android/build.gradle", "language": "gradle", "sizeLines": 0, "fileCategory": "config"},
+    {"path": "packages/masonex/test/fixtures/make/plugin/android/example/android.dart", "language": "dart", "sizeLines": 3, "fileCategory": "code"},
+    {"path": "packages/masonex/test/fixtures/make/plugin/android/README.md", "language": "markdown", "sizeLines": 1, "fileCategory": "docs"},
+    {"path": "packages/masonex/test/fixtures/make/plugin/android/tests/android_tests.dart", "language": "dart", "sizeLines": 3, "fileCategory": "code"},
+    {"path": "packages/masonex/test/fixtures/make/plugin/empty/README.md", "language": "markdown", "sizeLines": 1, "fileCategory": "docs"},
+    {"path": "packages/masonex/test/fixtures/make/plugin/ios/example/ios.dart", "language": "dart", "sizeLines": 3, "fileCategory": "code"},
+    {"path": "packages/masonex/test/fixtures/make/plugin/ios/ios/README.md", "language": "markdown", "sizeLines": 1, "fileCategory": "docs"},
+    {"path": "packages/masonex/test/fixtures/make/plugin/ios/Podfile", "language": "unknown", "sizeLines": 0, "fileCategory": "code"},
+    {"path": "packages/masonex/test/fixtures/make/plugin/ios/README.md", "language": "markdown", "sizeLines": 1, "fileCategory": "docs"},
+    {"path": "packages/masonex/test/fixtures/make/plugin/ios/tests/ios_tests.dart", "language": "dart", "sizeLines": 3, "fileCategory": "code"},
+    {"path": "packages/masonex/test/fixtures/make/simple/HELLO.md", "language": "markdown", "sizeLines": 0, "fileCategory": "docs"},
+    {"path": "packages/masonex/test/fixtures/make/todos.md", "language": "markdown", "sizeLines": 5, "fileCategory": "docs"},
+    {"path": "packages/masonex/test/fixtures/make/todos/todos.json", "language": "json", "sizeLines": 8, "fileCategory": "config"},
+    {"path": "packages/masonex/test/fixtures/make/todos/todos.md", "language": "markdown", "sizeLines": 5, "fileCategory": "docs"},
+    {"path": "packages/masonex/test/fixtures/make/todos/todos/Code/developers/Alex/info.md", "language": "markdown", "sizeLines": 5, "fileCategory": "docs"},
+    {"path": "packages/masonex/test/fixtures/make/todos/todos/Code/developers/Jen/info.md", "language": "markdown", "sizeLines": 5, "fileCategory": "docs"},
+    {"path": "packages/masonex/test/fixtures/make/todos/todos/Code/developers/Sam/info.md", "language": "markdown", "sizeLines": 5, "fileCategory": "docs"},
+    {"path": "packages/masonex/test/fixtures/make/todos/todos/Eat/developers/Alex/info.md", "language": "markdown", "sizeLines": 5, "fileCategory": "docs"},
+    {"path": "packages/masonex/test/fixtures/make/todos/todos/Eat/developers/Jen/info.md", "language": "markdown", "sizeLines": 5, "fileCategory": "docs"}
+  ],
+  "batchImportData": {}
+}

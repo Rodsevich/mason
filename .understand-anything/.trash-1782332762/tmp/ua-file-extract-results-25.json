@@ -1,0 +1,858 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 25,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": ".agent/rules.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 7,
+      "nonEmptyLines": 5,
+      "sections": [
+        {
+          "heading": "User Rules and Guidelines",
+          "level": 1,
+          "line": 1
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 1
+      }
+    },
+    {
+      "path": ".github/CODEOWNERS",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 3,
+      "nonEmptyLines": 2,
+      "metrics": {}
+    },
+    {
+      "path": ".understand-anything/.understandignore",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 34,
+      "nonEmptyLines": 30,
+      "metrics": {}
+    },
+    {
+      "path": ".understand-anything/config.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 3,
+      "nonEmptyLines": 3,
+      "sections": [
+        {
+          "heading": "outputLanguage",
+          "level": 1,
+          "line": 2
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 1
+      }
+    },
+    {
+      "path": "apps/example/01_basic_brick/__brick__/lib/{{name.snakeCase()}}.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 15,
+      "nonEmptyLines": 12,
+      "functions": [
+        {
+          "name": "toString",
+          "startLine": 14,
+          "endLine": 14,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "Task",
+          "startLine": 7,
+          "endLine": 15,
+          "methods": [
+            "toString"
+          ],
+          "properties": [
+            "id",
+            "title"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "toString",
+          "line": 14,
+          "isDefault": false
+        },
+        {
+          "name": "Task",
+          "line": 7,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 1,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "apps/example/01_basic_brick/brick.yaml",
+      "language": "yaml",
+      "fileCategory": "config",
+      "totalLines": 13,
+      "nonEmptyLines": 11,
+      "sections": [
+        {
+          "heading": "name",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "description",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "version",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "environment",
+          "level": 1,
+          "line": 5
+        },
+        {
+          "heading": "vars",
+          "level": 1,
+          "line": 8
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 5
+      }
+    },
+    {
+      "path": "apps/example/01_basic_brick/README.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 26,
+      "nonEmptyLines": 18,
+      "sections": [
+        {
+          "heading": "01 — Brick mínimo",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Funcionalidades que muestra",
+          "level": 2,
+          "line": 6
+        },
+        {
+          "heading": "Cómo correrlo",
+          "level": 2,
+          "line": 13
+        },
+        {
+          "heading": "Qué deberías ver",
+          "level": 2,
+          "line": 20
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 4
+      }
+    },
+    {
+      "path": "apps/example/02_variable_types/__brick__/lib/{{projectName.snakeCase()}}_config.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 35,
+      "nonEmptyLines": 27,
+      "classes": [
+        {
+          "name": "ProjectConfig",
+          "startLine": 9,
+          "endLine": 33,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "Storage",
+          "startLine": 35,
+          "endLine": 35,
+          "methods": [],
+          "properties": [
+            "memory",
+            "sqlite",
+            "postgres"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "ProjectConfig",
+          "line": 9,
+          "isDefault": false
+        },
+        {
+          "name": "Storage",
+          "line": 35,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 0,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "apps/example/02_variable_types/brick.yaml",
+      "language": "yaml",
+      "fileCategory": "config",
+      "totalLines": 48,
+      "nonEmptyLines": 46,
+      "sections": [
+        {
+          "heading": "name",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "description",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "version",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "environment",
+          "level": 1,
+          "line": 5
+        },
+        {
+          "heading": "vars",
+          "level": 1,
+          "line": 8
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 5
+      }
+    },
+    {
+      "path": "apps/example/02_variable_types/README.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 33,
+      "nonEmptyLines": 26,
+      "sections": [
+        {
+          "heading": "02 — Tipos de variables",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Cómo correrlo",
+          "level": 2,
+          "line": 14
+        },
+        {
+          "heading": "Qué deberías ver",
+          "level": 2,
+          "line": 29
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 3
+      }
+    },
+    {
+      "path": "apps/example/03_file_prefixes/__brick__/!.gitignore",
+      "language": "gitignore",
+      "fileCategory": "code",
+      "totalLines": 5,
+      "nonEmptyLines": 5,
+      "metrics": {}
+    },
+    {
+      "path": "apps/example/03_file_prefixes/__brick__/?withReminders?lib/reminders.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 8,
+      "nonEmptyLines": 7,
+      "classes": [
+        {
+          "name": "Reminder",
+          "startLine": 4,
+          "endLine": 8,
+          "methods": [],
+          "properties": [
+            "taskId",
+            "remindAt"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "Reminder",
+          "line": 4,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "apps/example/03_file_prefixes/__brick__/*plugins*lib/plugins/{{item.snakeCase()}}_plugin.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 12,
+      "nonEmptyLines": 10,
+      "functions": [
+        {
+          "name": "id",
+          "startLine": 11,
+          "endLine": 11,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "ItemPlugin",
+          "startLine": 9,
+          "endLine": 12,
+          "methods": [
+            "id"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "id",
+          "line": 11,
+          "isDefault": false
+        },
+        {
+          "name": "ItemPlugin",
+          "line": 9,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 1,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "apps/example/03_file_prefixes/__brick__/>>>lib/tasks.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 7,
+      "nonEmptyLines": 6,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "apps/example/03_file_prefixes/brick.yaml",
+      "language": "yaml",
+      "fileCategory": "config",
+      "totalLines": 22,
+      "nonEmptyLines": 20,
+      "sections": [
+        {
+          "heading": "name",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "description",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "version",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "environment",
+          "level": 1,
+          "line": 5
+        },
+        {
+          "heading": "vars",
+          "level": 1,
+          "line": 8
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 5
+      }
+    },
+    {
+      "path": "apps/example/03_file_prefixes/README.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 47,
+      "nonEmptyLines": 38,
+      "sections": [
+        {
+          "heading": "03 — Prefijos de filename",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Cómo correrlo",
+          "level": 2,
+          "line": 21
+        },
+        {
+          "heading": "Qué deberías ver",
+          "level": 2,
+          "line": 37
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 3
+      }
+    },
+    {
+      "path": "apps/example/04_hooks/__brick__/lib/{{slug}}.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 16,
+      "nonEmptyLines": 14,
+      "classes": [
+        {
+          "name": "SlugTask",
+          "startLine": 10,
+          "endLine": 16,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "SlugTask",
+          "line": 10,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "apps/example/04_hooks/brick.yaml",
+      "language": "yaml",
+      "fileCategory": "config",
+      "totalLines": 13,
+      "nonEmptyLines": 11,
+      "sections": [
+        {
+          "heading": "name",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "description",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "version",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "environment",
+          "level": 1,
+          "line": 5
+        },
+        {
+          "heading": "vars",
+          "level": 1,
+          "line": 8
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 5
+      }
+    },
+    {
+      "path": "apps/example/04_hooks/hooks/post_gen.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 17,
+      "nonEmptyLines": 15,
+      "functions": [
+        {
+          "name": "run",
+          "startLine": 9,
+          "endLine": 9,
+          "params": [
+            "context"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "run",
+          "line": 9,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "run",
+          "callee": "File",
+          "lineNumber": 12
+        },
+        {
+          "caller": "run",
+          "callee": "writeAsStringSync",
+          "lineNumber": 12
+        },
+        {
+          "caller": "run",
+          "callee": "success",
+          "lineNumber": 16
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "apps/example/04_hooks/hooks/pre_gen.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 18,
+      "nonEmptyLines": 15,
+      "functions": [
+        {
+          "name": "run",
+          "startLine": 7,
+          "endLine": 7,
+          "params": [
+            "context"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "run",
+          "line": 7,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "run",
+          "callee": "toLowerCase",
+          "lineNumber": 10
+        },
+        {
+          "caller": "run",
+          "callee": "replaceAll",
+          "lineNumber": 11
+        },
+        {
+          "caller": "run",
+          "callee": "RegExp",
+          "lineNumber": 11
+        },
+        {
+          "caller": "run",
+          "callee": "replaceAll",
+          "lineNumber": 12
+        },
+        {
+          "caller": "run",
+          "callee": "RegExp",
+          "lineNumber": 12
+        },
+        {
+          "caller": "run",
+          "callee": "now",
+          "lineNumber": 15
+        },
+        {
+          "caller": "run",
+          "callee": "toUtc",
+          "lineNumber": 15
+        },
+        {
+          "caller": "run",
+          "callee": "toIso8601String",
+          "lineNumber": 15
+        },
+        {
+          "caller": "run",
+          "callee": "info",
+          "lineNumber": 17
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "apps/example/04_hooks/hooks/pubspec.yaml",
+      "language": "yaml",
+      "fileCategory": "config",
+      "totalLines": 18,
+      "nonEmptyLines": 15,
+      "sections": [
+        {
+          "heading": "name",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "description",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "environment",
+          "level": 1,
+          "line": 4
+        },
+        {
+          "heading": "dependencies",
+          "level": 1,
+          "line": 7
+        },
+        {
+          "heading": "dependency_overrides",
+          "level": 1,
+          "line": 10
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 5
+      }
+    },
+    {
+      "path": "apps/example/04_hooks/README.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 31,
+      "nonEmptyLines": 23,
+      "sections": [
+        {
+          "heading": "04 — Hooks (`pre_gen.dart`, `post_gen.dart`)",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Funcionalidades que muestra",
+          "level": 2,
+          "line": 8
+        },
+        {
+          "heading": "Cómo correrlo",
+          "level": 2,
+          "line": 17
+        },
+        {
+          "heading": "Qué deberías ver",
+          "level": 2,
+          "line": 23
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 4
+      }
+    },
+    {
+      "path": "apps/example/05_in_file_generation/lib/task_registry.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 30,
+      "nonEmptyLines": 27,
+      "functions": [
+        {
+          "name": "TaskRegistry._",
+          "startLine": 15,
+          "endLine": 15,
+          "params": []
+        },
+        {
+          "name": "plugins",
+          "startLine": 29,
+          "endLine": 29,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "TaskRegistry",
+          "startLine": 14,
+          "endLine": 30,
+          "methods": [
+            "TaskRegistry._",
+            "plugins"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "TaskRegistry._",
+          "line": 15,
+          "isDefault": false
+        },
+        {
+          "name": "plugins",
+          "line": 29,
+          "isDefault": false
+        },
+        {
+          "name": "TaskRegistry",
+          "line": 14,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "plugins",
+          "callee": "unmodifiable",
+          "lineNumber": 29
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 2,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "apps/example/05_in_file_generation/taskflow_plugin/__brick__/%plugin_register%.dart.mustache",
+      "language": "mustache",
+      "fileCategory": "code",
+      "totalLines": 5,
+      "nonEmptyLines": 5,
+      "metrics": {}
+    },
+    {
+      "path": "apps/example/05_in_file_generation/taskflow_plugin/brick.yaml",
+      "language": "yaml",
+      "fileCategory": "config",
+      "totalLines": 13,
+      "nonEmptyLines": 11,
+      "sections": [
+        {
+          "heading": "name",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "description",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "version",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "environment",
+          "level": 1,
+          "line": 5
+        },
+        {
+          "heading": "vars",
+          "level": 1,
+          "line": 8
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 5
+      }
+    }
+  ]
+}

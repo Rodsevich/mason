@@ -280,7 +280,12 @@ class GeneratorHooks {
     if (onVarsChanged != null) {
       subscriptions.add(
         messagePort.listen((dynamic message) {
-          if (message is String) {
+          // The hook bridge sends the vars map directly over the SendPort so
+          // binary values (Uint8List / List<int>) survive intact. A JSON
+          // string is still accepted for backwards compatibility.
+          if (message is Map) {
+            onVarsChanged(Map<String, dynamic>.from(message));
+          } else if (message is String) {
             onVarsChanged(json.decode(message) as Map<String, dynamic>);
           }
         }),
@@ -478,7 +483,7 @@ class _HookContext implements HookContext {
   @override
   set vars(Map<String, dynamic> value) {
     _vars = _Vars(_port, vars: value);
-    _port.send(json.encode(_vars));
+    _port.send(Map<String, dynamic>.of(_vars));
   }
 }
 
@@ -516,7 +521,7 @@ class _Vars with MapMixin<String, dynamic> {
     return result;
   }
 
-  void _updateVars() => _port.send(json.encode(_vars));
+  void _updateVars() => _port.send(Map<String, dynamic>.of(_vars));
 }
 ''';
 

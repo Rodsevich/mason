@@ -1,0 +1,226 @@
+{
+  "nodes": [
+    {
+      "id": "file:extensions/vscode/src/commands/add-brick.ts",
+      "type": "file",
+      "name": "add-brick.ts",
+      "filePath": "extensions/vscode/src/commands/add-brick.ts",
+      "summary": "Comandos de la extensión de VS Code que agregan un brick a la configuración local o global de masonex, validando la ruta y solicitando el nombre del brick antes de invocar el CLI mediante masonAdd.",
+      "tags": ["api-handler", "event-handler", "vscode-extension", "command"],
+      "complexity": "simple",
+      "languageNotes": "Cada comando es una función async que delega en el wrapper masonAdd del barrel mason/."
+    },
+    {
+      "id": "file:extensions/vscode/src/commands/init.ts",
+      "type": "file",
+      "name": "init.ts",
+      "filePath": "extensions/vscode/src/commands/init.ts",
+      "summary": "Comando de la extensión de VS Code que inicializa masonex en el directorio seleccionado validando primero que exista la ruta y luego ejecutando masonInit.",
+      "tags": ["api-handler", "event-handler", "vscode-extension", "command"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:extensions/vscode/src/commands/remove-brick.ts",
+      "type": "file",
+      "name": "remove-brick.ts",
+      "filePath": "extensions/vscode/src/commands/remove-brick.ts",
+      "summary": "Comandos de la extensión de VS Code que eliminan un brick de la configuración local o global de masonex, validando la ruta y pidiendo el nombre antes de invocar masonRemove.",
+      "tags": ["api-handler", "event-handler", "vscode-extension", "command"],
+      "complexity": "simple",
+      "languageNotes": "Estructura espejo de add-brick.ts: dos comandos async (local y global) más un prompt compartido para el nombre del brick."
+    },
+    {
+      "id": "file:extensions/vscode/src/events/on-file-saved.ts",
+      "type": "file",
+      "name": "on-file-saved.ts",
+      "filePath": "extensions/vscode/src/events/on-file-saved.ts",
+      "summary": "Manejador de eventos de la extensión que reacciona al guardado de archivos: cuando se guarda un mason.yaml ejecuta masonGet para refrescar las dependencias de bricks.",
+      "tags": ["event-handler", "vscode-extension", "middleware"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:extensions/vscode/src/mason/index.ts",
+      "type": "file",
+      "name": "index.ts",
+      "filePath": "extensions/vscode/src/mason/index.ts",
+      "summary": "Barrel del módulo mason que reexporta todos los wrappers del CLI de masonex (add, get, init, make, new, remove, etc.) y expone la constante compartida statusBarTimeout.",
+      "tags": ["barrel", "entry-point", "vscode-extension", "configuration"],
+      "complexity": "simple",
+      "languageNotes": "Barrel TypeScript que centraliza los wrappers del CLI mediante reexportaciones con export *."
+    },
+    {
+      "id": "function:extensions/vscode/src/commands/add-brick.ts:addLocalBrick",
+      "type": "function",
+      "name": "addLocalBrick",
+      "filePath": "extensions/vscode/src/commands/add-brick.ts",
+      "lineRange": [6, 28],
+      "summary": "Agrega un brick a la configuración local de masonex: valida que el directorio contenga un mason.yaml, solicita el nombre del brick y ejecuta masonAdd.",
+      "tags": ["command", "event-handler", "validation"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:extensions/vscode/src/commands/add-brick.ts:addGlobalBrick",
+      "type": "function",
+      "name": "addGlobalBrick",
+      "filePath": "extensions/vscode/src/commands/add-brick.ts",
+      "lineRange": [30, 42],
+      "summary": "Agrega un brick a la configuración global de masonex solicitando su nombre y ejecutando masonAdd con el flag global.",
+      "tags": ["command", "event-handler"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:extensions/vscode/src/commands/init.ts:init",
+      "type": "function",
+      "name": "init",
+      "filePath": "extensions/vscode/src/commands/init.ts",
+      "lineRange": [6, 22],
+      "summary": "Inicializa masonex en el directorio objetivo validando que exista la ruta y mostrando un mensaje de error si no está disponible antes de ejecutar masonInit.",
+      "tags": ["command", "event-handler", "validation"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:extensions/vscode/src/commands/remove-brick.ts:removeLocalBrick",
+      "type": "function",
+      "name": "removeLocalBrick",
+      "filePath": "extensions/vscode/src/commands/remove-brick.ts",
+      "lineRange": [6, 28],
+      "summary": "Elimina un brick de la configuración local de masonex: valida la presencia de mason.yaml, pide el nombre del brick y ejecuta masonRemove.",
+      "tags": ["command", "event-handler", "validation"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:extensions/vscode/src/commands/remove-brick.ts:removeGlobalBrick",
+      "type": "function",
+      "name": "removeGlobalBrick",
+      "filePath": "extensions/vscode/src/commands/remove-brick.ts",
+      "lineRange": [30, 42],
+      "summary": "Elimina un brick de la configuración global de masonex solicitando su nombre y ejecutando masonRemove con el flag global.",
+      "tags": ["command", "event-handler"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:extensions/vscode/src/events/on-file-saved.ts:onFileSaved",
+      "type": "function",
+      "name": "onFileSaved",
+      "filePath": "extensions/vscode/src/events/on-file-saved.ts",
+      "lineRange": [5, 10],
+      "summary": "Callback del evento de guardado de documentos que ejecuta masonGet cuando el archivo guardado es un mason.yaml, manteniendo sincronizadas las dependencias de bricks.",
+      "tags": ["event-handler", "middleware"],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:extensions/vscode/src/commands/add-brick.ts",
+      "target": "file:extensions/vscode/src/mason/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:extensions/vscode/src/commands/init.ts",
+      "target": "file:extensions/vscode/src/mason/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:extensions/vscode/src/commands/remove-brick.ts",
+      "target": "file:extensions/vscode/src/mason/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:extensions/vscode/src/events/on-file-saved.ts",
+      "target": "file:extensions/vscode/src/mason/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:extensions/vscode/src/commands/add-brick.ts",
+      "target": "function:extensions/vscode/src/commands/add-brick.ts:addLocalBrick",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:extensions/vscode/src/commands/add-brick.ts",
+      "target": "function:extensions/vscode/src/commands/add-brick.ts:addGlobalBrick",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:extensions/vscode/src/commands/add-brick.ts",
+      "target": "function:extensions/vscode/src/commands/add-brick.ts:addLocalBrick",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:extensions/vscode/src/commands/add-brick.ts",
+      "target": "function:extensions/vscode/src/commands/add-brick.ts:addGlobalBrick",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:extensions/vscode/src/commands/init.ts",
+      "target": "function:extensions/vscode/src/commands/init.ts:init",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:extensions/vscode/src/commands/init.ts",
+      "target": "function:extensions/vscode/src/commands/init.ts:init",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:extensions/vscode/src/commands/remove-brick.ts",
+      "target": "function:extensions/vscode/src/commands/remove-brick.ts:removeLocalBrick",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:extensions/vscode/src/commands/remove-brick.ts",
+      "target": "function:extensions/vscode/src/commands/remove-brick.ts:removeGlobalBrick",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:extensions/vscode/src/commands/remove-brick.ts",
+      "target": "function:extensions/vscode/src/commands/remove-brick.ts:removeLocalBrick",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:extensions/vscode/src/commands/remove-brick.ts",
+      "target": "function:extensions/vscode/src/commands/remove-brick.ts:removeGlobalBrick",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:extensions/vscode/src/events/on-file-saved.ts",
+      "target": "function:extensions/vscode/src/events/on-file-saved.ts:onFileSaved",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:extensions/vscode/src/events/on-file-saved.ts",
+      "target": "function:extensions/vscode/src/events/on-file-saved.ts:onFileSaved",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

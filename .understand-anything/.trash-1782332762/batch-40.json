@@ -1,0 +1,359 @@
+{
+  "nodes": [
+    {
+      "id": "document:packages/masonex/test/fixtures/make/plugin/android_ios/ios/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "packages/masonex/test/fixtures/make/plugin/android_ios/ios/README.md",
+      "summary": "Fixture README ('iOS Plugin') que forma parte del template combinado android_ios usado para verificar la generación de subdirectorios por el comando make de masonex.",
+      "tags": ["test-fixture", "documentation", "plugin-template"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/test/fixtures/make/plugin/android_ios/Podfile",
+      "type": "file",
+      "name": "Podfile",
+      "filePath": "packages/masonex/test/fixtures/make/plugin/android_ios/Podfile",
+      "summary": "Fixture Podfile de CocoaPods sin contenido funcional, incluido en el template android_ios para validar que make copia archivos sin extensión y sin lenguaje reconocido.",
+      "tags": ["test-fixture", "plugin-template", "cocoapods"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/test/fixtures/make/plugin/android_ios/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "packages/masonex/test/fixtures/make/plugin/android_ios/README.md",
+      "summary": "README raíz ('Plugin') del fixture de template android_ios, usado por las pruebas del comando make para comprobar la generación combinada de plataformas.",
+      "tags": ["test-fixture", "documentation", "plugin-template"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/test/fixtures/make/plugin/android_ios/tests/android_tests.dart",
+      "type": "file",
+      "name": "android_tests.dart",
+      "filePath": "packages/masonex/test/fixtures/make/plugin/android_ios/tests/android_tests.dart",
+      "summary": "Stub Dart de tres líneas con un main que declara un test 'Android Test'; sirve como salida esperada de la rama android dentro del template android_ios.",
+      "tags": ["test-fixture", "dart-stub", "plugin-template"],
+      "complexity": "simple",
+      "languageNotes": "Stub mínimo: main() invoca test() sin assertions, solo para verificar la materialización del archivo."
+    },
+    {
+      "id": "file:packages/masonex/test/fixtures/make/plugin/android_ios/tests/ios_tests.dart",
+      "type": "file",
+      "name": "ios_tests.dart",
+      "filePath": "packages/masonex/test/fixtures/make/plugin/android_ios/tests/ios_tests.dart",
+      "summary": "Stub Dart de tres líneas con un main que declara un test 'iOS Test'; representa la salida esperada de la rama ios dentro del template android_ios.",
+      "tags": ["test-fixture", "dart-stub", "plugin-template"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/test/fixtures/make/plugin/android/android/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "packages/masonex/test/fixtures/make/plugin/android/android/README.md",
+      "summary": "Fixture README ('Android Plugin') anidado en el subdirectorio android del template solo-android para validar la copia recursiva de carpetas en make.",
+      "tags": ["test-fixture", "documentation", "plugin-template"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:packages/masonex/test/fixtures/make/plugin/android/build.gradle",
+      "type": "config",
+      "name": "build.gradle",
+      "filePath": "packages/masonex/test/fixtures/make/plugin/android/build.gradle",
+      "summary": "Fixture build.gradle prácticamente vacío incluido en el template solo-android para comprobar que make materializa archivos de configuración Gradle.",
+      "tags": ["test-fixture", "configuration", "plugin-template", "gradle"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/test/fixtures/make/plugin/android/example/android.dart",
+      "type": "file",
+      "name": "android.dart",
+      "filePath": "packages/masonex/test/fixtures/make/plugin/android/example/android.dart",
+      "summary": "Stub Dart de ejemplo cuyo main imprime 'Android'; representa la salida esperada del directorio example en el template solo-android.",
+      "tags": ["test-fixture", "dart-stub", "plugin-template"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/test/fixtures/make/plugin/android/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "packages/masonex/test/fixtures/make/plugin/android/README.md",
+      "summary": "README raíz ('Plugin') del fixture de template solo-android, usado por las pruebas de make para validar la generación de una sola plataforma.",
+      "tags": ["test-fixture", "documentation", "plugin-template"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/test/fixtures/make/plugin/android/tests/android_tests.dart",
+      "type": "file",
+      "name": "android_tests.dart",
+      "filePath": "packages/masonex/test/fixtures/make/plugin/android/tests/android_tests.dart",
+      "summary": "Stub Dart de tres líneas con un main que declara un test 'Android Test'; salida esperada de la carpeta tests en el template solo-android.",
+      "tags": ["test-fixture", "dart-stub", "plugin-template"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/test/fixtures/make/plugin/empty/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "packages/masonex/test/fixtures/make/plugin/empty/README.md",
+      "summary": "README ('Plugin') del fixture de template vacío, usado para verificar el caso límite en que make genera un plugin sin plataformas seleccionadas.",
+      "tags": ["test-fixture", "documentation", "plugin-template", "edge-case"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/test/fixtures/make/plugin/ios/example/ios.dart",
+      "type": "file",
+      "name": "ios.dart",
+      "filePath": "packages/masonex/test/fixtures/make/plugin/ios/example/ios.dart",
+      "summary": "Stub Dart de ejemplo cuyo main imprime un literal de texto; representa la salida esperada del directorio example en el template solo-ios.",
+      "tags": ["test-fixture", "dart-stub", "plugin-template"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/test/fixtures/make/plugin/ios/ios/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "packages/masonex/test/fixtures/make/plugin/ios/ios/README.md",
+      "summary": "Fixture README ('iOS Plugin') anidado en el subdirectorio ios del template solo-ios para validar la copia recursiva de carpetas en make.",
+      "tags": ["test-fixture", "documentation", "plugin-template"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/test/fixtures/make/plugin/ios/Podfile",
+      "type": "file",
+      "name": "Podfile",
+      "filePath": "packages/masonex/test/fixtures/make/plugin/ios/Podfile",
+      "summary": "Fixture Podfile de CocoaPods sin contenido funcional, incluido en el template solo-ios para validar la copia de archivos sin extensión.",
+      "tags": ["test-fixture", "plugin-template", "cocoapods"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/test/fixtures/make/plugin/ios/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "packages/masonex/test/fixtures/make/plugin/ios/README.md",
+      "summary": "README raíz ('Plugin') del fixture de template solo-ios, usado por las pruebas de make para validar la generación de una sola plataforma.",
+      "tags": ["test-fixture", "documentation", "plugin-template"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/test/fixtures/make/plugin/ios/tests/ios_tests.dart",
+      "type": "file",
+      "name": "ios_tests.dart",
+      "filePath": "packages/masonex/test/fixtures/make/plugin/ios/tests/ios_tests.dart",
+      "summary": "Stub Dart de tres líneas con un main que declara un test 'iOS Test'; salida esperada de la carpeta tests en el template solo-ios.",
+      "tags": ["test-fixture", "dart-stub", "plugin-template"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/test/fixtures/make/simple/HELLO.md",
+      "type": "document",
+      "name": "HELLO.md",
+      "filePath": "packages/masonex/test/fixtures/make/simple/HELLO.md",
+      "summary": "Fixture markdown mínimo del template 'simple', usado como salida esperada del caso más básico de generación con el comando make.",
+      "tags": ["test-fixture", "documentation", "simple-template"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/test/fixtures/make/todos.md",
+      "type": "document",
+      "name": "todos.md",
+      "filePath": "packages/masonex/test/fixtures/make/todos.md",
+      "summary": "Fixture markdown con un encabezado 'TODOS', usado como entrada/salida de referencia para las pruebas de iteración del template todos en make.",
+      "tags": ["test-fixture", "documentation", "todos-template"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:packages/masonex/test/fixtures/make/todos/todos.json",
+      "type": "config",
+      "name": "todos.json",
+      "filePath": "packages/masonex/test/fixtures/make/todos/todos.json",
+      "summary": "Datos JSON de entrada para el template todos: listas de 'todos' (Eat/Code/Sleep con flag done) y 'developers' (Alex/Sam/Jen) que alimentan la generación iterativa de directorios anidados.",
+      "tags": ["test-fixture", "data", "todos-template", "configuration"],
+      "complexity": "simple",
+      "languageNotes": "Estructura de datos que dirige bucles anidados del motor de plantillas: cada combinación todo x developer produce un info.md."
+    },
+    {
+      "id": "document:packages/masonex/test/fixtures/make/todos/todos.md",
+      "type": "document",
+      "name": "todos.md",
+      "filePath": "packages/masonex/test/fixtures/make/todos/todos.md",
+      "summary": "Fixture markdown con encabezado 'TODOS' dentro del directorio de salida del template todos, usado como referencia de generación en las pruebas de make.",
+      "tags": ["test-fixture", "documentation", "todos-template"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/test/fixtures/make/todos/todos/Code/developers/Alex/info.md",
+      "type": "document",
+      "name": "info.md",
+      "filePath": "packages/masonex/test/fixtures/make/todos/todos/Code/developers/Alex/info.md",
+      "summary": "Fixture info.md generado para developer 'Alex' bajo el todo 'Code'; verifica la materialización anidada (todo/developers/nombre) del template todos.",
+      "tags": ["test-fixture", "documentation", "todos-template", "generated-output"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/test/fixtures/make/todos/todos/Code/developers/Jen/info.md",
+      "type": "document",
+      "name": "info.md",
+      "filePath": "packages/masonex/test/fixtures/make/todos/todos/Code/developers/Jen/info.md",
+      "summary": "Fixture info.md generado para developer 'Jen' bajo el todo 'Code'; verifica la materialización anidada del template todos.",
+      "tags": ["test-fixture", "documentation", "todos-template", "generated-output"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/test/fixtures/make/todos/todos/Code/developers/Sam/info.md",
+      "type": "document",
+      "name": "info.md",
+      "filePath": "packages/masonex/test/fixtures/make/todos/todos/Code/developers/Sam/info.md",
+      "summary": "Fixture info.md generado para developer 'Sam' bajo el todo 'Code'; verifica la materialización anidada del template todos.",
+      "tags": ["test-fixture", "documentation", "todos-template", "generated-output"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/test/fixtures/make/todos/todos/Eat/developers/Alex/info.md",
+      "type": "document",
+      "name": "info.md",
+      "filePath": "packages/masonex/test/fixtures/make/todos/todos/Eat/developers/Alex/info.md",
+      "summary": "Fixture info.md generado para developer 'Alex' bajo el todo 'Eat'; verifica la materialización anidada del template todos para distintos valores del bucle externo.",
+      "tags": ["test-fixture", "documentation", "todos-template", "generated-output"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/test/fixtures/make/todos/todos/Eat/developers/Jen/info.md",
+      "type": "document",
+      "name": "info.md",
+      "filePath": "packages/masonex/test/fixtures/make/todos/todos/Eat/developers/Jen/info.md",
+      "summary": "Fixture info.md generado para developer 'Jen' bajo el todo 'Eat'; verifica la materialización anidada del template todos.",
+      "tags": ["test-fixture", "documentation", "todos-template", "generated-output"],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "document:packages/masonex/test/fixtures/make/plugin/android_ios/README.md",
+      "target": "document:packages/masonex/test/fixtures/make/plugin/android_ios/ios/README.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/test/fixtures/make/plugin/android_ios/README.md",
+      "target": "file:packages/masonex/test/fixtures/make/plugin/android_ios/Podfile",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/test/fixtures/make/plugin/android_ios/README.md",
+      "target": "file:packages/masonex/test/fixtures/make/plugin/android_ios/tests/android_tests.dart",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/test/fixtures/make/plugin/android_ios/README.md",
+      "target": "file:packages/masonex/test/fixtures/make/plugin/android_ios/tests/ios_tests.dart",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/test/fixtures/make/plugin/android/README.md",
+      "target": "document:packages/masonex/test/fixtures/make/plugin/android/android/README.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/test/fixtures/make/plugin/android/README.md",
+      "target": "config:packages/masonex/test/fixtures/make/plugin/android/build.gradle",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/test/fixtures/make/plugin/android/README.md",
+      "target": "file:packages/masonex/test/fixtures/make/plugin/android/example/android.dart",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/test/fixtures/make/plugin/android/README.md",
+      "target": "file:packages/masonex/test/fixtures/make/plugin/android/tests/android_tests.dart",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/test/fixtures/make/plugin/ios/README.md",
+      "target": "document:packages/masonex/test/fixtures/make/plugin/ios/ios/README.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/test/fixtures/make/plugin/ios/README.md",
+      "target": "file:packages/masonex/test/fixtures/make/plugin/ios/Podfile",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/test/fixtures/make/plugin/ios/README.md",
+      "target": "file:packages/masonex/test/fixtures/make/plugin/ios/example/ios.dart",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/test/fixtures/make/plugin/ios/README.md",
+      "target": "file:packages/masonex/test/fixtures/make/plugin/ios/tests/ios_tests.dart",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "config:packages/masonex/test/fixtures/make/todos/todos.json",
+      "target": "document:packages/masonex/test/fixtures/make/todos/todos/Code/developers/Alex/info.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "config:packages/masonex/test/fixtures/make/todos/todos.json",
+      "target": "document:packages/masonex/test/fixtures/make/todos/todos/Code/developers/Jen/info.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "config:packages/masonex/test/fixtures/make/todos/todos.json",
+      "target": "document:packages/masonex/test/fixtures/make/todos/todos/Code/developers/Sam/info.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "config:packages/masonex/test/fixtures/make/todos/todos.json",
+      "target": "document:packages/masonex/test/fixtures/make/todos/todos/Eat/developers/Alex/info.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "config:packages/masonex/test/fixtures/make/todos/todos.json",
+      "target": "document:packages/masonex/test/fixtures/make/todos/todos/Eat/developers/Jen/info.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "config:packages/masonex/test/fixtures/make/todos/todos.json",
+      "target": "document:packages/masonex/test/fixtures/make/todos/todos.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

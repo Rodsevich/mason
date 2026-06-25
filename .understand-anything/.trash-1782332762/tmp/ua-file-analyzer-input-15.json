@@ -1,0 +1,31 @@
+{
+  "projectRoot": "/Users/nicolas.rodsevich/src/mason",
+  "batchFiles": [
+    {"path": "packages/masonex/.post_gen.txt", "language": "txt", "sizeLines": 0, "fileCategory": "docs"},
+    {"path": "packages/masonex/CHANGELOG.md", "language": "markdown", "sizeLines": 907, "fileCategory": "docs"},
+    {"path": "packages/masonex/GREETINGS.md", "language": "markdown", "sizeLines": 0, "fileCategory": "docs"},
+    {"path": "packages/masonex/README.md", "language": "markdown", "sizeLines": 108, "fileCategory": "docs"},
+    {"path": "packages/masonex/analysis_options.yaml", "language": "yaml", "sizeLines": 10, "fileCategory": "config"},
+    {"path": "packages/masonex/build.yaml", "language": "yaml", "sizeLines": 7, "fileCategory": "config"},
+    {"path": "packages/masonex/dart_test.yaml", "language": "yaml", "sizeLines": 13, "fileCategory": "config"},
+    {"path": "packages/masonex/masonex-lock.json", "language": "json", "sizeLines": 0, "fileCategory": "config"},
+    {"path": "packages/masonex/masonex.yaml", "language": "yaml", "sizeLines": 20, "fileCategory": "config"},
+    {"path": "packages/masonex/out.txt", "language": "txt", "sizeLines": 542, "fileCategory": "docs"},
+    {"path": "packages/masonex/pubspec.yaml", "language": "yaml", "sizeLines": 58, "fileCategory": "config"},
+    {"path": "packages/masonex/pubspec_overrides.yaml", "language": "yaml", "sizeLines": 5, "fileCategory": "config"}
+  ],
+  "batchImportData": {
+    "packages/masonex/.post_gen.txt": [],
+    "packages/masonex/CHANGELOG.md": [],
+    "packages/masonex/GREETINGS.md": [],
+    "packages/masonex/README.md": [],
+    "packages/masonex/analysis_options.yaml": [],
+    "packages/masonex/build.yaml": [],
+    "packages/masonex/dart_test.yaml": [],
+    "packages/masonex/masonex-lock.json": [],
+    "packages/masonex/masonex.yaml": [],
+    "packages/masonex/out.txt": [],
+    "packages/masonex/pubspec.yaml": [],
+    "packages/masonex/pubspec_overrides.yaml": []
+  }
+}

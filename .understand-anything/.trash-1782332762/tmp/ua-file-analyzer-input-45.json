@@ -1,0 +1,27 @@
+{
+  "projectRoot": "/Users/nicolas.rodsevich/src/mason",
+  "batchFiles": [
+    {"path": "packages/mustachex/test/filters/section_iteration_test.dart", "language": "dart", "sizeLines": 105, "fileCategory": "code"},
+    {"path": "packages/mustachex/test/mustache_template/all.dart", "language": "dart", "sizeLines": 9, "fileCategory": "code"},
+    {"path": "packages/mustachex/test/mustache_template/download-spec.sh", "language": "shell", "sizeLines": 1, "fileCategory": "script"},
+    {"path": "packages/mustachex/test/mustache_template/mustache_specs.dart", "language": "dart", "sizeLines": 116, "fileCategory": "code"},
+    {"path": "packages/mustachex/test/mustache_template/mustache_test.dart", "language": "dart", "sizeLines": 765, "fileCategory": "code"},
+    {"path": "packages/mustachex/test/mustache_template/no_spec/whitespace.js", "language": "javascript", "sizeLines": 52, "fileCategory": "code"},
+    {"path": "packages/mustachex/test/mustache_template/no_spec/whitespace.py", "language": "python", "sizeLines": 49, "fileCategory": "code"},
+    {"path": "packages/mustachex/test/mustache_template/parser_test.dart", "language": "dart", "sizeLines": 434, "fileCategory": "code"},
+    {"path": "packages/mustachex/test/mustachex_test.dart", "language": "dart", "sizeLines": 290, "fileCategory": "code"},
+    {"path": "tool/verify_pub_score.sh", "language": "shell", "sizeLines": 15, "fileCategory": "script"}
+  ],
+  "batchImportData": {
+    "packages/mustachex/test/filters/section_iteration_test.dart": [],
+    "packages/mustachex/test/mustache_template/all.dart": [],
+    "packages/mustachex/test/mustache_template/download-spec.sh": [],
+    "packages/mustachex/test/mustache_template/mustache_specs.dart": [],
+    "packages/mustachex/test/mustache_template/mustache_test.dart": [],
+    "packages/mustachex/test/mustache_template/no_spec/whitespace.js": [],
+    "packages/mustachex/test/mustache_template/no_spec/whitespace.py": [],
+    "packages/mustachex/test/mustache_template/parser_test.dart": [],
+    "packages/mustachex/test/mustachex_test.dart": [],
+    "tool/verify_pub_score.sh": []
+  }
+}

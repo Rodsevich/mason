@@ -1,0 +1,428 @@
+{
+  "nodes": [
+    {
+      "id": "config:bricks/photos/brick.yaml",
+      "type": "config",
+      "name": "brick.yaml",
+      "filePath": "bricks/photos/brick.yaml",
+      "summary": "Manifiesto del brick de ejemplo 'photos', que declara nombre, descripcion y version para una plantilla minima sin variables.",
+      "tags": ["configuration", "brick-manifest", "example"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:bricks/plugin/__brick__/{{#android}}android{{/android}}/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "bricks/plugin/__brick__/{{#android}}android{{/android}}/README.md",
+      "summary": "Documentacion plantilla del directorio Android del brick 'plugin', generada de forma condicional cuando la variable mustache 'android' esta activa.",
+      "tags": ["documentation", "template", "conditional-generation"],
+      "complexity": "simple",
+      "languageNotes": "El nombre de carpeta usa una seccion condicional mustache {{#android}}...{{/android}} para incluir el directorio solo si la variable 'android' es verdadera."
+    },
+    {
+      "id": "file:bricks/plugin/__brick__/{{#android}}build.gradle{{/android}}",
+      "type": "file",
+      "name": "{{#android}}build.gradle{{/android}}",
+      "filePath": "bricks/plugin/__brick__/{{#android}}build.gradle{{/android}}",
+      "summary": "Archivo plantilla build.gradle del brick 'plugin', incluido condicionalmente en la salida generada cuando la variable 'android' esta activa.",
+      "tags": ["template", "conditional-generation", "build-system", "android"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:bricks/plugin/__brick__/{{#ios}}ios{{/ios}}/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "bricks/plugin/__brick__/{{#ios}}ios{{/ios}}/README.md",
+      "summary": "Documentacion plantilla del directorio iOS del brick 'plugin', generada de forma condicional cuando la variable mustache 'ios' esta activa.",
+      "tags": ["documentation", "template", "conditional-generation"],
+      "complexity": "simple",
+      "languageNotes": "El nombre de carpeta usa una seccion condicional mustache {{#ios}}...{{/ios}} para incluir el directorio solo si la variable 'ios' es verdadera."
+    },
+    {
+      "id": "file:bricks/plugin/__brick__/{{#ios}}Podfile{{/ios}}",
+      "type": "file",
+      "name": "{{#ios}}Podfile{{/ios}}",
+      "filePath": "bricks/plugin/__brick__/{{#ios}}Podfile{{/ios}}",
+      "summary": "Archivo plantilla Podfile del brick 'plugin', incluido condicionalmente en la salida generada cuando la variable 'ios' esta activa.",
+      "tags": ["template", "conditional-generation", "ios", "dependency-management"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:bricks/plugin/__brick__/example/{{#android}}android.dart{{/android}}",
+      "type": "file",
+      "name": "{{#android}}android.dart{{/android}}",
+      "filePath": "bricks/plugin/__brick__/example/{{#android}}android.dart{{/android}}",
+      "summary": "Archivo Dart de ejemplo del brick 'plugin' que se materializa solo cuando la variable 'android' esta activa, mostrando generacion condicional de codigo.",
+      "tags": ["template", "conditional-generation", "android", "example"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:bricks/plugin/__brick__/example/{{#ios}}ios.dart{{/ios}}",
+      "type": "file",
+      "name": "{{#ios}}ios.dart{{/ios}}",
+      "filePath": "bricks/plugin/__brick__/example/{{#ios}}ios.dart{{/ios}}",
+      "summary": "Archivo Dart de ejemplo del brick 'plugin' que se materializa solo cuando la variable 'ios' esta activa, mostrando generacion condicional de codigo.",
+      "tags": ["template", "conditional-generation", "ios", "example"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:bricks/plugin/__brick__/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "bricks/plugin/__brick__/README.md",
+      "summary": "README raiz de la plantilla del brick 'plugin' que encabeza el codigo generado para el proyecto del plugin.",
+      "tags": ["documentation", "template", "entry-point"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:bricks/plugin/__brick__/tests/{{#android}}android_tests.dart{{/android}}",
+      "type": "file",
+      "name": "{{#android}}android_tests.dart{{/android}}",
+      "filePath": "bricks/plugin/__brick__/tests/{{#android}}android_tests.dart{{/android}}",
+      "summary": "Archivo de pruebas plantilla para Android del brick 'plugin', generado condicionalmente cuando la variable 'android' esta activa.",
+      "tags": ["template", "conditional-generation", "test", "android"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:bricks/plugin/__brick__/tests/{{#ios}}ios_tests.dart{{/ios}}",
+      "type": "file",
+      "name": "{{#ios}}ios_tests.dart{{/ios}}",
+      "filePath": "bricks/plugin/__brick__/tests/{{#ios}}ios_tests.dart{{/ios}}",
+      "summary": "Archivo de pruebas plantilla para iOS del brick 'plugin', generado condicionalmente cuando la variable 'ios' esta activa.",
+      "tags": ["template", "conditional-generation", "test", "ios"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:bricks/plugin/brick.yaml",
+      "type": "config",
+      "name": "brick.yaml",
+      "filePath": "bricks/plugin/brick.yaml",
+      "summary": "Manifiesto del brick de ejemplo 'plugin' que declara las variables booleanas 'android' e 'ios' usadas para la generacion condicional de archivos especificos de cada plataforma.",
+      "tags": ["configuration", "brick-manifest", "example", "vars"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:bricks/random_color/__brick__/color.md",
+      "type": "document",
+      "name": "color.md",
+      "filePath": "bricks/random_color/__brick__/color.md",
+      "summary": "Archivo plantilla de salida del brick 'random_color' que renderiza el color elegido aleatoriamente por el hook pre_gen.",
+      "tags": ["documentation", "template", "example"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:bricks/random_color/brick.yaml",
+      "type": "config",
+      "name": "brick.yaml",
+      "filePath": "bricks/random_color/brick.yaml",
+      "summary": "Manifiesto del brick de ejemplo 'random_color' que declara la variable 'favorite_color' poblada en tiempo de ejecucion por el hook pre_gen.",
+      "tags": ["configuration", "brick-manifest", "example", "vars"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:bricks/random_color/hooks/post_gen.dart",
+      "type": "file",
+      "name": "post_gen.dart",
+      "filePath": "bricks/random_color/hooks/post_gen.dart",
+      "summary": "Hook post-generacion del brick 'random_color' que emite una alerta al logger una vez completada la generacion de la plantilla.",
+      "tags": ["hook", "post-gen", "example", "logging"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:bricks/random_color/hooks/post_gen.dart:run",
+      "type": "function",
+      "name": "run",
+      "filePath": "bricks/random_color/hooks/post_gen.dart",
+      "lineRange": [3, 3],
+      "summary": "Punto de entrada del hook post-generacion que recibe el HookContext y emite un mensaje de alerta tras finalizar la generacion.",
+      "tags": ["hook", "entry-point", "logging"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:bricks/random_color/hooks/pre_gen.dart",
+      "type": "file",
+      "name": "pre_gen.dart",
+      "filePath": "bricks/random_color/hooks/pre_gen.dart",
+      "summary": "Hook pre-generacion del brick 'random_color' que selecciona un color al azar de una lista fija y lo inyecta en context.vars['favorite_color'] antes de renderizar la plantilla.",
+      "tags": ["hook", "pre-gen", "example", "code-generation"],
+      "complexity": "simple",
+      "languageNotes": "Importa package:masonex/masonex.dart para acceder a HookContext y muestra el patron de poblar variables de plantilla desde un hook usando dart:math Random."
+    },
+    {
+      "id": "function:bricks/random_color/hooks/pre_gen.dart:run",
+      "type": "function",
+      "name": "run",
+      "filePath": "bricks/random_color/hooks/pre_gen.dart",
+      "lineRange": [17, 23],
+      "summary": "Punto de entrada del hook pre-generacion que muestra una barra de progreso, elige un color aleatorio de la lista de colores y lo asigna a la variable de plantilla 'favorite_color'.",
+      "tags": ["hook", "entry-point", "code-generation", "async"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:bricks/random_color/hooks/pubspec.yaml",
+      "type": "config",
+      "name": "pubspec.yaml",
+      "filePath": "bricks/random_color/hooks/pubspec.yaml",
+      "summary": "Pubspec del paquete de hooks del brick 'random_color' que declara la dependencia de masonex y los dependency_overrides necesarios para ejecutar los hooks.",
+      "tags": ["configuration", "dependencies", "hook", "dart"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:bricks/simple/__brick__/HELLO.md",
+      "type": "document",
+      "name": "HELLO.md",
+      "filePath": "bricks/simple/__brick__/HELLO.md",
+      "summary": "Archivo de salida del brick de ejemplo mas basico 'simple', usado para demostrar la generacion de un unico archivo sin variables.",
+      "tags": ["documentation", "template", "example"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:bricks/simple/brick.yaml",
+      "type": "config",
+      "name": "brick.yaml",
+      "filePath": "bricks/simple/brick.yaml",
+      "summary": "Manifiesto del brick de ejemplo mas basico 'simple', que declara nombre, descripcion y version para una plantilla de un solo archivo sin variables.",
+      "tags": ["configuration", "brick-manifest", "example"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:bricks/todos/__brick__/todos.md",
+      "type": "document",
+      "name": "todos.md",
+      "filePath": "bricks/todos/__brick__/todos.md",
+      "summary": "Archivo plantilla de indice del brick 'todos' que itera con secciones mustache sobre la lista de tareas para renderizar un resumen.",
+      "tags": ["documentation", "template", "example", "iteration"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:bricks/todos/__brick__/todos/{{#todos}}{{{todo}}}{{/todos}}/developers/{{#developers}}{{{name}}}{{/developers}}/info.md",
+      "type": "document",
+      "name": "info.md",
+      "filePath": "bricks/todos/__brick__/todos/{{#todos}}{{{todo}}}{{/todos}}/developers/{{#developers}}{{{name}}}{{/developers}}/info.md",
+      "summary": "Archivo plantilla anidado del brick 'todos' cuya ruta y contenido se generan iterando listas mustache anidadas de todos y developers.",
+      "tags": ["documentation", "template", "iteration", "nested-loops"],
+      "complexity": "simple",
+      "languageNotes": "La ruta usa secciones mustache anidadas {{#todos}}/{{#developers}} para producir un arbol de directorios por cada combinacion de tarea y desarrollador."
+    },
+    {
+      "id": "file:bricks/todos/__brick__/todos/{{#todos}}todo_{{#upperCase}}{{{todo}}}{{/upperCase}}_todo.md{{/todos}}",
+      "type": "file",
+      "name": "{{#todos}}todo_{{#upperCase}}{{{todo}}}{{/upperCase}}_todo.md{{/todos}}",
+      "filePath": "bricks/todos/__brick__/todos/{{#todos}}todo_{{#upperCase}}{{{todo}}}{{/upperCase}}_todo.md{{/todos}}",
+      "summary": "Archivo plantilla del brick 'todos' que genera un fichero por cada tarea, aplicando el lambda upperCase al nombre de la tarea dentro del nombre de archivo.",
+      "tags": ["template", "iteration", "lambda", "example"],
+      "complexity": "simple",
+      "languageNotes": "Combina la seccion iterativa {{#todos}} con el lambda incorporado {{#upperCase}} dentro del propio nombre del archivo."
+    },
+    {
+      "id": "config:bricks/todos/brick.yaml",
+      "type": "config",
+      "name": "brick.yaml",
+      "filePath": "bricks/todos/brick.yaml",
+      "summary": "Manifiesto del brick de ejemplo 'todos' que declara las variables de lista 'todos' y 'developers' usadas para la generacion iterativa de archivos.",
+      "tags": ["configuration", "brick-manifest", "example", "vars"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:bricks/widget/__brick__/{{name.snakeCase()}}.dart",
+      "type": "file",
+      "name": "{{name.snakeCase()}}.dart",
+      "filePath": "bricks/widget/__brick__/{{name.snakeCase()}}.dart",
+      "summary": "Plantilla Dart del brick 'widget' que genera un StatelessWidget de Flutter cuyo nombre de archivo y de clase derivan de la variable 'name' mediante los lambdas snakeCase y pascalCase.",
+      "tags": ["template", "component", "flutter", "example", "code-generation"],
+      "complexity": "simple",
+      "languageNotes": "Usa la sintaxis extendida de masonex con @pragma('masonex:header', {MyWidget: '{{name.pascalCase()}}'}) para renombrar el identificador MyWidget segun la variable de plantilla, en lugar de incrustar mustache en el cuerpo del codigo."
+    },
+    {
+      "id": "class:bricks/widget/__brick__/{{name.snakeCase()}}.dart:MyWidget",
+      "type": "class",
+      "name": "MyWidget",
+      "filePath": "bricks/widget/__brick__/{{name.snakeCase()}}.dart",
+      "lineRange": [8, 15],
+      "summary": "StatelessWidget de Flutter plantilla cuyo identificador se sustituye en generacion por el nombre en PascalCase indicado por el usuario; el metodo build devuelve un SizedBox vacio como esqueleto.",
+      "tags": ["component", "flutter", "widget", "template"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:bricks/widget/brick.yaml",
+      "type": "config",
+      "name": "brick.yaml",
+      "filePath": "bricks/widget/brick.yaml",
+      "summary": "Manifiesto del brick de ejemplo 'widget' que declara la variable 'name' usada para nombrar el archivo y la clase del widget generado.",
+      "tags": ["configuration", "brick-manifest", "example", "vars"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:extensions/vscode/.vscodeignore",
+      "type": "file",
+      "name": ".vscodeignore",
+      "filePath": "extensions/vscode/.vscodeignore",
+      "summary": "Lista de exclusion que indica que archivos del workspace omitir al empaquetar la extension de VS Code de masonex, reduciendo el tamano del paquete distribuido.",
+      "tags": ["configuration", "build-system", "vscode-extension", "packaging"],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "config:bricks/plugin/brick.yaml",
+      "target": "file:bricks/plugin/__brick__/{{#android}}build.gradle{{/android}}",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:bricks/plugin/brick.yaml",
+      "target": "file:bricks/plugin/__brick__/{{#ios}}Podfile{{/ios}}",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:bricks/plugin/brick.yaml",
+      "target": "file:bricks/plugin/__brick__/example/{{#android}}android.dart{{/android}}",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:bricks/plugin/brick.yaml",
+      "target": "file:bricks/plugin/__brick__/example/{{#ios}}ios.dart{{/ios}}",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:bricks/plugin/brick.yaml",
+      "target": "file:bricks/plugin/__brick__/tests/{{#android}}android_tests.dart{{/android}}",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:bricks/plugin/brick.yaml",
+      "target": "file:bricks/plugin/__brick__/tests/{{#ios}}ios_tests.dart{{/ios}}",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:bricks/plugin/brick.yaml",
+      "target": "document:bricks/plugin/__brick__/README.md",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:bricks/plugin/brick.yaml",
+      "target": "document:bricks/plugin/__brick__/{{#android}}android{{/android}}/README.md",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:bricks/plugin/brick.yaml",
+      "target": "document:bricks/plugin/__brick__/{{#ios}}ios{{/ios}}/README.md",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:bricks/random_color/brick.yaml",
+      "target": "document:bricks/random_color/__brick__/color.md",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:bricks/random_color/hooks/pre_gen.dart",
+      "target": "function:bricks/random_color/hooks/pre_gen.dart:run",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:bricks/random_color/hooks/pre_gen.dart",
+      "target": "function:bricks/random_color/hooks/pre_gen.dart:run",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:bricks/random_color/hooks/post_gen.dart",
+      "target": "function:bricks/random_color/hooks/post_gen.dart:run",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:bricks/random_color/hooks/post_gen.dart",
+      "target": "function:bricks/random_color/hooks/post_gen.dart:run",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "config:bricks/random_color/hooks/pubspec.yaml",
+      "target": "file:bricks/random_color/hooks/pre_gen.dart",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:bricks/random_color/hooks/pubspec.yaml",
+      "target": "file:bricks/random_color/hooks/post_gen.dart",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:bricks/simple/brick.yaml",
+      "target": "document:bricks/simple/__brick__/HELLO.md",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:bricks/todos/brick.yaml",
+      "target": "document:bricks/todos/__brick__/todos.md",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:bricks/todos/brick.yaml",
+      "target": "document:bricks/todos/__brick__/todos/{{#todos}}{{{todo}}}{{/todos}}/developers/{{#developers}}{{{name}}}{{/developers}}/info.md",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:bricks/todos/brick.yaml",
+      "target": "file:bricks/todos/__brick__/todos/{{#todos}}todo_{{#upperCase}}{{{todo}}}{{/upperCase}}_todo.md{{/todos}}",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:bricks/widget/brick.yaml",
+      "target": "file:bricks/widget/__brick__/{{name.snakeCase()}}.dart",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:bricks/widget/__brick__/{{name.snakeCase()}}.dart",
+      "target": "class:bricks/widget/__brick__/{{name.snakeCase()}}.dart:MyWidget",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:bricks/widget/__brick__/{{name.snakeCase()}}.dart",
+      "target": "class:bricks/widget/__brick__/{{name.snakeCase()}}.dart:MyWidget",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

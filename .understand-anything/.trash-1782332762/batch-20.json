@@ -1,0 +1,48 @@
+{
+  "nodes": [
+    {
+      "id": "document:packages/masonex/test/fixtures/new/custom/bricks/hello_world/CHANGELOG.md",
+      "type": "document",
+      "name": "CHANGELOG.md",
+      "filePath": "packages/masonex/test/fixtures/new/custom/bricks/hello_world/CHANGELOG.md",
+      "summary": "Changelog mínimo del brick de prueba 'hello_world', con una única entrada para la versión inicial 0.1.0+1. Forma parte de las fixtures que validan el comando 'new' de la CLI de Masonex.",
+      "tags": ["documentation", "changelog", "test-fixture", "brick"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/test/fixtures/new/custom/bricks/hello_world/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "packages/masonex/test/fixtures/new/custom/bricks/hello_world/README.md",
+      "summary": "README de plantilla para el brick de prueba 'hello_world', con un encabezado y una sección 'Getting Started'. Es el documento generado por defecto al crear un brick con la CLI de Masonex y se usa como fixture de pruebas.",
+      "tags": ["documentation", "entry-point", "test-fixture", "brick"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:packages/masonex/test/fixtures/new/custom/bricks/hello_world/brick.yaml",
+      "type": "config",
+      "name": "brick.yaml",
+      "filePath": "packages/masonex/test/fixtures/new/custom/bricks/hello_world/brick.yaml",
+      "summary": "Manifiesto del brick de prueba 'hello_world' que declara nombre, descripción, versión, el entorno de masonex requerido y una variable 'name' de tipo string con valor por defecto. Es la fixture central usada para validar la generación de bricks por la CLI.",
+      "tags": ["configuration", "test-fixture", "brick", "schema-definition"],
+      "complexity": "simple",
+      "languageNotes": "Manifiesto brick.yaml de Mason/Masonex: la sección 'vars' define variables dinámicas (type, description, default, prompt) que parametrizan las plantillas del brick durante la generación."
+    }
+  ],
+  "edges": [
+    {
+      "source": "document:packages/masonex/test/fixtures/new/custom/bricks/hello_world/README.md",
+      "target": "config:packages/masonex/test/fixtures/new/custom/bricks/hello_world/brick.yaml",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/test/fixtures/new/custom/bricks/hello_world/CHANGELOG.md",
+      "target": "config:packages/masonex/test/fixtures/new/custom/bricks/hello_world/brick.yaml",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

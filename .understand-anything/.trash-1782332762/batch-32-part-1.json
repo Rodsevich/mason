@@ -1,0 +1,1053 @@
+{
+  "nodes": [
+    {
+      "id": "file:packages/masonex/lib/src/ai/pipeline/tag_finder.dart",
+      "type": "file",
+      "name": "tag_finder.dart",
+      "filePath": "packages/masonex/lib/src/ai/pipeline/tag_finder.dart",
+      "summary": "Escanea el código fuente de una plantilla para localizar tags Mustache, calculando con precisión sus posiciones (offsets, línea y columna) mediante un emparejado manual de llaves que respeta cadenas entrecomilladas.",
+      "tags": [
+        "parser",
+        "tag-finding",
+        "template-engine",
+        "utility",
+        "ai-pipeline"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Parser manual basado en offsets de caracteres en lugar de expresiones regulares, para manejar correctamente el anidamiento de llaves y el escape dentro de literales."
+    },
+    {
+      "id": "class:packages/masonex/lib/src/ai/pipeline/tag_finder.dart:FoundTag",
+      "type": "class",
+      "name": "FoundTag",
+      "filePath": "packages/masonex/lib/src/ai/pipeline/tag_finder.dart",
+      "lineRange": [
+        10,
+        32
+      ],
+      "summary": "Modelo de datos inmutable que describe un tag detectado: sus delimitadores, offsets de inicio/fin, contenido y posición (línea/columna) en el código fuente.",
+      "tags": [
+        "data-model",
+        "value-object",
+        "tag-finding"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/masonex/lib/src/ai/pipeline/tag_finder.dart:TagFinder",
+      "type": "class",
+      "name": "TagFinder",
+      "filePath": "packages/masonex/lib/src/ai/pipeline/tag_finder.dart",
+      "lineRange": [
+        34,
+        149
+      ],
+      "summary": "Buscador de tags que recorre el código fuente carácter a carácter, empareja llaves de apertura/cierre y produce una lista de FoundTag con sus posiciones exactas.",
+      "tags": [
+        "parser",
+        "tag-finding",
+        "template-engine",
+        "ai-pipeline"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/ai/provider/adapter.dart",
+      "type": "file",
+      "name": "adapter.dart",
+      "filePath": "packages/masonex/lib/src/ai/provider/adapter.dart",
+      "summary": "Define la interfaz abstracta AiProviderAdapter que todo proveedor de IA debe implementar para describirse, comprobar su disponibilidad e invocar una petición.",
+      "tags": [
+        "interface",
+        "ai-provider",
+        "abstraction",
+        "type-definition"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/masonex/lib/src/ai/provider/adapter.dart:AiProviderAdapter",
+      "type": "class",
+      "name": "AiProviderAdapter",
+      "filePath": "packages/masonex/lib/src/ai/provider/adapter.dart",
+      "lineRange": [
+        7,
+        23
+      ],
+      "summary": "Contrato abstracto para adaptadores de proveedores de IA: expone el descriptor, comprueba la disponibilidad y ejecuta la invocación con un timeout.",
+      "tags": [
+        "interface",
+        "ai-provider",
+        "abstraction"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/ai/provider/builtin/aider.dart",
+      "type": "file",
+      "name": "aider.dart",
+      "filePath": "packages/masonex/lib/src/ai/provider/builtin/aider.dart",
+      "summary": "Adaptador integrado del proveedor Aider que delega la ejecución en CliProviderRunner y describe los requisitos del comando CLI correspondiente.",
+      "tags": [
+        "ai-provider",
+        "adapter",
+        "cli",
+        "builtin"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/masonex/lib/src/ai/provider/builtin/aider.dart:AiderProviderAdapter",
+      "type": "class",
+      "name": "AiderProviderAdapter",
+      "filePath": "packages/masonex/lib/src/ai/provider/builtin/aider.dart",
+      "lineRange": [
+        15,
+        56
+      ],
+      "summary": "Implementación de AiProviderAdapter para Aider; comprueba disponibilidad del CLI e invoca el comando a través de CliProviderRunner.",
+      "tags": [
+        "ai-provider",
+        "adapter",
+        "cli",
+        "builtin"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/ai/provider/builtin/claude.dart",
+      "type": "file",
+      "name": "claude.dart",
+      "filePath": "packages/masonex/lib/src/ai/provider/builtin/claude.dart",
+      "summary": "Adaptador integrado del proveedor Claude (CLI de Anthropic) que delega la invocación en CliProviderRunner y describe el comando requerido.",
+      "tags": [
+        "ai-provider",
+        "adapter",
+        "cli",
+        "builtin"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/masonex/lib/src/ai/provider/builtin/claude.dart:ClaudeProviderAdapter",
+      "type": "class",
+      "name": "ClaudeProviderAdapter",
+      "filePath": "packages/masonex/lib/src/ai/provider/builtin/claude.dart",
+      "lineRange": [
+        16,
+        58
+      ],
+      "summary": "Implementación de AiProviderAdapter para el CLI de Claude; comprueba su disponibilidad e invoca el comando mediante CliProviderRunner.",
+      "tags": [
+        "ai-provider",
+        "adapter",
+        "cli",
+        "builtin"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/ai/provider/builtin/cli_runner.dart",
+      "type": "file",
+      "name": "cli_runner.dart",
+      "filePath": "packages/masonex/lib/src/ai/provider/builtin/cli_runner.dart",
+      "summary": "Motor compartido que ejecuta proveedores de IA basados en CLI: lanza el proceso, pasa el prompt por stdin/tmpfile/argumento, aplica timeout y traduce los fallos en errores tipados (auth, timeout, invocación).",
+      "tags": [
+        "ai-provider",
+        "cli",
+        "process-runner",
+        "error-handling",
+        "builtin"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Usa dart:io Process.start con Stopwatch, transformación de streams stdout/stderr y archivos temporales; centraliza la lógica reutilizada por todos los adaptadores CLI."
+    },
+    {
+      "id": "class:packages/masonex/lib/src/ai/provider/builtin/cli_runner.dart:CliProviderRunner",
+      "type": "class",
+      "name": "CliProviderRunner",
+      "filePath": "packages/masonex/lib/src/ai/provider/builtin/cli_runner.dart",
+      "lineRange": [
+        17,
+        144
+      ],
+      "summary": "Ejecutor de comandos CLI para proveedores de IA: construye argumentos, gestiona el modo de paso del prompt, controla el timeout y detecta fallos de autenticación en stderr.",
+      "tags": [
+        "ai-provider",
+        "cli",
+        "process-runner",
+        "error-handling"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/ai/provider/builtin/codex.dart",
+      "type": "file",
+      "name": "codex.dart",
+      "filePath": "packages/masonex/lib/src/ai/provider/builtin/codex.dart",
+      "summary": "Adaptador integrado del proveedor Codex que delega la invocación en CliProviderRunner y describe los requisitos de su comando CLI.",
+      "tags": [
+        "ai-provider",
+        "adapter",
+        "cli",
+        "builtin"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/masonex/lib/src/ai/provider/builtin/codex.dart:CodexProviderAdapter",
+      "type": "class",
+      "name": "CodexProviderAdapter",
+      "filePath": "packages/masonex/lib/src/ai/provider/builtin/codex.dart",
+      "lineRange": [
+        16,
+        57
+      ],
+      "summary": "Implementación de AiProviderAdapter para Codex; comprueba disponibilidad del CLI e invoca el comando mediante CliProviderRunner.",
+      "tags": [
+        "ai-provider",
+        "adapter",
+        "cli",
+        "builtin"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/ai/provider/builtin/cursor_agent.dart",
+      "type": "file",
+      "name": "cursor_agent.dart",
+      "filePath": "packages/masonex/lib/src/ai/provider/builtin/cursor_agent.dart",
+      "summary": "Adaptador integrado del proveedor Cursor Agent que delega la invocación en CliProviderRunner y describe el comando CLI requerido.",
+      "tags": [
+        "ai-provider",
+        "adapter",
+        "cli",
+        "builtin"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/masonex/lib/src/ai/provider/builtin/cursor_agent.dart:CursorAgentProviderAdapter",
+      "type": "class",
+      "name": "CursorAgentProviderAdapter",
+      "filePath": "packages/masonex/lib/src/ai/provider/builtin/cursor_agent.dart",
+      "lineRange": [
+        17,
+        58
+      ],
+      "summary": "Implementación de AiProviderAdapter para Cursor Agent; comprueba disponibilidad del CLI e invoca el comando mediante CliProviderRunner.",
+      "tags": [
+        "ai-provider",
+        "adapter",
+        "cli",
+        "builtin"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/ai/provider/builtin/custom.dart",
+      "type": "file",
+      "name": "custom.dart",
+      "filePath": "packages/masonex/lib/src/ai/provider/builtin/custom.dart",
+      "summary": "Adaptador integrado para proveedores definidos por el usuario; construye su descriptor a partir de la configuración y ejecuta el comando arbitrario mediante CliProviderRunner.",
+      "tags": [
+        "ai-provider",
+        "adapter",
+        "cli",
+        "builtin",
+        "configuration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/masonex/lib/src/ai/provider/builtin/custom.dart:CustomProviderAdapter",
+      "type": "class",
+      "name": "CustomProviderAdapter",
+      "filePath": "packages/masonex/lib/src/ai/provider/builtin/custom.dart",
+      "lineRange": [
+        14,
+        46
+      ],
+      "summary": "Implementación de AiProviderAdapter para comandos personalizados; deriva su descriptor de la ProviderConfig y delega la ejecución en CliProviderRunner.",
+      "tags": [
+        "ai-provider",
+        "adapter",
+        "cli",
+        "configuration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/ai/provider/builtin/gemini.dart",
+      "type": "file",
+      "name": "gemini.dart",
+      "filePath": "packages/masonex/lib/src/ai/provider/builtin/gemini.dart",
+      "summary": "Adaptador integrado del proveedor Gemini (CLI de Google) que delega la invocación en CliProviderRunner y describe el comando CLI requerido.",
+      "tags": [
+        "ai-provider",
+        "adapter",
+        "cli",
+        "builtin"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/masonex/lib/src/ai/provider/builtin/gemini.dart:GeminiProviderAdapter",
+      "type": "class",
+      "name": "GeminiProviderAdapter",
+      "filePath": "packages/masonex/lib/src/ai/provider/builtin/gemini.dart",
+      "lineRange": [
+        18,
+        60
+      ],
+      "summary": "Implementación de AiProviderAdapter para el CLI de Gemini; comprueba su disponibilidad e invoca el comando mediante CliProviderRunner.",
+      "tags": [
+        "ai-provider",
+        "adapter",
+        "cli",
+        "builtin"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/ai/provider/builtin/mock.dart",
+      "type": "file",
+      "name": "mock.dart",
+      "filePath": "packages/masonex/lib/src/ai/provider/builtin/mock.dart",
+      "summary": "Proveedor de IA simulado para pruebas que responde con salidas predefinidas cargadas desde un fichero de fixtures YAML, emparejando las peticiones por tag o por contenido del prompt.",
+      "tags": [
+        "ai-provider",
+        "mock",
+        "test",
+        "fixtures",
+        "builtin"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Carga fixtures con package:yaml y extrae el tagId/prompt del envelope XML mediante expresiones regulares; soporta modos strict y lenient."
+    },
+    {
+      "id": "class:packages/masonex/lib/src/ai/provider/builtin/mock.dart:MockAiProvider",
+      "type": "class",
+      "name": "MockAiProvider",
+      "filePath": "packages/masonex/lib/src/ai/provider/builtin/mock.dart",
+      "lineRange": [
+        18,
+        134
+      ],
+      "summary": "Proveedor de IA falso que carga respuestas desde fixtures YAML y las devuelve según coincidencia por tag o prompt, útil para tests deterministas del pipeline de IA.",
+      "tags": [
+        "ai-provider",
+        "mock",
+        "test",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/ai/provider/builtin/ollama.dart",
+      "type": "file",
+      "name": "ollama.dart",
+      "filePath": "packages/masonex/lib/src/ai/provider/builtin/ollama.dart",
+      "summary": "Adaptador integrado del proveedor Ollama (modelos locales) que delega la invocación en CliProviderRunner y describe el comando CLI requerido.",
+      "tags": [
+        "ai-provider",
+        "adapter",
+        "cli",
+        "builtin",
+        "local-llm"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/masonex/lib/src/ai/provider/builtin/ollama.dart:OllamaProviderAdapter",
+      "type": "class",
+      "name": "OllamaProviderAdapter",
+      "filePath": "packages/masonex/lib/src/ai/provider/builtin/ollama.dart",
+      "lineRange": [
+        21,
+        62
+      ],
+      "summary": "Implementación de AiProviderAdapter para Ollama; comprueba la disponibilidad del CLI local e invoca el comando mediante CliProviderRunner.",
+      "tags": [
+        "ai-provider",
+        "adapter",
+        "cli",
+        "local-llm"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/ai/provider/config_yaml.dart",
+      "type": "file",
+      "name": "config_yaml.dart",
+      "filePath": "packages/masonex/lib/src/ai/provider/config_yaml.dart",
+      "summary": "Modelo y serializador de la configuración de proveedores de IA en YAML; carga, valida y guarda el fichero providers.yaml, parseando duraciones, modos de paso del prompt y comandos.",
+      "tags": [
+        "configuration",
+        "serialization",
+        "ai-provider",
+        "yaml",
+        "data-model"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Serialización manual a YAML con escapado de escalares y parseo de duraciones tipo '30s'/'2m' mediante RegExp; usa package:yaml para la lectura."
+    },
+    {
+      "id": "class:packages/masonex/lib/src/ai/provider/config_yaml.dart:ProviderConfig",
+      "type": "class",
+      "name": "ProviderConfig",
+      "filePath": "packages/masonex/lib/src/ai/provider/config_yaml.dart",
+      "lineRange": [
+        28,
+        54
+      ],
+      "summary": "Configuración de un proveedor individual (id, comando, modos de paso de prompt/sistema, timeout y notas), con conversión a mapa YAML.",
+      "tags": [
+        "configuration",
+        "data-model",
+        "ai-provider",
+        "serialization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/masonex/lib/src/ai/provider/config_yaml.dart:ProvidersYaml",
+      "type": "class",
+      "name": "ProvidersYaml",
+      "filePath": "packages/masonex/lib/src/ai/provider/config_yaml.dart",
+      "lineRange": [
+        56,
+        206
+      ],
+      "summary": "Documento de configuración de proveedores que carga y guarda providers.yaml, resuelve la ruta por defecto, parsea cada proveedor y valida el proveedor predeterminado.",
+      "tags": [
+        "configuration",
+        "serialization",
+        "ai-provider",
+        "yaml"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/ai/provider/descriptor.dart",
+      "type": "file",
+      "name": "descriptor.dart",
+      "filePath": "packages/masonex/lib/src/ai/provider/descriptor.dart",
+      "summary": "Define AiProviderDescriptor, un objeto de valor que describe los metadatos de un proveedor de IA (id, nombre visible, comando requerido, URL de ayuda y notas).",
+      "tags": [
+        "data-model",
+        "value-object",
+        "ai-provider",
+        "type-definition"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/masonex/lib/src/ai/provider/descriptor.dart:AiProviderDescriptor",
+      "type": "class",
+      "name": "AiProviderDescriptor",
+      "filePath": "packages/masonex/lib/src/ai/provider/descriptor.dart",
+      "lineRange": [
+        5,
+        25
+      ],
+      "summary": "Metadatos de un proveedor de IA: identificador, nombre para mostrar, comando requerido, enlace de ayuda y notas adicionales.",
+      "tags": [
+        "data-model",
+        "value-object",
+        "ai-provider"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:packages/masonex/lib/src/ai/pipeline/tag_finder.dart",
+      "target": "class:packages/masonex/lib/src/ai/pipeline/tag_finder.dart:FoundTag",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/pipeline/tag_finder.dart",
+      "target": "class:packages/masonex/lib/src/ai/pipeline/tag_finder.dart:TagFinder",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/pipeline/tag_finder.dart",
+      "target": "class:packages/masonex/lib/src/ai/pipeline/tag_finder.dart:FoundTag",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/pipeline/tag_finder.dart",
+      "target": "class:packages/masonex/lib/src/ai/pipeline/tag_finder.dart:TagFinder",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/adapter.dart",
+      "target": "class:packages/masonex/lib/src/ai/provider/adapter.dart:AiProviderAdapter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/adapter.dart",
+      "target": "class:packages/masonex/lib/src/ai/provider/adapter.dart:AiProviderAdapter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/adapter.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/descriptor.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/adapter.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/invocation.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/aider.dart",
+      "target": "class:packages/masonex/lib/src/ai/provider/builtin/aider.dart:AiderProviderAdapter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/aider.dart",
+      "target": "class:packages/masonex/lib/src/ai/provider/builtin/aider.dart:AiderProviderAdapter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/aider.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/adapter.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/aider.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/builtin/cli_runner.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/aider.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/config_yaml.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/aider.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/descriptor.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/aider.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/invocation.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "class:packages/masonex/lib/src/ai/provider/builtin/aider.dart:AiderProviderAdapter",
+      "target": "class:packages/masonex/lib/src/ai/provider/builtin/cli_runner.dart:CliProviderRunner",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/claude.dart",
+      "target": "class:packages/masonex/lib/src/ai/provider/builtin/claude.dart:ClaudeProviderAdapter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/claude.dart",
+      "target": "class:packages/masonex/lib/src/ai/provider/builtin/claude.dart:ClaudeProviderAdapter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/claude.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/adapter.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/claude.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/builtin/cli_runner.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/claude.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/config_yaml.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/claude.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/descriptor.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/claude.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/invocation.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "class:packages/masonex/lib/src/ai/provider/builtin/claude.dart:ClaudeProviderAdapter",
+      "target": "class:packages/masonex/lib/src/ai/provider/builtin/cli_runner.dart:CliProviderRunner",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/cli_runner.dart",
+      "target": "class:packages/masonex/lib/src/ai/provider/builtin/cli_runner.dart:CliProviderRunner",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/cli_runner.dart",
+      "target": "class:packages/masonex/lib/src/ai/provider/builtin/cli_runner.dart:CliProviderRunner",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/cli_runner.dart",
+      "target": "file:packages/masonex/lib/src/ai/errors.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/cli_runner.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/config_yaml.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/cli_runner.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/invocation.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/codex.dart",
+      "target": "class:packages/masonex/lib/src/ai/provider/builtin/codex.dart:CodexProviderAdapter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/codex.dart",
+      "target": "class:packages/masonex/lib/src/ai/provider/builtin/codex.dart:CodexProviderAdapter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/codex.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/adapter.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/codex.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/builtin/cli_runner.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/codex.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/config_yaml.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/codex.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/descriptor.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/codex.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/invocation.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "class:packages/masonex/lib/src/ai/provider/builtin/codex.dart:CodexProviderAdapter",
+      "target": "class:packages/masonex/lib/src/ai/provider/builtin/cli_runner.dart:CliProviderRunner",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/cursor_agent.dart",
+      "target": "class:packages/masonex/lib/src/ai/provider/builtin/cursor_agent.dart:CursorAgentProviderAdapter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/cursor_agent.dart",
+      "target": "class:packages/masonex/lib/src/ai/provider/builtin/cursor_agent.dart:CursorAgentProviderAdapter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/cursor_agent.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/adapter.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/cursor_agent.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/builtin/cli_runner.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/cursor_agent.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/config_yaml.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/cursor_agent.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/descriptor.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/cursor_agent.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/invocation.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "class:packages/masonex/lib/src/ai/provider/builtin/cursor_agent.dart:CursorAgentProviderAdapter",
+      "target": "class:packages/masonex/lib/src/ai/provider/builtin/cli_runner.dart:CliProviderRunner",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/custom.dart",
+      "target": "class:packages/masonex/lib/src/ai/provider/builtin/custom.dart:CustomProviderAdapter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/custom.dart",
+      "target": "class:packages/masonex/lib/src/ai/provider/builtin/custom.dart:CustomProviderAdapter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/custom.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/adapter.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/custom.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/builtin/cli_runner.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/custom.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/config_yaml.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/custom.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/descriptor.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/custom.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/invocation.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "class:packages/masonex/lib/src/ai/provider/builtin/custom.dart:CustomProviderAdapter",
+      "target": "class:packages/masonex/lib/src/ai/provider/builtin/cli_runner.dart:CliProviderRunner",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "class:packages/masonex/lib/src/ai/provider/builtin/custom.dart:CustomProviderAdapter",
+      "target": "class:packages/masonex/lib/src/ai/provider/descriptor.dart:AiProviderDescriptor",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/gemini.dart",
+      "target": "class:packages/masonex/lib/src/ai/provider/builtin/gemini.dart:GeminiProviderAdapter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/gemini.dart",
+      "target": "class:packages/masonex/lib/src/ai/provider/builtin/gemini.dart:GeminiProviderAdapter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/gemini.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/adapter.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/gemini.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/builtin/cli_runner.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/gemini.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/config_yaml.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/gemini.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/descriptor.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/gemini.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/invocation.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "class:packages/masonex/lib/src/ai/provider/builtin/gemini.dart:GeminiProviderAdapter",
+      "target": "class:packages/masonex/lib/src/ai/provider/builtin/cli_runner.dart:CliProviderRunner",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/mock.dart",
+      "target": "class:packages/masonex/lib/src/ai/provider/builtin/mock.dart:MockAiProvider",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/mock.dart",
+      "target": "class:packages/masonex/lib/src/ai/provider/builtin/mock.dart:MockAiProvider",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/mock.dart",
+      "target": "file:packages/masonex/lib/src/ai/errors.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/mock.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/adapter.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/mock.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/descriptor.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/mock.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/invocation.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "class:packages/masonex/lib/src/ai/provider/builtin/mock.dart:MockAiProvider",
+      "target": "class:packages/masonex/lib/src/ai/provider/descriptor.dart:AiProviderDescriptor",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/ollama.dart",
+      "target": "class:packages/masonex/lib/src/ai/provider/builtin/ollama.dart:OllamaProviderAdapter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/ollama.dart",
+      "target": "class:packages/masonex/lib/src/ai/provider/builtin/ollama.dart:OllamaProviderAdapter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/ollama.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/adapter.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/ollama.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/builtin/cli_runner.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/ollama.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/config_yaml.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/ollama.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/descriptor.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/builtin/ollama.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/invocation.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "class:packages/masonex/lib/src/ai/provider/builtin/ollama.dart:OllamaProviderAdapter",
+      "target": "class:packages/masonex/lib/src/ai/provider/builtin/cli_runner.dart:CliProviderRunner",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/config_yaml.dart",
+      "target": "class:packages/masonex/lib/src/ai/provider/config_yaml.dart:ProviderConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/config_yaml.dart",
+      "target": "class:packages/masonex/lib/src/ai/provider/config_yaml.dart:ProvidersYaml",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/config_yaml.dart",
+      "target": "class:packages/masonex/lib/src/ai/provider/config_yaml.dart:ProviderConfig",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/config_yaml.dart",
+      "target": "class:packages/masonex/lib/src/ai/provider/config_yaml.dart:ProvidersYaml",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/config_yaml.dart",
+      "target": "file:packages/masonex/lib/src/ai/errors.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/descriptor.dart",
+      "target": "class:packages/masonex/lib/src/ai/provider/descriptor.dart:AiProviderDescriptor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/descriptor.dart",
+      "target": "class:packages/masonex/lib/src/ai/provider/descriptor.dart:AiProviderDescriptor",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

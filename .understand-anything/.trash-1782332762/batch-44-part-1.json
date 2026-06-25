@@ -1,0 +1,1282 @@
+{
+  "nodes": [
+    {
+      "id": "file:packages/mustachex/example/mustachex_example.dart",
+      "type": "file",
+      "name": "mustachex_example.dart",
+      "filePath": "packages/mustachex/example/mustachex_example.dart",
+      "summary": "Ejemplo ejecutable que demuestra el uso de MustachexProcessor para renderizar plantillas mustache con variables y recasing automático.",
+      "tags": [
+        "example",
+        "entry-point",
+        "demo"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/mustachex/lib/mustache_template.dart",
+      "type": "file",
+      "name": "mustache_template.dart",
+      "filePath": "packages/mustachex/lib/mustache_template.dart",
+      "summary": "Barrel que reexporta la API pública del motor mustache base (mustache.dart).",
+      "tags": [
+        "barrel",
+        "entry-point",
+        "public-api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/mustachex/lib/mustache.dart",
+      "type": "file",
+      "name": "mustache.dart",
+      "filePath": "packages/mustachex/lib/mustache.dart",
+      "summary": "Barrel del motor mustache base que reexporta Template y las interfaces públicas.",
+      "tags": [
+        "barrel",
+        "entry-point",
+        "public-api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/mustachex/lib/mustachex.dart",
+      "type": "file",
+      "name": "mustachex.dart",
+      "filePath": "packages/mustachex/lib/mustachex.dart",
+      "summary": "Punto de entrada principal del paquete mustachex: reexporta el motor mustache, el resolver de variables, los filtros, el pipeline y el MustachexProcessor.",
+      "tags": [
+        "barrel",
+        "entry-point",
+        "public-api"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Archivo barrel de Dart que usa directivas export para componer la superficie pública del paquete."
+    },
+    {
+      "id": "file:packages/mustachex/lib/src/filters/filter_call.dart",
+      "type": "file",
+      "name": "filter_call.dart",
+      "filePath": "packages/mustachex/lib/src/filters/filter_call.dart",
+      "summary": "Define FilterCall, la representación de una invocación de filtro dentro de un pipeline (nombre, argumentos posicionales y nombrados) junto al enum HeadKind.",
+      "tags": [
+        "data-model",
+        "filter",
+        "pipeline"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/mustachex/lib/src/filters/mustachex_filter.dart",
+      "type": "file",
+      "name": "mustachex_filter.dart",
+      "filePath": "packages/mustachex/lib/src/filters/mustachex_filter.dart",
+      "summary": "Contratos centrales del sistema de filtros: la interfaz MustachexFilter (síncrona y diferida), FilterArgs, FilterContext, DeferredCall y los errores de resolución de filtros.",
+      "tags": [
+        "filter",
+        "type-definition",
+        "pipeline",
+        "validation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/mustachex/lib/src/filters/pipeline_parser.dart",
+      "type": "file",
+      "name": "pipeline_parser.dart",
+      "filePath": "packages/mustachex/lib/src/filters/pipeline_parser.dart",
+      "summary": "Parser de la sintaxis de pipelines de filtros: reconoce la cabeza, los filtros encadenados con | y . , y sus argumentos tipados (strings, listas, regex, rangos, duraciones, números).",
+      "tags": [
+        "parser",
+        "filter",
+        "pipeline",
+        "tokenizer"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Parser recursivo descendente escrito a mano, basado en un cursor de posición sobre la cadena fuente."
+    },
+    {
+      "id": "file:packages/mustachex/lib/src/filters/pipeline_value.dart",
+      "type": "file",
+      "name": "pipeline_value.dart",
+      "filePath": "packages/mustachex/lib/src/filters/pipeline_value.dart",
+      "summary": "Jerarquía sellada de valores tipados de argumentos de pipeline (PvString, PvInt, PvDouble, PvBool, PvDuration, PvIdentifier, PvList, PvRange, PvRegex) con serialización a sintaxis y unwrap a valores Dart nativos.",
+      "tags": [
+        "data-model",
+        "filter",
+        "pipeline",
+        "serialization"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Patrón de tipo suma implementado con una clase abstracta y subclases concretas (sealed-like)."
+    },
+    {
+      "id": "file:packages/mustachex/lib/src/interfaces.dart",
+      "type": "file",
+      "name": "interfaces.dart",
+      "filePath": "packages/mustachex/lib/src/interfaces.dart",
+      "summary": "Reexporta las interfaces públicas del motor mustache (LambdaContext y tipos relacionados).",
+      "tags": [
+        "barrel",
+        "type-definition",
+        "public-api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/mustachex/lib/src/mustache_template/deferred_collector.dart",
+      "type": "file",
+      "name": "deferred_collector.dart",
+      "filePath": "packages/mustachex/lib/src/mustache_template/deferred_collector.dart",
+      "summary": "Visitor que recorre el árbol de la plantilla para recolectar las llamadas a filtros diferidos (DeferredCall) sin renderizar, resolviendo cabezas y aplicando pre-filtros.",
+      "tags": [
+        "visitor",
+        "filter",
+        "pipeline",
+        "ast-traversal"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Implementa el patrón Visitor sobre los nodos del AST mustache; mantiene una pila de contexto y una ruta de iteración."
+    },
+    {
+      "id": "file:packages/mustachex/lib/src/mustache_template/lambda_context.dart",
+      "type": "file",
+      "name": "lambda_context.dart",
+      "filePath": "packages/mustachex/lib/src/mustache_template/lambda_context.dart",
+      "summary": "Contexto pasado a las lambdas mustache durante el render, permitiéndoles renderizar subárboles, escribir salida, leer la fuente original y resolver variables.",
+      "tags": [
+        "lambda",
+        "rendering",
+        "context"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/mustachex/lib/src/mustache_template/node.dart",
+      "type": "file",
+      "name": "node.dart",
+      "filePath": "packages/mustachex/lib/src/mustache_template/node.dart",
+      "summary": "Define el AST de la plantilla mustache: Node, Visitor y los nodos concretos TextNode, VariableNode, SectionNode, PartialNode y FilterPipelineNode.",
+      "tags": [
+        "data-model",
+        "ast",
+        "visitor",
+        "type-definition"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/mustachex/lib/src/mustache_template/parser.dart",
+      "type": "file",
+      "name": "parser.dart",
+      "filePath": "packages/mustachex/lib/src/mustache_template/parser.dart",
+      "summary": "Parser que consume los tokens del Scanner y construye el AST de la plantilla, gestionando secciones anidadas, particiones, variables y pipelines de filtros.",
+      "tags": [
+        "parser",
+        "ast",
+        "tokenizer"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:packages/mustachex/lib/src/filters/filter_call.dart:FilterCall",
+      "type": "class",
+      "name": "FilterCall",
+      "filePath": "packages/mustachex/lib/src/filters/filter_call.dart",
+      "lineRange": [
+        10,
+        29
+      ],
+      "summary": "Representa una invocación de filtro con nombre, argumentos posicionales y nombrados; toSyntax la reserializa a su forma textual.",
+      "tags": [
+        "data-model",
+        "filter",
+        "pipeline"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/mustachex/lib/src/filters/mustachex_filter.dart:MustachexFilter",
+      "type": "class",
+      "name": "MustachexFilter",
+      "filePath": "packages/mustachex/lib/src/filters/mustachex_filter.dart",
+      "lineRange": [
+        113,
+        137
+      ],
+      "summary": "Interfaz base de un filtro mustachex: expone name, el flag deferred, renderSync para filtros síncronos y fulfill para resolver llamadas diferidas.",
+      "tags": [
+        "filter",
+        "type-definition",
+        "interface"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/mustachex/lib/src/filters/mustachex_filter.dart:FilterArgs",
+      "type": "class",
+      "name": "FilterArgs",
+      "filePath": "packages/mustachex/lib/src/filters/mustachex_filter.dart",
+      "lineRange": [
+        12,
+        26
+      ],
+      "summary": "Contenedor de los argumentos de un filtro con accesores que desempaquetan los PipelineValue a valores Dart nativos.",
+      "tags": [
+        "data-model",
+        "filter"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/mustachex/lib/src/filters/mustachex_filter.dart:FilterContext",
+      "type": "class",
+      "name": "FilterContext",
+      "filePath": "packages/mustachex/lib/src/filters/mustachex_filter.dart",
+      "lineRange": [
+        31,
+        61
+      ],
+      "summary": "Contexto de ejecución de un filtro: variables disponibles, posición (línea/columna), si es inline, ruta del archivo y texto circundante.",
+      "tags": [
+        "data-model",
+        "filter",
+        "context"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/mustachex/lib/src/filters/mustachex_filter.dart:DeferredCall",
+      "type": "class",
+      "name": "DeferredCall",
+      "filePath": "packages/mustachex/lib/src/filters/mustachex_filter.dart",
+      "lineRange": [
+        78,
+        103
+      ],
+      "summary": "Describe una llamada a filtro diferida pendiente de resolución, con su id, nombre de filtro, valor de cabeza, contexto, argumentos y post-filtros.",
+      "tags": [
+        "data-model",
+        "filter",
+        "deferred"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/mustachex/lib/src/filters/mustachex_filter.dart:DeferredCallId",
+      "type": "class",
+      "name": "DeferredCallId",
+      "filePath": "packages/mustachex/lib/src/filters/mustachex_filter.dart",
+      "lineRange": [
+        64,
+        75
+      ],
+      "summary": "Identificador con igualdad por valor para una llamada de filtro diferida.",
+      "tags": [
+        "data-model",
+        "filter",
+        "deferred"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/mustachex/lib/src/filters/mustachex_filter.dart:UnknownFilterError",
+      "type": "class",
+      "name": "UnknownFilterError",
+      "filePath": "packages/mustachex/lib/src/filters/mustachex_filter.dart",
+      "lineRange": [
+        155,
+        163
+      ],
+      "summary": "Error lanzado cuando un pipeline referencia un filtro no registrado.",
+      "tags": [
+        "error-handling",
+        "filter",
+        "exception"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/mustachex/lib/src/filters/mustachex_filter.dart:MissingDeferredResolutionError",
+      "type": "class",
+      "name": "MissingDeferredResolutionError",
+      "filePath": "packages/mustachex/lib/src/filters/mustachex_filter.dart",
+      "lineRange": [
+        142,
+        151
+      ],
+      "summary": "Error lanzado cuando una llamada diferida no recibió su resolución antes del render.",
+      "tags": [
+        "error-handling",
+        "filter",
+        "exception"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/mustachex/lib/src/filters/pipeline_parser.dart:PipelineParser",
+      "type": "class",
+      "name": "PipelineParser",
+      "filePath": "packages/mustachex/lib/src/filters/pipeline_parser.dart",
+      "lineRange": [
+        21,
+        524
+      ],
+      "summary": "Parser recursivo descendente de la sintaxis de pipelines de filtros; produce un ParsedPipeline con cabeza, tipo de cabeza y lista de FilterCall, parseando argumentos tipados.",
+      "tags": [
+        "parser",
+        "filter",
+        "pipeline"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:packages/mustachex/lib/src/filters/pipeline_parser.dart:ParsedPipeline",
+      "type": "class",
+      "name": "ParsedPipeline",
+      "filePath": "packages/mustachex/lib/src/filters/pipeline_parser.dart",
+      "lineRange": [
+        534,
+        546
+      ],
+      "summary": "Resultado del parseo de un pipeline: cabeza, tipo de cabeza, lista de filtros y la cadena original.",
+      "tags": [
+        "data-model",
+        "filter",
+        "pipeline"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/mustachex/lib/src/filters/pipeline_parser.dart:PipelineSyntaxException",
+      "type": "class",
+      "name": "PipelineSyntaxException",
+      "filePath": "packages/mustachex/lib/src/filters/pipeline_parser.dart",
+      "lineRange": [
+        7,
+        14
+      ],
+      "summary": "Excepción de sintaxis lanzada al parsear un pipeline de filtros malformado.",
+      "tags": [
+        "error-handling",
+        "filter",
+        "exception"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/mustachex/lib/src/filters/pipeline_value.dart:PipelineValue",
+      "type": "class",
+      "name": "PipelineValue",
+      "filePath": "packages/mustachex/lib/src/filters/pipeline_value.dart",
+      "lineRange": [
+        8,
+        26
+      ],
+      "summary": "Clase base abstracta de los valores tipados de argumentos de pipeline, con la API toSyntax y unwrap.",
+      "tags": [
+        "data-model",
+        "filter",
+        "type-definition"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/mustachex/lib/src/filters/pipeline_value.dart:PvList",
+      "type": "class",
+      "name": "PvList",
+      "filePath": "packages/mustachex/lib/src/filters/pipeline_value.dart",
+      "lineRange": [
+        103,
+        112
+      ],
+      "summary": "Valor de pipeline que envuelve una lista de PipelineValue, con desempaquetado recursivo a una lista Dart.",
+      "tags": [
+        "data-model",
+        "filter",
+        "serialization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/mustachex/lib/src/filters/pipeline_value.dart:PvRange",
+      "type": "class",
+      "name": "PvRange",
+      "filePath": "packages/mustachex/lib/src/filters/pipeline_value.dart",
+      "lineRange": [
+        115,
+        133
+      ],
+      "summary": "Valor de pipeline que representa un rango numérico con comprobación de pertenencia (contains).",
+      "tags": [
+        "data-model",
+        "filter"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/mustachex/lib/src/filters/pipeline_value.dart:PvRegex",
+      "type": "class",
+      "name": "PvRegex",
+      "filePath": "packages/mustachex/lib/src/filters/pipeline_value.dart",
+      "lineRange": [
+        136,
+        154
+      ],
+      "summary": "Valor de pipeline que representa una expresión regular con flags; toRegExp construye el RegExp de Dart.",
+      "tags": [
+        "data-model",
+        "filter",
+        "regex"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/mustachex/lib/src/filters/pipeline_value.dart:PvDuration",
+      "type": "class",
+      "name": "PvDuration",
+      "filePath": "packages/mustachex/lib/src/filters/pipeline_value.dart",
+      "lineRange": [
+        72,
+        90
+      ],
+      "summary": "Valor de pipeline que envuelve una Duration con serialización legible a sintaxis.",
+      "tags": [
+        "data-model",
+        "filter"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/mustachex/lib/src/mustache_template/deferred_collector.dart:DeferredCallCollector",
+      "type": "class",
+      "name": "DeferredCallCollector",
+      "filePath": "packages/mustachex/lib/src/mustache_template/deferred_collector.dart",
+      "lineRange": [
+        13,
+        224
+      ],
+      "summary": "Visitor del AST que recolecta las llamadas a filtros diferidos resolviendo cabezas, aplicando pre-filtros y recorriendo secciones, secciones inversas y particiones.",
+      "tags": [
+        "visitor",
+        "filter",
+        "ast-traversal",
+        "deferred"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:packages/mustachex/lib/src/mustache_template/lambda_context.dart:LambdaContext",
+      "type": "class",
+      "name": "LambdaContext",
+      "filePath": "packages/mustachex/lib/src/mustache_template/lambda_context.dart",
+      "lineRange": [
+        11,
+        116
+      ],
+      "summary": "Contexto entregado a las lambdas durante el render: renderiza strings y subárboles, escribe salida, expone la fuente y resuelve variables, validando que no esté cerrado.",
+      "tags": [
+        "lambda",
+        "rendering",
+        "context"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:packages/mustachex/lib/src/mustache_template/node.dart:Node",
+      "type": "class",
+      "name": "Node",
+      "filePath": "packages/mustachex/lib/src/mustache_template/node.dart",
+      "lineRange": [
+        5,
+        16
+      ],
+      "summary": "Nodo base abstracto del AST mustache con rango de posición y los métodos accept/visitChildren.",
+      "tags": [
+        "data-model",
+        "ast",
+        "type-definition"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/mustachex/lib/src/mustache_template/node.dart:Visitor",
+      "type": "class",
+      "name": "Visitor",
+      "filePath": "packages/mustachex/lib/src/mustache_template/node.dart",
+      "lineRange": [
+        18,
+        24
+      ],
+      "summary": "Interfaz Visitor con un método visit por cada tipo de nodo del AST mustache.",
+      "tags": [
+        "visitor",
+        "ast",
+        "type-definition",
+        "interface"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/mustachex/lib/src/mustache_template/node.dart:SectionNode",
+      "type": "class",
+      "name": "SectionNode",
+      "filePath": "packages/mustachex/lib/src/mustache_template/node.dart",
+      "lineRange": [
+        57,
+        80
+      ],
+      "summary": "Nodo de sección (o sección inversa) con nombre, delimitadores e hijos.",
+      "tags": [
+        "data-model",
+        "ast"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/mustachex/lib/src/mustache_template/node.dart:FilterPipelineNode",
+      "type": "class",
+      "name": "FilterPipelineNode",
+      "filePath": "packages/mustachex/lib/src/mustache_template/node.dart",
+      "lineRange": [
+        104,
+        135
+      ],
+      "summary": "Nodo del AST que representa un pipeline de filtros con su cabeza, tipo de cabeza, lista de filtros y la cadena original.",
+      "tags": [
+        "data-model",
+        "ast",
+        "filter"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/mustachex/lib/src/mustache_template/node.dart:VariableNode",
+      "type": "class",
+      "name": "VariableNode",
+      "filePath": "packages/mustachex/lib/src/mustache_template/node.dart",
+      "lineRange": [
+        43,
+        55
+      ],
+      "summary": "Nodo del AST que representa la interpolación de una variable, con flag de escape HTML.",
+      "tags": [
+        "data-model",
+        "ast"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/mustachex/lib/src/mustache_template/node.dart:TextNode",
+      "type": "class",
+      "name": "TextNode",
+      "filePath": "packages/mustachex/lib/src/mustache_template/node.dart",
+      "lineRange": [
+        26,
+        41
+      ],
+      "summary": "Nodo del AST que representa texto literal de la plantilla.",
+      "tags": [
+        "data-model",
+        "ast"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/mustachex/lib/src/mustache_template/node.dart:PartialNode",
+      "type": "class",
+      "name": "PartialNode",
+      "filePath": "packages/mustachex/lib/src/mustache_template/node.dart",
+      "lineRange": [
+        82,
+        96
+      ],
+      "summary": "Nodo del AST que representa la inclusión de un partial, con la indentación a aplicar.",
+      "tags": [
+        "data-model",
+        "ast"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/mustachex/lib/src/mustache_template/parser.dart:Parser",
+      "type": "class",
+      "name": "Parser",
+      "filePath": "packages/mustachex/lib/src/mustache_template/parser.dart",
+      "lineRange": [
+        36,
+        397
+      ],
+      "summary": "Parser que consume tokens del Scanner y construye el AST mustache, gestionando la pila de secciones, particiones, variables y la creación de nodos de pipeline de filtros.",
+      "tags": [
+        "parser",
+        "ast",
+        "tokenizer"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:packages/mustachex/example/mustachex_example.dart:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "packages/mustachex/example/mustachex_example.dart",
+      "lineRange": [
+        3,
+        67
+      ],
+      "summary": "Función de ejemplo que instancia MustachexProcessor y renderiza plantillas demostrando variables y recasing.",
+      "tags": [
+        "example",
+        "entry-point",
+        "demo"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:packages/mustachex/lib/src/filters/filter_call.dart",
+      "target": "class:packages/mustachex/lib/src/filters/filter_call.dart:FilterCall",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/filters/filter_call.dart",
+      "target": "class:packages/mustachex/lib/src/filters/filter_call.dart:FilterCall",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/filters/mustachex_filter.dart",
+      "target": "class:packages/mustachex/lib/src/filters/mustachex_filter.dart:MustachexFilter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/filters/mustachex_filter.dart",
+      "target": "class:packages/mustachex/lib/src/filters/mustachex_filter.dart:MustachexFilter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/filters/mustachex_filter.dart",
+      "target": "class:packages/mustachex/lib/src/filters/mustachex_filter.dart:FilterArgs",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/filters/mustachex_filter.dart",
+      "target": "class:packages/mustachex/lib/src/filters/mustachex_filter.dart:FilterArgs",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/filters/mustachex_filter.dart",
+      "target": "class:packages/mustachex/lib/src/filters/mustachex_filter.dart:FilterContext",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/filters/mustachex_filter.dart",
+      "target": "class:packages/mustachex/lib/src/filters/mustachex_filter.dart:FilterContext",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/filters/mustachex_filter.dart",
+      "target": "class:packages/mustachex/lib/src/filters/mustachex_filter.dart:DeferredCall",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/filters/mustachex_filter.dart",
+      "target": "class:packages/mustachex/lib/src/filters/mustachex_filter.dart:DeferredCall",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/filters/mustachex_filter.dart",
+      "target": "class:packages/mustachex/lib/src/filters/mustachex_filter.dart:DeferredCallId",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/filters/mustachex_filter.dart",
+      "target": "class:packages/mustachex/lib/src/filters/mustachex_filter.dart:DeferredCallId",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/filters/mustachex_filter.dart",
+      "target": "class:packages/mustachex/lib/src/filters/mustachex_filter.dart:UnknownFilterError",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/filters/mustachex_filter.dart",
+      "target": "class:packages/mustachex/lib/src/filters/mustachex_filter.dart:UnknownFilterError",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/filters/mustachex_filter.dart",
+      "target": "class:packages/mustachex/lib/src/filters/mustachex_filter.dart:MissingDeferredResolutionError",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/filters/mustachex_filter.dart",
+      "target": "class:packages/mustachex/lib/src/filters/mustachex_filter.dart:MissingDeferredResolutionError",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/filters/mustachex_filter.dart",
+      "target": "file:packages/mustachex/lib/src/filters/filter_call.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/filters/mustachex_filter.dart",
+      "target": "file:packages/mustachex/lib/src/filters/pipeline_value.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/filters/pipeline_parser.dart",
+      "target": "class:packages/mustachex/lib/src/filters/pipeline_parser.dart:PipelineParser",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/filters/pipeline_parser.dart",
+      "target": "class:packages/mustachex/lib/src/filters/pipeline_parser.dart:PipelineParser",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/filters/pipeline_parser.dart",
+      "target": "class:packages/mustachex/lib/src/filters/pipeline_parser.dart:ParsedPipeline",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/filters/pipeline_parser.dart",
+      "target": "class:packages/mustachex/lib/src/filters/pipeline_parser.dart:ParsedPipeline",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/filters/pipeline_parser.dart",
+      "target": "class:packages/mustachex/lib/src/filters/pipeline_parser.dart:PipelineSyntaxException",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/filters/pipeline_parser.dart",
+      "target": "class:packages/mustachex/lib/src/filters/pipeline_parser.dart:PipelineSyntaxException",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/filters/pipeline_parser.dart",
+      "target": "file:packages/mustachex/lib/src/filters/filter_call.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/filters/pipeline_parser.dart",
+      "target": "file:packages/mustachex/lib/src/filters/pipeline_value.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "class:packages/mustachex/lib/src/filters/pipeline_parser.dart:PipelineParser",
+      "target": "class:packages/mustachex/lib/src/filters/filter_call.dart:FilterCall",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/filters/pipeline_value.dart",
+      "target": "class:packages/mustachex/lib/src/filters/pipeline_value.dart:PipelineValue",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/filters/pipeline_value.dart",
+      "target": "class:packages/mustachex/lib/src/filters/pipeline_value.dart:PipelineValue",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/filters/pipeline_value.dart",
+      "target": "class:packages/mustachex/lib/src/filters/pipeline_value.dart:PvList",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/filters/pipeline_value.dart",
+      "target": "class:packages/mustachex/lib/src/filters/pipeline_value.dart:PvList",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/filters/pipeline_value.dart",
+      "target": "class:packages/mustachex/lib/src/filters/pipeline_value.dart:PvRange",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/filters/pipeline_value.dart",
+      "target": "class:packages/mustachex/lib/src/filters/pipeline_value.dart:PvRange",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/filters/pipeline_value.dart",
+      "target": "class:packages/mustachex/lib/src/filters/pipeline_value.dart:PvRegex",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/filters/pipeline_value.dart",
+      "target": "class:packages/mustachex/lib/src/filters/pipeline_value.dart:PvRegex",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/filters/pipeline_value.dart",
+      "target": "class:packages/mustachex/lib/src/filters/pipeline_value.dart:PvDuration",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/filters/pipeline_value.dart",
+      "target": "class:packages/mustachex/lib/src/filters/pipeline_value.dart:PvDuration",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/deferred_collector.dart",
+      "target": "class:packages/mustachex/lib/src/mustache_template/deferred_collector.dart:DeferredCallCollector",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/deferred_collector.dart",
+      "target": "class:packages/mustachex/lib/src/mustache_template/deferred_collector.dart:DeferredCallCollector",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/deferred_collector.dart",
+      "target": "file:packages/mustachex/lib/src/mustache_template/node.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/deferred_collector.dart",
+      "target": "file:packages/mustachex/lib/src/filters/mustachex_filter.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "class:packages/mustachex/lib/src/mustache_template/deferred_collector.dart:DeferredCallCollector",
+      "target": "class:packages/mustachex/lib/src/mustache_template/node.dart:Visitor",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/lambda_context.dart",
+      "target": "class:packages/mustachex/lib/src/mustache_template/lambda_context.dart:LambdaContext",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/lambda_context.dart",
+      "target": "class:packages/mustachex/lib/src/mustache_template/lambda_context.dart:LambdaContext",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/lambda_context.dart",
+      "target": "file:packages/mustachex/lib/src/mustache_template/renderer.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/node.dart",
+      "target": "class:packages/mustachex/lib/src/mustache_template/node.dart:Node",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/node.dart",
+      "target": "class:packages/mustachex/lib/src/mustache_template/node.dart:Node",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/node.dart",
+      "target": "class:packages/mustachex/lib/src/mustache_template/node.dart:Visitor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/node.dart",
+      "target": "class:packages/mustachex/lib/src/mustache_template/node.dart:Visitor",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/node.dart",
+      "target": "class:packages/mustachex/lib/src/mustache_template/node.dart:SectionNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/node.dart",
+      "target": "class:packages/mustachex/lib/src/mustache_template/node.dart:SectionNode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/node.dart",
+      "target": "class:packages/mustachex/lib/src/mustache_template/node.dart:FilterPipelineNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/node.dart",
+      "target": "class:packages/mustachex/lib/src/mustache_template/node.dart:FilterPipelineNode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/node.dart",
+      "target": "class:packages/mustachex/lib/src/mustache_template/node.dart:VariableNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/node.dart",
+      "target": "class:packages/mustachex/lib/src/mustache_template/node.dart:VariableNode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/node.dart",
+      "target": "class:packages/mustachex/lib/src/mustache_template/node.dart:TextNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/node.dart",
+      "target": "class:packages/mustachex/lib/src/mustache_template/node.dart:TextNode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/node.dart",
+      "target": "class:packages/mustachex/lib/src/mustache_template/node.dart:PartialNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/node.dart",
+      "target": "class:packages/mustachex/lib/src/mustache_template/node.dart:PartialNode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/node.dart",
+      "target": "file:packages/mustachex/lib/src/filters/filter_call.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/parser.dart",
+      "target": "class:packages/mustachex/lib/src/mustache_template/parser.dart:Parser",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/parser.dart",
+      "target": "class:packages/mustachex/lib/src/mustache_template/parser.dart:Parser",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/parser.dart",
+      "target": "file:packages/mustachex/lib/src/mustache_template/node.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/parser.dart",
+      "target": "file:packages/mustachex/lib/src/mustache_template/scanner.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/parser.dart",
+      "target": "file:packages/mustachex/lib/src/mustache_template/template_exception.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/parser.dart",
+      "target": "file:packages/mustachex/lib/src/filters/pipeline_parser.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "class:packages/mustachex/lib/src/mustache_template/parser.dart:Parser",
+      "target": "class:packages/mustachex/lib/src/mustache_template/scanner.dart:Scanner",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "class:packages/mustachex/lib/src/mustache_template/parser.dart:Parser",
+      "target": "class:packages/mustachex/lib/src/filters/pipeline_parser.dart:PipelineParser",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/example/mustachex_example.dart",
+      "target": "function:packages/mustachex/example/mustachex_example.dart:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:packages/mustachex/example/mustachex_example.dart",
+      "target": "function:packages/mustachex/example/mustachex_example.dart:main",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/example/mustachex_example.dart",
+      "target": "file:packages/mustachex/lib/mustachex.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "function:packages/mustachex/example/mustachex_example.dart:main",
+      "target": "class:packages/mustachex/lib/src/mustachex_processor.dart:MustachexProcessor",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/mustachex.dart",
+      "target": "file:packages/mustachex/lib/mustache.dart",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/mustachex/lib/mustachex.dart",
+      "target": "file:packages/mustachex/lib/mustache_template.dart",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/mustachex/lib/mustachex.dart",
+      "target": "file:packages/mustachex/lib/src/variables_resolver.dart",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/mustachex/lib/mustachex.dart",
+      "target": "file:packages/mustachex/lib/src/filters/filter_call.dart",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/mustachex/lib/mustachex.dart",
+      "target": "file:packages/mustachex/lib/src/filters/mustachex_filter.dart",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/mustachex/lib/mustachex.dart",
+      "target": "file:packages/mustachex/lib/src/filters/pipeline_parser.dart",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/mustachex/lib/mustachex.dart",
+      "target": "file:packages/mustachex/lib/src/filters/pipeline_value.dart",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/mustachex/lib/mustachex.dart",
+      "target": "file:packages/mustachex/lib/src/mustache_template/lambda_context.dart",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/mustachex/lib/mustachex.dart",
+      "target": "file:packages/mustachex/lib/src/mustache_template/template_exception.dart",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/mustachex/lib/mustachex.dart",
+      "target": "file:packages/mustachex/lib/src/mustachex_exceptions.dart",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/mustachex/lib/mustachex.dart",
+      "target": "file:packages/mustachex/lib/src/mustachex_processor.dart",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/mustachex/lib/mustache.dart",
+      "target": "file:packages/mustachex/lib/src/mustache_template/template.dart",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/mustachex/lib/mustache.dart",
+      "target": "file:packages/mustachex/lib/src/interfaces.dart",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/mustachex/lib/mustache_template.dart",
+      "target": "file:packages/mustachex/lib/mustache.dart",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/interfaces.dart",
+      "target": "file:packages/mustachex/lib/src/mustache_template/lambda_context.dart",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/filters/mustachex_filter.dart",
+      "target": "file:packages/mustachex/test/filters/filter_pipeline_test.dart",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/filters/filter_call.dart",
+      "target": "file:packages/mustachex/test/filters/filter_types_test.dart",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/filters/mustachex_filter.dart",
+      "target": "file:packages/mustachex/test/filters/filter_types_test.dart",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/filters/pipeline_value.dart",
+      "target": "file:packages/mustachex/test/filters/filter_types_test.dart",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/filters/pipeline_value.dart",
+      "target": "file:packages/mustachex/test/filters/pipeline_value_test.dart",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

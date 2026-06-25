@@ -1,0 +1,968 @@
+{
+  "nodes": [
+    {
+      "id": "file:packages/masonex/lib/src/ai/provider/interactive_recovery.dart",
+      "type": "file",
+      "name": "interactive_recovery.dart",
+      "filePath": "packages/masonex/lib/src/ai/provider/interactive_recovery.dart",
+      "summary": "Flujo interactivo de recuperación ante fallos de un proveedor de IA: presenta opciones al usuario (editar y reintentar o abortar) y abre el fichero de configuración en el editor.",
+      "tags": [
+        "ai-provider",
+        "interactive",
+        "error-handling",
+        "recovery",
+        "cli"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/ai/provider/interactive_setup.dart",
+      "type": "file",
+      "name": "interactive_setup.dart",
+      "filePath": "packages/masonex/lib/src/ai/provider/interactive_setup.dart",
+      "summary": "Asistente interactivo de primera configuración de IA: detecta CLIs disponibles en el PATH, guía al usuario para elegir un proveedor (o configurar uno personalizado) y persiste el providers.yaml resultante.",
+      "tags": [
+        "ai-provider",
+        "interactive",
+        "setup",
+        "wizard",
+        "configuration"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Combina detección de comandos en PATH, prompts del logger y parseo de duraciones para construir la configuración inicial."
+    },
+    {
+      "id": "file:packages/masonex/lib/src/ai/provider/invocation.dart",
+      "type": "file",
+      "name": "invocation.dart",
+      "filePath": "packages/masonex/lib/src/ai/provider/invocation.dart",
+      "summary": "Define los objetos de valor AiInvocation (petición: prompt de sistema, envelope de usuario, modelo, temperatura, seed) y AiInvocationResult (respuesta: stdout, duración, vista previa de stderr y modelo reportado).",
+      "tags": [
+        "data-model",
+        "value-object",
+        "ai-provider",
+        "type-definition"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/masonex/lib/src/ai/provider/invocation.dart:AiInvocation",
+      "type": "class",
+      "name": "AiInvocation",
+      "filePath": "packages/masonex/lib/src/ai/provider/invocation.dart",
+      "lineRange": [
+        4,
+        20
+      ],
+      "summary": "Petición de invocación a un proveedor de IA: prompt de sistema, envelope del usuario y parámetros opcionales de modelo, temperatura y seed.",
+      "tags": [
+        "data-model",
+        "value-object",
+        "ai-provider"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/masonex/lib/src/ai/provider/invocation.dart:AiInvocationResult",
+      "type": "class",
+      "name": "AiInvocationResult",
+      "filePath": "packages/masonex/lib/src/ai/provider/invocation.dart",
+      "lineRange": [
+        23,
+        35
+      ],
+      "summary": "Resultado de una invocación de IA: salida estándar, duración, vista previa de stderr y el modelo reportado por el proveedor.",
+      "tags": [
+        "data-model",
+        "value-object",
+        "ai-provider"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/ai/provider/registry.dart",
+      "type": "file",
+      "name": "registry.dart",
+      "filePath": "packages/masonex/lib/src/ai/provider/registry.dart",
+      "summary": "Registro central de proveedores de IA: proporciona configuraciones por defecto por id y construye el adaptador concreto adecuado (Claude, Gemini, Codex, Cursor, Aider, Ollama o personalizado) a partir de una ProviderConfig.",
+      "tags": [
+        "ai-provider",
+        "factory",
+        "registry",
+        "builtin"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:packages/masonex/lib/src/ai/provider/registry.dart:buildAdapter",
+      "type": "function",
+      "name": "buildAdapter",
+      "filePath": "packages/masonex/lib/src/ai/provider/registry.dart",
+      "lineRange": [
+        49,
+        49
+      ],
+      "summary": "Fábrica que selecciona y construye el AiProviderAdapter concreto correspondiente al id de la ProviderConfig recibida, recurriendo al adaptador personalizado para comandos arbitrarios.",
+      "tags": [
+        "factory",
+        "ai-provider",
+        "registry"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:packages/masonex/lib/src/ai/provider/registry.dart:defaultConfigFor",
+      "type": "function",
+      "name": "defaultConfigFor",
+      "filePath": "packages/masonex/lib/src/ai/provider/registry.dart",
+      "lineRange": [
+        28,
+        28
+      ],
+      "summary": "Devuelve la ProviderConfig por defecto asociada a un identificador de proveedor integrado.",
+      "tags": [
+        "factory",
+        "ai-provider",
+        "configuration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/ai/system_prompt.dart",
+      "type": "file",
+      "name": "system_prompt.dart",
+      "filePath": "packages/masonex/lib/src/ai/system_prompt.dart",
+      "summary": "Constante con el prompt de sistema fijo enviado en cada invocación de IA (inlineado para que el ejecutable global sea autocontenido) y el centinela de error MASONEX_ERROR usado en el flujo de reintento/aborto.",
+      "tags": [
+        "ai-pipeline",
+        "prompt",
+        "constant",
+        "configuration"
+      ],
+      "complexity": "simple",
+      "languageNotes": "El sha256 de este prompt forma parte de la clave de caché, de modo que cualquier revisión invalida automáticamente las salidas cacheadas."
+    },
+    {
+      "id": "document:packages/masonex/lib/src/ai/system_prompt.md",
+      "type": "document",
+      "name": "system_prompt.md",
+      "filePath": "packages/masonex/lib/src/ai/system_prompt.md",
+      "summary": "Versión en asset Markdown del prompt de sistema enviado a los proveedores de IA, que documenta el contexto de la herramienta, el contrato de entrada/salida y las reglas estrictas de respuesta.",
+      "tags": [
+        "documentation",
+        "prompt",
+        "ai-pipeline",
+        "asset"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/ai/validation/expect.dart",
+      "type": "file",
+      "name": "expect.dart",
+      "filePath": "packages/masonex/lib/src/ai/validation/expect.dart",
+      "summary": "Traduce una expectativa declarada por el autor del brick (p. ej. json, número, regex) a una descripción legible de la forma esperada de la salida de IA, usada en el contrato del prompt.",
+      "tags": [
+        "validation",
+        "ai-pipeline",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:packages/masonex/lib/src/ai/validation/expect.dart:expectedShapeFor",
+      "type": "function",
+      "name": "expectedShapeFor",
+      "filePath": "packages/masonex/lib/src/ai/validation/expect.dart",
+      "lineRange": [
+        5,
+        5
+      ],
+      "summary": "Devuelve la descripción textual de la forma de salida esperada a partir de la cláusula expect declarada y una pista del caso.",
+      "tags": [
+        "validation",
+        "ai-pipeline",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/ai/validation/post_processors.dart",
+      "type": "file",
+      "name": "post_processors.dart",
+      "filePath": "packages/masonex/lib/src/ai/validation/post_processors.dart",
+      "summary": "Post-procesadores aplicados a la salida cruda de la IA: elimina vallas de código Markdown, colapsa espacios en blanco y aplica transformaciones de capitalización (mediante ReCase).",
+      "tags": [
+        "validation",
+        "ai-pipeline",
+        "post-processing",
+        "utility",
+        "serialization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:packages/masonex/lib/src/ai/validation/post_processors.dart:stripFences",
+      "type": "function",
+      "name": "stripFences",
+      "filePath": "packages/masonex/lib/src/ai/validation/post_processors.dart",
+      "lineRange": [
+        8,
+        8
+      ],
+      "summary": "Elimina las vallas de bloque de código Markdown (```) que el modelo pueda haber añadido alrededor de su respuesta.",
+      "tags": [
+        "post-processing",
+        "ai-pipeline",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:packages/masonex/lib/src/ai/validation/post_processors.dart:applyCase",
+      "type": "function",
+      "name": "applyCase",
+      "filePath": "packages/masonex/lib/src/ai/validation/post_processors.dart",
+      "lineRange": [
+        22,
+        22
+      ],
+      "summary": "Aplica una transformación de capitalización con nombre (camelCase, snakeCase, etc.) a la entrada usando ReCase.",
+      "tags": [
+        "post-processing",
+        "ai-pipeline",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/ai/validation/validators.dart",
+      "type": "file",
+      "name": "validators.dart",
+      "filePath": "packages/masonex/lib/src/ai/validation/validators.dart",
+      "summary": "Valida la salida de la IA contra los filtros declarados en el pipeline (líneas, contenido, regex, valores enum, formato esperado) devolviendo un ValidationResult con la salida procesada o el motivo del fallo.",
+      "tags": [
+        "validation",
+        "ai-pipeline",
+        "result-type",
+        "post-processing"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Usa dart:convert para validar JSON y RegExp para comprobaciones de formato; el patrón ValidationResult.ok/fail modela el éxito o el rechazo."
+    },
+    {
+      "id": "class:packages/masonex/lib/src/ai/validation/validators.dart:ValidationResult",
+      "type": "class",
+      "name": "ValidationResult",
+      "filePath": "packages/masonex/lib/src/ai/validation/validators.dart",
+      "lineRange": [
+        9,
+        21
+      ],
+      "summary": "Tipo resultado de la validación con constructores ok (con la salida procesada) y fail (con el motivo del rechazo).",
+      "tags": [
+        "validation",
+        "result-type",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:packages/masonex/lib/src/ai/validation/validators.dart:validateAiOutput",
+      "type": "function",
+      "name": "validateAiOutput",
+      "filePath": "packages/masonex/lib/src/ai/validation/validators.dart",
+      "lineRange": [
+        25,
+        25
+      ],
+      "summary": "Valida la salida de la IA aplicando secuencialmente los filtros declarados (líneas, contenido, regex, valores permitidos, formato esperado) y devuelve un ValidationResult.",
+      "tags": [
+        "validation",
+        "ai-pipeline",
+        "result-type"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/annotations.dart",
+      "type": "file",
+      "name": "annotations.dart",
+      "filePath": "packages/masonex/lib/src/annotations.dart",
+      "summary": "Define las anotaciones de generación de plantillas (GenerateBefore, GenerateAfter, GenerationMerge) que permiten declarar dependencias de orden y estrategias de fusión entre generaciones identificadas por id.",
+      "tags": [
+        "annotations",
+        "type-definition",
+        "template-engine",
+        "metadata"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/masonex/lib/src/annotations.dart:GenerateBefore",
+      "type": "class",
+      "name": "GenerateBefore",
+      "filePath": "packages/masonex/lib/src/annotations.dart",
+      "lineRange": [
+        5,
+        11
+      ],
+      "summary": "Anotación que indica que una generación debe ejecutarse antes de otra identificada por su id.",
+      "tags": [
+        "annotations",
+        "metadata",
+        "template-engine"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/masonex/lib/src/annotations.dart:GenerateAfter",
+      "type": "class",
+      "name": "GenerateAfter",
+      "filePath": "packages/masonex/lib/src/annotations.dart",
+      "lineRange": [
+        17,
+        23
+      ],
+      "summary": "Anotación que indica que una generación debe ejecutarse después de otra identificada por su id.",
+      "tags": [
+        "annotations",
+        "metadata",
+        "template-engine"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/masonex/lib/src/annotations.dart:GenerationMerge",
+      "type": "class",
+      "name": "GenerationMerge",
+      "filePath": "packages/masonex/lib/src/annotations.dart",
+      "lineRange": [
+        28,
+        34
+      ],
+      "summary": "Anotación que declara la estrategia de fusión a aplicar para una generación identificada por id.",
+      "tags": [
+        "annotations",
+        "metadata",
+        "template-engine"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/brick_compatibility.dart",
+      "type": "file",
+      "name": "brick_compatibility.dart",
+      "filePath": "packages/masonex/lib/src/brick_compatibility.dart",
+      "summary": "Función auxiliar que determina si un brick es compatible con masonex comparando la restricción de versión declarada en su brick.yaml con la versión soportada.",
+      "tags": [
+        "utility",
+        "compatibility",
+        "versioning",
+        "brick"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:packages/masonex/lib/src/brick_compatibility.dart:isBrickCompatibleWithMasonex",
+      "type": "function",
+      "name": "isBrickCompatibleWithMasonex",
+      "filePath": "packages/masonex/lib/src/brick_compatibility.dart",
+      "lineRange": [
+        5,
+        5
+      ],
+      "summary": "Comprueba si la restricción de versión de masonex declarada en el brick.yaml admite la versión actual.",
+      "tags": [
+        "utility",
+        "compatibility",
+        "versioning"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/brick_yaml.dart",
+      "type": "file",
+      "name": "brick_yaml.dart",
+      "filePath": "packages/masonex/lib/src/brick_yaml.dart",
+      "summary": "Modelo de datos serializable del manifiesto brick.yaml (nombre, descripción, versión, entorno, variables y generaciones in-file) con conversores JSON personalizados para variables y entorno.",
+      "tags": [
+        "data-model",
+        "serialization",
+        "brick",
+        "json",
+        "manifest"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Usa json_annotation con código generado (part 'brick_yaml.g.dart') e implementa JsonConverter personalizados (VarsConverter, BrickEnvironmentConverter) para tipos no triviales."
+    },
+    {
+      "id": "class:packages/masonex/lib/src/brick_yaml.dart:BrickYaml",
+      "type": "class",
+      "name": "BrickYaml",
+      "filePath": "packages/masonex/lib/src/brick_yaml.dart",
+      "lineRange": [
+        14,
+        109
+      ],
+      "summary": "Representación del manifiesto brick.yaml: metadatos del brick, entorno, variables y generaciones in-file, con serialización JSON y copyWith.",
+      "tags": [
+        "data-model",
+        "serialization",
+        "brick",
+        "manifest"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:packages/masonex/lib/src/brick_yaml.dart:BrickVariableType",
+      "type": "class",
+      "name": "BrickVariableType",
+      "filePath": "packages/masonex/lib/src/brick_yaml.dart",
+      "lineRange": [
+        112,
+        135
+      ],
+      "summary": "Enumeración de los tipos de variable admitidos en un brick (array, number, string, boolean, enumeration, list).",
+      "tags": [
+        "data-model",
+        "type-definition",
+        "brick"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/masonex/lib/src/brick_yaml.dart:BrickVariableProperties",
+      "type": "class",
+      "name": "BrickVariableProperties",
+      "filePath": "packages/masonex/lib/src/brick_yaml.dart",
+      "lineRange": [
+        142,
+        282
+      ],
+      "summary": "Propiedades de una variable de brick (tipo, descripción, valores por defecto, prompt, valores permitidos y separador) con serialización JSON.",
+      "tags": [
+        "data-model",
+        "serialization",
+        "brick"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:packages/masonex/lib/src/brick_yaml.dart:VarsConverter",
+      "type": "class",
+      "name": "VarsConverter",
+      "filePath": "packages/masonex/lib/src/brick_yaml.dart",
+      "lineRange": [
+        287,
+        318
+      ],
+      "summary": "JsonConverter personalizado que serializa y deserializa el mapa de variables del brick hacia/desde BrickVariableProperties.",
+      "tags": [
+        "serialization",
+        "json-converter",
+        "brick"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/masonex/lib/src/brick_yaml.dart:BrickEnvironment",
+      "type": "class",
+      "name": "BrickEnvironment",
+      "filePath": "packages/masonex/lib/src/brick_yaml.dart",
+      "lineRange": [
+        325,
+        346
+      ],
+      "summary": "Sección de entorno del brick.yaml que declara la restricción de versión de masonex requerida.",
+      "tags": [
+        "data-model",
+        "serialization",
+        "brick",
+        "versioning"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/masonex/lib/src/brick_yaml.dart:BrickEnvironmentConverter",
+      "type": "class",
+      "name": "BrickEnvironmentConverter",
+      "filePath": "packages/masonex/lib/src/brick_yaml.dart",
+      "lineRange": [
+        349,
+        363
+      ],
+      "summary": "JsonConverter personalizado para serializar y deserializar la sección environment del brick.yaml.",
+      "tags": [
+        "serialization",
+        "json-converter",
+        "brick"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/interactive_recovery.dart",
+      "target": "file:packages/masonex/lib/src/ai/errors.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/interactive_recovery.dart",
+      "target": "file:packages/masonex/lib/src/ai/i18n.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/interactive_recovery.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/config_yaml.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/interactive_setup.dart",
+      "target": "file:packages/masonex/lib/src/ai/i18n.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/interactive_setup.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/config_yaml.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/interactive_setup.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/registry.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/invocation.dart",
+      "target": "class:packages/masonex/lib/src/ai/provider/invocation.dart:AiInvocation",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/invocation.dart",
+      "target": "class:packages/masonex/lib/src/ai/provider/invocation.dart:AiInvocationResult",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/invocation.dart",
+      "target": "class:packages/masonex/lib/src/ai/provider/invocation.dart:AiInvocation",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/invocation.dart",
+      "target": "class:packages/masonex/lib/src/ai/provider/invocation.dart:AiInvocationResult",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/registry.dart",
+      "target": "function:packages/masonex/lib/src/ai/provider/registry.dart:buildAdapter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/registry.dart",
+      "target": "function:packages/masonex/lib/src/ai/provider/registry.dart:defaultConfigFor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/registry.dart",
+      "target": "function:packages/masonex/lib/src/ai/provider/registry.dart:buildAdapter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/registry.dart",
+      "target": "function:packages/masonex/lib/src/ai/provider/registry.dart:defaultConfigFor",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/registry.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/adapter.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/registry.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/builtin/aider.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/registry.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/builtin/claude.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/registry.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/builtin/codex.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/registry.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/builtin/cursor_agent.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/registry.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/builtin/custom.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/registry.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/builtin/gemini.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/registry.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/builtin/ollama.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/registry.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/config_yaml.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/provider/registry.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/descriptor.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:packages/masonex/lib/src/ai/provider/registry.dart:buildAdapter",
+      "target": "class:packages/masonex/lib/src/ai/provider/builtin/claude.dart:ClaudeProviderAdapter",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:packages/masonex/lib/src/ai/provider/registry.dart:buildAdapter",
+      "target": "class:packages/masonex/lib/src/ai/provider/builtin/gemini.dart:GeminiProviderAdapter",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:packages/masonex/lib/src/ai/provider/registry.dart:buildAdapter",
+      "target": "class:packages/masonex/lib/src/ai/provider/builtin/codex.dart:CodexProviderAdapter",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:packages/masonex/lib/src/ai/provider/registry.dart:buildAdapter",
+      "target": "class:packages/masonex/lib/src/ai/provider/builtin/cursor_agent.dart:CursorAgentProviderAdapter",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:packages/masonex/lib/src/ai/provider/registry.dart:buildAdapter",
+      "target": "class:packages/masonex/lib/src/ai/provider/builtin/aider.dart:AiderProviderAdapter",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:packages/masonex/lib/src/ai/provider/registry.dart:buildAdapter",
+      "target": "class:packages/masonex/lib/src/ai/provider/builtin/ollama.dart:OllamaProviderAdapter",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:packages/masonex/lib/src/ai/provider/registry.dart:buildAdapter",
+      "target": "class:packages/masonex/lib/src/ai/provider/builtin/custom.dart:CustomProviderAdapter",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "document:packages/masonex/lib/src/ai/system_prompt.md",
+      "target": "file:packages/masonex/lib/src/ai/system_prompt.dart",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/validation/expect.dart",
+      "target": "function:packages/masonex/lib/src/ai/validation/expect.dart:expectedShapeFor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/validation/expect.dart",
+      "target": "function:packages/masonex/lib/src/ai/validation/expect.dart:expectedShapeFor",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/validation/post_processors.dart",
+      "target": "function:packages/masonex/lib/src/ai/validation/post_processors.dart:stripFences",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/validation/post_processors.dart",
+      "target": "function:packages/masonex/lib/src/ai/validation/post_processors.dart:applyCase",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/validation/post_processors.dart",
+      "target": "function:packages/masonex/lib/src/ai/validation/post_processors.dart:stripFences",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/validation/post_processors.dart",
+      "target": "function:packages/masonex/lib/src/ai/validation/post_processors.dart:applyCase",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/validation/post_processors.dart",
+      "target": "file:packages/masonex/lib/src/recase.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/validation/validators.dart",
+      "target": "class:packages/masonex/lib/src/ai/validation/validators.dart:ValidationResult",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/validation/validators.dart",
+      "target": "function:packages/masonex/lib/src/ai/validation/validators.dart:validateAiOutput",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/validation/validators.dart",
+      "target": "class:packages/masonex/lib/src/ai/validation/validators.dart:ValidationResult",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/validation/validators.dart",
+      "target": "function:packages/masonex/lib/src/ai/validation/validators.dart:validateAiOutput",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/ai/validation/validators.dart",
+      "target": "file:packages/masonex/lib/src/ai/pipeline/pipeline_node.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/annotations.dart",
+      "target": "class:packages/masonex/lib/src/annotations.dart:GenerateBefore",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/annotations.dart",
+      "target": "class:packages/masonex/lib/src/annotations.dart:GenerateAfter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/annotations.dart",
+      "target": "class:packages/masonex/lib/src/annotations.dart:GenerationMerge",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/annotations.dart",
+      "target": "class:packages/masonex/lib/src/annotations.dart:GenerateBefore",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/annotations.dart",
+      "target": "class:packages/masonex/lib/src/annotations.dart:GenerateAfter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/annotations.dart",
+      "target": "class:packages/masonex/lib/src/annotations.dart:GenerationMerge",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/brick_compatibility.dart",
+      "target": "function:packages/masonex/lib/src/brick_compatibility.dart:isBrickCompatibleWithMasonex",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/brick_compatibility.dart",
+      "target": "function:packages/masonex/lib/src/brick_compatibility.dart:isBrickCompatibleWithMasonex",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/brick_compatibility.dart",
+      "target": "file:packages/masonex/lib/masonex.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/brick_yaml.dart",
+      "target": "class:packages/masonex/lib/src/brick_yaml.dart:BrickYaml",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/brick_yaml.dart",
+      "target": "class:packages/masonex/lib/src/brick_yaml.dart:BrickVariableType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/brick_yaml.dart",
+      "target": "class:packages/masonex/lib/src/brick_yaml.dart:BrickVariableProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/brick_yaml.dart",
+      "target": "class:packages/masonex/lib/src/brick_yaml.dart:VarsConverter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/brick_yaml.dart",
+      "target": "class:packages/masonex/lib/src/brick_yaml.dart:BrickEnvironment",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/brick_yaml.dart",
+      "target": "class:packages/masonex/lib/src/brick_yaml.dart:BrickEnvironmentConverter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/brick_yaml.dart",
+      "target": "class:packages/masonex/lib/src/brick_yaml.dart:BrickYaml",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/brick_yaml.dart",
+      "target": "class:packages/masonex/lib/src/brick_yaml.dart:BrickVariableType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/brick_yaml.dart",
+      "target": "class:packages/masonex/lib/src/brick_yaml.dart:BrickVariableProperties",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/brick_yaml.dart",
+      "target": "class:packages/masonex/lib/src/brick_yaml.dart:VarsConverter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/brick_yaml.dart",
+      "target": "class:packages/masonex/lib/src/brick_yaml.dart:BrickEnvironment",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/brick_yaml.dart",
+      "target": "class:packages/masonex/lib/src/brick_yaml.dart:BrickEnvironmentConverter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/brick_yaml.dart",
+      "target": "file:packages/masonex/lib/src/brick_yaml.g.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

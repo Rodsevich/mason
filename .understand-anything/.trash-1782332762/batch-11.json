@@ -1,0 +1,62 @@
+{
+  "nodes": [
+    {
+      "id": "document:bricks/hello/CHANGELOG.md",
+      "type": "document",
+      "name": "CHANGELOG.md",
+      "filePath": "bricks/hello/CHANGELOG.md",
+      "summary": "Registro de cambios del brick de ejemplo 'hello', con dos entradas de versión (0.1.0+1 inicial y 0.1.0+2 que actualiza a masonex ^0.1.0).",
+      "tags": ["documentation", "changelog", "brick", "versioning"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:bricks/hello/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "bricks/hello/README.md",
+      "summary": "Documentación introductoria del brick de ejemplo 'hello', un brick 'hello world' generado con el CLI de Mason que sirve de plantilla básica de referencia.",
+      "tags": ["documentation", "brick", "example", "entry-point"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:bricks/hello/brick.yaml",
+      "type": "config",
+      "name": "brick.yaml",
+      "filePath": "bricks/hello/brick.yaml",
+      "summary": "Manifiesto del brick de ejemplo 'hello' que declara nombre, versión, entorno mason requerido y la variable de plantilla 'name' (con tipo, descripción, valor por defecto y prompt interactivo).",
+      "tags": ["configuration", "brick", "template", "manifest"],
+      "complexity": "simple",
+      "languageNotes": "El bloque 'vars' define las variables que el motor de plantillas de mason solicita al usuario y sustituye en los archivos del brick durante la generación."
+    }
+  ],
+  "edges": [
+    {
+      "source": "config:bricks/hello/brick.yaml",
+      "target": "document:bricks/hello/README.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "config:bricks/hello/brick.yaml",
+      "target": "document:bricks/hello/CHANGELOG.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:bricks/hello/README.md",
+      "target": "config:bricks/hello/brick.yaml",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:bricks/hello/CHANGELOG.md",
+      "target": "config:bricks/hello/brick.yaml",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

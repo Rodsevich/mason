@@ -1,0 +1,115 @@
+{
+  "nodes": [
+    {
+      "id": "document:packages/masonex/doc/ai/providers/aider.md",
+      "type": "document",
+      "name": "aider.md",
+      "filePath": "packages/masonex/doc/ai/providers/aider.md",
+      "summary": "Documenta la integración del proveedor de IA `aider` en masonex: requisitos, comando de invocación por defecto (pasa el envelope del usuario como argumento de `--message-file`) y notas sobre el uso de `--yes-always` para evitar prompts de commit de git.",
+      "tags": ["documentation", "ai-provider", "configuration", "cli-integration"],
+      "complexity": "simple",
+      "languageNotes": "Doc de proveedor con la misma plantilla que sus hermanos (Requirements / Default invocation / Notes / Verifying); el bloque YAML describe la entrada de `providers.yaml`."
+    },
+    {
+      "id": "document:packages/masonex/doc/ai/providers/claude.md",
+      "type": "document",
+      "name": "claude.md",
+      "filePath": "packages/masonex/doc/ai/providers/claude.md",
+      "summary": "Documenta la integración del proveedor `claude` (Anthropic Claude Code CLI) en masonex: requisitos, invocación por defecto que pasa el prompt del usuario por stdin y el system prompt vía `--append-system-prompt`, verificación con `masonex provider test` y errores comunes.",
+      "tags": ["documentation", "ai-provider", "configuration", "cli-integration", "troubleshooting"],
+      "complexity": "simple",
+      "languageNotes": "Incluye una tabla de errores comunes (símtoma / causa) ausente en los docs de proveedores más simples; el formato de salida se fuerza a `text`."
+    },
+    {
+      "id": "document:packages/masonex/doc/ai/providers/codex.md",
+      "type": "document",
+      "name": "codex.md",
+      "filePath": "packages/masonex/doc/ai/providers/codex.md",
+      "summary": "Documenta la integración del proveedor `codex` (OpenAI Codex CLI) en masonex: requisitos, invocación por defecto vía stdin y la técnica de anteponer las instrucciones de sistema con marcadores `<<MASONEX_SYSTEM>>` al no exponer la CLI un flag de system prompt.",
+      "tags": ["documentation", "ai-provider", "configuration", "cli-integration"],
+      "complexity": "simple",
+      "languageNotes": "Advierte que la CLI de `codex` cambia con frecuencia y recomienda editar el `cmd` en `~/.masonex/providers.yaml`."
+    },
+    {
+      "id": "document:packages/masonex/doc/ai/providers/cursor-agent.md",
+      "type": "document",
+      "name": "cursor-agent.md",
+      "filePath": "packages/masonex/doc/ai/providers/cursor-agent.md",
+      "summary": "Documenta la integración del proveedor `cursor-agent` (CLI de agente de Cursor) en masonex: requisitos e invocación por defecto que escribe el envelope del usuario en un archivo temporal pasado como último argumento posicional, con el system prompt antepuesto mediante un marcador.",
+      "tags": ["documentation", "ai-provider", "configuration", "cli-integration"],
+      "complexity": "simple",
+      "languageNotes": "Usa `pass_prompt: tmpfile`; el doc más corto del conjunto, sin sección de notas ni de errores."
+    },
+    {
+      "id": "document:packages/masonex/doc/ai/providers/gemini.md",
+      "type": "document",
+      "name": "gemini.md",
+      "filePath": "packages/masonex/doc/ai/providers/gemini.md",
+      "summary": "Documenta la integración del proveedor `gemini` (Google Gemini CLI) en masonex: requisitos de autenticación, invocación por defecto que pasa el envelope vía archivo temporal y el system prompt mediante `--system-instruction`, además de una tabla de errores comunes.",
+      "tags": ["documentation", "ai-provider", "configuration", "cli-integration", "troubleshooting"],
+      "complexity": "simple",
+      "languageNotes": "Es de los pocos proveedores con un flag nativo de system prompt (`--system-instruction`); incluye tabla de errores comunes."
+    },
+    {
+      "id": "document:packages/masonex/doc/ai/providers/ollama.md",
+      "type": "document",
+      "name": "ollama.md",
+      "filePath": "packages/masonex/doc/ai/providers/ollama.md",
+      "summary": "Documenta la integración del proveedor local `ollama` en masonex: requisitos (daemon `ollama serve` y un modelo descargado), invocación por defecto vía stdin, personalización del modelo en `~/.masonex/providers.yaml` y notas sobre el manejo del system prompt y los timeouts más altos para hardware local.",
+      "tags": ["documentation", "ai-provider", "configuration", "cli-integration", "local-llm"],
+      "complexity": "simple",
+      "languageNotes": "Único proveedor local del conjunto; usa el timeout más alto (240s) y sugiere la API HTTP compatible con OpenAI vía un proveedor `custom` para un manejo estricto del system prompt."
+    }
+  ],
+  "edges": [
+    {
+      "source": "document:packages/masonex/doc/ai/providers/claude.md",
+      "target": "document:packages/masonex/doc/ai/providers/aider.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/doc/ai/providers/claude.md",
+      "target": "document:packages/masonex/doc/ai/providers/codex.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/doc/ai/providers/claude.md",
+      "target": "document:packages/masonex/doc/ai/providers/cursor-agent.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/doc/ai/providers/claude.md",
+      "target": "document:packages/masonex/doc/ai/providers/gemini.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/doc/ai/providers/claude.md",
+      "target": "document:packages/masonex/doc/ai/providers/ollama.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/doc/ai/providers/aider.md",
+      "target": "document:packages/masonex/doc/ai/providers/codex.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/doc/ai/providers/gemini.md",
+      "target": "document:packages/masonex/doc/ai/providers/ollama.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

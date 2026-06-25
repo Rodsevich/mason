@@ -1,0 +1,16 @@
+{
+  "projectRoot": "/Users/nicolas.rodsevich/src/mason",
+  "batchFiles": [
+    {"path": "extensions/vscode/src/commands/index.ts", "language": "typescript", "sizeLines": 5, "fileCategory": "code"},
+    {"path": "extensions/vscode/src/events/index.ts", "language": "typescript", "sizeLines": 1, "fileCategory": "code"},
+    {"path": "extensions/vscode/src/extension.ts", "language": "typescript", "sizeLines": 32, "fileCategory": "code"}
+  ],
+  "batchImportData": {
+    "extensions/vscode/src/commands/index.ts": [],
+    "extensions/vscode/src/events/index.ts": [],
+    "extensions/vscode/src/extension.ts": [
+      "extensions/vscode/src/commands/index.ts",
+      "extensions/vscode/src/events/index.ts"
+    ]
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "nodes": [
+    {
+      "id": "document:packages/masonex/.post_gen.txt",
+      "type": "document",
+      "name": ".post_gen.txt",
+      "filePath": "packages/masonex/.post_gen.txt",
+      "summary": "Archivo de salida de una sola línea generado por un hook post_gen de un brick (contiene 'post_gen: dash'); es un artefacto de ejemplo/prueba, no documentación funcional del paquete.",
+      "tags": ["documentation", "fixture", "generated-output"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/CHANGELOG.md",
+      "type": "document",
+      "name": "CHANGELOG.md",
+      "filePath": "packages/masonex/CHANGELOG.md",
+      "summary": "Registro de cambios del paquete masonex con 123 versiones documentadas, desde 0.0.1-dev.1 hasta 0.3.0-dev.2, detallando nuevas funcionalidades como el modo placeholder para bricks Dart, protección de datos binarios y sintaxis de plantillas extendida.",
+      "tags": ["documentation", "changelog", "release-notes", "versioning"],
+      "complexity": "complex",
+      "languageNotes": "Sigue el formato convencional de un changelog con encabezados de nivel 1 por versión semántica (SemVer con sufijos -dev)."
+    },
+    {
+      "id": "document:packages/masonex/GREETINGS.md",
+      "type": "document",
+      "name": "GREETINGS.md",
+      "filePath": "packages/masonex/GREETINGS.md",
+      "summary": "Archivo de una sola línea ('Hi Dash!') generado como salida del brick 'greeting' de ejemplo; es un fixture de demostración del proceso de generación, no documentación del paquete.",
+      "tags": ["documentation", "fixture", "generated-output"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "packages/masonex/README.md",
+      "summary": "Documentación principal del paquete masonex que explica el proceso de generación de archivos, los prefijos avanzados de nombres de archivo (merge, overwrite, append, conditional, iterator), la lógica de fusión de Dart, las generaciones in-file con anotaciones y ejemplos de instalación y uso.",
+      "tags": ["documentation", "entry-point", "overview", "usage-guide"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:packages/masonex/analysis_options.yaml",
+      "type": "config",
+      "name": "analysis_options.yaml",
+      "filePath": "packages/masonex/analysis_options.yaml",
+      "summary": "Configuración del analizador estático de Dart que hereda de las reglas de lint raíz del monorepo, excluye código generado y fixtures de test, y desactiva la regla no_leading_underscores_for_local_identifiers.",
+      "tags": ["configuration", "linting", "dart", "static-analysis"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:packages/masonex/build.yaml",
+      "type": "config",
+      "name": "build.yaml",
+      "filePath": "packages/masonex/build.yaml",
+      "summary": "Configuración de build_runner que registra el builder 'inFileGenerationBuilder' (desde package:masonex/builders.dart) para escanear el código y producir inFileGenerations.json, habilitando las generaciones in-file basadas en anotaciones.",
+      "tags": ["configuration", "build-system", "code-generation", "dart"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:packages/masonex/dart_test.yaml",
+      "type": "config",
+      "name": "dart_test.yaml",
+      "filePath": "packages/masonex/dart_test.yaml",
+      "summary": "Configuración del runner de tests de Dart que establece un timeout generoso de 120s para los tests de integración (que clonan bricks git y compilan hooks) y define el tag 'upstream-compat' como omitido por incompatibilidad con la versión upstream de mason.",
+      "tags": ["configuration", "testing", "dart", "test-config"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:packages/masonex/masonex-lock.json",
+      "type": "config",
+      "name": "masonex-lock.json",
+      "filePath": "packages/masonex/masonex-lock.json",
+      "summary": "Archivo de bloqueo (lockfile) generado por masonex que fija las versiones y fuentes resueltas de los bricks registrados (array_no_choices, greeting 0.1.0+2 y widget vía git con ref fijo).",
+      "tags": ["configuration", "lockfile", "dependency-management", "generated"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:packages/masonex/masonex.yaml",
+      "type": "config",
+      "name": "masonex.yaml",
+      "filePath": "packages/masonex/masonex.yaml",
+      "summary": "Configuración de bricks del paquete masonex que declara las plantillas disponibles (documentation, greeting, todos, widget, array_no_choices) y sus orígenes mediante rutas locales, referencias git o versiones publicadas.",
+      "tags": ["configuration", "bricks", "template-registry", "masonex"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/out.txt",
+      "type": "document",
+      "name": "out.txt",
+      "filePath": "packages/masonex/out.txt",
+      "summary": "Volcado de la salida de una ejecución de la suite de tests del comando 'masonex make' (make_test.dart), con códigos ANSI, progreso de los tests y fallos de aserción capturados; es un artefacto de depuración, no documentación funcional.",
+      "tags": ["documentation", "test-output", "log", "debug-artifact"],
+      "complexity": "complex"
+    },
+    {
+      "id": "config:packages/masonex/pubspec.yaml",
+      "type": "config",
+      "name": "pubspec.yaml",
+      "filePath": "packages/masonex/pubspec.yaml",
+      "summary": "Manifiesto del paquete masonex (v0.3.0-dev.2) que declara su descripción como extensión de mason, el ejecutable 'masonex', el SDK de Dart >=3.11.0 y dependencias clave como analyzer, mustachex, source_gen, mason_logger, args y build.",
+      "tags": ["configuration", "dependency-management", "dart", "package-manifest"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:packages/masonex/pubspec_overrides.yaml",
+      "type": "config",
+      "name": "pubspec_overrides.yaml",
+      "filePath": "packages/masonex/pubspec_overrides.yaml",
+      "summary": "Sobrescrituras de dependencias para el desarrollo en el monorepo melos, redirigiendo mason_logger y mustachex a sus paquetes locales (../mason_logger y ../mustachex) en lugar de las versiones publicadas.",
+      "tags": ["configuration", "dependency-management", "monorepo", "dart"],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "config:packages/masonex/pubspec.yaml",
+      "target": "file:packages/masonex/lib/masonex.dart",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:packages/masonex/pubspec.yaml",
+      "target": "file:packages/masonex/bin/masonex.dart",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:packages/masonex/pubspec_overrides.yaml",
+      "target": "config:packages/masonex/pubspec.yaml",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "config:packages/masonex/analysis_options.yaml",
+      "target": "file:packages/masonex/lib/masonex.dart",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:packages/masonex/build.yaml",
+      "target": "file:packages/masonex/lib/builders.dart",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:packages/masonex/dart_test.yaml",
+      "target": "file:packages/masonex/lib/masonex.dart",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "document:packages/masonex/README.md",
+      "target": "file:packages/masonex/lib/masonex.dart",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/README.md",
+      "target": "file:packages/masonex/bin/masonex.dart",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "config:packages/masonex/masonex.yaml",
+      "target": "config:packages/masonex/masonex-lock.json",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

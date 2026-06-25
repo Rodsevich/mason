@@ -1,0 +1,14 @@
+{
+  "projectRoot": "/Users/nicolas.rodsevich/src/mason",
+  "batchFiles": [
+    {"path": "packages/masonex/test/fixtures/make/todos/todos/todo_CODE_todo.md", "language": "markdown", "sizeLines": 2, "fileCategory": "docs"},
+    {"path": "packages/masonex/test/fixtures/make/todos/todos/todo_EAT_todo.md", "language": "markdown", "sizeLines": 2, "fileCategory": "docs"},
+    {"path": "packages/masonex/test/fixtures/make/todos/todos/todo_SLEEP_todo.md", "language": "markdown", "sizeLines": 2, "fileCategory": "docs"}
+  ],
+  "batchImportData": {
+    "packages/masonex/test/fixtures/make/todos/todos/todo_CODE_todo.md": [],
+    "packages/masonex/test/fixtures/make/todos/todos/todo_EAT_todo.md": [],
+    "packages/masonex/test/fixtures/make/todos/todos/todo_SLEEP_todo.md": []
+  },
+  "batchImportData_neighborMap": {}
+}

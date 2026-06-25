@@ -1,0 +1,15 @@
+{
+  "projectRoot": "/Users/nicolas.rodsevich/src/mason",
+  "batchFiles": [
+    {"path": "extensions/vscode/CHANGELOG.md", "language": "markdown", "sizeLines": 66, "fileCategory": "docs"},
+    {"path": "extensions/vscode/README.md", "language": "markdown", "sizeLines": 17, "fileCategory": "docs"},
+    {"path": "extensions/vscode/package.json", "language": "json", "sizeLines": 130, "fileCategory": "config"},
+    {"path": "extensions/vscode/tsconfig.json", "language": "json", "sizeLines": 13, "fileCategory": "config"}
+  ],
+  "batchImportData": {
+    "extensions/vscode/CHANGELOG.md": [],
+    "extensions/vscode/README.md": [],
+    "extensions/vscode/package.json": [],
+    "extensions/vscode/tsconfig.json": []
+  }
+}

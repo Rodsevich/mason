@@ -1,0 +1,411 @@
+{
+  "nodes": [
+    {
+      "id": "file:packages/masonex/test/fixtures/relative_imports/hooks/pre_gen.dart",
+      "type": "file",
+      "name": "pre_gen.dart",
+      "filePath": "packages/masonex/test/fixtures/relative_imports/hooks/pre_gen.dart",
+      "summary": "Fixture de hook pre-generación que reexporta la función run desde src/main.dart para verificar el soporte de imports relativos dentro de los hooks de un brick.",
+      "tags": ["test-fixture", "hook", "brick", "event-handler"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:packages/masonex/test/fixtures/relative_imports/hooks/pubspec.yaml",
+      "type": "config",
+      "name": "pubspec.yaml",
+      "filePath": "packages/masonex/test/fixtures/relative_imports/hooks/pubspec.yaml",
+      "summary": "Pubspec del paquete de hooks de la fixture relative_imports, con dependencias y dependency_overrides usados al compilar los hooks durante los tests.",
+      "tags": ["test-fixture", "configuration", "pubspec", "dart"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/test/fixtures/relative_imports/hooks/src/main.dart",
+      "type": "file",
+      "name": "main.dart",
+      "filePath": "packages/masonex/test/fixtures/relative_imports/hooks/src/main.dart",
+      "summary": "Fuente compartida de la fixture relative_imports que define preGen y postGen, importada de forma relativa por los hooks pre_gen y post_gen del brick.",
+      "tags": ["test-fixture", "hook", "brick", "event-handler"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/test/fixtures/run_exception/__brick__/.gitkeep",
+      "type": "file",
+      "name": ".gitkeep",
+      "filePath": "packages/masonex/test/fixtures/run_exception/__brick__/.gitkeep",
+      "summary": "Marcador vacío que conserva el directorio __brick__ de la fixture run_exception en el control de versiones.",
+      "tags": ["test-fixture", "placeholder", "brick"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:packages/masonex/test/fixtures/run_exception/brick.yaml",
+      "type": "config",
+      "name": "brick.yaml",
+      "filePath": "packages/masonex/test/fixtures/run_exception/brick.yaml",
+      "summary": "Metadatos del brick de la fixture run_exception (name, description, version) usados para probar el manejo de excepciones lanzadas por un hook.",
+      "tags": ["test-fixture", "configuration", "brick", "brick-metadata"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/test/fixtures/run_exception/hooks/pre_gen.dart",
+      "type": "file",
+      "name": "pre_gen.dart",
+      "filePath": "packages/masonex/test/fixtures/run_exception/hooks/pre_gen.dart",
+      "summary": "Hook pre-generación de una sola línea que lanza una excepción a propósito para validar la propagación de errores en la ejecución de hooks.",
+      "tags": ["test-fixture", "hook", "brick", "error-handling"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:packages/masonex/test/fixtures/run_exception/hooks/pubspec.yaml",
+      "type": "config",
+      "name": "pubspec.yaml",
+      "filePath": "packages/masonex/test/fixtures/run_exception/hooks/pubspec.yaml",
+      "summary": "Pubspec del paquete de hooks de la fixture run_exception, con dependencias y dependency_overrides necesarios para compilar el hook que falla.",
+      "tags": ["test-fixture", "configuration", "pubspec", "dart"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/test/fixtures/unbundle/__brick__/GREETINGS.md",
+      "type": "document",
+      "name": "GREETINGS.md",
+      "filePath": "packages/masonex/test/fixtures/unbundle/__brick__/GREETINGS.md",
+      "summary": "Archivo de plantilla del brick unbundle usado como contenido a empaquetar y desempaquetar en los tests del comando unbundle.",
+      "tags": ["test-fixture", "documentation", "brick", "template"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:packages/masonex/test/fixtures/unbundle/brick.yaml",
+      "type": "config",
+      "name": "brick.yaml",
+      "filePath": "packages/masonex/test/fixtures/unbundle/brick.yaml",
+      "summary": "Metadatos y variables del brick de la fixture unbundle, usados para verificar el empaquetado y desempaquetado de bricks.",
+      "tags": ["test-fixture", "configuration", "brick", "brick-metadata"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/test/fixtures/unicode_hook/__brick__/.gitkeep",
+      "type": "file",
+      "name": ".gitkeep",
+      "filePath": "packages/masonex/test/fixtures/unicode_hook/__brick__/.gitkeep",
+      "summary": "Marcador vacío que conserva el directorio __brick__ de la fixture unicode_hook en el control de versiones.",
+      "tags": ["test-fixture", "placeholder", "brick"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:packages/masonex/test/fixtures/unicode_hook/brick.yaml",
+      "type": "config",
+      "name": "brick.yaml",
+      "filePath": "packages/masonex/test/fixtures/unicode_hook/brick.yaml",
+      "summary": "Metadatos del brick de la fixture unicode_hook, empleados para probar el manejo correcto de caracteres unicode dentro de los hooks.",
+      "tags": ["test-fixture", "configuration", "brick", "brick-metadata"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/test/fixtures/unicode_hook/hooks/pre_gen.dart",
+      "type": "file",
+      "name": "pre_gen.dart",
+      "filePath": "packages/masonex/test/fixtures/unicode_hook/hooks/pre_gen.dart",
+      "summary": "Hook pre-generación que imprime o procesa texto unicode para validar la codificación correcta durante la ejecución de hooks.",
+      "tags": ["test-fixture", "hook", "brick", "event-handler"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:packages/masonex/test/fixtures/unicode_hook/hooks/pubspec.yaml",
+      "type": "config",
+      "name": "pubspec.yaml",
+      "filePath": "packages/masonex/test/fixtures/unicode_hook/hooks/pubspec.yaml",
+      "summary": "Pubspec del paquete de hooks de la fixture unicode_hook, con dependencias y dependency_overrides para compilar el hook unicode.",
+      "tags": ["test-fixture", "configuration", "pubspec", "dart"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/test/helpers/get_brick_path.dart",
+      "type": "file",
+      "name": "get_brick_path.dart",
+      "filePath": "packages/masonex/test/helpers/get_brick_path.dart",
+      "summary": "Helper de tests que resuelve rutas a bricks, fixtures y bundles dentro del árbol de pruebas, centralizando el acceso a los recursos de prueba.",
+      "tags": ["test-helper", "utility", "path", "fixtures"],
+      "complexity": "moderate",
+      "languageNotes": "Funciones de utilidad puras que componen rutas con package:path para hacer los tests independientes del directorio de trabajo."
+    },
+    {
+      "id": "function:packages/masonex/test/helpers/get_brick_path.dart:getBrickPath",
+      "type": "function",
+      "name": "getBrickPath",
+      "filePath": "packages/masonex/test/helpers/get_brick_path.dart",
+      "lineRange": [8, 42],
+      "summary": "Resuelve la ruta absoluta de un brick de prueba a partir de su nombre.",
+      "tags": ["test-helper", "utility", "path"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:packages/masonex/test/helpers/get_brick_path.dart:getFixturePath",
+      "type": "function",
+      "name": "getFixturePath",
+      "filePath": "packages/masonex/test/helpers/get_brick_path.dart",
+      "lineRange": [43, 89],
+      "summary": "Construye la ruta a una fixture de prueba a partir de los segmentos de ruta dados.",
+      "tags": ["test-helper", "utility", "path", "fixtures"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:packages/masonex/test/helpers/get_brick_path.dart:getBundlePath",
+      "type": "function",
+      "name": "getBundlePath",
+      "filePath": "packages/masonex/test/helpers/get_brick_path.dart",
+      "lineRange": [90, 141],
+      "summary": "Resuelve la ruta a un bundle de prueba a partir de su nombre.",
+      "tags": ["test-helper", "utility", "path"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/test/src/brick_compatibility_test.dart",
+      "type": "file",
+      "name": "brick_compatibility_test.dart",
+      "filePath": "packages/masonex/test/src/brick_compatibility_test.dart",
+      "summary": "Suite de tests que verifica la lógica de compatibilidad de versiones entre un brick y masonex (isBrickCompatibleWithMasonex).",
+      "tags": ["test", "unit-test", "compatibility", "brick"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/test/src/brick_yaml_test.dart",
+      "type": "file",
+      "name": "brick_yaml_test.dart",
+      "filePath": "packages/masonex/test/src/brick_yaml_test.dart",
+      "summary": "Suite de tests para el modelo BrickYaml: serialización/deserialización JSON, igualdad de variables y conversores de entorno y tipos.",
+      "tags": ["test", "unit-test", "serialization", "data-model"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:packages/masonex/test/src/bricks_json_test.dart",
+      "type": "file",
+      "name": "bricks_json_test.dart",
+      "filePath": "packages/masonex/test/src/bricks_json_test.dart",
+      "summary": "Suite extensa de tests para BricksJson: caché de bricks, resolución de versiones, manejo de errores y persistencia del índice de bricks.",
+      "tags": ["test", "unit-test", "cache", "brick"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:packages/masonex/test/src/bundler_test.dart",
+      "type": "file",
+      "name": "bundler_test.dart",
+      "filePath": "packages/masonex/test/src/bundler_test.dart",
+      "summary": "Suite de tests del bundler que cubre el empaquetado (createBundle) y desempaquetado (unpackBundle) de bricks en distintos formatos.",
+      "tags": ["test", "unit-test", "bundler", "serialization"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:packages/masonex/test/src/complex_generation_test.dart",
+      "type": "file",
+      "name": "complex_generation_test.dart",
+      "filePath": "packages/masonex/test/src/complex_generation_test.dart",
+      "summary": "Tests de integración que ejercitan escenarios complejos de generación de archivos a través de la API pública de masonex y el generador.",
+      "tags": ["test", "integration-test", "generator", "code-generation"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/masonex/test/src/exception_test.dart",
+      "type": "file",
+      "name": "exception_test.dart",
+      "filePath": "packages/masonex/test/src/exception_test.dart",
+      "summary": "Suite de tests que valida las excepciones de masonex (MasonexException, BrickNotFoundException) y sus mensajes toString.",
+      "tags": ["test", "unit-test", "error-handling", "exception"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/test/src/generator_test.dart",
+      "type": "file",
+      "name": "generator_test.dart",
+      "filePath": "packages/masonex/test/src/generator_test.dart",
+      "summary": "Suite de tests más amplia del paquete que cubre MasonexGenerator, TemplateFile, resolución de conflictos y generación de archivos en el sistema.",
+      "tags": ["test", "unit-test", "generator", "code-generation"],
+      "complexity": "complex",
+      "languageNotes": "Usa mocks (_MockLogger) y una extension on File para normalizar saltos de línea al comparar archivos generados."
+    },
+    {
+      "id": "file:packages/masonex/test/src/git_test.dart",
+      "type": "file",
+      "name": "git_test.dart",
+      "filePath": "packages/masonex/test/src/git_test.dart",
+      "summary": "Suite breve de tests que verifica el wrapper Git encargado de ejecutar comandos git para clonar bricks remotos.",
+      "tags": ["test", "unit-test", "git", "process"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/test/src/hooks_test.dart",
+      "type": "file",
+      "name": "hooks_test.dart",
+      "filePath": "packages/masonex/test/src/hooks_test.dart",
+      "summary": "Suite de tests para GeneratorHooks: compilación, ejecución de pre/post gen y manejo de fallos de hooks (compilación, dependencias, ejecución).",
+      "tags": ["test", "unit-test", "hook", "error-handling"],
+      "complexity": "complex",
+      "languageNotes": "Define mocks (_MockLogger, _MockProgress) para aislar la lógica de hooks del logger real."
+    },
+    {
+      "id": "file:packages/masonex/test/src/mason_bundle_test.dart",
+      "type": "file",
+      "name": "mason_bundle_test.dart",
+      "filePath": "packages/masonex/test/src/mason_bundle_test.dart",
+      "summary": "Suite de tests para los modelos MasonexBundle y MasonexBundledFile: serialización JSON y conversión entre formatos de bundle universal y dart.",
+      "tags": ["test", "unit-test", "serialization", "data-model"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:packages/masonex/test/src/mason_lock_json_test.dart",
+      "type": "file",
+      "name": "mason_lock_json_test.dart",
+      "filePath": "packages/masonex/test/src/mason_lock_json_test.dart",
+      "summary": "Suite breve de tests para el modelo MasonexLockJson que valida la serialización JSON del archivo lock de bricks.",
+      "tags": ["test", "unit-test", "serialization", "data-model"],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:packages/masonex/test/helpers/get_brick_path.dart",
+      "target": "function:packages/masonex/test/helpers/get_brick_path.dart:getBrickPath",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/test/helpers/get_brick_path.dart",
+      "target": "function:packages/masonex/test/helpers/get_brick_path.dart:getFixturePath",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/test/helpers/get_brick_path.dart",
+      "target": "function:packages/masonex/test/helpers/get_brick_path.dart:getBundlePath",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/test/helpers/get_brick_path.dart",
+      "target": "function:packages/masonex/test/helpers/get_brick_path.dart:getBrickPath",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/test/helpers/get_brick_path.dart",
+      "target": "function:packages/masonex/test/helpers/get_brick_path.dart:getFixturePath",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/test/helpers/get_brick_path.dart",
+      "target": "function:packages/masonex/test/helpers/get_brick_path.dart:getBundlePath",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/test/fixtures/relative_imports/hooks/pre_gen.dart",
+      "target": "file:packages/masonex/test/fixtures/relative_imports/hooks/src/main.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:packages/masonex/test/fixtures/relative_imports/hooks/pubspec.yaml",
+      "target": "file:packages/masonex/test/fixtures/relative_imports/hooks/pre_gen.dart",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:packages/masonex/test/fixtures/run_exception/hooks/pubspec.yaml",
+      "target": "file:packages/masonex/test/fixtures/run_exception/hooks/pre_gen.dart",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:packages/masonex/test/fixtures/unicode_hook/hooks/pubspec.yaml",
+      "target": "file:packages/masonex/test/fixtures/unicode_hook/hooks/pre_gen.dart",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/masonex/lib/src/brick_compatibility.dart",
+      "target": "file:packages/masonex/test/src/brick_compatibility_test.dart",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/masonex/lib/src/brick_yaml.dart",
+      "target": "file:packages/masonex/test/src/brick_yaml_test.dart",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/masonex/lib/src/bricks_json.dart",
+      "target": "file:packages/masonex/test/src/bricks_json_test.dart",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/masonex/lib/src/bundler.dart",
+      "target": "file:packages/masonex/test/src/bundler_test.dart",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/masonex/lib/src/generator.dart",
+      "target": "file:packages/masonex/test/src/complex_generation_test.dart",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/masonex/lib/src/exception.dart",
+      "target": "file:packages/masonex/test/src/exception_test.dart",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/masonex/lib/src/generator.dart",
+      "target": "file:packages/masonex/test/src/generator_test.dart",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/masonex/lib/src/git.dart",
+      "target": "file:packages/masonex/test/src/git_test.dart",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/masonex/lib/src/hooks.dart",
+      "target": "file:packages/masonex/test/src/hooks_test.dart",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/masonex/lib/src/mason_bundle.dart",
+      "target": "file:packages/masonex/test/src/mason_bundle_test.dart",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/masonex/lib/src/mason_lock_json.dart",
+      "target": "file:packages/masonex/test/src/mason_lock_json_test.dart",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

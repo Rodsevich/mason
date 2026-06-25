@@ -1,0 +1,71 @@
+{
+  "nodes": [
+    {
+      "id": "document:packages/mustachex/CHANGELOG.md",
+      "type": "document",
+      "name": "CHANGELOG.md",
+      "filePath": "packages/mustachex/CHANGELOG.md",
+      "summary": "Registro de cambios del paquete mustachex que documenta su evolución desde la versión 0.0.1 hasta la 2.0.0-dev.1, incluyendo el soporte de datos binarios y el fork de los paquetes mustache originales.",
+      "tags": ["documentation", "changelog", "versioning"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/mustachex/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "packages/mustachex/README.md",
+      "summary": "Documentación principal del paquete mustachex que describe el motor de plantillas extendido: recasing de variables, función de relleno de variables faltantes, guard hasFoo y soporte de datos binarios mediante processBytes.",
+      "tags": ["documentation", "entry-point", "overview", "template-engine"],
+      "complexity": "moderate",
+      "languageNotes": "El README usa bloques de código Dart y tablas Markdown para ilustrar las terminaciones de recasing (_snakeCase, _pascalCase, etc.) y el comportamiento del guard hasFoo según el tipo de valor."
+    },
+    {
+      "id": "config:packages/mustachex/analysis_options.yaml",
+      "type": "config",
+      "name": "analysis_options.yaml",
+      "filePath": "packages/mustachex/analysis_options.yaml",
+      "summary": "Configuración del analizador estático de Dart para el paquete mustachex, que define las reglas de linting aplicadas al código fuente del paquete.",
+      "tags": ["configuration", "dart", "linting", "static-analysis"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:packages/mustachex/pubspec.yaml",
+      "type": "config",
+      "name": "pubspec.yaml",
+      "filePath": "packages/mustachex/pubspec.yaml",
+      "summary": "Manifiesto del paquete mustachex (versión 2.0.0-dev.1) que declara sus dependencias (mustache_recase, path, quiver, recase, collection) y la restricción del SDK de Dart.",
+      "tags": ["configuration", "dart", "package-manifest", "dependencies"],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "document:packages/mustachex/README.md",
+      "target": "file:packages/mustachex/lib/mustachex.dart",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "config:packages/mustachex/analysis_options.yaml",
+      "target": "file:packages/mustachex/lib/mustachex.dart",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:packages/mustachex/pubspec.yaml",
+      "target": "file:packages/mustachex/lib/mustachex.dart",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "document:packages/mustachex/CHANGELOG.md",
+      "target": "config:packages/mustachex/pubspec.yaml",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

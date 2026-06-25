@@ -1,0 +1,33 @@
+{
+  "nodes": [
+    {
+      "id": "config:.github/FUNDING.yml",
+      "type": "config",
+      "name": "FUNDING.yml",
+      "filePath": ".github/FUNDING.yml",
+      "summary": "Configuración de GitHub Sponsors que declara al usuario 'felangel' como destinatario de patrocinios para el repositorio.",
+      "tags": ["configuration", "github", "funding", "metadata"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:.github/PULL_REQUEST_TEMPLATE.md",
+      "type": "document",
+      "name": "PULL_REQUEST_TEMPLATE.md",
+      "filePath": ".github/PULL_REQUEST_TEMPLATE.md",
+      "summary": "Plantilla de pull request de GitHub con secciones para estado, descripción y tipo de cambio, que guía a los contribuidores al abrir un PR.",
+      "tags": ["documentation", "github", "template", "contribution"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:.github/dependabot.yaml",
+      "type": "config",
+      "name": "dependabot.yaml",
+      "filePath": ".github/dependabot.yaml",
+      "summary": "Configuración de Dependabot que programa actualizaciones diarias de dependencias para GitHub Actions, los paquetes pub del monorepo (mason, mason_cli, mason_logger, mason_api) y la extensión npm de VS Code, agrupando todos los parches por ecosistema.",
+      "tags": ["configuration", "github", "dependency-management", "ci-cd", "automation"],
+      "complexity": "simple",
+      "languageNotes": "Usa la sintaxis de 'groups' de Dependabot v2 para consolidar todas las actualizaciones de cada directorio en un solo pull request por ecosistema."
+    }
+  ],
+  "edges": []
+}

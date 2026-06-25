@@ -1,0 +1,13 @@
+{
+  "projectRoot": "/Users/nicolas.rodsevich/src/mason",
+  "batchFiles": [
+    {"path": "bricks/greeting/CHANGELOG.md", "language": "markdown", "sizeLines": 3, "fileCategory": "docs"},
+    {"path": "bricks/greeting/README.md", "language": "markdown", "sizeLines": 19, "fileCategory": "docs"},
+    {"path": "bricks/greeting/brick.yaml", "language": "yaml", "sizeLines": 10, "fileCategory": "config"}
+  ],
+  "batchImportData": {
+    "bricks/greeting/CHANGELOG.md": [],
+    "bricks/greeting/README.md": [],
+    "bricks/greeting/brick.yaml": []
+  }
+}
