@@ -1,5 +1,6 @@
 import 'dart:io';
 
+import 'package:mason_logger/mason_logger.dart' as ansi;
 import 'package:masonex/masonex.dart';
 import 'package:masonex/src/cli/command_runner.dart';
 import 'package:mocktail/mocktail.dart';
@@ -99,15 +100,16 @@ bricks:
 
       verifyInOrder([
         () => logger.info(
-          '''├── ${styleBold.wrap('documentation')} 0.1.0+1 -> $documentationPath''',
+          '''├── ${ansi.styleBold.wrap('documentation')} 0.1.0+1 -> $documentationPath''',
         ),
         () => logger.info(
-          '''├── ${styleBold.wrap('greeting')} 0.1.0+2 -> registry.brickhub.dev''',
+          '''├── ${ansi.styleBold.wrap('greeting')} 0.1.0+2 -> registry.brickhub.dev''',
         ),
-        () =>
-            logger.info('├── ${styleBold.wrap('todos')} 0.1.0+1 -> $todosPath'),
         () => logger.info(
-          '''└── ${styleBold.wrap('widget')} 0.1.0+1 -> https://github.com/felangel/mason#997bc878c93534fad17d965be7cafe948a1dbb53''',
+          '├── ${ansi.styleBold.wrap('todos')} 0.1.0+1 -> $todosPath',
+        ),
+        () => logger.info(
+          '''└── ${ansi.styleBold.wrap('widget')} 0.1.0+1 -> https://github.com/felangel/mason#997bc878c93534fad17d965be7cafe948a1dbb53''',
         ),
       ]);
     });
@@ -153,13 +155,14 @@ bricks:
 
       verifyInOrder([
         () => logger.info(
-          '''├── ${styleBold.wrap('documentation')} 0.1.0+1 -> $documentationPath''',
+          '''├── ${ansi.styleBold.wrap('documentation')} 0.1.0+1 -> $documentationPath''',
         ),
         () => logger.info(
-          '''├── ${styleBold.wrap('hello_world')} 0.1.0+1 -> https://github.com/felangel/mason#997bc878c93534fad17d965be7cafe948a1dbb53''',
+          '''├── ${ansi.styleBold.wrap('hello_world')} 0.1.0+1 -> https://github.com/felangel/mason#997bc878c93534fad17d965be7cafe948a1dbb53''',
         ),
-        () =>
-            logger.info('└── ${styleBold.wrap('todos')} 0.1.0+1 -> $todosPath'),
+        () => logger.info(
+          '└── ${ansi.styleBold.wrap('todos')} 0.1.0+1 -> $todosPath',
+        ),
       ]);
     });
 
@@ -201,7 +204,7 @@ bricks:
 
       verify(
         () => logger.info(
-          '└── ${styleBold.wrap('greeting')} 0.1.0+1 -> $greetingPath',
+          '└── ${ansi.styleBold.wrap('greeting')} 0.1.0+1 -> $greetingPath',
         ),
       ).called(1);
     });

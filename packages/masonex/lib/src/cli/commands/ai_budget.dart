@@ -2,6 +2,7 @@
 
 import 'dart:io';
 
+import 'package:mason_logger/mason_logger.dart' as ansi;
 import 'package:masonex/masonex.dart';
 import 'package:masonex/src/ai/ai.dart';
 import 'package:masonex/src/cli/command.dart';
@@ -98,7 +99,7 @@ class AiBudgetCommand extends MasonexCommand {
         // System prompt + envelope ≈ what the model sees (input only).
         final inputChars = aiSystemPrompt.length + xml.length;
         final estTokens = (inputChars / 4).round();
-        final flag = estTokens > budget ? red.wrap(' OVER!') : '';
+        final flag = estTokens > budget ? ansi.red.wrap(' OVER!') : '';
         flagged += estTokens > budget ? 1 : 0;
         logger.info(
           '${estTokens.toString().padLeft(7)} tok  $id$flag',

@@ -1,6 +1,7 @@
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:mason_logger/mason_logger.dart' as ansi;
 import 'package:masonex/masonex.dart';
 import 'package:masonex/src/cli/command.dart';
 import 'package:path/path.dart' as path;
@@ -154,7 +155,7 @@ class BundleCommand extends MasonexCommand {
       bundleProgress.complete('Generated 1 file.');
       final bundlePath = canonicalize(bundleGenerator.bundleFile.path);
 
-      logger.info(darkGray.wrap('  $bundlePath'));
+      logger.info(ansi.darkGray.wrap('  $bundlePath'));
     } catch (_) {
       bundleProgress.fail();
       rethrow;
@@ -167,10 +168,10 @@ class BundleCommand extends MasonexCommand {
       final newContent = jsonEncode(bundle.toJson());
 
       if (previousContent != newContent) {
-        logger.err('${lightRed.wrap('✗')} 1 file changed');
+        logger.err('${ansi.lightRed.wrap('✗')} 1 file changed');
         return ExitCode.software.code;
       }
-      logger.info('${lightGreen.wrap('✓')} 0 files changed');
+      logger.info('${ansi.lightGreen.wrap('✓')} 0 files changed');
     }
 
     return ExitCode.success.code;

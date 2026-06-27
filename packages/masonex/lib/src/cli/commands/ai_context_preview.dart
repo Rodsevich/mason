@@ -2,6 +2,7 @@
 
 import 'dart:io';
 
+import 'package:mason_logger/mason_logger.dart' as ansi;
 import 'package:masonex/masonex.dart';
 import 'package:masonex/src/ai/ai.dart';
 import 'package:masonex/src/cli/command.dart';
@@ -92,7 +93,7 @@ class AiContextPreviewCommand extends MasonexCommand {
         final xml = serializer.serialize(envelope);
         logger
           ..info('')
-          ..info('${cyan.wrap('=== $id ===')}')
+          ..info('${ansi.cyan.wrap('=== $id ===')}')
           ..info('args: ${aiCall.toSyntax()}')
           ..info('')
           ..info(xml);

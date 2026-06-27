@@ -4,6 +4,7 @@ import 'package:args/args.dart';
 import 'package:args/command_runner.dart';
 import 'package:cli_completion/cli_completion.dart';
 import 'package:mason_api/mason_api.dart';
+import 'package:mason_logger/mason_logger.dart' as ansi;
 import 'package:masonex/masonex.dart';
 import 'package:masonex/src/cli/commands/commands.dart';
 import 'package:pub_updater/pub_updater.dart';
@@ -108,8 +109,8 @@ class MasonexCommandRunner extends CompletionCommandRunner<int> {
       final latestVersion = await _pubUpdater.getLatestVersion(packageName);
       final isUpToDate = packageVersion == latestVersion;
       if (!isUpToDate) {
-        final changelogLink = lightCyan.wrap(
-          styleUnderlined.wrap(
+        final changelogLink = ansi.lightCyan.wrap(
+          ansi.styleUnderlined.wrap(
             link(
               uri: Uri.parse(
                 'https://github.com/felangel/masonex/releases/tag/masonex_cli-v$latestVersion',
@@ -120,9 +121,9 @@ class MasonexCommandRunner extends CompletionCommandRunner<int> {
         _logger
           ..info('')
           ..info('''
-${lightYellow.wrap('Update available!')} ${lightCyan.wrap(packageVersion)} \u2192 ${lightCyan.wrap(latestVersion)}
-${lightYellow.wrap('Changelog:')} $changelogLink
-Run ${cyan.wrap('masonex update')} to update''');
+${ansi.lightYellow.wrap('Update available!')} ${ansi.lightCyan.wrap(packageVersion)} \u2192 ${ansi.lightCyan.wrap(latestVersion)}
+${ansi.lightYellow.wrap('Changelog:')} $changelogLink
+Run ${ansi.cyan.wrap('masonex update')} to update''');
       }
     } catch (_) {}
   }

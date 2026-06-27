@@ -4,6 +4,7 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:args/args.dart';
+import 'package:mason_logger/mason_logger.dart' as ansi;
 import 'package:masonex/masonex.dart';
 import 'package:masonex/masonex.dart' as masonex show packageVersion;
 import 'package:masonex/src/cli/command.dart';
@@ -1166,7 +1167,7 @@ bricks:
       expect(fileA.readAsStringSync(), contains('Hi test-name!'));
       verify(
         () => logger.delayed(
-          '''  ${green.wrap('created')} ${darkGray.wrap('GREETINGS.md')}''',
+          '''  ${ansi.green.wrap('created')} ${ansi.darkGray.wrap('GREETINGS.md')}''',
         ),
       ).called(1);
 
@@ -1184,7 +1185,7 @@ bricks:
       expect(fileB.readAsStringSync(), contains('Hi test-name!'));
       verify(
         () => logger.delayed(
-          '''  ${yellow.wrap('skipped')} ${darkGray.wrap('GREETINGS.md')}''',
+          '''  ${ansi.yellow.wrap('skipped')} ${ansi.darkGray.wrap('GREETINGS.md')}''',
         ),
       ).called(1);
     });
@@ -1206,7 +1207,7 @@ bricks:
       expect(fileA.readAsStringSync(), contains('Hi test-name!'));
       verify(
         () => logger.delayed(
-          '''  ${green.wrap('created')} ${darkGray.wrap('GREETINGS.md')}''',
+          '''  ${ansi.green.wrap('created')} ${ansi.darkGray.wrap('GREETINGS.md')}''',
         ),
       ).called(1);
 
@@ -1224,7 +1225,7 @@ bricks:
       expect(fileB.readAsStringSync(), contains('Hi test-name2!'));
       verify(
         () => logger.delayed(
-          '''  ${green.wrap('overwritten')} ${darkGray.wrap('GREETINGS.md')}''',
+          '''  ${ansi.green.wrap('overwritten')} ${ansi.darkGray.wrap('GREETINGS.md')}''',
         ),
       ).called(1);
     });
@@ -1246,7 +1247,7 @@ bricks:
       expect(fileA.readAsStringSync(), contains('Hi test-name!'));
       verify(
         () => logger.delayed(
-          '''  ${green.wrap('created')} ${darkGray.wrap('GREETINGS.md')}''',
+          '''  ${ansi.green.wrap('created')} ${ansi.darkGray.wrap('GREETINGS.md')}''',
         ),
       ).called(1);
 
@@ -1264,7 +1265,7 @@ bricks:
       expect(fileB.readAsStringSync(), contains('Hi test-name!Hi test-name2!'));
       verify(
         () => logger.delayed(
-          '''  ${lightBlue.wrap('appended')} ${darkGray.wrap('GREETINGS.md')}''',
+          '''  ${ansi.lightBlue.wrap('appended')} ${ansi.darkGray.wrap('GREETINGS.md')}''',
         ),
       ).called(1);
     });
@@ -1287,7 +1288,7 @@ bricks:
       expect(fileA.readAsStringSync(), contains('Hi test-name!'));
       verify(
         () => logger.delayed(
-          '''  ${green.wrap('created')} ${darkGray.wrap('GREETINGS.md')}''',
+          '''  ${ansi.green.wrap('created')} ${ansi.darkGray.wrap('GREETINGS.md')}''',
         ),
       ).called(1);
       verify(() => logger.err(any(that: contains('1 file changed')))).called(1);
@@ -1307,7 +1308,7 @@ bricks:
       expect(fileB.readAsStringSync(), contains('Hi test-name!'));
       verify(
         () => logger.delayed(
-          '''  ${cyan.wrap('identical')} ${darkGray.wrap('GREETINGS.md')}''',
+          '''  ${ansi.cyan.wrap('identical')} ${ansi.darkGray.wrap('GREETINGS.md')}''',
         ),
       ).called(1);
       verify(
@@ -1333,7 +1334,7 @@ bricks:
       expect(fileA.readAsStringSync(), contains('Hi test-name!'));
       verify(
         () => logger.delayed(
-          '''  ${green.wrap('created')} ${darkGray.wrap('GREETINGS.md')}''',
+          '''  ${ansi.green.wrap('created')} ${ansi.darkGray.wrap('GREETINGS.md')}''',
         ),
       ).called(1);
       verify(() => logger.err(any(that: contains('1 file changed')))).called(1);
@@ -1353,7 +1354,7 @@ bricks:
       expect(fileB.readAsStringSync(), contains('Hi test-name1!'));
       verify(
         () => logger.delayed(
-          '''  ${green.wrap('overwritten')} ${darkGray.wrap('GREETINGS.md')}''',
+          '''  ${ansi.green.wrap('overwritten')} ${ansi.darkGray.wrap('GREETINGS.md')}''',
         ),
       ).called(1);
       verify(() => logger.err(any(that: contains('1 file changed')))).called(1);
@@ -1377,7 +1378,7 @@ bricks:
       expect(fileA.readAsStringSync(), contains('Hi test-name!'));
       verify(
         () => logger.delayed(
-          '''  ${green.wrap('created')} ${darkGray.wrap('GREETINGS.md')}''',
+          '''  ${ansi.green.wrap('created')} ${ansi.darkGray.wrap('GREETINGS.md')}''',
         ),
       ).called(1);
       verify(() => logger.err(any(that: contains('1 file changed')))).called(1);
@@ -1397,7 +1398,7 @@ bricks:
       expect(fileB.readAsStringSync(), contains('Hi test-name!'));
       verify(
         () => logger.delayed(
-          '''  ${yellow.wrap('skipped')} ${darkGray.wrap('GREETINGS.md')}''',
+          '''  ${ansi.yellow.wrap('skipped')} ${ansi.darkGray.wrap('GREETINGS.md')}''',
         ),
       ).called(1);
       verify(
@@ -1423,7 +1424,7 @@ bricks:
       expect(fileA.readAsStringSync(), contains('Hi test-name!'));
       verify(
         () => logger.delayed(
-          '''  ${green.wrap('created')} ${darkGray.wrap('GREETINGS.md')}''',
+          '''  ${ansi.green.wrap('created')} ${ansi.darkGray.wrap('GREETINGS.md')}''',
         ),
       ).called(1);
       verify(() => logger.err(any(that: contains('1 file changed')))).called(1);
@@ -1443,7 +1444,7 @@ bricks:
       expect(fileB.readAsStringSync(), contains('Hi test-name!Hi test-name1!'));
       verify(
         () => logger.delayed(
-          '''  ${lightBlue.wrap('appended')} ${darkGray.wrap('GREETINGS.md')}''',
+          '''  ${ansi.lightBlue.wrap('appended')} ${ansi.darkGray.wrap('GREETINGS.md')}''',
         ),
       ).called(1);
       verify(() => logger.err(any(that: contains('1 file changed')))).called(1);

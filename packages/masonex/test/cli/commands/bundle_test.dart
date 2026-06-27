@@ -2,6 +2,7 @@
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:mason_logger/mason_logger.dart' as ansi;
 import 'package:masonex/masonex.dart';
 import 'package:masonex/src/cli/command_runner.dart';
 import 'package:mocktail/mocktail.dart';
@@ -88,7 +89,7 @@ void main() {
         verify(() => logger.progress('Bundling greeting')).called(1);
         verify(() => progress.complete('Generated 1 file.')).called(1);
         verify(
-          () => logger.info(darkGray.wrap('  ${canonicalize(file.path)}')),
+          () => logger.info(ansi.darkGray.wrap('  ${canonicalize(file.path)}')),
         ).called(1);
       });
 
@@ -145,7 +146,7 @@ void main() {
         verify(() => logger.progress('Bundling hooks')).called(1);
         verify(() => progress.complete('Generated 1 file.')).called(1);
         verify(
-          () => logger.info(darkGray.wrap('  ${canonicalize(file.path)}')),
+          () => logger.info(ansi.darkGray.wrap('  ${canonicalize(file.path)}')),
         ).called(1);
       });
 
@@ -194,7 +195,7 @@ void main() {
         verify(() => logger.progress('Bundling greeting')).called(1);
         verify(() => progress.complete('Generated 1 file.')).called(1);
         verify(
-          () => logger.info(darkGray.wrap('  ${canonicalize(file.path)}')),
+          () => logger.info(ansi.darkGray.wrap('  ${canonicalize(file.path)}')),
         ).called(1);
       });
 
@@ -264,7 +265,7 @@ void main() {
         verify(() => logger.progress('Bundling hooks')).called(1);
         verify(() => progress.complete('Generated 1 file.')).called(1);
         verify(
-          () => logger.info(darkGray.wrap('  ${canonicalize(file.path)}')),
+          () => logger.info(ansi.darkGray.wrap('  ${canonicalize(file.path)}')),
         ).called(1);
       });
 
@@ -354,7 +355,7 @@ void main() {
         verify(() => logger.progress('Bundling greeting')).called(1);
         verify(() => progress.complete('Generated 1 file.')).called(1);
         verify(
-          () => logger.info(darkGray.wrap('  ${canonicalize(file.path)}')),
+          () => logger.info(ansi.darkGray.wrap('  ${canonicalize(file.path)}')),
         ).called(1);
       });
 
@@ -422,7 +423,7 @@ void main() {
         verify(() => logger.progress('Bundling greeting')).called(1);
         verify(() => progress.complete('Generated 1 file.')).called(1);
         verify(
-          () => logger.info(darkGray.wrap('  ${canonicalize(file.path)}')),
+          () => logger.info(ansi.darkGray.wrap('  ${canonicalize(file.path)}')),
         ).called(1);
       });
 

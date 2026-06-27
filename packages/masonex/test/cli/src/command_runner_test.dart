@@ -1,5 +1,6 @@
 // ignore_for_file: no_adjacent_strings_in_list
 import 'package:args/command_runner.dart';
+import 'package:mason_logger/mason_logger.dart' as ansi;
 import 'package:masonex/masonex.dart';
 import 'package:masonex/src/cli/command_runner.dart';
 import 'package:mocktail/mocktail.dart';
@@ -44,8 +45,8 @@ const expectedUsage = [
 ];
 
 const latestVersion = '0.0.0';
-final changelogLink = lightCyan.wrap(
-  styleUnderlined.wrap(
+final changelogLink = ansi.lightCyan.wrap(
+  ansi.styleUnderlined.wrap(
     link(
       uri: Uri.parse(
         'https://github.com/felangel/masonex/releases/tag/masonex_cli-v$latestVersion',
@@ -55,9 +56,9 @@ final changelogLink = lightCyan.wrap(
 );
 final updateMessage =
     '''
-${lightYellow.wrap('Update available!')} ${lightCyan.wrap(packageVersion)} \u2192 ${lightCyan.wrap(latestVersion)}
-${lightYellow.wrap('Changelog:')} $changelogLink
-Run ${cyan.wrap('masonex update')} to update''';
+${ansi.lightYellow.wrap('Update available!')} ${ansi.lightCyan.wrap(packageVersion)} \u2192 ${ansi.lightCyan.wrap(latestVersion)}
+${ansi.lightYellow.wrap('Changelog:')} $changelogLink
+Run ${ansi.cyan.wrap('masonex update')} to update''';
 
 void main() {
   group('MasonexCommandRunner', () {

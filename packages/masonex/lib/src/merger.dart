@@ -159,7 +159,7 @@ class YamlMerger extends Merger {
   /// Stable comparison key for list de-duplication. Scalars compare by their
   /// value; richer nodes (maps/lists) fall back to their string form.
   Object _listEntryKey(YamlNode node) {
-    if (node is YamlScalar) return node.value ?? node.toString();
+    if (node is YamlScalar) return node.value as Object? ?? node.toString();
     return node.toString();
   }
 

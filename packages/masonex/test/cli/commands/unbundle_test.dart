@@ -1,5 +1,6 @@
 import 'dart:io';
 
+import 'package:mason_logger/mason_logger.dart' as ansi;
 import 'package:masonex/masonex.dart';
 import 'package:masonex/src/cli/command_runner.dart';
 import 'package:mocktail/mocktail.dart';
@@ -61,7 +62,7 @@ void main() {
       verify(() => logger.progress('Unbundling greeting')).called(1);
       verify(() => progress.complete('Generated 1 brick.')).called(1);
       verify(
-        () => logger.info(darkGray.wrap('  ${canonicalize(actual.path)}')),
+        () => logger.info(ansi.darkGray.wrap('  ${canonicalize(actual.path)}')),
       ).called(1);
     });
 
@@ -85,7 +86,7 @@ void main() {
       verify(() => logger.progress('Unbundling greeting_bundle')).called(1);
       verify(() => progress.complete('Generated 1 brick.')).called(1);
       verify(
-        () => logger.info(darkGray.wrap('  ${canonicalize(actual.path)}')),
+        () => logger.info(ansi.darkGray.wrap('  ${canonicalize(actual.path)}')),
       ).called(1);
     });
 

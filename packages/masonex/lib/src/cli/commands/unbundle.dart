@@ -1,5 +1,6 @@
 import 'dart:io';
 
+import 'package:mason_logger/mason_logger.dart' as ansi;
 import 'package:masonex/masonex.dart';
 import 'package:masonex/src/cli/command.dart';
 import 'package:masonex/src/cli/commands/bundle.dart';
@@ -61,7 +62,7 @@ class UnbundleCommand extends MasonexCommand {
       }
       unpackBundle(bundle, Directory(outputDir));
       progress.complete('Generated 1 brick.');
-      logger.info(darkGray.wrap('  ${canonicalize(outputDir)}'));
+      logger.info(ansi.darkGray.wrap('  ${canonicalize(outputDir)}'));
     } catch (_) {
       progress.fail();
       rethrow;

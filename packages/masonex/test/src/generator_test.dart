@@ -2,6 +2,7 @@
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:mason_logger/mason_logger.dart' as ansi;
 import 'package:masonex/masonex.dart';
 import 'package:mocktail/mocktail.dart';
 import 'package:path/path.dart' as path;
@@ -16,9 +17,9 @@ class _MockLogger extends Mock implements Logger {}
 
 void main() {
   group('MasonexGenerator', () {
-    final identicalString = '  ${cyan.wrap('identical')} ';
-    final createdString = '  ${green.wrap('created')} ';
-    final skippedString = '  ${yellow.wrap('skipped')} ';
+    final identicalString = '  ${ansi.cyan.wrap('identical')} ';
+    final createdString = '  ${ansi.green.wrap('created')} ';
+    final skippedString = '  ${ansi.yellow.wrap('skipped')} ';
 
     group('.fromBrick (path)', () {
       test('handles malformed brick', () async {

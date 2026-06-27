@@ -2,6 +2,7 @@ import 'dart:io';
 import 'dart:math';
 
 import 'package:mason_api/mason_api.dart';
+import 'package:mason_logger/mason_logger.dart' as ansi;
 import 'package:masonex/masonex.dart' hide Brick, packageVersion;
 import 'package:masonex/src/cli/command.dart';
 import 'package:masonex/src/cli/command_runner.dart';
@@ -43,20 +44,19 @@ class SearchCommand extends MasonexCommand {
       logger.info('');
 
       for (final brick in results) {
-        final brickLink = styleUnderlined.wrap(
+        final brickLink = ansi.styleUnderlined.wrap(
           link(
             uri: Uri.parse(
               'https://brickhub.dev/bricks/${brick.name}/${brick.version}',
             ),
           ),
         );
+        final title = ansi.styleBold.wrap('${brick.name} v${brick.version}');
         logger
-          ..info(
-            lightCyan.wrap(styleBold.wrap('${brick.name} v${brick.version}')),
-          )
+          ..info(ansi.lightCyan.wrap(title))
           ..info(brick.description)
           ..info(brickLink)
-          ..info(darkGray.wrap('-' * _separatorLength()));
+          ..info(ansi.darkGray.wrap('-' * _separatorLength()));
       }
       return ExitCode.success.code;
     } catch (error) {

@@ -1,5 +1,6 @@
 import 'dart:io';
 
+import 'package:mason_logger/mason_logger.dart' as ansi;
 import 'package:masonex/masonex.dart';
 import 'package:masonex/src/cli/command.dart';
 import 'package:masonex/src/cli/install_brick.dart';
@@ -36,7 +37,7 @@ class InitCommand extends MasonexCommand with InstallBrickMixin {
     );
 
     progress.complete('Generated 1 file.');
-    logger.flush((message) => logger.info(darkGray.wrap(message)));
+    logger.flush((message) => logger.info(ansi.darkGray.wrap(message)));
     return ExitCode.success.code;
   }
 }

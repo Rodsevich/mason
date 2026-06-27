@@ -1,5 +1,6 @@
 import 'dart:io';
 
+import 'package:mason_logger/mason_logger.dart' as ansi;
 import 'package:masonex/masonex.dart';
 import 'package:masonex/src/cli/command.dart';
 import 'package:path/path.dart' as p;
@@ -60,7 +61,7 @@ class NewCommand extends MasonexCommand {
     try {
       await generator.generate(target, vars: vars, logger: logger);
       progress.complete('Generated ${generator.files.length} file(s).');
-      logger.flush((message) => logger.info(darkGray.wrap(message)));
+      logger.flush((message) => logger.info(ansi.darkGray.wrap(message)));
       return ExitCode.success.code;
     } catch (_) {
       progress.fail();

@@ -2,6 +2,7 @@
 
 import 'dart:io';
 
+import 'package:mason_logger/mason_logger.dart' as ansi;
 import 'package:masonex/masonex.dart';
 import 'package:masonex/src/cli/command.dart';
 import 'package:masonex/src/placeholder/errors.dart';
@@ -112,7 +113,7 @@ class PlaceholderCheckCommand extends MasonexCommand {
     }
     if (errors == 0) {
       logger.info(
-        '${green.wrap("OK")} — checked $checked Dart file(s).',
+        '${ansi.green.wrap("OK")} — checked $checked Dart file(s).',
       );
       return ExitCode.success.code;
     }

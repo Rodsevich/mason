@@ -1,7 +1,6 @@
 import 'dart:async';
 import 'dart:convert';
 import 'dart:io' show Directory, File, FileSystemEntity, Process;
-import 'dart:io';
 import 'dart:isolate';
 
 import 'package:checked_yaml/checked_yaml.dart';
@@ -9,6 +8,7 @@ import 'package:collection/collection.dart';
 import 'package:convert/convert.dart';
 import 'package:crypto/crypto.dart';
 import 'package:http/http.dart' as http;
+import 'package:mason_logger/mason_logger.dart' as ansi;
 import 'package:masonex/masonex.dart';
 import 'package:masonex/src/ai/integration.dart';
 import 'package:masonex/src/placeholder/preprocessor.dart';
@@ -478,7 +478,7 @@ abstract class Generator implements Comparable<Generator> {
 
                     destinationFile.writeAsStringSync(content);
                     logger?.delayed(
-                      '  ${lightBlue.wrap('injected')} $targetPath',
+                      '  ${ansi.lightBlue.wrap('injected')} $targetPath',
                     );
                   }
                 }
@@ -626,7 +626,7 @@ class DirectoryGeneratorTarget extends GeneratorTarget {
     OverwriteRule? overwriteRule,
   }) async {
     final file = File(p.join(dir.path, path));
-    final filePath = darkGray.wrap(p.relative(file.path));
+    final filePath = ansi.darkGray.wrap(p.relative(file.path));
     final fileExists = file.existsSync();
 
     // Use passed rule, or target's global rule
@@ -639,8 +639,8 @@ class DirectoryGeneratorTarget extends GeneratorTarget {
           .then<File>((_) => file.writeAsBytes(contents))
           .whenComplete(() {
             final label = isTemp
-                ? darkGray.wrap('temporary')
-                : green.wrap('created');
+                ? ansi.darkGray.wrap('temporary')
+                : ansi.green.wrap('created');
             logger?.delayed('  $label $filePath');
           });
       return isTemp
@@ -651,7 +651,7 @@ class DirectoryGeneratorTarget extends GeneratorTarget {
     final existingContents = file.readAsBytesSync();
 
     if (const ListEquality<int>().equals(existingContents, contents)) {
-      logger?.delayed('  ${cyan.wrap('identical')} $filePath');
+      logger?.delayed('  ${ansi.lightGray.wrap('identical')} $filePath');
       return GeneratedFile.identical(path: file.path);
     }
 
@@ -665,9 +665,10 @@ class DirectoryGeneratorTarget extends GeneratorTarget {
             effectiveRule != OverwriteRule.ifNotExists);
 
     if (shouldPrompt) {
-      logger.info('${red.wrap(styleBold.wrap('conflict'))} $filePath');
+      final conflict = ansi.red.wrap(ansi.styleBold.wrap('conflict'));
+      logger.info('$conflict $filePath');
       final response = logger.prompt(
-        lightYellow.wrap('Overwrite ${p.basename(file.path)}? (Yyna)'),
+        ansi.lightYellow.wrap('Overwrite ${p.basename(file.path)}? (Yyna)'),
       );
       effectiveRule = response.toOverwriteRule();
       // If user chose "Always", update the target's global rule
@@ -680,7 +681,7 @@ class DirectoryGeneratorTarget extends GeneratorTarget {
       case OverwriteRule.alwaysSkip:
       case OverwriteRule.skipOnce:
       case OverwriteRule.ifNotExists:
-        logger?.delayed('  ${yellow.wrap('skipped')} $filePath');
+        logger?.delayed('  ${ansi.yellow.wrap('skipped')} $filePath');
         return GeneratedFile.skipped(path: file.path);
       case OverwriteRule.alwaysOverwrite:
       case OverwriteRule.overwriteOnce:
@@ -718,19 +719,17 @@ class DirectoryGeneratorTarget extends GeneratorTarget {
 
         await file
             .create(recursive: true)
-            .then<File>(
-              (_) => file.writeAsBytes(finalContents),
-            )
+            .then<File>((_) => file.writeAsBytes(finalContents))
             .whenComplete(() {
               final label = status == GeneratedFileStatus.appended
-                  ? lightBlue.wrap('appended')
+                  ? ansi.lightBlue.wrap('appended')
                   : status == GeneratedFileStatus.prepended
-                  ? lightBlue.wrap('prepended')
+                  ? ansi.lightBlue.wrap('prepended')
                   : status == GeneratedFileStatus.merged
-                  ? lightBlue.wrap('merged')
+                  ? ansi.lightBlue.wrap('merged')
                   : status == GeneratedFileStatus.temporary
-                  ? darkGray.wrap('temporary')
-                  : green.wrap('overwritten');
+                  ? ansi.darkGray.wrap('temporary')
+                  : ansi.red.wrap('overwritten');
               logger?.delayed('  $label $filePath');
             });
 
@@ -844,9 +843,7 @@ class TemplateFile {
               onMissingVariable: onMissingVariable,
               aiOptions: aiOptions?.copyWith(relativePath: path),
             );
-        fileContents.add(
-          FileContents(_stripMustacheExt(newPath), newContents),
-        );
+        fileContents.add(FileContents(_stripMustacheExt(newPath), newContents));
       }
 
       return fileContents;

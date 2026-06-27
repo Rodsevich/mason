@@ -2,6 +2,7 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:checked_yaml/checked_yaml.dart';
+import 'package:mason_logger/mason_logger.dart' as ansi;
 import 'package:masonex/masonex.dart';
 import 'package:masonex/src/cli/command.dart';
 import 'package:masonex/src/cli/install_brick.dart';
@@ -80,10 +81,10 @@ class AddCommand extends MasonexCommand with InstallBrickMixin {
     final cachedPath = bricksJson.getPath(brick);
     if (cachedPath != null) {
       logger.info(
-        '''${red.wrap(styleBold.wrap('conflict'))} ${darkGray.wrap(cachedPath)}''',
+        '''${ansi.red.wrap(ansi.styleBold.wrap('conflict'))} ${ansi.darkGray.wrap(cachedPath)}''',
       );
       final confirm = logger.confirm(
-        lightYellow.wrap('Overwrite ${brick.name}?'),
+        ansi.lightYellow.wrap('Overwrite ${brick.name}?'),
       );
       if (!confirm) return ExitCode.success.code;
 
