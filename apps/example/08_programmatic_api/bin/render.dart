@@ -7,8 +7,8 @@ import 'package:masonex/masonex.dart';
 ///
 /// Usage: `dart run bin/render.dart /tmp/taskflow_prog`
 Future<void> main(List<String> args) async {
-  final outDir = Directory(args.isNotEmpty ? args.first : '/tmp/taskflow_prog');
-  outDir.createSync(recursive: true);
+  final outDir = Directory(args.isNotEmpty ? args.first : '/tmp/taskflow_prog')
+    ..createSync(recursive: true);
 
   // Three ways to declare a brick — pick one:
   //

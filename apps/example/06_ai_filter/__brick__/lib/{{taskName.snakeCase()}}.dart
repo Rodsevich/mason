@@ -1,6 +1,4 @@
-@pragma('masonex:header', {
-  Task: '{{taskName.pascalCase()}}',
-})
+@pragma('masonex:header', {Task: '{{taskName.pascalCase()}}'})
 library;
 
 /// {{ "Write a one-line dartdoc for {{taskName}}, a taskflow Task." | ai(expect: line, max_chars: 120) }}
@@ -15,7 +13,7 @@ class Task {
   /// two nested `| ai` calls: the outer call uses the inner one as the
   /// concrete prompt, demonstrating composition.
   static const tagline =
-      '{{ "{{ \"Compose a one-sentence prompt asking for a tagline targeted at {{audience}} for {{taskName}}\" | ai(expect: line, max_chars: 120) }}" | ai(expect: sentence, max_chars: 120) }}';
+      '{{ "{{ "Compose a one-sentence prompt asking for a tagline targeted at {{audience}} for {{taskName}}" | ai(expect: line, max_chars: 120) }}" | ai(expect: sentence, max_chars: 120) }}';
 
   final String id;
   final String title;

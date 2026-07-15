@@ -8,7 +8,7 @@ void run(HookContext context) {
   final name = (context.vars['name'] as String?) ?? 'untitled';
   final slug = name
       .toLowerCase()
-      .replaceAll(RegExp(r'[^a-z0-9]+'), '_')
+      .replaceAll(RegExp('[^a-z0-9]+'), '_')
       .replaceAll(RegExp(r'^_+|_+$'), '');
 
   context.vars['slug'] = slug;
