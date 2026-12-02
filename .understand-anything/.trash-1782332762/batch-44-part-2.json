@@ -1,0 +1,878 @@
+{
+  "nodes": [
+    {
+      "id": "file:packages/mustachex/lib/src/mustache_template/renderer.dart",
+      "type": "file",
+      "name": "renderer.dart",
+      "filePath": "packages/mustachex/lib/src/mustache_template/renderer.dart",
+      "summary": "Renderizador que recorre el AST resolviendo variables, secciones, lambdas, particiones y pipelines de filtros; incluye BinaryRenderer para salida en bytes y utilidades de línea/columna.",
+      "tags": [
+        "renderer",
+        "visitor",
+        "rendering",
+        "filter"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Implementa el patrón Visitor para el render; usa un StringSink y una variante BinaryRenderer que produce Uint8List."
+    },
+    {
+      "id": "file:packages/mustachex/lib/src/mustache_template/scanner.dart",
+      "type": "file",
+      "name": "scanner.dart",
+      "filePath": "packages/mustachex/lib/src/mustache_template/scanner.dart",
+      "summary": "Lexer que tokeniza la fuente de la plantilla mustache, reconociendo texto, delimitadores de apertura/cierre, triple mustache, strings entrecomillados y cambios de delimitador.",
+      "tags": [
+        "scanner",
+        "tokenizer",
+        "lexer"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:packages/mustachex/lib/src/mustache_template/template_exception.dart",
+      "type": "file",
+      "name": "template_exception.dart",
+      "filePath": "packages/mustachex/lib/src/mustache_template/template_exception.dart",
+      "summary": "Excepción de plantilla con cálculo perezoso de línea, columna y contexto fuente para mensajes de error legibles.",
+      "tags": [
+        "error-handling",
+        "exception",
+        "diagnostics"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/mustachex/lib/src/mustache_template/template.dart",
+      "type": "file",
+      "name": "template.dart",
+      "filePath": "packages/mustachex/lib/src/mustache_template/template.dart",
+      "summary": "Fachada Template del motor mustache: parsea la fuente y expone renderString, render, renderBytes y collectDeferredCalls.",
+      "tags": [
+        "facade",
+        "rendering",
+        "public-api"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/mustachex/lib/src/mustache_template/token.dart",
+      "type": "file",
+      "name": "token.dart",
+      "filePath": "packages/mustachex/lib/src/mustache_template/token.dart",
+      "summary": "Define Token y el enum TokenType usados por el Scanner para representar las unidades léxicas de la plantilla.",
+      "tags": [
+        "data-model",
+        "tokenizer",
+        "type-definition"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/mustachex/lib/src/mustachex_exceptions.dart",
+      "type": "file",
+      "name": "mustachex_exceptions.dart",
+      "filePath": "packages/mustachex/lib/src/mustachex_exceptions.dart",
+      "summary": "Jerarquía de excepciones de mustachex para variables, secciones y particiones faltantes, con decomposición de recasing y mensajes que orientan sobre las colecciones padre.",
+      "tags": [
+        "error-handling",
+        "exception",
+        "validation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/mustachex/lib/src/mustachex_processor.dart",
+      "type": "file",
+      "name": "mustachex_processor.dart",
+      "filePath": "packages/mustachex/lib/src/mustachex_processor.dart",
+      "summary": "Orquestador de alto nivel del paquete: procesa plantillas resolviendo variables faltantes, secciones, recasing automático y has-X de forma recursiva sobre el motor mustache base.",
+      "tags": [
+        "service",
+        "orchestrator",
+        "rendering",
+        "variable-resolution"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:packages/mustachex/lib/src/variable_recase_decomposer.dart",
+      "type": "file",
+      "name": "variable_recase_decomposer.dart",
+      "filePath": "packages/mustachex/lib/src/variable_recase_decomposer.dart",
+      "summary": "Descompone una petición de variable con recasing (por ejemplo name.snakeCase()) en el nombre base y la transformación de caso solicitada.",
+      "tags": [
+        "utility",
+        "recasing",
+        "parsing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/mustachex/lib/src/variables_resolver.dart",
+      "type": "file",
+      "name": "variables_resolver.dart",
+      "filePath": "packages/mustachex/lib/src/variables_resolver.dart",
+      "summary": "Resolvedor de variables que normaliza el mapa de entrada a StringVariable con todas las variantes de recasing, soporta acceso anidado por listas de claves y asignación recursiva.",
+      "tags": [
+        "service",
+        "variable-resolution",
+        "recasing",
+        "data-model"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:packages/mustachex/test/filters/filter_pipeline_test.dart",
+      "type": "file",
+      "name": "filter_pipeline_test.dart",
+      "filePath": "packages/mustachex/test/filters/filter_pipeline_test.dart",
+      "summary": "Pruebas del pipeline de filtros: filtros síncronos, encadenamiento, filtros diferidos y recolección y resolución de DeferredCall.",
+      "tags": [
+        "test",
+        "filter",
+        "pipeline"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/mustachex/test/filters/filter_types_test.dart",
+      "type": "file",
+      "name": "filter_types_test.dart",
+      "filePath": "packages/mustachex/test/filters/filter_types_test.dart",
+      "summary": "Pruebas de los tipos del sistema de filtros: serialización de FilterCall, FilterArgs, DeferredCallId y los errores de filtros.",
+      "tags": [
+        "test",
+        "filter",
+        "type-definition"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/mustachex/test/filters/pipeline_value_test.dart",
+      "type": "file",
+      "name": "pipeline_value_test.dart",
+      "filePath": "packages/mustachex/test/filters/pipeline_value_test.dart",
+      "summary": "Pruebas de los valores tipados de pipeline (PvString, PvInt, PvDouble, PvBool, PvDuration, PvIdentifier, PvList, PvRange, PvRegex) verificando toSyntax, toString y unwrap.",
+      "tags": [
+        "test",
+        "filter",
+        "pipeline",
+        "serialization"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:packages/mustachex/lib/src/mustache_template/renderer.dart:Renderer",
+      "type": "class",
+      "name": "Renderer",
+      "filePath": "packages/mustachex/lib/src/mustache_template/renderer.dart",
+      "lineRange": [
+        16,
+        479
+      ],
+      "summary": "Visitor de render que produce la salida textual recorriendo el AST: resuelve variables, secciones, secciones inversas, lambdas, particiones y pipelines de filtros, con escape HTML.",
+      "tags": [
+        "renderer",
+        "visitor",
+        "rendering",
+        "filter"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:packages/mustachex/lib/src/mustache_template/renderer.dart:BinaryRenderer",
+      "type": "class",
+      "name": "BinaryRenderer",
+      "filePath": "packages/mustachex/lib/src/mustache_template/renderer.dart",
+      "lineRange": [
+        498,
+        575
+      ],
+      "summary": "Variante de Renderer que acumula segmentos de bytes para producir salida binaria (Uint8List) en lugar de texto.",
+      "tags": [
+        "renderer",
+        "rendering",
+        "serialization"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:packages/mustachex/lib/src/mustache_template/scanner.dart:Scanner",
+      "type": "class",
+      "name": "Scanner",
+      "filePath": "packages/mustachex/lib/src/mustache_template/scanner.dart",
+      "lineRange": [
+        4,
+        383
+      ],
+      "summary": "Lexer que recorre las runas de la fuente y emite tokens de texto, delimitadores, triple mustache, strings entrecomillados y cambios de delimitador.",
+      "tags": [
+        "scanner",
+        "tokenizer",
+        "lexer"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:packages/mustachex/lib/src/mustache_template/template_exception.dart:TemplateException",
+      "type": "class",
+      "name": "TemplateException",
+      "filePath": "packages/mustachex/lib/src/mustache_template/template_exception.dart",
+      "lineRange": [
+        3,
+        119
+      ],
+      "summary": "Excepción del motor mustache que calcula perezosamente línea, columna y un fragmento de contexto de la fuente para reportar errores.",
+      "tags": [
+        "error-handling",
+        "exception",
+        "diagnostics"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:packages/mustachex/lib/src/mustache_template/template.dart:Template",
+      "type": "class",
+      "name": "Template",
+      "filePath": "packages/mustachex/lib/src/mustache_template/template.dart",
+      "lineRange": [
+        10,
+        127
+      ],
+      "summary": "Fachada del motor mustache: parsea la fuente en el constructor fromSource y expone renderString, render, renderBytes y collectDeferredCalls.",
+      "tags": [
+        "facade",
+        "rendering",
+        "public-api"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:packages/mustachex/lib/src/mustache_template/token.dart:Token",
+      "type": "class",
+      "name": "Token",
+      "filePath": "packages/mustachex/lib/src/mustache_template/token.dart",
+      "lineRange": [
+        24,
+        35
+      ],
+      "summary": "Unidad léxica emitida por el Scanner, con tipo, valor y rango de posición.",
+      "tags": [
+        "data-model",
+        "tokenizer",
+        "type-definition"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/mustachex/lib/src/mustache_template/token.dart:TokenType",
+      "type": "class",
+      "name": "TokenType",
+      "filePath": "packages/mustachex/lib/src/mustache_template/token.dart",
+      "lineRange": [
+        1,
+        22
+      ],
+      "summary": "Enumeración de los tipos de token reconocidos por el Scanner.",
+      "tags": [
+        "data-model",
+        "tokenizer",
+        "type-definition"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/mustachex/lib/src/mustachex_exceptions.dart:MustacheMissingException",
+      "type": "class",
+      "name": "MustacheMissingException",
+      "filePath": "packages/mustachex/lib/src/mustachex_exceptions.dart",
+      "lineRange": [
+        83,
+        162
+      ],
+      "summary": "Excepción base de variable/sección faltante que descompone el recasing y extrae las colecciones padre para construir mensajes orientativos.",
+      "tags": [
+        "error-handling",
+        "exception",
+        "validation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:packages/mustachex/lib/src/mustachex_exceptions.dart:MissingVariableException",
+      "type": "class",
+      "name": "MissingVariableException",
+      "filePath": "packages/mustachex/lib/src/mustachex_exceptions.dart",
+      "lineRange": [
+        25,
+        38
+      ],
+      "summary": "Excepción de variable mustache faltante, con el nombre y las colecciones padre involucradas.",
+      "tags": [
+        "error-handling",
+        "exception",
+        "validation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/mustachex/lib/src/mustachex_exceptions.dart:MissingSectionTagException",
+      "type": "class",
+      "name": "MissingSectionTagException",
+      "filePath": "packages/mustachex/lib/src/mustachex_exceptions.dart",
+      "lineRange": [
+        41,
+        59
+      ],
+      "summary": "Excepción de tag de sección faltante en la plantilla.",
+      "tags": [
+        "error-handling",
+        "exception",
+        "validation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/mustachex/lib/src/mustachex_exceptions.dart:MissingInverseSectionTagException",
+      "type": "class",
+      "name": "MissingInverseSectionTagException",
+      "filePath": "packages/mustachex/lib/src/mustachex_exceptions.dart",
+      "lineRange": [
+        62,
+        80
+      ],
+      "summary": "Excepción de tag de sección inversa faltante en la plantilla.",
+      "tags": [
+        "error-handling",
+        "exception",
+        "validation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/mustachex/lib/src/mustachex_exceptions.dart:MissingPartialException",
+      "type": "class",
+      "name": "MissingPartialException",
+      "filePath": "packages/mustachex/lib/src/mustachex_exceptions.dart",
+      "lineRange": [
+        11,
+        21
+      ],
+      "summary": "Excepción que indica que no se pudo resolver un partial referenciado.",
+      "tags": [
+        "error-handling",
+        "exception",
+        "partial"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/mustachex/lib/src/mustachex_processor.dart:MustachexProcessor",
+      "type": "class",
+      "name": "MustachexProcessor",
+      "filePath": "packages/mustachex/lib/src/mustachex_processor.dart",
+      "lineRange": [
+        25,
+        362
+      ],
+      "summary": "Procesador de alto nivel que renderiza plantillas mustache resolviendo iterativamente variables faltantes, secciones, recasing automático y construcciones has-X sobre el motor base.",
+      "tags": [
+        "service",
+        "orchestrator",
+        "rendering",
+        "variable-resolution"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:packages/mustachex/lib/src/variable_recase_decomposer.dart:VariableRecaseDecomposer",
+      "type": "class",
+      "name": "VariableRecaseDecomposer",
+      "filePath": "packages/mustachex/lib/src/variable_recase_decomposer.dart",
+      "lineRange": [
+        4,
+        28
+      ],
+      "summary": "Descompone una petición de variable con recasing en el nombre base y la transformación de caso solicitada usando expresiones regulares.",
+      "tags": [
+        "utility",
+        "recasing",
+        "parsing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/mustachex/lib/src/variables_resolver.dart:VariablesResolver",
+      "type": "class",
+      "name": "VariablesResolver",
+      "filePath": "packages/mustachex/lib/src/variables_resolver.dart",
+      "lineRange": [
+        7,
+        192
+      ],
+      "summary": "Resuelve variables de plantilla normalizándolas a StringVariable, soporta acceso anidado por listas de claves, asignación recursiva y todas las variantes de recasing.",
+      "tags": [
+        "service",
+        "variable-resolution",
+        "recasing"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:packages/mustachex/lib/src/variables_resolver.dart:StringVariable",
+      "type": "class",
+      "name": "StringVariable",
+      "filePath": "packages/mustachex/lib/src/variables_resolver.dart",
+      "lineRange": [
+        223,
+        288
+      ],
+      "summary": "Variable de cadena que expone todas las transformaciones de caso (camelCase, snakeCase, pascalCase, etc.) mediante ReCase.",
+      "tags": [
+        "data-model",
+        "recasing",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:packages/mustachex/lib/src/variables_resolver.dart:VarFromListRequestException",
+      "type": "class",
+      "name": "VarFromListRequestException",
+      "filePath": "packages/mustachex/lib/src/variables_resolver.dart",
+      "lineRange": [
+        194,
+        207
+      ],
+      "summary": "Excepción lanzada al solicitar una variable indexando incorrectamente una colección.",
+      "tags": [
+        "error-handling",
+        "exception",
+        "validation"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/renderer.dart",
+      "target": "class:packages/mustachex/lib/src/mustache_template/renderer.dart:Renderer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/renderer.dart",
+      "target": "class:packages/mustachex/lib/src/mustache_template/renderer.dart:Renderer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/renderer.dart",
+      "target": "class:packages/mustachex/lib/src/mustache_template/renderer.dart:BinaryRenderer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/renderer.dart",
+      "target": "class:packages/mustachex/lib/src/mustache_template/renderer.dart:BinaryRenderer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "class:packages/mustachex/lib/src/mustache_template/renderer.dart:BinaryRenderer",
+      "target": "class:packages/mustachex/lib/src/mustache_template/renderer.dart:Renderer",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:packages/mustachex/lib/src/mustache_template/renderer.dart:Renderer",
+      "target": "class:packages/mustachex/lib/src/mustache_template/node.dart:Visitor",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/renderer.dart",
+      "target": "file:packages/mustachex/lib/src/mustache_template/node.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/renderer.dart",
+      "target": "file:packages/mustachex/lib/src/mustache_template/lambda_context.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/renderer.dart",
+      "target": "file:packages/mustachex/lib/src/mustache_template/template_exception.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/renderer.dart",
+      "target": "file:packages/mustachex/lib/src/filters/mustachex_filter.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "class:packages/mustachex/lib/src/mustache_template/renderer.dart:Renderer",
+      "target": "class:packages/mustachex/lib/src/mustache_template/lambda_context.dart:LambdaContext",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/scanner.dart",
+      "target": "class:packages/mustachex/lib/src/mustache_template/scanner.dart:Scanner",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/scanner.dart",
+      "target": "class:packages/mustachex/lib/src/mustache_template/scanner.dart:Scanner",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/scanner.dart",
+      "target": "file:packages/mustachex/lib/src/mustache_template/token.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/scanner.dart",
+      "target": "file:packages/mustachex/lib/src/mustache_template/template_exception.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "class:packages/mustachex/lib/src/mustache_template/scanner.dart:Scanner",
+      "target": "class:packages/mustachex/lib/src/mustache_template/token.dart:Token",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/template_exception.dart",
+      "target": "class:packages/mustachex/lib/src/mustache_template/template_exception.dart:TemplateException",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/template_exception.dart",
+      "target": "class:packages/mustachex/lib/src/mustache_template/template_exception.dart:TemplateException",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/template.dart",
+      "target": "class:packages/mustachex/lib/src/mustache_template/template.dart:Template",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/template.dart",
+      "target": "class:packages/mustachex/lib/src/mustache_template/template.dart:Template",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/template.dart",
+      "target": "file:packages/mustachex/lib/src/mustache_template/parser.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/template.dart",
+      "target": "file:packages/mustachex/lib/src/mustache_template/renderer.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/template.dart",
+      "target": "file:packages/mustachex/lib/src/mustache_template/deferred_collector.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "class:packages/mustachex/lib/src/mustache_template/template.dart:Template",
+      "target": "class:packages/mustachex/lib/src/mustache_template/parser.dart:Parser",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "class:packages/mustachex/lib/src/mustache_template/template.dart:Template",
+      "target": "class:packages/mustachex/lib/src/mustache_template/renderer.dart:Renderer",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "class:packages/mustachex/lib/src/mustache_template/template.dart:Template",
+      "target": "class:packages/mustachex/lib/src/mustache_template/renderer.dart:BinaryRenderer",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "class:packages/mustachex/lib/src/mustache_template/template.dart:Template",
+      "target": "class:packages/mustachex/lib/src/mustache_template/deferred_collector.dart:DeferredCallCollector",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/token.dart",
+      "target": "class:packages/mustachex/lib/src/mustache_template/token.dart:Token",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/token.dart",
+      "target": "class:packages/mustachex/lib/src/mustache_template/token.dart:Token",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/token.dart",
+      "target": "class:packages/mustachex/lib/src/mustache_template/token.dart:TokenType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/token.dart",
+      "target": "class:packages/mustachex/lib/src/mustache_template/token.dart:TokenType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustachex_exceptions.dart",
+      "target": "class:packages/mustachex/lib/src/mustachex_exceptions.dart:MustacheMissingException",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustachex_exceptions.dart",
+      "target": "class:packages/mustachex/lib/src/mustachex_exceptions.dart:MustacheMissingException",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustachex_exceptions.dart",
+      "target": "class:packages/mustachex/lib/src/mustachex_exceptions.dart:MissingVariableException",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustachex_exceptions.dart",
+      "target": "class:packages/mustachex/lib/src/mustachex_exceptions.dart:MissingVariableException",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustachex_exceptions.dart",
+      "target": "class:packages/mustachex/lib/src/mustachex_exceptions.dart:MissingSectionTagException",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustachex_exceptions.dart",
+      "target": "class:packages/mustachex/lib/src/mustachex_exceptions.dart:MissingSectionTagException",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustachex_exceptions.dart",
+      "target": "class:packages/mustachex/lib/src/mustachex_exceptions.dart:MissingInverseSectionTagException",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustachex_exceptions.dart",
+      "target": "class:packages/mustachex/lib/src/mustachex_exceptions.dart:MissingInverseSectionTagException",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustachex_exceptions.dart",
+      "target": "class:packages/mustachex/lib/src/mustachex_exceptions.dart:MissingPartialException",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustachex_exceptions.dart",
+      "target": "class:packages/mustachex/lib/src/mustachex_exceptions.dart:MissingPartialException",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustachex_exceptions.dart",
+      "target": "file:packages/mustachex/lib/src/variable_recase_decomposer.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "class:packages/mustachex/lib/src/mustachex_exceptions.dart:MustacheMissingException",
+      "target": "class:packages/mustachex/lib/src/variable_recase_decomposer.dart:VariableRecaseDecomposer",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustachex_processor.dart",
+      "target": "class:packages/mustachex/lib/src/mustachex_processor.dart:MustachexProcessor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustachex_processor.dart",
+      "target": "class:packages/mustachex/lib/src/mustachex_processor.dart:MustachexProcessor",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustachex_processor.dart",
+      "target": "file:packages/mustachex/lib/src/mustache_template/template.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustachex_processor.dart",
+      "target": "file:packages/mustachex/lib/src/variables_resolver.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustachex_processor.dart",
+      "target": "file:packages/mustachex/lib/src/mustachex_exceptions.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustachex_processor.dart",
+      "target": "file:packages/mustachex/lib/src/filters/mustachex_filter.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "class:packages/mustachex/lib/src/mustachex_processor.dart:MustachexProcessor",
+      "target": "class:packages/mustachex/lib/src/mustache_template/template.dart:Template",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "class:packages/mustachex/lib/src/mustachex_processor.dart:MustachexProcessor",
+      "target": "class:packages/mustachex/lib/src/variables_resolver.dart:VariablesResolver",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/variable_recase_decomposer.dart",
+      "target": "class:packages/mustachex/lib/src/variable_recase_decomposer.dart:VariableRecaseDecomposer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/variable_recase_decomposer.dart",
+      "target": "class:packages/mustachex/lib/src/variable_recase_decomposer.dart:VariableRecaseDecomposer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/variables_resolver.dart",
+      "target": "class:packages/mustachex/lib/src/variables_resolver.dart:VariablesResolver",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/variables_resolver.dart",
+      "target": "class:packages/mustachex/lib/src/variables_resolver.dart:VariablesResolver",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/variables_resolver.dart",
+      "target": "class:packages/mustachex/lib/src/variables_resolver.dart:StringVariable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/variables_resolver.dart",
+      "target": "class:packages/mustachex/lib/src/variables_resolver.dart:StringVariable",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/variables_resolver.dart",
+      "target": "class:packages/mustachex/lib/src/variables_resolver.dart:VarFromListRequestException",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/variables_resolver.dart",
+      "target": "class:packages/mustachex/lib/src/variables_resolver.dart:VarFromListRequestException",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/template.dart",
+      "target": "file:packages/mustachex/test/filters/filter_pipeline_test.dart",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

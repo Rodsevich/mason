@@ -1,0 +1,380 @@
+{
+  "nodes": [
+    {
+      "id": "file:packages/masonex/test/bricks/nested_conditional/__brick__/{{#generate}}{{#snakeCase}}{{{name}}}{{/snakeCase}}.txt{{/generate}}",
+      "type": "file",
+      "name": "{{#generate}}{{#snakeCase}}{{{name}}}{{/snakeCase}}.txt{{/generate}}",
+      "filePath": "packages/masonex/test/bricks/nested_conditional/__brick__/{{#generate}}{{#snakeCase}}{{{name}}}{{/snakeCase}}.txt{{/generate}}",
+      "summary": "Plantilla de brick de prueba cuyo propio nombre de archivo combina secciones condicionales anidadas (generate) con lambdas de caso (snakeCase) sobre la variable name, usada para verificar la resolución de nombres de archivo dinámicos del motor.",
+      "tags": ["test", "fixture", "brick-template", "templating"],
+      "complexity": "simple",
+      "languageNotes": "El nombre del archivo es en sí mismo una plantilla Mustache con secciones anidadas: el bloque generate envuelve una lambda snakeCase aplicada a name."
+    },
+    {
+      "id": "config:packages/masonex/test/bricks/nested_conditional/brick.yaml",
+      "type": "config",
+      "name": "brick.yaml",
+      "filePath": "packages/masonex/test/bricks/nested_conditional/brick.yaml",
+      "summary": "Manifiesto del brick de prueba nested_conditional que declara nombre, descripción, versión, entorno y variables (vars), usado para ejercitar condicionales anidados en la generación.",
+      "tags": ["test", "fixture", "brick-config", "configuration"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:packages/masonex/test/bricks/no_registry/brick.yaml",
+      "type": "config",
+      "name": "brick.yaml",
+      "filePath": "packages/masonex/test/bricks/no_registry/brick.yaml",
+      "summary": "Manifiesto minimalista de un brick de prueba sin registro de publicación (publish_to), usado para validar el comportamiento cuando no se especifica un destino de publicación.",
+      "tags": ["test", "fixture", "brick-config", "configuration"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/test/bundles/bundles.dart",
+      "type": "file",
+      "name": "bundles.dart",
+      "filePath": "packages/masonex/test/bundles/bundles.dart",
+      "summary": "Archivo barrel que reexporta los bundles de prueba (greeting, hooks y legacy_greeting) para importarlos de forma agregada desde la suite de tests.",
+      "tags": ["test", "fixture", "barrel", "entry-point"],
+      "complexity": "simple",
+      "languageNotes": "Barrel de Dart compuesto exclusivamente por directivas export relativas a archivos hermanos."
+    },
+    {
+      "id": "file:packages/masonex/test/bundles/greeting_bundle.dart",
+      "type": "file",
+      "name": "greeting_bundle.dart",
+      "filePath": "packages/masonex/test/bundles/greeting_bundle.dart",
+      "summary": "Bundle generado del brick greeting serializado como MasonexBundle.fromJson, con archivos, readme, changelog, license y la variable name; sirve de fixture para tests de generación desde bundle.",
+      "tags": ["test", "fixture", "bundle", "generated", "data-model"],
+      "complexity": "simple",
+      "languageNotes": "Código generado (GENERATED CODE - DO NOT MODIFY BY HAND): expone la variable de nivel superior greetingBundle y embebe los archivos del brick como datos base64."
+    },
+    {
+      "id": "file:packages/masonex/test/bundles/greeting.bundle",
+      "type": "file",
+      "name": "greeting.bundle",
+      "filePath": "packages/masonex/test/bundles/greeting.bundle",
+      "summary": "Bundle binario del brick greeting comprimido con bzip2, usado como fixture para probar la carga e inflado de bundles universales.",
+      "tags": ["test", "fixture", "bundle", "binary"],
+      "complexity": "simple",
+      "languageNotes": "Archivo binario (bzip2) que representa un MasonexBundle empaquetado, no código fuente."
+    },
+    {
+      "id": "file:packages/masonex/test/bundles/hooks_bundle.dart",
+      "type": "file",
+      "name": "hooks_bundle.dart",
+      "filePath": "packages/masonex/test/bundles/hooks_bundle.dart",
+      "summary": "Bundle generado de un brick con hooks (pre_gen/post_gen) serializado como MasonexBundle.fromJson; fixture para probar la generación que ejecuta scripts de hook.",
+      "tags": ["test", "fixture", "bundle", "generated", "hook"],
+      "complexity": "simple",
+      "languageNotes": "Código generado que expone la variable de nivel superior hooksBundle e incluye los hooks como datos base64."
+    },
+    {
+      "id": "file:packages/masonex/test/bundles/legacy_greeting_bundle.dart",
+      "type": "file",
+      "name": "legacy_greeting_bundle.dart",
+      "filePath": "packages/masonex/test/bundles/legacy_greeting_bundle.dart",
+      "summary": "Bundle generado en formato legacy del brick greeting, expuesto como variable de nivel superior; fixture para verificar compatibilidad con bundles de versiones anteriores.",
+      "tags": ["test", "fixture", "bundle", "generated", "legacy"],
+      "complexity": "simple",
+      "languageNotes": "Código generado que importa el barrel de masonex y declara legacyGreetingBundle."
+    },
+    {
+      "id": "file:packages/masonex/test/bundles/photos_bundle.dart",
+      "type": "file",
+      "name": "photos_bundle.dart",
+      "filePath": "packages/masonex/test/bundles/photos_bundle.dart",
+      "summary": "Bundle generado de un brick que contiene archivos binarios (fotos), serializado como MasonexBundle.fromJson; fixture para probar el empaquetado y la protección de datos binarios.",
+      "tags": ["test", "fixture", "bundle", "generated", "binary"],
+      "complexity": "simple",
+      "languageNotes": "Código generado que expone photosBundle e incluye archivos de tipo binario codificados."
+    },
+    {
+      "id": "file:packages/masonex/test/bundles/relative_imports_bundle.dart",
+      "type": "file",
+      "name": "relative_imports_bundle.dart",
+      "filePath": "packages/masonex/test/bundles/relative_imports_bundle.dart",
+      "summary": "Bundle generado de un brick con archivos que usan imports relativos entre sí, serializado como MasonexBundle.fromJson; fixture para verificar la generación de estructuras con referencias relativas.",
+      "tags": ["test", "fixture", "bundle", "generated", "data-model"],
+      "complexity": "simple",
+      "languageNotes": "Código generado que expone la variable de nivel superior relativeImportsBundle."
+    },
+    {
+      "id": "config:packages/masonex/test/cli/bricks/array_no_choices/brick.yaml",
+      "type": "config",
+      "name": "brick.yaml",
+      "filePath": "packages/masonex/test/cli/bricks/array_no_choices/brick.yaml",
+      "summary": "Manifiesto de brick de prueba del CLI que declara una variable de tipo array sin lista de choices, usado para validar el manejo de errores cuando un array carece de opciones.",
+      "tags": ["test", "fixture", "brick-config", "cli", "validation"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:packages/masonex/test/cli/bricks/compilation_error/brick.yaml",
+      "type": "config",
+      "name": "brick.yaml",
+      "filePath": "packages/masonex/test/cli/bricks/compilation_error/brick.yaml",
+      "summary": "Manifiesto minimalista de un brick de prueba del CLI cuyo hook contiene un error de compilación deliberado, usado para verificar el reporte de fallos al compilar hooks.",
+      "tags": ["test", "fixture", "brick-config", "cli"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/test/cli/bricks/compilation_error/hooks/pre_gen.dart",
+      "type": "file",
+      "name": "pre_gen.dart",
+      "filePath": "packages/masonex/test/cli/bricks/compilation_error/hooks/pre_gen.dart",
+      "summary": "Hook pre-generación deliberadamente inválido: declara run(HookContext) sin cuerpo de función para provocar un error de compilación y ejercitar el manejo de errores del CLI al ejecutar hooks.",
+      "tags": ["test", "fixture", "hook", "cli", "error-case"],
+      "complexity": "simple",
+      "languageNotes": "Inválido a propósito: la función run carece de cuerpo (missing_function_body) e ignora la advertencia depend_on_referenced_packages."
+    },
+    {
+      "id": "config:packages/masonex/test/cli/bricks/compilation_error/hooks/pubspec.yaml",
+      "type": "config",
+      "name": "pubspec.yaml",
+      "filePath": "packages/masonex/test/cli/bricks/compilation_error/hooks/pubspec.yaml",
+      "summary": "Manifiesto de paquete Dart para los hooks del brick compilation_error, declarando nombre, entorno y dependencias necesarias para compilar el hook de prueba.",
+      "tags": ["test", "fixture", "pubspec", "configuration", "dependencies"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:packages/masonex/test/cli/bricks/custom_registry/brick.yaml",
+      "type": "config",
+      "name": "brick.yaml",
+      "filePath": "packages/masonex/test/cli/bricks/custom_registry/brick.yaml",
+      "summary": "Manifiesto de brick de prueba del CLI con un destino de publicación personalizado en publish_to, usado para validar la publicación contra un registro propio.",
+      "tags": ["test", "fixture", "brick-config", "cli", "registry"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:packages/masonex/test/cli/bricks/enum_no_choices/brick.yaml",
+      "type": "config",
+      "name": "brick.yaml",
+      "filePath": "packages/masonex/test/cli/bricks/enum_no_choices/brick.yaml",
+      "summary": "Manifiesto de brick de prueba del CLI que declara una variable de tipo enum sin lista de choices, usado para validar el manejo de errores cuando un enum carece de opciones.",
+      "tags": ["test", "fixture", "brick-config", "cli", "validation"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:packages/masonex/test/cli/bricks/invalid_registry/brick.yaml",
+      "type": "config",
+      "name": "brick.yaml",
+      "filePath": "packages/masonex/test/cli/bricks/invalid_registry/brick.yaml",
+      "summary": "Manifiesto de brick de prueba del CLI con un destino de publicación inválido en publish_to, usado para validar el manejo de errores ante un registro mal formado.",
+      "tags": ["test", "fixture", "brick-config", "cli", "registry"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:packages/masonex/test/cli/bricks/no_registry/brick.yaml",
+      "type": "config",
+      "name": "brick.yaml",
+      "filePath": "packages/masonex/test/cli/bricks/no_registry/brick.yaml",
+      "summary": "Manifiesto minimalista de brick de prueba del CLI sin registro de publicación (publish_to), usado para validar el comportamiento por defecto sin destino de publicación.",
+      "tags": ["test", "fixture", "brick-config", "cli", "registry"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/test/cli/bundles/bundles.dart",
+      "type": "file",
+      "name": "bundles.dart",
+      "filePath": "packages/masonex/test/cli/bundles/bundles.dart",
+      "summary": "Archivo barrel que reexporta los bundles de prueba del CLI (greeting, hooks y legacy_greeting) para importarlos de forma agregada desde la suite de tests del CLI.",
+      "tags": ["test", "fixture", "barrel", "entry-point", "cli"],
+      "complexity": "simple",
+      "languageNotes": "Barrel de Dart compuesto exclusivamente por directivas export relativas a archivos hermanos."
+    },
+    {
+      "id": "file:packages/masonex/test/cli/bundles/greeting_bundle.dart",
+      "type": "file",
+      "name": "greeting_bundle.dart",
+      "filePath": "packages/masonex/test/cli/bundles/greeting_bundle.dart",
+      "summary": "Bundle generado del brick greeting (variante del CLI) serializado como MasonexBundle.fromJson, con archivos, metadatos y la variable name; fixture para tests de generación del CLI.",
+      "tags": ["test", "fixture", "bundle", "generated", "cli"],
+      "complexity": "simple",
+      "languageNotes": "Código generado que expone la variable de nivel superior greetingBundle."
+    },
+    {
+      "id": "file:packages/masonex/test/cli/bundles/greeting.bundle",
+      "type": "file",
+      "name": "greeting.bundle",
+      "filePath": "packages/masonex/test/cli/bundles/greeting.bundle",
+      "summary": "Bundle binario del brick greeting comprimido con bzip2 (variante del CLI), usado como fixture para probar la carga e inflado de bundles universales desde el CLI.",
+      "tags": ["test", "fixture", "bundle", "binary", "cli"],
+      "complexity": "simple",
+      "languageNotes": "Archivo binario (bzip2) que representa un MasonexBundle empaquetado, no código fuente."
+    },
+    {
+      "id": "file:packages/masonex/test/cli/bundles/hooks_bundle.dart",
+      "type": "file",
+      "name": "hooks_bundle.dart",
+      "filePath": "packages/masonex/test/cli/bundles/hooks_bundle.dart",
+      "summary": "Bundle generado de un brick con hooks (variante del CLI) serializado como MasonexBundle.fromJson; fixture para probar la generación del CLI que ejecuta scripts de hook.",
+      "tags": ["test", "fixture", "bundle", "generated", "hook", "cli"],
+      "complexity": "simple",
+      "languageNotes": "Código generado que expone la variable de nivel superior hooksBundle."
+    },
+    {
+      "id": "file:packages/masonex/test/cli/bundles/legacy_greeting_bundle.dart",
+      "type": "file",
+      "name": "legacy_greeting_bundle.dart",
+      "filePath": "packages/masonex/test/cli/bundles/legacy_greeting_bundle.dart",
+      "summary": "Bundle generado en formato legacy del brick greeting (variante del CLI), expuesto como variable de nivel superior; fixture para verificar compatibilidad con bundles antiguos en el CLI.",
+      "tags": ["test", "fixture", "bundle", "generated", "legacy", "cli"],
+      "complexity": "simple",
+      "languageNotes": "Código generado que importa el barrel de masonex y declara legacyGreetingBundle."
+    },
+    {
+      "id": "file:packages/masonex/test/cli/bundles/photos_bundle.dart",
+      "type": "file",
+      "name": "photos_bundle.dart",
+      "filePath": "packages/masonex/test/cli/bundles/photos_bundle.dart",
+      "summary": "Bundle generado de un brick con archivos binarios (fotos) (variante del CLI), serializado como MasonexBundle.fromJson; fixture para probar el empaquetado de datos binarios desde el CLI.",
+      "tags": ["test", "fixture", "bundle", "generated", "binary", "cli"],
+      "complexity": "simple",
+      "languageNotes": "Código generado que expone la variable de nivel superior photosBundle."
+    },
+    {
+      "id": "file:packages/masonex/test/cli/bundles/relative_imports_bundle.dart",
+      "type": "file",
+      "name": "relative_imports_bundle.dart",
+      "filePath": "packages/masonex/test/cli/bundles/relative_imports_bundle.dart",
+      "summary": "Bundle generado de un brick con archivos que usan imports relativos entre sí (variante del CLI), serializado como MasonexBundle.fromJson; fixture para tests de generación del CLI.",
+      "tags": ["test", "fixture", "bundle", "generated", "cli"],
+      "complexity": "simple",
+      "languageNotes": "Código generado que expone la variable de nivel superior relativeImportsBundle."
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:packages/masonex/test/bundles/bundles.dart",
+      "target": "file:packages/masonex/test/bundles/greeting_bundle.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/masonex/test/bundles/bundles.dart",
+      "target": "file:packages/masonex/test/bundles/hooks_bundle.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/masonex/test/bundles/bundles.dart",
+      "target": "file:packages/masonex/test/bundles/legacy_greeting_bundle.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/masonex/test/bundles/greeting_bundle.dart",
+      "target": "file:packages/masonex/lib/masonex.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/test/bundles/hooks_bundle.dart",
+      "target": "file:packages/masonex/lib/masonex.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/test/bundles/legacy_greeting_bundle.dart",
+      "target": "file:packages/masonex/lib/masonex.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/test/bundles/photos_bundle.dart",
+      "target": "file:packages/masonex/lib/masonex.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/test/bundles/relative_imports_bundle.dart",
+      "target": "file:packages/masonex/lib/masonex.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "config:packages/masonex/test/cli/bricks/compilation_error/brick.yaml",
+      "target": "file:packages/masonex/test/cli/bricks/compilation_error/hooks/pre_gen.dart",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:packages/masonex/test/cli/bricks/compilation_error/hooks/pubspec.yaml",
+      "target": "file:packages/masonex/test/cli/bricks/compilation_error/hooks/pre_gen.dart",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/masonex/test/cli/bricks/compilation_error/hooks/pre_gen.dart",
+      "target": "file:packages/masonex/lib/masonex.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/test/cli/bundles/bundles.dart",
+      "target": "file:packages/masonex/test/cli/bundles/greeting_bundle.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/masonex/test/cli/bundles/bundles.dart",
+      "target": "file:packages/masonex/test/cli/bundles/hooks_bundle.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/masonex/test/cli/bundles/bundles.dart",
+      "target": "file:packages/masonex/test/cli/bundles/legacy_greeting_bundle.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/masonex/test/cli/bundles/greeting_bundle.dart",
+      "target": "file:packages/masonex/lib/masonex.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/test/cli/bundles/hooks_bundle.dart",
+      "target": "file:packages/masonex/lib/masonex.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/test/cli/bundles/legacy_greeting_bundle.dart",
+      "target": "file:packages/masonex/lib/masonex.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/test/cli/bundles/photos_bundle.dart",
+      "target": "file:packages/masonex/lib/masonex.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/test/cli/bundles/relative_imports_bundle.dart",
+      "target": "file:packages/masonex/lib/masonex.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

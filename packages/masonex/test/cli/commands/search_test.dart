@@ -3,6 +3,7 @@ import 'dart:io';
 import 'package:args/args.dart';
 import 'package:args/command_runner.dart';
 import 'package:mason_api/mason_api.dart';
+import 'package:mason_logger/mason_logger.dart' as ansi;
 import 'package:masonex/masonex.dart' hide Brick;
 import 'package:masonex/src/cli/commands/commands.dart';
 import 'package:mocktail/mocktail.dart';
@@ -103,10 +104,9 @@ void main() {
         () => logger.progress('Searching "query" on brickhub.dev'),
       ).called(1);
       expect(progressDoneCalls, equals(['Found 1 brick.']));
+      final title = ansi.styleBold.wrap('${brick.name} v${brick.version}');
       verify(
-        () => logger.info(
-          lightCyan.wrap(styleBold.wrap('${brick.name} v${brick.version}')),
-        ),
+        () => logger.info(ansi.lightCyan.wrap(title)),
       ).called(1);
       verify(() => logger.info(brick.description)).called(1);
       verify(() => masonApi.close()).called(1);
@@ -133,10 +133,9 @@ void main() {
       verify(
         () => logger.progress('Searching "query" on brickhub.dev'),
       ).called(1);
+      final title = ansi.styleBold.wrap('${brick.name} v${brick.version}');
       verify(
-        () => logger.info(
-          lightCyan.wrap(styleBold.wrap('${brick.name} v${brick.version}')),
-        ),
+        () => logger.info(ansi.lightCyan.wrap(title)),
       ).called(2);
       verify(() => logger.info(brick.description)).called(2);
       verify(() => masonApi.close()).called(1);
@@ -178,7 +177,7 @@ void main() {
 
       expect(result, ExitCode.success.code);
 
-      verify(() => logger.info(darkGray.wrap('-' * 80))).called(1);
+      verify(() => logger.info(ansi.darkGray.wrap('-' * 80))).called(1);
     });
 
     test('separator length is 80 when terminalColumns > 80', () async {
@@ -199,7 +198,7 @@ void main() {
 
       expect(result, ExitCode.success.code);
 
-      verify(() => logger.info(darkGray.wrap('-' * 80))).called(1);
+      verify(() => logger.info(ansi.darkGray.wrap('-' * 80))).called(1);
     });
 
     test('separator length is terminalColumns '
@@ -221,7 +220,7 @@ void main() {
 
       expect(result, ExitCode.success.code);
 
-      verify(() => logger.info(darkGray.wrap('-' * 42))).called(1);
+      verify(() => logger.info(ansi.darkGray.wrap('-' * 42))).called(1);
     });
   });
 }

@@ -1,0 +1,77 @@
+[
+  {
+    "order": 1,
+    "title": "Visión general del repositorio",
+    "description": "Empieza por el README raíz para entender qué es masonex: una colección de paquetes Dart, organizada como monorepo con Melos, que permite crear y consumir bricks (plantillas reutilizables). Es un fork de mason que añade protección de datos binarios, sintaxis extendida de plantillas y un motor de renderizado avanzado (mustachex). Aquí verás el mapa mental de los paquetes y cómo encajan entre sí.",
+    "nodeIds": ["document:README.md"]
+  },
+  {
+    "order": 2,
+    "title": "El paquete núcleo: masonex",
+    "description": "Lee el README del paquete masonex y su barrel público (masonex.dart) para ver qué API expone la librería. Este paquete es el corazón del proyecto: define el modelo de brick, la generación de archivos y el empaquetado (bundling). El barrel re-exporta las piezas que el resto del ecosistema consume.",
+    "nodeIds": ["document:packages/masonex/README.md", "file:packages/masonex/lib/masonex.dart"]
+  },
+  {
+    "order": 3,
+    "title": "Punto de entrada del CLI",
+    "description": "Revisa bin/masonex.dart, el ejecutable que arranca la herramienta de línea de comandos. Desde aquí se enlaza con el resto de la librería para resolver subcomandos (new, make, bundle, etc.). Es el primer eslabón de la experiencia de usuario.",
+    "nodeIds": ["file:packages/masonex/bin/masonex.dart"],
+    "languageLesson": "En Dart, el ejecutable de un paquete vive convencionalmente en bin/ y su función main(List<String> args) recibe los argumentos de la terminal."
+  },
+  {
+    "order": 4,
+    "title": "El modelo de un brick: brick.yaml",
+    "description": "Un brick se describe con un archivo brick.yaml (nombre, descripción, variables/vars) y una carpeta __brick__/ con las plantillas. Estudia brick.dart y brick_yaml.dart para ver cómo masonex parsea ese manifiesto y lo convierte en objetos Dart. Entender esta estructura es clave para todo lo demás.",
+    "nodeIds": ["file:packages/masonex/lib/src/brick.dart", "file:packages/masonex/lib/src/brick_yaml.dart"]
+  },
+  {
+    "order": 5,
+    "title": "Generación y empaquetado",
+    "description": "El generador toma un brick y produce los archivos finales aplicando las variables del usuario; el bundler serializa un brick completo en un único artefacto distribuible. Mira generator.dart, bundler.dart y bricks_json.dart para entender el ciclo de vida desde la plantilla hasta el código generado en disco.",
+    "nodeIds": ["file:packages/masonex/lib/src/generator.dart", "file:packages/masonex/lib/src/bundler.dart", "file:packages/masonex/lib/src/bricks_json.dart"]
+  },
+  {
+    "order": 6,
+    "title": "El motor de renderizado: mustachex",
+    "description": "Aquí está lo que hace especial a este fork. mustachex es un motor mustache extendido (pipes, notación de punto, etiquetas de cierre alternativas, mejor soporte de Lambdas y Partials). Empieza por su README y su barrel para ver la superficie pública antes de bajar a las tripas del parser.",
+    "nodeIds": ["document:packages/mustachex/README.md", "file:packages/mustachex/lib/mustachex.dart"]
+  },
+  {
+    "order": 7,
+    "title": "Pipeline de renderizado: scanner → parser → renderer",
+    "description": "Sigue el flujo clásico de un motor de plantillas: el scanner tokeniza el texto, el parser construye el árbol de nodos y el renderer recorre ese árbol resolviendo variables y secciones para emitir el resultado. Leer estos tres archivos en orden te da el modelo mental completo del renderizado.",
+    "nodeIds": ["file:packages/mustachex/lib/src/mustache_template/scanner.dart", "file:packages/mustachex/lib/src/mustache_template/parser.dart", "file:packages/mustachex/lib/src/mustache_template/renderer.dart"],
+    "languageLesson": "Un motor de plantillas típico separa léxico (scanner/tokens), sintaxis (parser/AST) y evaluación (renderer). Esa separación facilita extender la sintaxis sin tocar la evaluación."
+  },
+  {
+    "order": 8,
+    "title": "Filtros y pipelines (la sintaxis extendida)",
+    "description": "La característica distintiva de mustachex son los pipes estilo `{{ var | filtro }}`. pipeline_parser.dart interpreta la cadena de filtros, mustachex_filter.dart define el contrato de un filtro y mustachex_processor.dart orquesta el preprocesado; variables_resolver.dart resuelve los valores. Aquí vive la magia que diferencia a este fork de mustache estándar.",
+    "nodeIds": ["file:packages/mustachex/lib/src/filters/pipeline_parser.dart", "file:packages/mustachex/lib/src/filters/mustachex_filter.dart", "file:packages/mustachex/lib/src/mustachex_processor.dart", "file:packages/mustachex/lib/src/variables_resolver.dart"]
+  },
+  {
+    "order": 9,
+    "title": "Bricks de ejemplo: estructura y hooks",
+    "description": "La carpeta bricks/ contiene plantillas reales que sirven de ejemplo y de prueba. Observa un brick.yaml sencillo (greeting, hello) y los hooks pre_gen/post_gen, scripts Dart que se ejecutan antes y después de la generación para personalizar el resultado. Es la mejor forma de ver masonex en acción desde la perspectiva de un autor de bricks.",
+    "nodeIds": ["config:bricks/greeting/brick.yaml", "config:bricks/hello/brick.yaml", "file:bricks/hooks/hooks/pre_gen.dart", "file:bricks/hooks/hooks/post_gen.dart"],
+    "languageLesson": "Los hooks son paquetes Dart independientes que masonex compila y ejecuta; pre_gen corre antes de renderizar y post_gen después, permitiendo lógica arbitraria (p. ej. formatear el código generado)."
+  },
+  {
+    "order": 10,
+    "title": "Servidor MCP: exponer masonex a agentes de IA",
+    "description": "mcp_masonex envuelve masonex como un servidor MCP (Model Context Protocol), de modo que un asistente de IA pueda listar, hacer make y empaquetar bricks como herramientas. Revisa el ejecutable, el server que registra las tools y un par de tools concretas (make, bricks) para ver cómo se traduce la CLI en una API de herramientas.",
+    "nodeIds": ["document:packages/mcp_masonex/README.md", "file:packages/mcp_masonex/bin/mcp_masonex.dart", "file:packages/mcp_masonex/lib/src/server.dart", "file:packages/mcp_masonex/lib/src/tools/make.dart", "file:packages/mcp_masonex/lib/src/tools/bricks.dart"]
+  },
+  {
+    "order": 11,
+    "title": "Paquetes de soporte y extensión de editor",
+    "description": "Alrededor del núcleo hay paquetes de apoyo: mason_api (cliente HTTP del registro de bricks/brickhub) y mason_logger (salida de terminal con estilo). Además, extensions/vscode integra masonex en VS Code mediante comandos como make-brick. Estos componentes completan el ecosistema de desarrollo.",
+    "nodeIds": ["file:packages/mason_api/lib/mason_api.dart", "file:packages/mason_logger/lib/mason_logger.dart", "file:extensions/vscode/src/mason/index.ts", "file:extensions/vscode/src/commands/make-brick.ts"]
+  },
+  {
+    "order": 12,
+    "title": "Integración continua (CI/CD)",
+    "description": "Para cerrar el recorrido, mira los workflows de GitHub Actions: hay un pipeline general (ci.yaml) y pipelines por paquete (p. ej. masonex.yaml) que ejecutan análisis estático, pruebas y verificación de cobertura en cada cambio. Es lo que mantiene sano el monorepo a medida que crece.",
+    "nodeIds": ["pipeline:.github/workflows/ci.yaml", "pipeline:.github/workflows/masonex.yaml"]
+  }
+]

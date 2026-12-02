@@ -1,0 +1,2003 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 25,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "extensions/vscode/schema/brick.yaml.schema.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 229,
+      "nonEmptyLines": 229,
+      "sections": [
+        {
+          "heading": "$schema",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "additionalProperties",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "title",
+          "level": 1,
+          "line": 4
+        },
+        {
+          "heading": "description",
+          "level": 1,
+          "line": 5
+        },
+        {
+          "heading": "type",
+          "level": 1,
+          "line": 6
+        },
+        {
+          "heading": "properties",
+          "level": 1,
+          "line": 7
+        },
+        {
+          "heading": "required",
+          "level": 1,
+          "line": 60
+        },
+        {
+          "heading": "$defs",
+          "level": 1,
+          "line": 61
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 8
+      }
+    },
+    {
+      "path": "extensions/vscode/schema/mason.yaml.schema.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 71,
+      "nonEmptyLines": 71,
+      "sections": [
+        {
+          "heading": "$schema",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "additionalProperties",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "title",
+          "level": 1,
+          "line": 4
+        },
+        {
+          "heading": "description",
+          "level": 1,
+          "line": 5
+        },
+        {
+          "heading": "type",
+          "level": 1,
+          "line": 6
+        },
+        {
+          "heading": "properties",
+          "level": 1,
+          "line": 7
+        },
+        {
+          "heading": "required",
+          "level": 1,
+          "line": 23
+        },
+        {
+          "heading": "$defs",
+          "level": 1,
+          "line": 24
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 8
+      }
+    },
+    {
+      "path": "extensions/vscode/src/mason/get-brick-yaml.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 20,
+      "nonEmptyLines": 18,
+      "functions": [
+        {
+          "name": "getBrickYaml",
+          "startLine": 10,
+          "endLine": 20,
+          "params": [
+            "{\n  brickPath,\n}"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "getBrickYaml",
+          "line": 10,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "getBrickYaml",
+          "callee": "path.join",
+          "lineNumber": 15
+        },
+        {
+          "caller": "getBrickYaml",
+          "callee": "existsSync",
+          "lineNumber": 16
+        },
+        {
+          "caller": "getBrickYaml",
+          "callee": "YAML.parse",
+          "lineNumber": 19
+        },
+        {
+          "caller": "getBrickYaml",
+          "callee": "readFileSync",
+          "lineNumber": 19
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "extensions/vscode/src/mason/mason-add.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 32,
+      "nonEmptyLines": 31,
+      "functions": [
+        {
+          "name": "masonAdd",
+          "startLine": 4,
+          "endLine": 32,
+          "params": [
+            "{\n  cwd,\n  brick,\n  global = false,\n}"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "masonAdd",
+          "line": 4,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "masonAdd",
+          "callee": "vscode.window.withProgress",
+          "lineNumber": 13
+        },
+        {
+          "caller": "masonAdd",
+          "callee": "masonExec",
+          "lineNumber": 20
+        },
+        {
+          "caller": "masonAdd",
+          "callee": "vscode.window.setStatusBarMessage",
+          "lineNumber": 23
+        },
+        {
+          "caller": "masonAdd",
+          "callee": "vscode.window.showErrorMessage",
+          "lineNumber": 28
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "extensions/vscode/src/mason/mason-get.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 21,
+      "nonEmptyLines": 20,
+      "functions": [
+        {
+          "name": "masonGet",
+          "startLine": 4,
+          "endLine": 21,
+          "params": [
+            "{ cwd }"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "masonGet",
+          "line": 4,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "masonGet",
+          "callee": "vscode.window.withProgress",
+          "lineNumber": 5
+        },
+        {
+          "caller": "masonGet",
+          "callee": "masonExec",
+          "lineNumber": 12
+        },
+        {
+          "caller": "masonGet",
+          "callee": "vscode.window.setStatusBarMessage",
+          "lineNumber": 15
+        },
+        {
+          "caller": "masonGet",
+          "callee": "vscode.window.showErrorMessage",
+          "lineNumber": 17
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "extensions/vscode/src/mason/mason-init.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 21,
+      "nonEmptyLines": 20,
+      "functions": [
+        {
+          "name": "masonInit",
+          "startLine": 4,
+          "endLine": 21,
+          "params": [
+            "{ cwd }"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "masonInit",
+          "line": 4,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "masonInit",
+          "callee": "vscode.window.withProgress",
+          "lineNumber": 5
+        },
+        {
+          "caller": "masonInit",
+          "callee": "masonExec",
+          "lineNumber": 12
+        },
+        {
+          "caller": "masonInit",
+          "callee": "vscode.window.setStatusBarMessage",
+          "lineNumber": 15
+        },
+        {
+          "caller": "masonInit",
+          "callee": "vscode.window.showErrorMessage",
+          "lineNumber": 17
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "extensions/vscode/src/mason/mason-make.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 32,
+      "nonEmptyLines": 31,
+      "functions": [
+        {
+          "name": "masonMake",
+          "startLine": 4,
+          "endLine": 32,
+          "params": [
+            "{\n  targetDirectory,\n  name,\n  args,\n}"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "masonMake",
+          "line": 4,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "masonMake",
+          "callee": "vscode.window.withProgress",
+          "lineNumber": 13
+        },
+        {
+          "caller": "masonMake",
+          "callee": "masonSpawn",
+          "lineNumber": 20
+        },
+        {
+          "caller": "masonMake",
+          "callee": "vscode.window.setStatusBarMessage",
+          "lineNumber": 23
+        },
+        {
+          "caller": "masonMake",
+          "callee": "vscode.window.showErrorMessage",
+          "lineNumber": 28
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "extensions/vscode/src/mason/mason-new.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 32,
+      "nonEmptyLines": 31,
+      "functions": [
+        {
+          "name": "masonNew",
+          "startLine": 4,
+          "endLine": 32,
+          "params": [
+            "{\n  targetDirectory,\n  brick,\n  hooks = false,\n}"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "masonNew",
+          "line": 4,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "masonNew",
+          "callee": "vscode.window.withProgress",
+          "lineNumber": 13
+        },
+        {
+          "caller": "masonNew",
+          "callee": "masonExec",
+          "lineNumber": 20
+        },
+        {
+          "caller": "masonNew",
+          "callee": "vscode.window.setStatusBarMessage",
+          "lineNumber": 23
+        },
+        {
+          "caller": "masonNew",
+          "callee": "vscode.window.showErrorMessage",
+          "lineNumber": 28
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "extensions/vscode/src/mason/mason-remove.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 38,
+      "nonEmptyLines": 36,
+      "functions": [
+        {
+          "name": "masonRemove",
+          "startLine": 5,
+          "endLine": 38,
+          "params": [
+            "{\n  cwd,\n  brick,\n  global = false,\n}"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "masonRemove",
+          "line": 5,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "masonRemove",
+          "callee": "vscode.window.withProgress",
+          "lineNumber": 14
+        },
+        {
+          "caller": "masonRemove",
+          "callee": "isNil",
+          "lineNumber": 21
+        },
+        {
+          "caller": "masonRemove",
+          "callee": "masonExec",
+          "lineNumber": 26
+        },
+        {
+          "caller": "masonRemove",
+          "callee": "vscode.window.setStatusBarMessage",
+          "lineNumber": 29
+        },
+        {
+          "caller": "masonRemove",
+          "callee": "vscode.window.showErrorMessage",
+          "lineNumber": 34
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "extensions/vscode/src/utils/exec.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 15,
+      "nonEmptyLines": 13,
+      "functions": [
+        {
+          "name": "exec",
+          "startLine": 7,
+          "endLine": 15,
+          "params": [
+            "cmd",
+            "options"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "exec",
+          "line": 7,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "exec",
+          "callee": "cp.exec",
+          "lineNumber": 9
+        },
+        {
+          "caller": "exec",
+          "callee": "reject",
+          "lineNumber": 11
+        },
+        {
+          "caller": "exec",
+          "callee": "resolve",
+          "lineNumber": 13
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "extensions/vscode/src/utils/prompt-for-target-directory.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 17,
+      "nonEmptyLines": 15,
+      "functions": [
+        {
+          "name": "promptForTargetDirectory",
+          "startLine": 4,
+          "endLine": 17,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "promptForTargetDirectory",
+          "line": 4,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "promptForTargetDirectory",
+          "callee": "vscode.window.showOpenDialog(options).then",
+          "lineNumber": 11
+        },
+        {
+          "caller": "promptForTargetDirectory",
+          "callee": "vscode.window.showOpenDialog",
+          "lineNumber": 11
+        },
+        {
+          "caller": "promptForTargetDirectory",
+          "callee": "isNil",
+          "lineNumber": 12
+        },
+        {
+          "caller": "promptForTargetDirectory",
+          "callee": "isEmpty",
+          "lineNumber": 12
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "extensions/vscode/webpack.config.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 48,
+      "nonEmptyLines": 43,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "packages/mason_api/example/main.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 16,
+      "nonEmptyLines": 11,
+      "functions": [
+        {
+          "name": "main",
+          "startLine": 6,
+          "endLine": 6,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "main",
+          "line": 6,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "main",
+          "callee": "MasonApi",
+          "lineNumber": 7
+        },
+        {
+          "caller": "main",
+          "callee": "login",
+          "lineNumber": 9
+        },
+        {
+          "caller": "main",
+          "callee": "print",
+          "lineNumber": 10
+        },
+        {
+          "caller": "main",
+          "callee": "logout",
+          "lineNumber": 12
+        },
+        {
+          "caller": "main",
+          "callee": "print",
+          "lineNumber": 13
+        },
+        {
+          "caller": "main",
+          "callee": "close",
+          "lineNumber": 15
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "packages/mason_api/lib/mason_api.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 12,
+      "nonEmptyLines": 11,
+      "exports": [
+        {
+          "name": "src/mason_api.dart",
+          "line": 6,
+          "isDefault": false
+        },
+        {
+          "name": "src/models/models.dart",
+          "line": 12,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "packages/mason_api/lib/src/jwt_decode.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 22,
+      "nonEmptyLines": 20,
+      "functions": [
+        {
+          "name": "decodeClaims",
+          "startLine": 6,
+          "endLine": 6,
+          "params": [
+            "value"
+          ]
+        },
+        {
+          "name": "_decodePart",
+          "startLine": 16,
+          "endLine": 16,
+          "params": [
+            "part"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "Jwt",
+          "startLine": 4,
+          "endLine": 14,
+          "methods": [
+            "decodeClaims"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "decodeClaims",
+          "line": 6,
+          "isDefault": false
+        },
+        {
+          "name": "Jwt",
+          "line": 4,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "decodeClaims",
+          "callee": "split",
+          "lineNumber": 7
+        },
+        {
+          "caller": "decodeClaims",
+          "callee": "_decodePart",
+          "lineNumber": 10
+        },
+        {
+          "caller": "_decodePart",
+          "callee": "normalize",
+          "lineNumber": 17
+        },
+        {
+          "caller": "_decodePart",
+          "callee": "decode",
+          "lineNumber": 18
+        },
+        {
+          "caller": "_decodePart",
+          "callee": "decode",
+          "lineNumber": 19
+        },
+        {
+          "caller": "_decodePart",
+          "callee": "decode",
+          "lineNumber": 20
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 2,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "packages/mason_api/lib/src/mason_api.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 362,
+      "nonEmptyLines": 310,
+      "functions": [
+        {
+          "name": "toString",
+          "startLine": 24,
+          "endLine": 24,
+          "params": []
+        },
+        {
+          "name": "currentUser",
+          "startLine": 98,
+          "endLine": 98,
+          "params": []
+        },
+        {
+          "name": "search",
+          "startLine": 101,
+          "endLine": 101,
+          "params": [
+            "query"
+          ]
+        },
+        {
+          "name": "login",
+          "startLine": 135,
+          "endLine": 135,
+          "params": [
+            "email",
+            "password"
+          ]
+        },
+        {
+          "name": "logout",
+          "startLine": 184,
+          "endLine": 184,
+          "params": []
+        },
+        {
+          "name": "publish",
+          "startLine": 187,
+          "endLine": 187,
+          "params": [
+            "bundle"
+          ]
+        },
+        {
+          "name": "close",
+          "startLine": 240,
+          "endLine": 240,
+          "params": []
+        },
+        {
+          "name": "_refresh",
+          "startLine": 244,
+          "endLine": 244,
+          "params": []
+        },
+        {
+          "name": "_loadCredentials",
+          "startLine": 291,
+          "endLine": 291,
+          "params": []
+        },
+        {
+          "name": "_flushCredentials",
+          "startLine": 308,
+          "endLine": 308,
+          "params": [
+            "credentials"
+          ]
+        },
+        {
+          "name": "_clearCredentials",
+          "startLine": 321,
+          "endLine": 321,
+          "params": []
+        },
+        {
+          "name": "toUser",
+          "startLine": 336,
+          "endLine": 336,
+          "params": []
+        },
+        {
+          "name": "areExpired",
+          "startLine": 353,
+          "endLine": 353,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "MasonApiException",
+          "startLine": 13,
+          "endLine": 25,
+          "methods": [
+            "toString"
+          ],
+          "properties": [
+            "message",
+            "details"
+          ]
+        },
+        {
+          "name": "MasonApiLoginFailure",
+          "startLine": 30,
+          "endLine": 33,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "MasonApiRefreshFailure",
+          "startLine": 38,
+          "endLine": 41,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "MasonApiPublishFailure",
+          "startLine": 46,
+          "endLine": 49,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "MasonApiSearchFailure",
+          "startLine": 54,
+          "endLine": 57,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "MasonApi",
+          "startLine": 62,
+          "endLine": 333,
+          "methods": [
+            "currentUser",
+            "search",
+            "login",
+            "logout",
+            "publish",
+            "close",
+            "_refresh",
+            "_loadCredentials",
+            "_flushCredentials",
+            "_clearCredentials"
+          ],
+          "properties": [
+            "_hostedUri",
+            "_httpClient",
+            "_masonConfigDir",
+            "_credentials",
+            "_currentUser"
+          ]
+        },
+        {
+          "name": "on Credentials",
+          "startLine": 335,
+          "endLine": 356,
+          "methods": [
+            "toUser",
+            "areExpired"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "toString",
+          "line": 24,
+          "isDefault": false
+        },
+        {
+          "name": "MasonApiException",
+          "line": 13,
+          "isDefault": false
+        },
+        {
+          "name": "MasonApiLoginFailure",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "MasonApiRefreshFailure",
+          "line": 38,
+          "isDefault": false
+        },
+        {
+          "name": "MasonApiPublishFailure",
+          "line": 46,
+          "isDefault": false
+        },
+        {
+          "name": "MasonApiSearchFailure",
+          "line": 54,
+          "isDefault": false
+        },
+        {
+          "name": "currentUser",
+          "line": 98,
+          "isDefault": false
+        },
+        {
+          "name": "search",
+          "line": 101,
+          "isDefault": false
+        },
+        {
+          "name": "login",
+          "line": 135,
+          "isDefault": false
+        },
+        {
+          "name": "logout",
+          "line": 184,
+          "isDefault": false
+        },
+        {
+          "name": "publish",
+          "line": 187,
+          "isDefault": false
+        },
+        {
+          "name": "close",
+          "line": 240,
+          "isDefault": false
+        },
+        {
+          "name": "MasonApi",
+          "line": 62,
+          "isDefault": false
+        },
+        {
+          "name": "toUser",
+          "line": 336,
+          "isDefault": false
+        },
+        {
+          "name": "areExpired",
+          "line": 353,
+          "isDefault": false
+        },
+        {
+          "name": "on Credentials",
+          "line": 335,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "MasonApi",
+          "callee": "_loadCredentials",
+          "lineNumber": 67
+        },
+        {
+          "caller": "search",
+          "callee": "get",
+          "lineNumber": 104
+        },
+        {
+          "caller": "search",
+          "callee": "parse",
+          "lineNumber": 105
+        },
+        {
+          "caller": "search",
+          "callee": "MasonApiSearchFailure",
+          "lineNumber": 108
+        },
+        {
+          "caller": "search",
+          "callee": "decode",
+          "lineNumber": 114
+        },
+        {
+          "caller": "search",
+          "callee": "fromJson",
+          "lineNumber": 115
+        },
+        {
+          "caller": "search",
+          "callee": "MasonApiSearchFailure",
+          "lineNumber": 117
+        },
+        {
+          "caller": "search",
+          "callee": "MasonApiSearchFailure",
+          "lineNumber": 119
+        },
+        {
+          "caller": "search",
+          "callee": "decode",
+          "lineNumber": 126
+        },
+        {
+          "caller": "search",
+          "callee": "cast",
+          "lineNumber": 127
+        },
+        {
+          "caller": "search",
+          "callee": "MasonApiSearchFailure",
+          "lineNumber": 130
+        },
+        {
+          "caller": "login",
+          "callee": "post",
+          "lineNumber": 138
+        },
+        {
+          "caller": "login",
+          "callee": "parse",
+          "lineNumber": 139
+        },
+        {
+          "caller": "login",
+          "callee": "encode",
+          "lineNumber": 140
+        },
+        {
+          "caller": "login",
+          "callee": "MasonApiLoginFailure",
+          "lineNumber": 147
+        },
+        {
+          "caller": "login",
+          "callee": "decode",
+          "lineNumber": 153
+        },
+        {
+          "caller": "login",
+          "callee": "fromJson",
+          "lineNumber": 154
+        },
+        {
+          "caller": "login",
+          "callee": "MasonApiLoginFailure",
+          "lineNumber": 156
+        },
+        {
+          "caller": "login",
+          "callee": "MasonApiLoginFailure",
+          "lineNumber": 158
+        },
+        {
+          "caller": "login",
+          "callee": "fromTokenResponse",
+          "lineNumber": 166
+        },
+        {
+          "caller": "login",
+          "callee": "decode",
+          "lineNumber": 167
+        },
+        {
+          "caller": "login",
+          "callee": "_flushCredentials",
+          "lineNumber": 169
+        },
+        {
+          "caller": "login",
+          "callee": "MasonApiLoginFailure",
+          "lineNumber": 171
+        },
+        {
+          "caller": "login",
+          "callee": "toUser",
+          "lineNumber": 177
+        },
+        {
+          "caller": "login",
+          "callee": "MasonApiLoginFailure",
+          "lineNumber": 179
+        },
+        {
+          "caller": "logout",
+          "callee": "_clearCredentials",
+          "lineNumber": 184
+        },
+        {
+          "caller": "publish",
+          "callee": "MasonApiPublishFailure",
+          "lineNumber": 191
+        },
+        {
+          "caller": "publish",
+          "callee": "_refresh",
+          "lineNumber": 199
+        },
+        {
+          "caller": "publish",
+          "callee": "MasonApiPublishFailure",
+          "lineNumber": 201
+        },
+        {
+          "caller": "publish",
+          "callee": "post",
+          "lineNumber": 209
+        },
+        {
+          "caller": "publish",
+          "callee": "parse",
+          "lineNumber": 210
+        },
+        {
+          "caller": "publish",
+          "callee": "MasonApiPublishFailure",
+          "lineNumber": 219
+        },
+        {
+          "caller": "publish",
+          "callee": "decode",
+          "lineNumber": 225
+        },
+        {
+          "caller": "publish",
+          "callee": "fromJson",
+          "lineNumber": 226
+        },
+        {
+          "caller": "publish",
+          "callee": "MasonApiPublishFailure",
+          "lineNumber": 228
+        },
+        {
+          "caller": "publish",
+          "callee": "MasonApiPublishFailure",
+          "lineNumber": 230
+        },
+        {
+          "caller": "close",
+          "callee": "close",
+          "lineNumber": 240
+        },
+        {
+          "caller": "_refresh",
+          "callee": "post",
+          "lineNumber": 247
+        },
+        {
+          "caller": "_refresh",
+          "callee": "parse",
+          "lineNumber": 248
+        },
+        {
+          "caller": "_refresh",
+          "callee": "encode",
+          "lineNumber": 249
+        },
+        {
+          "caller": "_refresh",
+          "callee": "MasonApiRefreshFailure",
+          "lineNumber": 255
+        },
+        {
+          "caller": "_refresh",
+          "callee": "decode",
+          "lineNumber": 261
+        },
+        {
+          "caller": "_refresh",
+          "callee": "fromJson",
+          "lineNumber": 262
+        },
+        {
+          "caller": "_refresh",
+          "callee": "MasonApiRefreshFailure",
+          "lineNumber": 264
+        },
+        {
+          "caller": "_refresh",
+          "callee": "MasonApiRefreshFailure",
+          "lineNumber": 266
+        },
+        {
+          "caller": "_refresh",
+          "callee": "fromTokenResponse",
+          "lineNumber": 274
+        },
+        {
+          "caller": "_refresh",
+          "callee": "decode",
+          "lineNumber": 275
+        },
+        {
+          "caller": "_refresh",
+          "callee": "_flushCredentials",
+          "lineNumber": 277
+        },
+        {
+          "caller": "_refresh",
+          "callee": "MasonApiRefreshFailure",
+          "lineNumber": 279
+        },
+        {
+          "caller": "_refresh",
+          "callee": "toUser",
+          "lineNumber": 283
+        },
+        {
+          "caller": "_refresh",
+          "callee": "MasonApiRefreshFailure",
+          "lineNumber": 285
+        },
+        {
+          "caller": "_loadCredentials",
+          "callee": "File",
+          "lineNumber": 295
+        },
+        {
+          "caller": "_loadCredentials",
+          "callee": "join",
+          "lineNumber": 295
+        },
+        {
+          "caller": "_loadCredentials",
+          "callee": "existsSync",
+          "lineNumber": 297
+        },
+        {
+          "caller": "_loadCredentials",
+          "callee": "readAsStringSync",
+          "lineNumber": 299
+        },
+        {
+          "caller": "_loadCredentials",
+          "callee": "fromJson",
+          "lineNumber": 300
+        },
+        {
+          "caller": "_loadCredentials",
+          "callee": "decode",
+          "lineNumber": 301
+        },
+        {
+          "caller": "_flushCredentials",
+          "callee": "File",
+          "lineNumber": 312
+        },
+        {
+          "caller": "_flushCredentials",
+          "callee": "join",
+          "lineNumber": 312
+        },
+        {
+          "caller": "_flushCredentials",
+          "callee": "existsSync",
+          "lineNumber": 314
+        },
+        {
+          "caller": "_flushCredentials",
+          "callee": "createSync",
+          "lineNumber": 315
+        },
+        {
+          "caller": "_flushCredentials",
+          "callee": "writeAsStringSync",
+          "lineNumber": 318
+        },
+        {
+          "caller": "_flushCredentials",
+          "callee": "encode",
+          "lineNumber": 318
+        },
+        {
+          "caller": "_flushCredentials",
+          "callee": "toJson",
+          "lineNumber": 318
+        },
+        {
+          "caller": "_clearCredentials",
+          "callee": "File",
+          "lineNumber": 328
+        },
+        {
+          "caller": "_clearCredentials",
+          "callee": "join",
+          "lineNumber": 328
+        },
+        {
+          "caller": "_clearCredentials",
+          "callee": "existsSync",
+          "lineNumber": 329
+        },
+        {
+          "caller": "_clearCredentials",
+          "callee": "deleteSync",
+          "lineNumber": 330
+        },
+        {
+          "caller": "toUser",
+          "callee": "decodeClaims",
+          "lineNumber": 338
+        },
+        {
+          "caller": "toUser",
+          "callee": "Exception",
+          "lineNumber": 340
+        },
+        {
+          "caller": "toUser",
+          "callee": "User",
+          "lineNumber": 343
+        },
+        {
+          "caller": "toUser",
+          "callee": "Exception",
+          "lineNumber": 348
+        },
+        {
+          "caller": "areExpired",
+          "callee": "now",
+          "lineNumber": 354
+        },
+        {
+          "caller": "areExpired",
+          "callee": "add",
+          "lineNumber": 354
+        },
+        {
+          "caller": "areExpired",
+          "callee": "Duration",
+          "lineNumber": 354
+        },
+        {
+          "caller": "areExpired",
+          "callee": "isAfter",
+          "lineNumber": 354
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 16,
+        "functionCount": 13,
+        "classCount": 7
+      }
+    },
+    {
+      "path": "packages/mason_api/lib/src/models/brick_search_result.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 41,
+      "nonEmptyLines": 32,
+      "functions": [
+        {
+          "name": "BrickSearchResult.fromJson",
+          "startLine": 21,
+          "endLine": 21,
+          "params": [
+            "json"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "BrickSearchResult",
+          "startLine": 9,
+          "endLine": 41,
+          "methods": [
+            "BrickSearchResult.fromJson"
+          ],
+          "properties": [
+            "name",
+            "description",
+            "publisher",
+            "version",
+            "createdAt",
+            "downloads"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "BrickSearchResult.fromJson",
+          "line": 21,
+          "isDefault": false
+        },
+        {
+          "name": "BrickSearchResult",
+          "line": 9,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "BrickSearchResult.fromJson",
+          "callee": "_$BrickSearchResultFromJson",
+          "lineNumber": 22
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 1,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "packages/mason_api/lib/src/models/brick_search_result.g.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 28,
+      "nonEmptyLines": 24,
+      "functions": [
+        {
+          "name": "_$BrickSearchResultFromJson",
+          "startLine": 11,
+          "endLine": 11,
+          "params": [
+            "json"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "_$BrickSearchResultFromJson",
+          "callee": "$checkedCreate",
+          "lineNumber": 12
+        },
+        {
+          "caller": "_$BrickSearchResultFromJson",
+          "callee": "BrickSearchResult",
+          "lineNumber": 16
+        },
+        {
+          "caller": "_$BrickSearchResultFromJson",
+          "callee": "$checkedConvert",
+          "lineNumber": 17
+        },
+        {
+          "caller": "_$BrickSearchResultFromJson",
+          "callee": "$checkedConvert",
+          "lineNumber": 18
+        },
+        {
+          "caller": "_$BrickSearchResultFromJson",
+          "callee": "$checkedConvert",
+          "lineNumber": 19
+        },
+        {
+          "caller": "_$BrickSearchResultFromJson",
+          "callee": "$checkedConvert",
+          "lineNumber": 20
+        },
+        {
+          "caller": "_$BrickSearchResultFromJson",
+          "callee": "$checkedConvert",
+          "lineNumber": 22
+        },
+        {
+          "caller": "_$BrickSearchResultFromJson",
+          "callee": "parse",
+          "lineNumber": 22
+        },
+        {
+          "caller": "_$BrickSearchResultFromJson",
+          "callee": "$checkedConvert",
+          "lineNumber": 23
+        },
+        {
+          "caller": "_$BrickSearchResultFromJson",
+          "callee": "toInt",
+          "lineNumber": 23
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "packages/mason_api/lib/src/models/credentials.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 48,
+      "nonEmptyLines": 39,
+      "functions": [
+        {
+          "name": "Credentials.fromTokenResponse",
+          "startLine": 19,
+          "endLine": 19,
+          "params": [
+            "json"
+          ]
+        },
+        {
+          "name": "Credentials.fromJson",
+          "startLine": 31,
+          "endLine": 31,
+          "params": [
+            "json"
+          ]
+        },
+        {
+          "name": "toJson",
+          "startLine": 47,
+          "endLine": 47,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "Credentials",
+          "startLine": 9,
+          "endLine": 48,
+          "methods": [
+            "Credentials.fromTokenResponse",
+            "Credentials.fromJson",
+            "toJson"
+          ],
+          "properties": [
+            "accessToken",
+            "refreshToken",
+            "expiresAt",
+            "tokenType"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "Credentials.fromTokenResponse",
+          "line": 19,
+          "isDefault": false
+        },
+        {
+          "name": "Credentials.fromJson",
+          "line": 31,
+          "isDefault": false
+        },
+        {
+          "name": "toJson",
+          "line": 47,
+          "isDefault": false
+        },
+        {
+          "name": "Credentials",
+          "line": 9,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "Credentials.fromTokenResponse",
+          "callee": "Credentials",
+          "lineNumber": 20
+        },
+        {
+          "caller": "Credentials.fromTokenResponse",
+          "callee": "now",
+          "lineNumber": 23
+        },
+        {
+          "caller": "Credentials.fromTokenResponse",
+          "callee": "toUtc",
+          "lineNumber": 24
+        },
+        {
+          "caller": "Credentials.fromTokenResponse",
+          "callee": "add",
+          "lineNumber": 25
+        },
+        {
+          "caller": "Credentials.fromTokenResponse",
+          "callee": "Duration",
+          "lineNumber": 25
+        },
+        {
+          "caller": "Credentials.fromTokenResponse",
+          "callee": "parse",
+          "lineNumber": 25
+        },
+        {
+          "caller": "Credentials.fromJson",
+          "callee": "_$CredentialsFromJson",
+          "lineNumber": 32
+        },
+        {
+          "caller": "toJson",
+          "callee": "_$CredentialsToJson",
+          "lineNumber": 47
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 3,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "packages/mason_api/lib/src/models/credentials.g.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 38,
+      "nonEmptyLines": 33,
+      "functions": [
+        {
+          "name": "_$CredentialsFromJson",
+          "startLine": 11,
+          "endLine": 11,
+          "params": [
+            "json"
+          ]
+        },
+        {
+          "name": "_$CredentialsToJson",
+          "startLine": 32,
+          "endLine": 32,
+          "params": [
+            "instance"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "_$CredentialsFromJson",
+          "callee": "$checkedCreate",
+          "lineNumber": 11
+        },
+        {
+          "caller": "_$CredentialsFromJson",
+          "callee": "Credentials",
+          "lineNumber": 15
+        },
+        {
+          "caller": "_$CredentialsFromJson",
+          "callee": "$checkedConvert",
+          "lineNumber": 16
+        },
+        {
+          "caller": "_$CredentialsFromJson",
+          "callee": "$checkedConvert",
+          "lineNumber": 17
+        },
+        {
+          "caller": "_$CredentialsFromJson",
+          "callee": "$checkedConvert",
+          "lineNumber": 19
+        },
+        {
+          "caller": "_$CredentialsFromJson",
+          "callee": "parse",
+          "lineNumber": 19
+        },
+        {
+          "caller": "_$CredentialsFromJson",
+          "callee": "$checkedConvert",
+          "lineNumber": 20
+        },
+        {
+          "caller": "_$CredentialsToJson",
+          "callee": "toIso8601String",
+          "lineNumber": 36
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "packages/mason_api/lib/src/models/error_response.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 29,
+      "nonEmptyLines": 23,
+      "functions": [
+        {
+          "name": "ErrorResponse.fromJson",
+          "startLine": 18,
+          "endLine": 18,
+          "params": [
+            "json"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "ErrorResponse",
+          "startLine": 9,
+          "endLine": 29,
+          "methods": [
+            "ErrorResponse.fromJson"
+          ],
+          "properties": [
+            "code",
+            "message",
+            "details"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "ErrorResponse.fromJson",
+          "line": 18,
+          "isDefault": false
+        },
+        {
+          "name": "ErrorResponse",
+          "line": 9,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ErrorResponse.fromJson",
+          "callee": "_$ErrorResponseFromJson",
+          "lineNumber": 19
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 1,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "packages/mason_api/lib/src/models/error_response.g.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 23,
+      "nonEmptyLines": 19,
+      "functions": [
+        {
+          "name": "_$ErrorResponseFromJson",
+          "startLine": 11,
+          "endLine": 11,
+          "params": [
+            "json"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "_$ErrorResponseFromJson",
+          "callee": "$checkedCreate",
+          "lineNumber": 12
+        },
+        {
+          "caller": "_$ErrorResponseFromJson",
+          "callee": "ErrorResponse",
+          "lineNumber": 16
+        },
+        {
+          "caller": "_$ErrorResponseFromJson",
+          "callee": "$checkedConvert",
+          "lineNumber": 17
+        },
+        {
+          "caller": "_$ErrorResponseFromJson",
+          "callee": "$checkedConvert",
+          "lineNumber": 18
+        },
+        {
+          "caller": "_$ErrorResponseFromJson",
+          "callee": "$checkedConvert",
+          "lineNumber": 19
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "packages/mason_api/lib/src/models/models.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 4,
+      "nonEmptyLines": 4,
+      "exports": [
+        {
+          "name": "brick_search_result.dart",
+          "line": 1,
+          "isDefault": false
+        },
+        {
+          "name": "credentials.dart",
+          "line": 2,
+          "isDefault": false
+        },
+        {
+          "name": "error_response.dart",
+          "line": 3,
+          "isDefault": false
+        },
+        {
+          "name": "user.dart",
+          "line": 4,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "packages/mason_api/lib/src/models/user.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 16,
+      "nonEmptyLines": 14,
+      "classes": [
+        {
+          "name": "User",
+          "startLine": 4,
+          "endLine": 16,
+          "methods": [],
+          "properties": [
+            "email",
+            "emailVerified"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "User",
+          "line": 4,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "packages/mason_api/test/src/jwt_decode_test.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 22,
+      "nonEmptyLines": 19,
+      "functions": [
+        {
+          "name": "main",
+          "startLine": 4,
+          "endLine": 4,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "main",
+          "line": 4,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "main",
+          "callee": "group",
+          "lineNumber": 7
+        },
+        {
+          "caller": "main",
+          "callee": "group",
+          "lineNumber": 8
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 9
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 10
+        },
+        {
+          "caller": "main",
+          "callee": "decodeClaims",
+          "lineNumber": 10
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 13
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 14
+        },
+        {
+          "caller": "main",
+          "callee": "decodeClaims",
+          "lineNumber": 14
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 17
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 18
+        },
+        {
+          "caller": "main",
+          "callee": "decodeClaims",
+          "lineNumber": 18
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 18
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    }
+  ]
+}

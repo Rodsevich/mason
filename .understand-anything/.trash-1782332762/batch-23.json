@@ -1,0 +1,70 @@
+{
+  "nodes": [
+    {
+      "id": "document:packages/mcp_masonex/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "packages/mcp_masonex/README.md",
+      "summary": "Documentacion del paquete mcp_masonex: un servidor MCP (Model Context Protocol) que expone la CLI de masonex como tools con JSON schema para que agentes de IA listen, busquen, generen y publiquen bricks de forma segura. Cubre instalacion, conexion a clientes (Claude Desktop/Code), las tools registradas con prefijo masonex_, salvaguardas de operaciones destructivas y troubleshooting.",
+      "tags": ["documentation", "entry-point", "mcp", "ai-agent", "cli"],
+      "complexity": "moderate",
+      "languageNotes": "README en espanol estructurado en 14 secciones; describe el contrato de tools MCP (confirm/dryRun) y las convenciones de salida STDOUT/STDERR del servidor."
+    },
+    {
+      "id": "config:packages/mcp_masonex/pubspec.yaml",
+      "type": "config",
+      "name": "pubspec.yaml",
+      "filePath": "packages/mcp_masonex/pubspec.yaml",
+      "summary": "Manifiesto del paquete Dart mcp_masonex que declara el servidor MCP para masonex. Define la version, las dependencias (mcp_dart, path, yaml), el SDK requerido (>=3.4.0 <4.0.0) y el ejecutable mcp_masonex apuntando a bin/mcp_masonex.dart.",
+      "tags": ["configuration", "dart", "package-manifest", "dependencies", "mcp"],
+      "complexity": "simple",
+      "languageNotes": "publish_to: none indica que es un paquete interno del monorepo no publicado a pub.dev; la seccion executables expone el binario global mcp_masonex."
+    },
+    {
+      "id": "config:packages/mcp_masonex/analysis_options.yaml",
+      "type": "config",
+      "name": "analysis_options.yaml",
+      "filePath": "packages/mcp_masonex/analysis_options.yaml",
+      "summary": "Configuracion del analizador estatico de Dart para el paquete mcp_masonex, con secciones include, analyzer y linter que activan las reglas de lint y los ajustes del analyzer aplicados a todo el codigo del paquete.",
+      "tags": ["configuration", "dart", "linter", "static-analysis", "build-system"],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "document:packages/mcp_masonex/README.md",
+      "target": "file:packages/mcp_masonex/bin/mcp_masonex.dart",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/mcp_masonex/README.md",
+      "target": "file:packages/mcp_masonex/lib/mcp_masonex.dart",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "config:packages/mcp_masonex/pubspec.yaml",
+      "target": "file:packages/mcp_masonex/bin/mcp_masonex.dart",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:packages/mcp_masonex/analysis_options.yaml",
+      "target": "file:packages/mcp_masonex/lib/mcp_masonex.dart",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:packages/mcp_masonex/analysis_options.yaml",
+      "target": "file:packages/mcp_masonex/bin/mcp_masonex.dart",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

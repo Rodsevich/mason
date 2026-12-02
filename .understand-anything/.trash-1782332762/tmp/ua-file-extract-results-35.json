@@ -1,0 +1,3738 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 25,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "packages/masonex/lib/src/placeholder/preprocessor.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 83,
+      "nonEmptyLines": 71,
+      "functions": [
+        {
+          "name": "_looksLikePlaceholderMode",
+          "startLine": 24,
+          "endLine": 24,
+          "params": [
+            "source"
+          ]
+        },
+        {
+          "name": "preprocessPlaceholderDart",
+          "startLine": 41,
+          "endLine": 41,
+          "params": [
+            "source"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "preprocessPlaceholderDart",
+          "line": 41,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "_looksLikePlaceholderMode",
+          "callee": "contains",
+          "lineNumber": 26
+        },
+        {
+          "caller": "_looksLikePlaceholderMode",
+          "callee": "hasMatch",
+          "lineNumber": 28
+        },
+        {
+          "caller": "preprocessPlaceholderDart",
+          "callee": "_looksLikePlaceholderMode",
+          "lineNumber": 42
+        },
+        {
+          "caller": "preprocessPlaceholderDart",
+          "callee": "parseString",
+          "lineNumber": 44
+        },
+        {
+          "caller": "preprocessPlaceholderDart",
+          "callee": "where",
+          "lineNumber": 50
+        },
+        {
+          "caller": "preprocessPlaceholderDart",
+          "callee": "toList",
+          "lineNumber": 51
+        },
+        {
+          "caller": "preprocessPlaceholderDart",
+          "callee": "PlaceholderParseError",
+          "lineNumber": 53
+        },
+        {
+          "caller": "preprocessPlaceholderDart",
+          "callee": "map",
+          "lineNumber": 55
+        },
+        {
+          "caller": "preprocessPlaceholderDart",
+          "callee": "getLocation",
+          "lineNumber": 56
+        },
+        {
+          "caller": "preprocessPlaceholderDart",
+          "callee": "toList",
+          "lineNumber": 59
+        },
+        {
+          "caller": "preprocessPlaceholderDart",
+          "callee": "PragmaCollector",
+          "lineNumber": 66
+        },
+        {
+          "caller": "preprocessPlaceholderDart",
+          "callee": "accept",
+          "lineNumber": 71
+        },
+        {
+          "caller": "preprocessPlaceholderDart",
+          "callee": "applyPragmaRewrites",
+          "lineNumber": 74
+        },
+        {
+          "caller": "preprocessPlaceholderDart",
+          "callee": "InlineCollector",
+          "lineNumber": 77
+        },
+        {
+          "caller": "preprocessPlaceholderDart",
+          "callee": "applyEdits",
+          "lineNumber": 82
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/recase.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 117,
+      "nonEmptyLines": 87,
+      "functions": [
+        {
+          "name": "ReCase",
+          "startLine": 9,
+          "endLine": 9,
+          "params": [
+            "text"
+          ]
+        },
+        {
+          "name": "_groupIntoWords",
+          "startLine": 16,
+          "endLine": 16,
+          "params": [
+            "text"
+          ]
+        },
+        {
+          "name": "camelCase",
+          "startLine": 46,
+          "endLine": 46,
+          "params": []
+        },
+        {
+          "name": "constantCase",
+          "startLine": 49,
+          "endLine": 49,
+          "params": []
+        },
+        {
+          "name": "sentenceCase",
+          "startLine": 52,
+          "endLine": 52,
+          "params": []
+        },
+        {
+          "name": "snakeCase",
+          "startLine": 55,
+          "endLine": 55,
+          "params": []
+        },
+        {
+          "name": "dotCase",
+          "startLine": 58,
+          "endLine": 58,
+          "params": []
+        },
+        {
+          "name": "paramCase",
+          "startLine": 61,
+          "endLine": 61,
+          "params": []
+        },
+        {
+          "name": "pathCase",
+          "startLine": 64,
+          "endLine": 64,
+          "params": []
+        },
+        {
+          "name": "pascalCase",
+          "startLine": 67,
+          "endLine": 67,
+          "params": []
+        },
+        {
+          "name": "pascalDotCase",
+          "startLine": 70,
+          "endLine": 70,
+          "params": []
+        },
+        {
+          "name": "headerCase",
+          "startLine": 73,
+          "endLine": 73,
+          "params": []
+        },
+        {
+          "name": "titleCase",
+          "startLine": 76,
+          "endLine": 76,
+          "params": []
+        },
+        {
+          "name": "_getCamelCase",
+          "startLine": 78,
+          "endLine": 78,
+          "params": [
+            "separator"
+          ]
+        },
+        {
+          "name": "_getConstantCase",
+          "startLine": 87,
+          "endLine": 87,
+          "params": [
+            "separator"
+          ]
+        },
+        {
+          "name": "_getPascalCase",
+          "startLine": 93,
+          "endLine": 93,
+          "params": [
+            "separator"
+          ]
+        },
+        {
+          "name": "_getSentenceCase",
+          "startLine": 99,
+          "endLine": 99,
+          "params": [
+            "separator"
+          ]
+        },
+        {
+          "name": "_getSnakeCase",
+          "startLine": 108,
+          "endLine": 108,
+          "params": [
+            "separator"
+          ]
+        },
+        {
+          "name": "_upperCaseFirstLetter",
+          "startLine": 114,
+          "endLine": 114,
+          "params": [
+            "word"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "ReCase",
+          "startLine": 6,
+          "endLine": 117,
+          "methods": [
+            "ReCase",
+            "_groupIntoWords",
+            "camelCase",
+            "constantCase",
+            "sentenceCase",
+            "snakeCase",
+            "dotCase",
+            "paramCase",
+            "pathCase",
+            "pascalCase",
+            "pascalDotCase",
+            "headerCase",
+            "titleCase",
+            "_getCamelCase",
+            "_getConstantCase",
+            "_getPascalCase",
+            "_getSentenceCase",
+            "_getSnakeCase",
+            "_upperCaseFirstLetter"
+          ],
+          "properties": [
+            "_words"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "ReCase",
+          "line": 9,
+          "isDefault": false
+        },
+        {
+          "name": "camelCase",
+          "line": 46,
+          "isDefault": false
+        },
+        {
+          "name": "constantCase",
+          "line": 49,
+          "isDefault": false
+        },
+        {
+          "name": "sentenceCase",
+          "line": 52,
+          "isDefault": false
+        },
+        {
+          "name": "snakeCase",
+          "line": 55,
+          "isDefault": false
+        },
+        {
+          "name": "dotCase",
+          "line": 58,
+          "isDefault": false
+        },
+        {
+          "name": "paramCase",
+          "line": 61,
+          "isDefault": false
+        },
+        {
+          "name": "pathCase",
+          "line": 64,
+          "isDefault": false
+        },
+        {
+          "name": "pascalCase",
+          "line": 67,
+          "isDefault": false
+        },
+        {
+          "name": "pascalDotCase",
+          "line": 70,
+          "isDefault": false
+        },
+        {
+          "name": "headerCase",
+          "line": 73,
+          "isDefault": false
+        },
+        {
+          "name": "titleCase",
+          "line": 76,
+          "isDefault": false
+        },
+        {
+          "name": "ReCase",
+          "line": 6,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "_groupIntoWords",
+          "callee": "StringBuffer",
+          "lineNumber": 17
+        },
+        {
+          "caller": "_groupIntoWords",
+          "callee": "toUpperCase",
+          "lineNumber": 19
+        },
+        {
+          "caller": "_groupIntoWords",
+          "callee": "contains",
+          "lineNumber": 25
+        },
+        {
+          "caller": "_groupIntoWords",
+          "callee": "write",
+          "lineNumber": 29
+        },
+        {
+          "caller": "_groupIntoWords",
+          "callee": "hasMatch",
+          "lineNumber": 33
+        },
+        {
+          "caller": "_groupIntoWords",
+          "callee": "contains",
+          "lineNumber": 34
+        },
+        {
+          "caller": "_groupIntoWords",
+          "callee": "add",
+          "lineNumber": 37
+        },
+        {
+          "caller": "_groupIntoWords",
+          "callee": "toString",
+          "lineNumber": 37
+        },
+        {
+          "caller": "_groupIntoWords",
+          "callee": "clear",
+          "lineNumber": 38
+        },
+        {
+          "caller": "camelCase",
+          "callee": "_getCamelCase",
+          "lineNumber": 46
+        },
+        {
+          "caller": "constantCase",
+          "callee": "_getConstantCase",
+          "lineNumber": 49
+        },
+        {
+          "caller": "sentenceCase",
+          "callee": "_getSentenceCase",
+          "lineNumber": 52
+        },
+        {
+          "caller": "snakeCase",
+          "callee": "_getSnakeCase",
+          "lineNumber": 55
+        },
+        {
+          "caller": "dotCase",
+          "callee": "_getSnakeCase",
+          "lineNumber": 58
+        },
+        {
+          "caller": "paramCase",
+          "callee": "_getSnakeCase",
+          "lineNumber": 61
+        },
+        {
+          "caller": "pathCase",
+          "callee": "_getSnakeCase",
+          "lineNumber": 64
+        },
+        {
+          "caller": "pascalCase",
+          "callee": "_getPascalCase",
+          "lineNumber": 67
+        },
+        {
+          "caller": "pascalDotCase",
+          "callee": "_getPascalCase",
+          "lineNumber": 70
+        },
+        {
+          "caller": "headerCase",
+          "callee": "_getPascalCase",
+          "lineNumber": 73
+        },
+        {
+          "caller": "titleCase",
+          "callee": "_getPascalCase",
+          "lineNumber": 76
+        },
+        {
+          "caller": "_getCamelCase",
+          "callee": "map",
+          "lineNumber": 79
+        },
+        {
+          "caller": "_getCamelCase",
+          "callee": "toList",
+          "lineNumber": 79
+        },
+        {
+          "caller": "_getCamelCase",
+          "callee": "toLowerCase",
+          "lineNumber": 81
+        },
+        {
+          "caller": "_getCamelCase",
+          "callee": "join",
+          "lineNumber": 84
+        },
+        {
+          "caller": "_getConstantCase",
+          "callee": "map",
+          "lineNumber": 88
+        },
+        {
+          "caller": "_getConstantCase",
+          "callee": "toUpperCase",
+          "lineNumber": 88
+        },
+        {
+          "caller": "_getConstantCase",
+          "callee": "toList",
+          "lineNumber": 88
+        },
+        {
+          "caller": "_getConstantCase",
+          "callee": "join",
+          "lineNumber": 90
+        },
+        {
+          "caller": "_getPascalCase",
+          "callee": "map",
+          "lineNumber": 94
+        },
+        {
+          "caller": "_getPascalCase",
+          "callee": "toList",
+          "lineNumber": 94
+        },
+        {
+          "caller": "_getPascalCase",
+          "callee": "join",
+          "lineNumber": 96
+        },
+        {
+          "caller": "_getSentenceCase",
+          "callee": "map",
+          "lineNumber": 100
+        },
+        {
+          "caller": "_getSentenceCase",
+          "callee": "toLowerCase",
+          "lineNumber": 100
+        },
+        {
+          "caller": "_getSentenceCase",
+          "callee": "toList",
+          "lineNumber": 100
+        },
+        {
+          "caller": "_getSentenceCase",
+          "callee": "_upperCaseFirstLetter",
+          "lineNumber": 102
+        },
+        {
+          "caller": "_getSentenceCase",
+          "callee": "join",
+          "lineNumber": 105
+        },
+        {
+          "caller": "_getSnakeCase",
+          "callee": "map",
+          "lineNumber": 109
+        },
+        {
+          "caller": "_getSnakeCase",
+          "callee": "toLowerCase",
+          "lineNumber": 109
+        },
+        {
+          "caller": "_getSnakeCase",
+          "callee": "toList",
+          "lineNumber": 109
+        },
+        {
+          "caller": "_getSnakeCase",
+          "callee": "join",
+          "lineNumber": 111
+        },
+        {
+          "caller": "_upperCaseFirstLetter",
+          "callee": "substring",
+          "lineNumber": 115
+        },
+        {
+          "caller": "_upperCaseFirstLetter",
+          "callee": "toUpperCase",
+          "lineNumber": 115
+        },
+        {
+          "caller": "_upperCaseFirstLetter",
+          "callee": "substring",
+          "lineNumber": 115
+        },
+        {
+          "caller": "_upperCaseFirstLetter",
+          "callee": "toLowerCase",
+          "lineNumber": 115
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 13,
+        "functionCount": 19,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/render.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 260,
+      "nonEmptyLines": 229,
+      "functions": [
+        {
+          "name": "_transpileMasonSyntax",
+          "startLine": 33,
+          "endLine": 33,
+          "params": [
+            "content"
+          ]
+        },
+        {
+          "name": "_sanitizeInput",
+          "startLine": 146,
+          "endLine": 146,
+          "params": [
+            "input"
+          ]
+        },
+        {
+          "name": "_sanitizeOutput",
+          "startLine": 159,
+          "endLine": 159,
+          "params": [
+            "output"
+          ]
+        },
+        {
+          "name": "render",
+          "startLine": 186,
+          "endLine": 191,
+          "params": [
+            "vars",
+            "partialsResolver",
+            "onMissingVariable",
+            "aiOptions"
+          ]
+        },
+        {
+          "name": "renderBytes",
+          "startLine": 202,
+          "endLine": 207,
+          "params": [
+            "vars",
+            "partialsResolver",
+            "onMissingVariable",
+            "aiOptions"
+          ]
+        },
+        {
+          "name": "resolve",
+          "startLine": 252,
+          "endLine": 252,
+          "params": [
+            "name"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "RenderTemplate",
+          "startLine": 184,
+          "endLine": 247,
+          "methods": [
+            "render",
+            "renderBytes"
+          ],
+          "properties": []
+        },
+        {
+          "name": "ResolvePartial",
+          "startLine": 250,
+          "endLine": 260,
+          "methods": [
+            "resolve"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "render",
+          "line": 186,
+          "isDefault": false
+        },
+        {
+          "name": "renderBytes",
+          "line": 202,
+          "isDefault": false
+        },
+        {
+          "name": "RenderTemplate",
+          "line": 184,
+          "isDefault": false
+        },
+        {
+          "name": "resolve",
+          "line": 252,
+          "isDefault": false
+        },
+        {
+          "name": "ResolvePartial",
+          "line": 250,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "_transpileMasonSyntax",
+          "callee": "RegExp",
+          "lineNumber": 34
+        },
+        {
+          "caller": "_transpileMasonSyntax",
+          "callee": "replaceAllMapped",
+          "lineNumber": 36
+        },
+        {
+          "caller": "_transpileMasonSyntax",
+          "callee": "group",
+          "lineNumber": 37
+        },
+        {
+          "caller": "_transpileMasonSyntax",
+          "callee": "group",
+          "lineNumber": 38
+        },
+        {
+          "caller": "_transpileMasonSyntax",
+          "callee": "group",
+          "lineNumber": 39
+        },
+        {
+          "caller": "_transpileMasonSyntax",
+          "callee": "trim",
+          "lineNumber": 41
+        },
+        {
+          "caller": "_transpileMasonSyntax",
+          "callee": "startsWith",
+          "lineNumber": 42
+        },
+        {
+          "caller": "_transpileMasonSyntax",
+          "callee": "startsWith",
+          "lineNumber": 43
+        },
+        {
+          "caller": "_transpileMasonSyntax",
+          "callee": "startsWith",
+          "lineNumber": 44
+        },
+        {
+          "caller": "_transpileMasonSyntax",
+          "callee": "startsWith",
+          "lineNumber": 45
+        },
+        {
+          "caller": "_transpileMasonSyntax",
+          "callee": "startsWith",
+          "lineNumber": 46
+        },
+        {
+          "caller": "_transpileMasonSyntax",
+          "callee": "startsWith",
+          "lineNumber": 47
+        },
+        {
+          "caller": "_transpileMasonSyntax",
+          "callee": "group",
+          "lineNumber": 48
+        },
+        {
+          "caller": "_transpileMasonSyntax",
+          "callee": "hasMatch",
+          "lineNumber": 54
+        },
+        {
+          "caller": "_transpileMasonSyntax",
+          "callee": "group",
+          "lineNumber": 55
+        },
+        {
+          "caller": "_transpileMasonSyntax",
+          "callee": "substring",
+          "lineNumber": 62
+        },
+        {
+          "caller": "_transpileMasonSyntax",
+          "callee": "substring",
+          "lineNumber": 63
+        },
+        {
+          "caller": "_transpileMasonSyntax",
+          "callee": "substring",
+          "lineNumber": 64
+        },
+        {
+          "caller": "_transpileMasonSyntax",
+          "callee": "substring",
+          "lineNumber": 65
+        },
+        {
+          "caller": "_transpileMasonSyntax",
+          "callee": "trim",
+          "lineNumber": 73
+        },
+        {
+          "caller": "_transpileMasonSyntax",
+          "callee": "RegExp",
+          "lineNumber": 77
+        },
+        {
+          "caller": "_transpileMasonSyntax",
+          "callee": "firstMatch",
+          "lineNumber": 78
+        },
+        {
+          "caller": "_transpileMasonSyntax",
+          "callee": "add",
+          "lineNumber": 80
+        },
+        {
+          "caller": "_transpileMasonSyntax",
+          "callee": "lastIndexOf",
+          "lineNumber": 82
+        },
+        {
+          "caller": "_transpileMasonSyntax",
+          "callee": "substring",
+          "lineNumber": 83
+        },
+        {
+          "caller": "_transpileMasonSyntax",
+          "callee": "RegExp",
+          "lineNumber": 92
+        },
+        {
+          "caller": "_transpileMasonSyntax",
+          "callee": "firstMatch",
+          "lineNumber": 93
+        },
+        {
+          "caller": "_transpileMasonSyntax",
+          "callee": "add",
+          "lineNumber": 95
+        },
+        {
+          "caller": "_transpileMasonSyntax",
+          "callee": "lastIndexOf",
+          "lineNumber": 97
+        },
+        {
+          "caller": "_transpileMasonSyntax",
+          "callee": "substring",
+          "lineNumber": 98
+        },
+        {
+          "caller": "_transpileMasonSyntax",
+          "callee": "group",
+          "lineNumber": 108
+        },
+        {
+          "caller": "_transpileMasonSyntax",
+          "callee": "trim",
+          "lineNumber": 112
+        },
+        {
+          "caller": "_transpileMasonSyntax",
+          "callee": "trim",
+          "lineNumber": 112
+        },
+        {
+          "caller": "_transpileMasonSyntax",
+          "callee": "escape",
+          "lineNumber": 139
+        },
+        {
+          "caller": "_transpileMasonSyntax",
+          "callee": "escape",
+          "lineNumber": 140
+        },
+        {
+          "caller": "_sanitizeInput",
+          "callee": "replaceAllMapped",
+          "lineNumber": 147
+        },
+        {
+          "caller": "_sanitizeInput",
+          "callee": "RegExp",
+          "lineNumber": 148
+        },
+        {
+          "caller": "_sanitizeInput",
+          "callee": "group",
+          "lineNumber": 149
+        },
+        {
+          "caller": "_sanitizeInput",
+          "callee": "group",
+          "lineNumber": 149
+        },
+        {
+          "caller": "_sanitizeOutput",
+          "callee": "replaceAllMapped",
+          "lineNumber": 160
+        },
+        {
+          "caller": "_sanitizeOutput",
+          "callee": "RegExp",
+          "lineNumber": 161
+        },
+        {
+          "caller": "_sanitizeOutput",
+          "callee": "group",
+          "lineNumber": 162
+        },
+        {
+          "caller": "render",
+          "callee": "renderBytes",
+          "lineNumber": 192
+        },
+        {
+          "caller": "render",
+          "callee": "_sanitizeOutput",
+          "lineNumber": 198
+        },
+        {
+          "caller": "render",
+          "callee": "decode",
+          "lineNumber": 198
+        },
+        {
+          "caller": "renderBytes",
+          "callee": "runAiPass",
+          "lineNumber": 217
+        },
+        {
+          "caller": "renderBytes",
+          "callee": "_transpileMasonSyntax",
+          "lineNumber": 226
+        },
+        {
+          "caller": "renderBytes",
+          "callee": "MustachexProcessor",
+          "lineNumber": 228
+        },
+        {
+          "caller": "renderBytes",
+          "callee": "onMissingVariable",
+          "lineNumber": 232
+        },
+        {
+          "caller": "renderBytes",
+          "callee": "processBytes",
+          "lineNumber": 240
+        },
+        {
+          "caller": "renderBytes",
+          "callee": "print",
+          "lineNumber": 243
+        },
+        {
+          "caller": "renderBytes",
+          "callee": "encode",
+          "lineNumber": 244
+        },
+        {
+          "caller": "resolve",
+          "callee": "decode",
+          "lineNumber": 255
+        },
+        {
+          "caller": "resolve",
+          "callee": "_transpileMasonSyntax",
+          "lineNumber": 256
+        },
+        {
+          "caller": "resolve",
+          "callee": "_sanitizeInput",
+          "lineNumber": 257
+        },
+        {
+          "caller": "resolve",
+          "callee": "Template",
+          "lineNumber": 258
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 6,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/string_case_extensions.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 46,
+      "nonEmptyLines": 32,
+      "functions": [
+        {
+          "name": "camelCase",
+          "startLine": 6,
+          "endLine": 6,
+          "params": []
+        },
+        {
+          "name": "constantCase",
+          "startLine": 9,
+          "endLine": 9,
+          "params": []
+        },
+        {
+          "name": "dotCase",
+          "startLine": 12,
+          "endLine": 12,
+          "params": []
+        },
+        {
+          "name": "headerCase",
+          "startLine": 15,
+          "endLine": 15,
+          "params": []
+        },
+        {
+          "name": "lowerCase",
+          "startLine": 18,
+          "endLine": 18,
+          "params": []
+        },
+        {
+          "name": "mustacheCase",
+          "startLine": 21,
+          "endLine": 21,
+          "params": []
+        },
+        {
+          "name": "pascalCase",
+          "startLine": 24,
+          "endLine": 24,
+          "params": []
+        },
+        {
+          "name": "pascalDotCase",
+          "startLine": 27,
+          "endLine": 27,
+          "params": []
+        },
+        {
+          "name": "paramCase",
+          "startLine": 30,
+          "endLine": 30,
+          "params": []
+        },
+        {
+          "name": "pathCase",
+          "startLine": 33,
+          "endLine": 33,
+          "params": []
+        },
+        {
+          "name": "sentenceCase",
+          "startLine": 36,
+          "endLine": 36,
+          "params": []
+        },
+        {
+          "name": "snakeCase",
+          "startLine": 39,
+          "endLine": 39,
+          "params": []
+        },
+        {
+          "name": "titleCase",
+          "startLine": 42,
+          "endLine": 42,
+          "params": []
+        },
+        {
+          "name": "upperCase",
+          "startLine": 45,
+          "endLine": 45,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "StringCaseExtensions",
+          "startLine": 4,
+          "endLine": 46,
+          "methods": [
+            "camelCase",
+            "constantCase",
+            "dotCase",
+            "headerCase",
+            "lowerCase",
+            "mustacheCase",
+            "pascalCase",
+            "pascalDotCase",
+            "paramCase",
+            "pathCase",
+            "sentenceCase",
+            "snakeCase",
+            "titleCase",
+            "upperCase"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "camelCase",
+          "line": 6,
+          "isDefault": false
+        },
+        {
+          "name": "constantCase",
+          "line": 9,
+          "isDefault": false
+        },
+        {
+          "name": "dotCase",
+          "line": 12,
+          "isDefault": false
+        },
+        {
+          "name": "headerCase",
+          "line": 15,
+          "isDefault": false
+        },
+        {
+          "name": "lowerCase",
+          "line": 18,
+          "isDefault": false
+        },
+        {
+          "name": "mustacheCase",
+          "line": 21,
+          "isDefault": false
+        },
+        {
+          "name": "pascalCase",
+          "line": 24,
+          "isDefault": false
+        },
+        {
+          "name": "pascalDotCase",
+          "line": 27,
+          "isDefault": false
+        },
+        {
+          "name": "paramCase",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "pathCase",
+          "line": 33,
+          "isDefault": false
+        },
+        {
+          "name": "sentenceCase",
+          "line": 36,
+          "isDefault": false
+        },
+        {
+          "name": "snakeCase",
+          "line": 39,
+          "isDefault": false
+        },
+        {
+          "name": "titleCase",
+          "line": 42,
+          "isDefault": false
+        },
+        {
+          "name": "upperCase",
+          "line": 45,
+          "isDefault": false
+        },
+        {
+          "name": "StringCaseExtensions",
+          "line": 4,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "camelCase",
+          "callee": "ReCase",
+          "lineNumber": 6
+        },
+        {
+          "caller": "constantCase",
+          "callee": "ReCase",
+          "lineNumber": 9
+        },
+        {
+          "caller": "dotCase",
+          "callee": "ReCase",
+          "lineNumber": 12
+        },
+        {
+          "caller": "headerCase",
+          "callee": "ReCase",
+          "lineNumber": 15
+        },
+        {
+          "caller": "lowerCase",
+          "callee": "toLowerCase",
+          "lineNumber": 18
+        },
+        {
+          "caller": "pascalCase",
+          "callee": "ReCase",
+          "lineNumber": 24
+        },
+        {
+          "caller": "pascalDotCase",
+          "callee": "ReCase",
+          "lineNumber": 27
+        },
+        {
+          "caller": "paramCase",
+          "callee": "ReCase",
+          "lineNumber": 30
+        },
+        {
+          "caller": "pathCase",
+          "callee": "ReCase",
+          "lineNumber": 33
+        },
+        {
+          "caller": "sentenceCase",
+          "callee": "ReCase",
+          "lineNumber": 36
+        },
+        {
+          "caller": "snakeCase",
+          "callee": "ReCase",
+          "lineNumber": 39
+        },
+        {
+          "caller": "titleCase",
+          "callee": "ReCase",
+          "lineNumber": 42
+        },
+        {
+          "caller": "upperCase",
+          "callee": "toUpperCase",
+          "lineNumber": 45
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 15,
+        "functionCount": 14,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/version.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 2,
+      "nonEmptyLines": 2,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/yaml_encode.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 77,
+      "nonEmptyLines": 67,
+      "functions": [
+        {
+          "name": "encode",
+          "startLine": 4,
+          "endLine": 4,
+          "params": [
+            "json",
+            "nestingLevel"
+          ]
+        },
+        {
+          "name": "_formatEntry",
+          "startLine": 12,
+          "endLine": 12,
+          "params": [
+            "entry",
+            "nesting"
+          ]
+        },
+        {
+          "name": "_formatValue",
+          "startLine": 21,
+          "endLine": 21,
+          "params": [
+            "value",
+            "nesting"
+          ]
+        },
+        {
+          "name": "_formatList",
+          "startLine": 47,
+          "endLine": 47,
+          "params": [
+            "list",
+            "nesting"
+          ]
+        },
+        {
+          "name": "_indentation",
+          "startLine": 55,
+          "endLine": 55,
+          "params": [
+            "nesting"
+          ]
+        },
+        {
+          "name": "_spaces",
+          "startLine": 56,
+          "endLine": 56,
+          "params": [
+            "n"
+          ]
+        },
+        {
+          "name": "_isMultilineString",
+          "startLine": 58,
+          "endLine": 58,
+          "params": [
+            "s"
+          ]
+        },
+        {
+          "name": "_containsSpecialCharacters",
+          "startLine": 60,
+          "endLine": 60,
+          "params": [
+            "s"
+          ]
+        },
+        {
+          "name": "_containsEscapeCharacters",
+          "startLine": 65,
+          "endLine": 65,
+          "params": [
+            "s"
+          ]
+        },
+        {
+          "name": "_withEscapes",
+          "startLine": 70,
+          "endLine": 70,
+          "params": [
+            "s"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "MasonexYamlEncoder",
+          "startLine": 2,
+          "endLine": 10,
+          "methods": [
+            "encode"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "encode",
+          "line": 4,
+          "isDefault": false
+        },
+        {
+          "name": "MasonexYamlEncoder",
+          "line": 2,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "encode",
+          "callee": "map",
+          "lineNumber": 7
+        },
+        {
+          "caller": "encode",
+          "callee": "_formatEntry",
+          "lineNumber": 7
+        },
+        {
+          "caller": "encode",
+          "callee": "join",
+          "lineNumber": 8
+        },
+        {
+          "caller": "_formatEntry",
+          "callee": "_indentation",
+          "lineNumber": 15
+        },
+        {
+          "caller": "_formatEntry",
+          "callee": "_indentation",
+          "lineNumber": 18
+        },
+        {
+          "caller": "_formatEntry",
+          "callee": "_formatValue",
+          "lineNumber": 18
+        },
+        {
+          "caller": "_formatValue",
+          "callee": "encode",
+          "lineNumber": 24
+        },
+        {
+          "caller": "_formatValue",
+          "callee": "_formatList",
+          "lineNumber": 28
+        },
+        {
+          "caller": "_formatValue",
+          "callee": "_isMultilineString",
+          "lineNumber": 31
+        },
+        {
+          "caller": "_formatValue",
+          "callee": "split",
+          "lineNumber": 32
+        },
+        {
+          "caller": "_formatValue",
+          "callee": "map",
+          "lineNumber": 32
+        },
+        {
+          "caller": "_formatValue",
+          "callee": "_indentation",
+          "lineNumber": 32
+        },
+        {
+          "caller": "_formatValue",
+          "callee": "join",
+          "lineNumber": 32
+        },
+        {
+          "caller": "_formatValue",
+          "callee": "_containsEscapeCharacters",
+          "lineNumber": 34
+        },
+        {
+          "caller": "_formatValue",
+          "callee": "_withEscapes",
+          "lineNumber": 35
+        },
+        {
+          "caller": "_formatValue",
+          "callee": "_containsSpecialCharacters",
+          "lineNumber": 37
+        },
+        {
+          "caller": "_formatList",
+          "callee": "map",
+          "lineNumber": 49
+        },
+        {
+          "caller": "_formatList",
+          "callee": "_indentation",
+          "lineNumber": 50
+        },
+        {
+          "caller": "_formatList",
+          "callee": "_formatValue",
+          "lineNumber": 50
+        },
+        {
+          "caller": "_formatList",
+          "callee": "join",
+          "lineNumber": 52
+        },
+        {
+          "caller": "_indentation",
+          "callee": "_spaces",
+          "lineNumber": 55
+        },
+        {
+          "caller": "_spaces",
+          "callee": "padRight",
+          "lineNumber": 56
+        },
+        {
+          "caller": "_isMultilineString",
+          "callee": "contains",
+          "lineNumber": 58
+        },
+        {
+          "caller": "_containsSpecialCharacters",
+          "callee": "any",
+          "lineNumber": 61
+        },
+        {
+          "caller": "_containsSpecialCharacters",
+          "callee": "contains",
+          "lineNumber": 61
+        },
+        {
+          "caller": "_containsEscapeCharacters",
+          "callee": "any",
+          "lineNumber": 66
+        },
+        {
+          "caller": "_containsEscapeCharacters",
+          "callee": "contains",
+          "lineNumber": 66
+        },
+        {
+          "caller": "_withEscapes",
+          "callee": "replaceAll",
+          "lineNumber": 71
+        },
+        {
+          "caller": "_withEscapes",
+          "callee": "replaceAll",
+          "lineNumber": 72
+        },
+        {
+          "caller": "_withEscapes",
+          "callee": "replaceAll",
+          "lineNumber": 73
+        },
+        {
+          "caller": "_withEscapes",
+          "callee": "replaceAll",
+          "lineNumber": 74
+        },
+        {
+          "caller": "_withEscapes",
+          "callee": "replaceAll",
+          "lineNumber": 75
+        },
+        {
+          "caller": "_withEscapes",
+          "callee": "replaceAll",
+          "lineNumber": 76
+        },
+        {
+          "caller": "_withEscapes",
+          "callee": "replaceAll",
+          "lineNumber": 77
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 10,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "packages/masonex/test/ai/generator_aioptions_test.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 80,
+      "nonEmptyLines": 69,
+      "functions": [
+        {
+          "name": "main",
+          "startLine": 12,
+          "endLine": 12,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "main",
+          "line": 12,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "main",
+          "callee": "group",
+          "lineNumber": 13
+        },
+        {
+          "caller": "main",
+          "callee": "setUp",
+          "lineNumber": 18
+        },
+        {
+          "caller": "main",
+          "callee": "createTempSync",
+          "lineNumber": 19
+        },
+        {
+          "caller": "main",
+          "callee": "Directory",
+          "lineNumber": 20
+        },
+        {
+          "caller": "main",
+          "callee": "join",
+          "lineNumber": 20
+        },
+        {
+          "caller": "main",
+          "callee": "Directory",
+          "lineNumber": 22
+        },
+        {
+          "caller": "main",
+          "callee": "join",
+          "lineNumber": 22
+        },
+        {
+          "caller": "main",
+          "callee": "File",
+          "lineNumber": 26
+        },
+        {
+          "caller": "main",
+          "callee": "join",
+          "lineNumber": 26
+        },
+        {
+          "caller": "main",
+          "callee": "writeAsStringSync",
+          "lineNumber": 26
+        },
+        {
+          "caller": "main",
+          "callee": "Directory",
+          "lineNumber": 36
+        },
+        {
+          "caller": "main",
+          "callee": "join",
+          "lineNumber": 36
+        },
+        {
+          "caller": "main",
+          "callee": "createSync",
+          "lineNumber": 36
+        },
+        {
+          "caller": "main",
+          "callee": "File",
+          "lineNumber": 37
+        },
+        {
+          "caller": "main",
+          "callee": "join",
+          "lineNumber": 37
+        },
+        {
+          "caller": "main",
+          "callee": "writeAsStringSync",
+          "lineNumber": 38
+        },
+        {
+          "caller": "main",
+          "callee": "Directory",
+          "lineNumber": 43
+        },
+        {
+          "caller": "main",
+          "callee": "join",
+          "lineNumber": 43
+        },
+        {
+          "caller": "main",
+          "callee": "createSync",
+          "lineNumber": 43
+        },
+        {
+          "caller": "main",
+          "callee": "File",
+          "lineNumber": 44
+        },
+        {
+          "caller": "main",
+          "callee": "join",
+          "lineNumber": 44
+        },
+        {
+          "caller": "main",
+          "callee": "writeAsStringSync",
+          "lineNumber": 45
+        },
+        {
+          "caller": "main",
+          "callee": "tearDown",
+          "lineNumber": 52
+        },
+        {
+          "caller": "main",
+          "callee": "deleteSync",
+          "lineNumber": 53
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 56
+        },
+        {
+          "caller": "main",
+          "callee": "fromBrick",
+          "lineNumber": 58
+        },
+        {
+          "caller": "main",
+          "callee": "path",
+          "lineNumber": 59
+        },
+        {
+          "caller": "main",
+          "callee": "DirectoryGeneratorTarget",
+          "lineNumber": 61
+        },
+        {
+          "caller": "main",
+          "callee": "generate",
+          "lineNumber": 63
+        },
+        {
+          "caller": "main",
+          "callee": "AiRenderOptions",
+          "lineNumber": 65
+        },
+        {
+          "caller": "main",
+          "callee": "join",
+          "lineNumber": 70
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 74
+        },
+        {
+          "caller": "main",
+          "callee": "File",
+          "lineNumber": 75
+        },
+        {
+          "caller": "main",
+          "callee": "join",
+          "lineNumber": 75
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 76
+        },
+        {
+          "caller": "main",
+          "callee": "existsSync",
+          "lineNumber": 76
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 77
+        },
+        {
+          "caller": "main",
+          "callee": "readAsStringSync",
+          "lineNumber": 77
+        },
+        {
+          "caller": "main",
+          "callee": "trim",
+          "lineNumber": 77
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "packages/masonex/test/ai/integration_test.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 130,
+      "nonEmptyLines": 119,
+      "functions": [
+        {
+          "name": "main",
+          "startLine": 11,
+          "endLine": 11,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "main",
+          "line": 11,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "main",
+          "callee": "group",
+          "lineNumber": 12
+        },
+        {
+          "caller": "main",
+          "callee": "setUp",
+          "lineNumber": 16
+        },
+        {
+          "caller": "main",
+          "callee": "createTempSync",
+          "lineNumber": 17
+        },
+        {
+          "caller": "main",
+          "callee": "Directory",
+          "lineNumber": 19
+        },
+        {
+          "caller": "main",
+          "callee": "join",
+          "lineNumber": 19
+        },
+        {
+          "caller": "main",
+          "callee": "createSync",
+          "lineNumber": 19
+        },
+        {
+          "caller": "main",
+          "callee": "File",
+          "lineNumber": 20
+        },
+        {
+          "caller": "main",
+          "callee": "join",
+          "lineNumber": 20
+        },
+        {
+          "caller": "main",
+          "callee": "writeAsStringSync",
+          "lineNumber": 21
+        },
+        {
+          "caller": "main",
+          "callee": "tearDown",
+          "lineNumber": 30
+        },
+        {
+          "caller": "main",
+          "callee": "deleteSync",
+          "lineNumber": 31
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 34
+        },
+        {
+          "caller": "main",
+          "callee": "runAiPass",
+          "lineNumber": 36
+        },
+        {
+          "caller": "main",
+          "callee": "AiRenderOptions",
+          "lineNumber": 39
+        },
+        {
+          "caller": "main",
+          "callee": "join",
+          "lineNumber": 43
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 46
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 47
+        },
+        {
+          "caller": "main",
+          "callee": "any",
+          "lineNumber": 47
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 50
+        },
+        {
+          "caller": "main",
+          "callee": "render",
+          "lineNumber": 53
+        },
+        {
+          "caller": "main",
+          "callee": "AiRenderOptions",
+          "lineNumber": 55
+        },
+        {
+          "caller": "main",
+          "callee": "join",
+          "lineNumber": 59
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 62
+        },
+        {
+          "caller": "main",
+          "callee": "trim",
+          "lineNumber": 62
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 65
+        },
+        {
+          "caller": "main",
+          "callee": "join",
+          "lineNumber": 67
+        },
+        {
+          "caller": "main",
+          "callee": "runAiPass",
+          "lineNumber": 69
+        },
+        {
+          "caller": "main",
+          "callee": "AiRenderOptions",
+          "lineNumber": 72
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 79
+        },
+        {
+          "caller": "main",
+          "callee": "hasLength",
+          "lineNumber": 79
+        },
+        {
+          "caller": "main",
+          "callee": "runAiPass",
+          "lineNumber": 83
+        },
+        {
+          "caller": "main",
+          "callee": "AiRenderOptions",
+          "lineNumber": 86
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 93
+        },
+        {
+          "caller": "main",
+          "callee": "hasLength",
+          "lineNumber": 93
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 96
+        },
+        {
+          "caller": "main",
+          "callee": "expectLater",
+          "lineNumber": 99
+        },
+        {
+          "caller": "main",
+          "callee": "runAiPass",
+          "lineNumber": 100
+        },
+        {
+          "caller": "main",
+          "callee": "AiRenderOptions",
+          "lineNumber": 103
+        },
+        {
+          "caller": "main",
+          "callee": "join",
+          "lineNumber": 107
+        },
+        {
+          "caller": "main",
+          "callee": "throwsA",
+          "lineNumber": 110
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 114
+        },
+        {
+          "caller": "main",
+          "callee": "runAiPass",
+          "lineNumber": 116
+        },
+        {
+          "caller": "main",
+          "callee": "AiRenderOptions",
+          "lineNumber": 119
+        },
+        {
+          "caller": "main",
+          "callee": "join",
+          "lineNumber": 124
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 127
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "packages/masonex/test/ai/pipeline_parser_test.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 137,
+      "nonEmptyLines": 119,
+      "functions": [
+        {
+          "name": "main",
+          "startLine": 8,
+          "endLine": 8,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "main",
+          "line": 8,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "main",
+          "callee": "group",
+          "lineNumber": 9
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 10
+        },
+        {
+          "caller": "main",
+          "callee": "fromTag",
+          "lineNumber": 11
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 11
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 12
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 15
+        },
+        {
+          "caller": "main",
+          "callee": "fromTag",
+          "lineNumber": 16
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 16
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 17
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 20
+        },
+        {
+          "caller": "main",
+          "callee": "fromTag",
+          "lineNumber": 21
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 21
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 22
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 23
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 24
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 27
+        },
+        {
+          "caller": "main",
+          "callee": "fromTag",
+          "lineNumber": 28
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 28
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 29
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 30
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 33
+        },
+        {
+          "caller": "main",
+          "callee": "fromTag",
+          "lineNumber": 35
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 35
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 36
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 37
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 38
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 41
+        },
+        {
+          "caller": "main",
+          "callee": "fromTag",
+          "lineNumber": 43
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 43
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 44
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 45
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 48
+        },
+        {
+          "caller": "main",
+          "callee": "fromTag",
+          "lineNumber": 49
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 51
+        },
+        {
+          "caller": "main",
+          "callee": "firstWhere",
+          "lineNumber": 52
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 53
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 54
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 57
+        },
+        {
+          "caller": "main",
+          "callee": "fromTag",
+          "lineNumber": 58
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 60
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 62
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 65
+        },
+        {
+          "caller": "main",
+          "callee": "fromTag",
+          "lineNumber": 66
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 66
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 68
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 69
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 72
+        },
+        {
+          "caller": "main",
+          "callee": "fromTag",
+          "lineNumber": 73
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 73
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 74
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 80
+        },
+        {
+          "caller": "main",
+          "callee": "fromTag",
+          "lineNumber": 81
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 81
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 82
+        },
+        {
+          "caller": "main",
+          "callee": "Duration",
+          "lineNumber": 84
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 88
+        },
+        {
+          "caller": "main",
+          "callee": "fromTag",
+          "lineNumber": 90
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 90
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 92
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 93
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 96
+        },
+        {
+          "caller": "main",
+          "callee": "fromTag",
+          "lineNumber": 97
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 99
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 100
+        },
+        {
+          "caller": "main",
+          "callee": "map",
+          "lineNumber": 100
+        },
+        {
+          "caller": "main",
+          "callee": "toList",
+          "lineNumber": 100
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 103
+        },
+        {
+          "caller": "main",
+          "callee": "fromTag",
+          "lineNumber": 104
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 104
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 105
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 106
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 109
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 110
+        },
+        {
+          "caller": "main",
+          "callee": "fromTag",
+          "lineNumber": 111
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 111
+        },
+        {
+          "caller": "main",
+          "callee": "throwsA",
+          "lineNumber": 112
+        },
+        {
+          "caller": "main",
+          "callee": "isA",
+          "lineNumber": 112
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 116
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 120
+        },
+        {
+          "caller": "main",
+          "callee": "fromTag",
+          "lineNumber": 121
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 123
+        },
+        {
+          "caller": "main",
+          "callee": "throwsA",
+          "lineNumber": 124
+        },
+        {
+          "caller": "main",
+          "callee": "isA",
+          "lineNumber": 124
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 128
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 129
+        },
+        {
+          "caller": "main",
+          "callee": "fromTag",
+          "lineNumber": 130
+        },
+        {
+          "caller": "main",
+          "callee": "parse",
+          "lineNumber": 132
+        },
+        {
+          "caller": "main",
+          "callee": "throwsA",
+          "lineNumber": 133
+        },
+        {
+          "caller": "main",
+          "callee": "isA",
+          "lineNumber": 133
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "packages/masonex/test/ai/reference_brick_test.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 78,
+      "nonEmptyLines": 70,
+      "functions": [
+        {
+          "name": "main",
+          "startLine": 13,
+          "endLine": 13,
+          "params": []
+        },
+        {
+          "name": "_findRepoRoot",
+          "startLine": 65,
+          "endLine": 65,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "main",
+          "line": 13,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "main",
+          "callee": "group",
+          "lineNumber": 14
+        },
+        {
+          "caller": "main",
+          "callee": "_findRepoRoot",
+          "lineNumber": 15
+        },
+        {
+          "caller": "main",
+          "callee": "join",
+          "lineNumber": 16
+        },
+        {
+          "caller": "main",
+          "callee": "Directory",
+          "lineNumber": 17
+        },
+        {
+          "caller": "main",
+          "callee": "join",
+          "lineNumber": 17
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 19
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 20
+        },
+        {
+          "caller": "main",
+          "callee": "existsSync",
+          "lineNumber": 20
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 24
+        },
+        {
+          "caller": "main",
+          "callee": "listSync",
+          "lineNumber": 26
+        },
+        {
+          "caller": "main",
+          "callee": "whereType",
+          "lineNumber": 27
+        },
+        {
+          "caller": "main",
+          "callee": "toList",
+          "lineNumber": 28
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 29
+        },
+        {
+          "caller": "main",
+          "callee": "createTempSync",
+          "lineNumber": 31
+        },
+        {
+          "caller": "main",
+          "callee": "addTearDown",
+          "lineNumber": 32
+        },
+        {
+          "caller": "main",
+          "callee": "deleteSync",
+          "lineNumber": 32
+        },
+        {
+          "caller": "main",
+          "callee": "readAsString",
+          "lineNumber": 35
+        },
+        {
+          "caller": "main",
+          "callee": "endsWith",
+          "lineNumber": 36
+        },
+        {
+          "caller": "main",
+          "callee": "preprocessPlaceholderDart",
+          "lineNumber": 37
+        },
+        {
+          "caller": "main",
+          "callee": "render",
+          "lineNumber": 39
+        },
+        {
+          "caller": "main",
+          "callee": "AiRenderOptions",
+          "lineNumber": 41
+        },
+        {
+          "caller": "main",
+          "callee": "relative",
+          "lineNumber": 43
+        },
+        {
+          "caller": "main",
+          "callee": "join",
+          "lineNumber": 45
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 49
+        },
+        {
+          "caller": "main",
+          "callee": "isNot",
+          "lineNumber": 51
+        },
+        {
+          "caller": "main",
+          "callee": "contains",
+          "lineNumber": 51
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 54
+        },
+        {
+          "caller": "main",
+          "callee": "isNot",
+          "lineNumber": 56
+        },
+        {
+          "caller": "main",
+          "callee": "contains",
+          "lineNumber": 56
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 59
+        },
+        {
+          "caller": "main",
+          "callee": "trim",
+          "lineNumber": 59
+        },
+        {
+          "caller": "_findRepoRoot",
+          "callee": "Directory",
+          "lineNumber": 68
+        },
+        {
+          "caller": "_findRepoRoot",
+          "callee": "join",
+          "lineNumber": 68
+        },
+        {
+          "caller": "_findRepoRoot",
+          "callee": "existsSync",
+          "lineNumber": 68
+        },
+        {
+          "caller": "_findRepoRoot",
+          "callee": "File",
+          "lineNumber": 69
+        },
+        {
+          "caller": "_findRepoRoot",
+          "callee": "join",
+          "lineNumber": 69
+        },
+        {
+          "caller": "_findRepoRoot",
+          "callee": "existsSync",
+          "lineNumber": 69
+        },
+        {
+          "caller": "_findRepoRoot",
+          "callee": "StateError",
+          "lineNumber": 74
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "packages/masonex/test/ai/section_iteration_with_ai_test.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 180,
+      "nonEmptyLines": 160,
+      "functions": [
+        {
+          "name": "main",
+          "startLine": 28,
+          "endLine": 28,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "main",
+          "line": 28,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "main",
+          "callee": "group",
+          "lineNumber": 29
+        },
+        {
+          "caller": "main",
+          "callee": "setUp",
+          "lineNumber": 34
+        },
+        {
+          "caller": "main",
+          "callee": "createTempSync",
+          "lineNumber": 35
+        },
+        {
+          "caller": "main",
+          "callee": "join",
+          "lineNumber": 37
+        },
+        {
+          "caller": "main",
+          "callee": "Directory",
+          "lineNumber": 38
+        },
+        {
+          "caller": "main",
+          "callee": "join",
+          "lineNumber": 38
+        },
+        {
+          "caller": "main",
+          "callee": "createSync",
+          "lineNumber": 38
+        },
+        {
+          "caller": "main",
+          "callee": "File",
+          "lineNumber": 39
+        },
+        {
+          "caller": "main",
+          "callee": "join",
+          "lineNumber": 39
+        },
+        {
+          "caller": "main",
+          "callee": "writeAsStringSync",
+          "lineNumber": 40
+        },
+        {
+          "caller": "main",
+          "callee": "tearDown",
+          "lineNumber": 49
+        },
+        {
+          "caller": "main",
+          "callee": "deleteSync",
+          "lineNumber": 49
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 51
+        },
+        {
+          "caller": "main",
+          "callee": "render",
+          "lineNumber": 56
+        },
+        {
+          "caller": "main",
+          "callee": "AiRenderOptions",
+          "lineNumber": 61
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 69
+        },
+        {
+          "caller": "main",
+          "callee": "trim",
+          "lineNumber": 70
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 76
+        },
+        {
+          "caller": "main",
+          "callee": "File",
+          "lineNumber": 79
+        },
+        {
+          "caller": "main",
+          "callee": "join",
+          "lineNumber": 79
+        },
+        {
+          "caller": "main",
+          "callee": "writeAsStringSync",
+          "lineNumber": 80
+        },
+        {
+          "caller": "main",
+          "callee": "render",
+          "lineNumber": 94
+        },
+        {
+          "caller": "main",
+          "callee": "AiRenderOptions",
+          "lineNumber": 99
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 107
+        },
+        {
+          "caller": "main",
+          "callee": "trim",
+          "lineNumber": 108
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 115
+        },
+        {
+          "caller": "main",
+          "callee": "File",
+          "lineNumber": 120
+        },
+        {
+          "caller": "main",
+          "callee": "join",
+          "lineNumber": 120
+        },
+        {
+          "caller": "main",
+          "callee": "writeAsStringSync",
+          "lineNumber": 121
+        },
+        {
+          "caller": "main",
+          "callee": "render",
+          "lineNumber": 129
+        },
+        {
+          "caller": "main",
+          "callee": "AiRenderOptions",
+          "lineNumber": 133
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 141
+        },
+        {
+          "caller": "main",
+          "callee": "trim",
+          "lineNumber": 141
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 144
+        },
+        {
+          "caller": "main",
+          "callee": "File",
+          "lineNumber": 145
+        },
+        {
+          "caller": "main",
+          "callee": "join",
+          "lineNumber": 145
+        },
+        {
+          "caller": "main",
+          "callee": "writeAsStringSync",
+          "lineNumber": 146
+        },
+        {
+          "caller": "main",
+          "callee": "render",
+          "lineNumber": 158
+        },
+        {
+          "caller": "main",
+          "callee": "AiRenderOptions",
+          "lineNumber": 165
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 173
+        },
+        {
+          "caller": "main",
+          "callee": "trim",
+          "lineNumber": 174
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "packages/masonex/test/ai/tag_finder_test.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 37,
+      "nonEmptyLines": 32,
+      "functions": [
+        {
+          "name": "main",
+          "startLine": 6,
+          "endLine": 6,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "main",
+          "line": 6,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "main",
+          "callee": "group",
+          "lineNumber": 7
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 8
+        },
+        {
+          "caller": "main",
+          "callee": "TagFinder",
+          "lineNumber": 10
+        },
+        {
+          "caller": "main",
+          "callee": "find",
+          "lineNumber": 10
+        },
+        {
+          "caller": "main",
+          "callee": "toList",
+          "lineNumber": 10
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 11
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 12
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 13
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 16
+        },
+        {
+          "caller": "main",
+          "callee": "TagFinder",
+          "lineNumber": 17
+        },
+        {
+          "caller": "main",
+          "callee": "find",
+          "lineNumber": 17
+        },
+        {
+          "caller": "main",
+          "callee": "toList",
+          "lineNumber": 17
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 18
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 19
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 20
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 23
+        },
+        {
+          "caller": "main",
+          "callee": "TagFinder",
+          "lineNumber": 25
+        },
+        {
+          "caller": "main",
+          "callee": "find",
+          "lineNumber": 25
+        },
+        {
+          "caller": "main",
+          "callee": "toList",
+          "lineNumber": 25
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 26
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 27
+        },
+        {
+          "caller": "main",
+          "callee": "trim",
+          "lineNumber": 27
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 30
+        },
+        {
+          "caller": "main",
+          "callee": "TagFinder",
+          "lineNumber": 32
+        },
+        {
+          "caller": "main",
+          "callee": "find",
+          "lineNumber": 32
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 33
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 34
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "packages/masonex/test/ai/validators_test.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 92,
+      "nonEmptyLines": 80,
+      "functions": [
+        {
+          "name": "_aiCall",
+          "startLine": 9,
+          "endLine": 9,
+          "params": [
+            "tag"
+          ]
+        },
+        {
+          "name": "main",
+          "startLine": 14,
+          "endLine": 14,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "main",
+          "line": 14,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "_aiCall",
+          "callee": "fromTag",
+          "lineNumber": 10
+        },
+        {
+          "caller": "_aiCall",
+          "callee": "parse",
+          "lineNumber": 10
+        },
+        {
+          "caller": "_aiCall",
+          "callee": "firstWhere",
+          "lineNumber": 11
+        },
+        {
+          "caller": "main",
+          "callee": "group",
+          "lineNumber": 15
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 16
+        },
+        {
+          "caller": "main",
+          "callee": "validateAiOutput",
+          "lineNumber": 17
+        },
+        {
+          "caller": "main",
+          "callee": "_aiCall",
+          "lineNumber": 17
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 18
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 21
+        },
+        {
+          "caller": "main",
+          "callee": "validateAiOutput",
+          "lineNumber": 22
+        },
+        {
+          "caller": "main",
+          "callee": "_aiCall",
+          "lineNumber": 24
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 26
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 29
+        },
+        {
+          "caller": "main",
+          "callee": "validateAiOutput",
+          "lineNumber": 30
+        },
+        {
+          "caller": "main",
+          "callee": "_aiCall",
+          "lineNumber": 32
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 34
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 37
+        },
+        {
+          "caller": "main",
+          "callee": "validateAiOutput",
+          "lineNumber": 39
+        },
+        {
+          "caller": "main",
+          "callee": "_aiCall",
+          "lineNumber": 39
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 40
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 43
+        },
+        {
+          "caller": "main",
+          "callee": "validateAiOutput",
+          "lineNumber": 44
+        },
+        {
+          "caller": "main",
+          "callee": "_aiCall",
+          "lineNumber": 46
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 48
+        },
+        {
+          "caller": "main",
+          "callee": "validateAiOutput",
+          "lineNumber": 49
+        },
+        {
+          "caller": "main",
+          "callee": "_aiCall",
+          "lineNumber": 51
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 53
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 56
+        },
+        {
+          "caller": "main",
+          "callee": "validateAiOutput",
+          "lineNumber": 57
+        },
+        {
+          "caller": "main",
+          "callee": "_aiCall",
+          "lineNumber": 59
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 61
+        },
+        {
+          "caller": "main",
+          "callee": "validateAiOutput",
+          "lineNumber": 62
+        },
+        {
+          "caller": "main",
+          "callee": "_aiCall",
+          "lineNumber": 64
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 66
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 69
+        },
+        {
+          "caller": "main",
+          "callee": "validateAiOutput",
+          "lineNumber": 70
+        },
+        {
+          "caller": "main",
+          "callee": "_aiCall",
+          "lineNumber": 72
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 74
+        },
+        {
+          "caller": "main",
+          "callee": "group",
+          "lineNumber": 78
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 79
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 81
+        },
+        {
+          "caller": "main",
+          "callee": "stripFences",
+          "lineNumber": 81
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 84
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 85
+        },
+        {
+          "caller": "main",
+          "callee": "stripFences",
+          "lineNumber": 85
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 88
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 89
+        },
+        {
+          "caller": "main",
+          "callee": "applyCase",
+          "lineNumber": 89
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "packages/masonex/test/bricks/array_no_choices/__brick__/.gitkeep",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 1,
+      "nonEmptyLines": 0,
+      "metrics": {}
+    },
+    {
+      "path": "packages/masonex/test/bricks/array_no_choices/brick.yaml",
+      "language": "yaml",
+      "fileCategory": "config",
+      "totalLines": 14,
+      "nonEmptyLines": 11,
+      "sections": [
+        {
+          "heading": "name",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "description",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "version",
+          "level": 1,
+          "line": 4
+        },
+        {
+          "heading": "environment",
+          "level": 1,
+          "line": 6
+        },
+        {
+          "heading": "vars",
+          "level": 1,
+          "line": 9
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 5
+      }
+    },
+    {
+      "path": "packages/masonex/test/bricks/compilation_error/__brick__/.gitkeep",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 1,
+      "nonEmptyLines": 0,
+      "metrics": {}
+    },
+    {
+      "path": "packages/masonex/test/bricks/compilation_error/brick.yaml",
+      "language": "yaml",
+      "fileCategory": "config",
+      "totalLines": 3,
+      "nonEmptyLines": 3,
+      "sections": [
+        {
+          "heading": "name",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "description",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "version",
+          "level": 1,
+          "line": 3
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 3
+      }
+    },
+    {
+      "path": "packages/masonex/test/bricks/compilation_error/hooks/pre_gen.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 4,
+      "nonEmptyLines": 3,
+      "functions": [
+        {
+          "name": "run",
+          "startLine": 4,
+          "endLine": 4,
+          "params": [
+            "context"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "run",
+          "line": 4,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "packages/masonex/test/bricks/compilation_error/hooks/pubspec.yaml",
+      "language": "yaml",
+      "fileCategory": "config",
+      "totalLines": 10,
+      "nonEmptyLines": 8,
+      "sections": [
+        {
+          "heading": "name",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "environment",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "dependencies",
+          "level": 1,
+          "line": 6
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 3
+      }
+    },
+    {
+      "path": "packages/masonex/test/bricks/custom_registry/brick.yaml",
+      "language": "yaml",
+      "fileCategory": "config",
+      "totalLines": 4,
+      "nonEmptyLines": 4,
+      "sections": [
+        {
+          "heading": "name",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "description",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "version",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "publish_to",
+          "level": 1,
+          "line": 4
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 4
+      }
+    },
+    {
+      "path": "packages/masonex/test/bricks/enum_no_choices/__brick__/.gitkeep",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 1,
+      "nonEmptyLines": 0,
+      "metrics": {}
+    },
+    {
+      "path": "packages/masonex/test/bricks/enum_no_choices/brick.yaml",
+      "language": "yaml",
+      "fileCategory": "config",
+      "totalLines": 14,
+      "nonEmptyLines": 11,
+      "sections": [
+        {
+          "heading": "name",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "description",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "version",
+          "level": 1,
+          "line": 4
+        },
+        {
+          "heading": "environment",
+          "level": 1,
+          "line": 6
+        },
+        {
+          "heading": "vars",
+          "level": 1,
+          "line": 9
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 5
+      }
+    },
+    {
+      "path": "packages/masonex/test/bricks/invalid_registry/brick.yaml",
+      "language": "yaml",
+      "fileCategory": "config",
+      "totalLines": 4,
+      "nonEmptyLines": 4,
+      "sections": [
+        {
+          "heading": "name",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "description",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "version",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "publish_to",
+          "level": 1,
+          "line": 4
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 4
+      }
+    },
+    {
+      "path": "packages/masonex/test/bricks/loop/__brick__/main_{{#values}}{{{.}}}{{/values}}.txt",
+      "language": "txt",
+      "fileCategory": "docs",
+      "totalLines": 1,
+      "nonEmptyLines": 1,
+      "metrics": {}
+    },
+    {
+      "path": "packages/masonex/test/bricks/loop/brick.yaml",
+      "language": "yaml",
+      "fileCategory": "config",
+      "totalLines": 15,
+      "nonEmptyLines": 12,
+      "sections": [
+        {
+          "heading": "name",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "description",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "version",
+          "level": 1,
+          "line": 4
+        },
+        {
+          "heading": "environment",
+          "level": 1,
+          "line": 6
+        },
+        {
+          "heading": "vars",
+          "level": 1,
+          "line": 9
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 5
+      }
+    }
+  ]
+}

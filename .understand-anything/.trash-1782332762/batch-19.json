@@ -1,0 +1,32 @@
+{
+  "nodes": [
+    {
+      "id": "document:packages/masonex/test/fixtures/make/todos/todos/todo_CODE_todo.md",
+      "type": "document",
+      "name": "todo_CODE_todo.md",
+      "filePath": "packages/masonex/test/fixtures/make/todos/todos/todo_CODE_todo.md",
+      "summary": "Fixture de salida esperada del comando 'make' que representa un TODO renderizado con el valor 'Code'. Sirve para verificar la generacion de archivos por iteracion de variables en las pruebas del brick 'todos'.",
+      "tags": ["test", "fixture", "documentation", "generated-output"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/test/fixtures/make/todos/todos/todo_EAT_todo.md",
+      "type": "document",
+      "name": "todo_EAT_todo.md",
+      "filePath": "packages/masonex/test/fixtures/make/todos/todos/todo_EAT_todo.md",
+      "summary": "Fixture de salida esperada del comando 'make' que representa un TODO renderizado con el valor 'Eat'. Forma parte del conjunto de archivos generados al iterar la lista de tareas en las pruebas del brick 'todos'.",
+      "tags": ["test", "fixture", "documentation", "generated-output"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/test/fixtures/make/todos/todos/todo_SLEEP_todo.md",
+      "type": "document",
+      "name": "todo_SLEEP_todo.md",
+      "filePath": "packages/masonex/test/fixtures/make/todos/todos/todo_SLEEP_todo.md",
+      "summary": "Fixture de salida esperada del comando 'make' que representa un TODO renderizado con el valor 'Sleep'. Permite validar que la plantilla del brick 'todos' produce un archivo por cada elemento de la lista de entrada.",
+      "tags": ["test", "fixture", "documentation", "generated-output"],
+      "complexity": "simple"
+    }
+  ],
+  "edges": []
+}

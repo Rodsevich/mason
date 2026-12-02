@@ -1,0 +1,858 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 5,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "extensions/vscode/src/commands/make-brick.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 270,
+      "nonEmptyLines": 234,
+      "functions": [
+        {
+          "name": "makeLocalBrick",
+          "startLine": 10,
+          "endLine": 65,
+          "params": [
+            "uri"
+          ]
+        },
+        {
+          "name": "makeGlobalBrick",
+          "startLine": 67,
+          "endLine": 124,
+          "params": [
+            "uri"
+          ]
+        },
+        {
+          "name": "promptForBrickName",
+          "startLine": 126,
+          "endLine": 132,
+          "params": [
+            "{ bricks }"
+          ]
+        },
+        {
+          "name": "getBricksJson",
+          "startLine": 134,
+          "endLine": 147,
+          "params": [
+            "{\n  cwd,\n}"
+          ]
+        },
+        {
+          "name": "promptForValue",
+          "startLine": 149,
+          "endLine": 174,
+          "params": [
+            "args"
+          ]
+        },
+        {
+          "name": "promptForPrimitive",
+          "startLine": 176,
+          "endLine": 191,
+          "params": [
+            "title",
+            "_default"
+          ]
+        },
+        {
+          "name": "promptForBoolean",
+          "startLine": 193,
+          "endLine": 202,
+          "params": [
+            "title",
+            "_default"
+          ]
+        },
+        {
+          "name": "promptForEnum",
+          "startLine": 204,
+          "endLine": 220,
+          "params": [
+            "title",
+            "_default",
+            "items"
+          ]
+        },
+        {
+          "name": "promptForArray",
+          "startLine": 222,
+          "endLine": 237,
+          "params": [
+            "title",
+            "_default",
+            "items"
+          ]
+        },
+        {
+          "name": "promptForList",
+          "startLine": 239,
+          "endLine": 251,
+          "params": [
+            "title",
+            "separator"
+          ]
+        },
+        {
+          "name": "_rootDir",
+          "startLine": 253,
+          "endLine": 270,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "makeLocalBrick",
+          "line": 10,
+          "isDefault": false
+        },
+        {
+          "name": "makeGlobalBrick",
+          "line": 67,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "makeLocalBrick",
+          "callee": "isNil",
+          "lineNumber": 13
+        },
+        {
+          "caller": "makeLocalBrick",
+          "callee": "isNil",
+          "lineNumber": 19
+        },
+        {
+          "caller": "makeLocalBrick",
+          "callee": "get",
+          "lineNumber": 19
+        },
+        {
+          "caller": "makeLocalBrick",
+          "callee": "lstatSync(uri.fsPath).isDirectory",
+          "lineNumber": 19
+        },
+        {
+          "caller": "makeLocalBrick",
+          "callee": "lstatSync",
+          "lineNumber": 19
+        },
+        {
+          "caller": "makeLocalBrick",
+          "callee": "promptForTargetDirectory",
+          "lineNumber": 20
+        },
+        {
+          "caller": "makeLocalBrick",
+          "callee": "isNil",
+          "lineNumber": 21
+        },
+        {
+          "caller": "makeLocalBrick",
+          "callee": "window.showErrorMessage",
+          "lineNumber": 22
+        },
+        {
+          "caller": "makeLocalBrick",
+          "callee": "getBricksJson",
+          "lineNumber": 29
+        },
+        {
+          "caller": "makeLocalBrick",
+          "callee": "isNil",
+          "lineNumber": 31
+        },
+        {
+          "caller": "makeLocalBrick",
+          "callee": "window.showErrorMessage",
+          "lineNumber": 32
+        },
+        {
+          "caller": "makeLocalBrick",
+          "callee": "Object.keys",
+          "lineNumber": 36
+        },
+        {
+          "caller": "makeLocalBrick",
+          "callee": "promptForBrickName",
+          "lineNumber": 37
+        },
+        {
+          "caller": "makeLocalBrick",
+          "callee": "isNil",
+          "lineNumber": 39
+        },
+        {
+          "caller": "makeLocalBrick",
+          "callee": "window.showErrorMessage",
+          "lineNumber": 40
+        },
+        {
+          "caller": "makeLocalBrick",
+          "callee": "getBrickYaml",
+          "lineNumber": 45
+        },
+        {
+          "caller": "makeLocalBrick",
+          "callee": "isNil",
+          "lineNumber": 47
+        },
+        {
+          "caller": "makeLocalBrick",
+          "callee": "window.showErrorMessage",
+          "lineNumber": 48
+        },
+        {
+          "caller": "makeLocalBrick",
+          "callee": "promptForValue",
+          "lineNumber": 56
+        },
+        {
+          "caller": "makeLocalBrick",
+          "callee": "isNil",
+          "lineNumber": 57
+        },
+        {
+          "caller": "makeLocalBrick",
+          "callee": "vars.push",
+          "lineNumber": 60
+        },
+        {
+          "caller": "makeLocalBrick",
+          "callee": "value.toString",
+          "lineNumber": 60
+        },
+        {
+          "caller": "makeLocalBrick",
+          "callee": "vars.join",
+          "lineNumber": 62
+        },
+        {
+          "caller": "makeLocalBrick",
+          "callee": "masonMake",
+          "lineNumber": 64
+        },
+        {
+          "caller": "makeGlobalBrick",
+          "callee": "isNil",
+          "lineNumber": 70
+        },
+        {
+          "caller": "makeGlobalBrick",
+          "callee": "isNil",
+          "lineNumber": 76
+        },
+        {
+          "caller": "makeGlobalBrick",
+          "callee": "get",
+          "lineNumber": 76
+        },
+        {
+          "caller": "makeGlobalBrick",
+          "callee": "lstatSync(uri.fsPath).isDirectory",
+          "lineNumber": 76
+        },
+        {
+          "caller": "makeGlobalBrick",
+          "callee": "lstatSync",
+          "lineNumber": 76
+        },
+        {
+          "caller": "makeGlobalBrick",
+          "callee": "promptForTargetDirectory",
+          "lineNumber": 77
+        },
+        {
+          "caller": "makeGlobalBrick",
+          "callee": "isNil",
+          "lineNumber": 78
+        },
+        {
+          "caller": "makeGlobalBrick",
+          "callee": "window.showErrorMessage",
+          "lineNumber": 79
+        },
+        {
+          "caller": "makeGlobalBrick",
+          "callee": "_rootDir",
+          "lineNumber": 86
+        },
+        {
+          "caller": "makeGlobalBrick",
+          "callee": "path.join",
+          "lineNumber": 87
+        },
+        {
+          "caller": "makeGlobalBrick",
+          "callee": "getBricksJson",
+          "lineNumber": 88
+        },
+        {
+          "caller": "makeGlobalBrick",
+          "callee": "isNil",
+          "lineNumber": 90
+        },
+        {
+          "caller": "makeGlobalBrick",
+          "callee": "window.showErrorMessage",
+          "lineNumber": 91
+        },
+        {
+          "caller": "makeGlobalBrick",
+          "callee": "Object.keys",
+          "lineNumber": 95
+        },
+        {
+          "caller": "makeGlobalBrick",
+          "callee": "promptForBrickName",
+          "lineNumber": 96
+        },
+        {
+          "caller": "makeGlobalBrick",
+          "callee": "isNil",
+          "lineNumber": 98
+        },
+        {
+          "caller": "makeGlobalBrick",
+          "callee": "window.showErrorMessage",
+          "lineNumber": 99
+        },
+        {
+          "caller": "makeGlobalBrick",
+          "callee": "getBrickYaml",
+          "lineNumber": 104
+        },
+        {
+          "caller": "makeGlobalBrick",
+          "callee": "isNil",
+          "lineNumber": 106
+        },
+        {
+          "caller": "makeGlobalBrick",
+          "callee": "window.showErrorMessage",
+          "lineNumber": 107
+        },
+        {
+          "caller": "makeGlobalBrick",
+          "callee": "promptForValue",
+          "lineNumber": 115
+        },
+        {
+          "caller": "makeGlobalBrick",
+          "callee": "isNil",
+          "lineNumber": 116
+        },
+        {
+          "caller": "makeGlobalBrick",
+          "callee": "vars.push",
+          "lineNumber": 119
+        },
+        {
+          "caller": "makeGlobalBrick",
+          "callee": "value.toString",
+          "lineNumber": 119
+        },
+        {
+          "caller": "makeGlobalBrick",
+          "callee": "vars.join",
+          "lineNumber": 121
+        },
+        {
+          "caller": "makeGlobalBrick",
+          "callee": "masonMake",
+          "lineNumber": 123
+        },
+        {
+          "caller": "promptForBrickName",
+          "callee": "vscode.window.showQuickPick",
+          "lineNumber": 127
+        },
+        {
+          "caller": "getBricksJson",
+          "callee": "path.join",
+          "lineNumber": 139
+        },
+        {
+          "caller": "getBricksJson",
+          "callee": "existsSync",
+          "lineNumber": 140
+        },
+        {
+          "caller": "getBricksJson",
+          "callee": "JSON.parse",
+          "lineNumber": 143
+        },
+        {
+          "caller": "getBricksJson",
+          "callee": "readFileSync",
+          "lineNumber": 144
+        },
+        {
+          "caller": "promptForValue",
+          "callee": "promptForPrimitive",
+          "lineNumber": 151
+        },
+        {
+          "caller": "promptForValue",
+          "callee": "promptForBoolean",
+          "lineNumber": 154
+        },
+        {
+          "caller": "promptForValue",
+          "callee": "promptForEnum",
+          "lineNumber": 157
+        },
+        {
+          "caller": "promptForValue",
+          "callee": "promptForArray",
+          "lineNumber": 160
+        },
+        {
+          "caller": "promptForValue",
+          "callee": "promptForList",
+          "lineNumber": 163
+        },
+        {
+          "caller": "promptForValue",
+          "callee": "window.showInformationMessage",
+          "lineNumber": 165
+        },
+        {
+          "caller": "promptForValue",
+          "callee": "args.default.toString",
+          "lineNumber": 167
+        },
+        {
+          "caller": "promptForValue",
+          "callee": "args.defaults.toString",
+          "lineNumber": 170
+        },
+        {
+          "caller": "promptForValue",
+          "callee": "window.showErrorMessage",
+          "lineNumber": 172
+        },
+        {
+          "caller": "promptForPrimitive",
+          "callee": "vscode.window.showInputBox",
+          "lineNumber": 180
+        },
+        {
+          "caller": "promptForPrimitive",
+          "callee": "result?.includes",
+          "lineNumber": 187
+        },
+        {
+          "caller": "promptForBoolean",
+          "callee": "_default.toString",
+          "lineNumber": 197
+        },
+        {
+          "caller": "promptForBoolean",
+          "callee": "(!_default).toString",
+          "lineNumber": 197
+        },
+        {
+          "caller": "promptForBoolean",
+          "callee": "vscode.window.showQuickPick",
+          "lineNumber": 198
+        },
+        {
+          "caller": "promptForEnum",
+          "callee": "isNil",
+          "lineNumber": 209
+        },
+        {
+          "caller": "promptForEnum",
+          "callee": "isEmpty",
+          "lineNumber": 209
+        },
+        {
+          "caller": "promptForEnum",
+          "callee": "vscode.window.showQuickPick",
+          "lineNumber": 213
+        },
+        {
+          "caller": "promptForEnum",
+          "callee": "items.filter",
+          "lineNumber": 214
+        },
+        {
+          "caller": "promptForArray",
+          "callee": "items.map",
+          "lineNumber": 227
+        },
+        {
+          "caller": "promptForArray",
+          "callee": "_default.includes",
+          "lineNumber": 229
+        },
+        {
+          "caller": "promptForArray",
+          "callee": "vscode.window.showQuickPick",
+          "lineNumber": 231
+        },
+        {
+          "caller": "promptForArray",
+          "callee": "results?.map",
+          "lineNumber": 235
+        },
+        {
+          "caller": "promptForArray",
+          "callee": "JSON.stringify",
+          "lineNumber": 236
+        },
+        {
+          "caller": "promptForArray",
+          "callee": "JSON.stringify",
+          "lineNumber": 236
+        },
+        {
+          "caller": "promptForList",
+          "callee": "vscode.window.showInputBox",
+          "lineNumber": 244
+        },
+        {
+          "caller": "promptForList",
+          "callee": "input?.split",
+          "lineNumber": 248
+        },
+        {
+          "caller": "promptForList",
+          "callee": "results?.map",
+          "lineNumber": 249
+        },
+        {
+          "caller": "promptForList",
+          "callee": "r.trimStart",
+          "lineNumber": 249
+        },
+        {
+          "caller": "promptForList",
+          "callee": "JSON.stringify",
+          "lineNumber": 250
+        },
+        {
+          "caller": "promptForList",
+          "callee": "JSON.stringify",
+          "lineNumber": 250
+        },
+        {
+          "caller": "_rootDir",
+          "callee": "isNil",
+          "lineNumber": 255
+        },
+        {
+          "caller": "_rootDir",
+          "callee": "path.join",
+          "lineNumber": 261
+        },
+        {
+          "caller": "_rootDir",
+          "callee": "existsSync",
+          "lineNumber": 262
+        },
+        {
+          "caller": "_rootDir",
+          "callee": "path.join",
+          "lineNumber": 266
+        },
+        {
+          "caller": "_rootDir",
+          "callee": "path.join",
+          "lineNumber": 268
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 2,
+        "functionCount": 11,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "extensions/vscode/src/commands/new-brick.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 48,
+      "nonEmptyLines": 40,
+      "functions": [
+        {
+          "name": "newBrick",
+          "startLine": 7,
+          "endLine": 34,
+          "params": [
+            "uri"
+          ]
+        },
+        {
+          "name": "promptForBrickName",
+          "startLine": 36,
+          "endLine": 41,
+          "params": []
+        },
+        {
+          "name": "promptForHooks",
+          "startLine": 43,
+          "endLine": 48,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "newBrick",
+          "line": 7,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "newBrick",
+          "callee": "isNil",
+          "lineNumber": 9
+        },
+        {
+          "caller": "newBrick",
+          "callee": "isNil",
+          "lineNumber": 15
+        },
+        {
+          "caller": "newBrick",
+          "callee": "get",
+          "lineNumber": 15
+        },
+        {
+          "caller": "newBrick",
+          "callee": "lstatSync(uri.fsPath).isDirectory",
+          "lineNumber": 15
+        },
+        {
+          "caller": "newBrick",
+          "callee": "lstatSync",
+          "lineNumber": 15
+        },
+        {
+          "caller": "newBrick",
+          "callee": "promptForTargetDirectory",
+          "lineNumber": 16
+        },
+        {
+          "caller": "newBrick",
+          "callee": "isNil",
+          "lineNumber": 17
+        },
+        {
+          "caller": "newBrick",
+          "callee": "vscode.window.showErrorMessage",
+          "lineNumber": 18
+        },
+        {
+          "caller": "newBrick",
+          "callee": "promptForBrickName",
+          "lineNumber": 25
+        },
+        {
+          "caller": "newBrick",
+          "callee": "isNil",
+          "lineNumber": 26
+        },
+        {
+          "caller": "newBrick",
+          "callee": "promptForHooks",
+          "lineNumber": 30
+        },
+        {
+          "caller": "newBrick",
+          "callee": "masonNew",
+          "lineNumber": 33
+        },
+        {
+          "caller": "promptForBrickName",
+          "callee": "vscode.window.showInputBox",
+          "lineNumber": 37
+        },
+        {
+          "caller": "promptForHooks",
+          "callee": "vscode.window.showQuickPick",
+          "lineNumber": 44
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 1,
+        "functionCount": 3,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "extensions/vscode/src/mason/is-mason-installed.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 10,
+      "nonEmptyLines": 9,
+      "functions": [
+        {
+          "name": "isMasonInstalled",
+          "startLine": 3,
+          "endLine": 10,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "isMasonInstalled",
+          "line": 3,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "isMasonInstalled",
+          "callee": "exec",
+          "lineNumber": 5
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "extensions/vscode/src/mason/mason-exec.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 48,
+      "nonEmptyLines": 41,
+      "functions": [
+        {
+          "name": "masonExec",
+          "startLine": 7,
+          "endLine": 17,
+          "params": [
+            "cmd",
+            "options"
+          ]
+        },
+        {
+          "name": "masonSpawn",
+          "startLine": 19,
+          "endLine": 31,
+          "params": [
+            "cmd"
+          ]
+        },
+        {
+          "name": "showMissingInstallationWarning",
+          "startLine": 33,
+          "endLine": 48,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "masonExec",
+          "line": 7,
+          "isDefault": false
+        },
+        {
+          "name": "masonSpawn",
+          "line": 19,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "masonExec",
+          "callee": "isMasonInstalled",
+          "lineNumber": 8
+        },
+        {
+          "caller": "masonExec",
+          "callee": "showMissingInstallationWarning",
+          "lineNumber": 10
+        },
+        {
+          "caller": "masonExec",
+          "callee": "exec",
+          "lineNumber": 14
+        },
+        {
+          "caller": "masonSpawn",
+          "callee": "isMasonInstalled",
+          "lineNumber": 20
+        },
+        {
+          "caller": "masonSpawn",
+          "callee": "showMissingInstallationWarning",
+          "lineNumber": 22
+        },
+        {
+          "caller": "masonSpawn",
+          "callee": "_terminal?.dispose",
+          "lineNumber": 26
+        },
+        {
+          "caller": "masonSpawn",
+          "callee": "vscode.window.createTerminal",
+          "lineNumber": 27
+        },
+        {
+          "caller": "masonSpawn",
+          "callee": "_terminal.show",
+          "lineNumber": 29
+        },
+        {
+          "caller": "masonSpawn",
+          "callee": "_terminal.sendText",
+          "lineNumber": 30
+        },
+        {
+          "caller": "showMissingInstallationWarning",
+          "callee": "vscode.window\n    .showWarningMessage(\n      \"No mason installation was found.\",\n      \"Open installation instructions\",\n    )\n    .then",
+          "lineNumber": 34
+        },
+        {
+          "caller": "showMissingInstallationWarning",
+          "callee": "vscode.window\n    .showWarningMessage",
+          "lineNumber": 34
+        },
+        {
+          "caller": "showMissingInstallationWarning",
+          "callee": "vscode.env.openExternal",
+          "lineNumber": 41
+        },
+        {
+          "caller": "showMissingInstallationWarning",
+          "callee": "vscode.Uri.parse",
+          "lineNumber": 42
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 2,
+        "functionCount": 3,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "extensions/vscode/src/utils/index.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 2,
+      "nonEmptyLines": 2,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,6830 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 25,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "packages/masonex/lib/src/brick_yaml.g.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 90,
+      "nonEmptyLines": 79,
+      "functions": [
+        {
+          "name": "_$BrickYamlFromJson",
+          "startLine": 9,
+          "endLine": 9,
+          "params": [
+            "json"
+          ]
+        },
+        {
+          "name": "_$BrickYamlToJson",
+          "startLine": 28,
+          "endLine": 28,
+          "params": [
+            "instance"
+          ]
+        },
+        {
+          "name": "_$BrickVariablePropertiesFromJson",
+          "startLine": 41,
+          "endLine": 41,
+          "params": [
+            "json"
+          ]
+        },
+        {
+          "name": "_$BrickVariablePropertiesToJson",
+          "startLine": 53,
+          "endLine": 54,
+          "params": [
+            "instance"
+          ]
+        },
+        {
+          "name": "_$BrickEnvironmentFromJson",
+          "startLine": 83,
+          "endLine": 83,
+          "params": [
+            "json"
+          ]
+        },
+        {
+          "name": "_$BrickEnvironmentToJson",
+          "startLine": 87,
+          "endLine": 87,
+          "params": [
+            "instance"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "_$BrickYamlFromJson",
+          "callee": "BrickYaml",
+          "lineNumber": 9
+        },
+        {
+          "caller": "_$BrickYamlFromJson",
+          "callee": "BrickEnvironment",
+          "lineNumber": 15
+        },
+        {
+          "caller": "_$BrickYamlFromJson",
+          "callee": "BrickEnvironmentConverter",
+          "lineNumber": 16
+        },
+        {
+          "caller": "_$BrickYamlFromJson",
+          "callee": "fromJson",
+          "lineNumber": 16
+        },
+        {
+          "caller": "_$BrickYamlFromJson",
+          "callee": "VarsConverter",
+          "lineNumber": 19
+        },
+        {
+          "caller": "_$BrickYamlFromJson",
+          "callee": "fromJson",
+          "lineNumber": 19
+        },
+        {
+          "caller": "_$BrickYamlFromJson",
+          "callee": "MapEntry",
+          "lineNumber": 21
+        },
+        {
+          "caller": "_$BrickYamlToJson",
+          "callee": "BrickEnvironmentConverter",
+          "lineNumber": 33
+        },
+        {
+          "caller": "_$BrickYamlToJson",
+          "callee": "toJson",
+          "lineNumber": 33
+        },
+        {
+          "caller": "_$BrickYamlToJson",
+          "callee": "VarsConverter",
+          "lineNumber": 36
+        },
+        {
+          "caller": "_$BrickYamlToJson",
+          "callee": "toJson",
+          "lineNumber": 36
+        },
+        {
+          "caller": "_$BrickVariablePropertiesFromJson",
+          "callee": "BrickVariableProperties",
+          "lineNumber": 42
+        },
+        {
+          "caller": "_$BrickVariablePropertiesFromJson",
+          "callee": "$enumDecode",
+          "lineNumber": 43
+        },
+        {
+          "caller": "_$BrickVariablePropertiesFromJson",
+          "callee": "toList",
+          "lineNumber": 49
+        },
+        {
+          "caller": "_$BrickVariablePropertiesToJson",
+          "callee": "writeNotNull",
+          "lineNumber": 65
+        },
+        {
+          "caller": "_$BrickVariablePropertiesToJson",
+          "callee": "writeNotNull",
+          "lineNumber": 66
+        },
+        {
+          "caller": "_$BrickVariablePropertiesToJson",
+          "callee": "writeNotNull",
+          "lineNumber": 67
+        },
+        {
+          "caller": "_$BrickVariablePropertiesToJson",
+          "callee": "writeNotNull",
+          "lineNumber": 68
+        },
+        {
+          "caller": "_$BrickVariablePropertiesToJson",
+          "callee": "writeNotNull",
+          "lineNumber": 69
+        },
+        {
+          "caller": "_$BrickVariablePropertiesToJson",
+          "callee": "writeNotNull",
+          "lineNumber": 70
+        },
+        {
+          "caller": "_$BrickEnvironmentFromJson",
+          "callee": "BrickEnvironment",
+          "lineNumber": 83
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 6,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/brick.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 28,
+      "nonEmptyLines": 22,
+      "functions": [
+        {
+          "name": "Brick.path",
+          "startLine": 11,
+          "endLine": 11,
+          "params": [
+            "path"
+          ]
+        },
+        {
+          "name": "Brick.git",
+          "startLine": 14,
+          "endLine": 14,
+          "params": [
+            "git"
+          ]
+        },
+        {
+          "name": "Brick.version",
+          "startLine": 17,
+          "endLine": 21,
+          "params": [
+            "name",
+            "version"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "Brick",
+          "startLine": 6,
+          "endLine": 28,
+          "methods": [
+            "Brick.path",
+            "Brick.git",
+            "Brick.version"
+          ],
+          "properties": [
+            "name",
+            "location"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "Brick.path",
+          "line": 11,
+          "isDefault": false
+        },
+        {
+          "name": "Brick.git",
+          "line": 14,
+          "isDefault": false
+        },
+        {
+          "name": "Brick.version",
+          "line": 17,
+          "isDefault": false
+        },
+        {
+          "name": "Brick",
+          "line": 6,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 3,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/bricks_json.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 483,
+      "nonEmptyLines": 407,
+      "functions": [
+        {
+          "name": "MasonexYamlNameMismatch",
+          "startLine": 25,
+          "endLine": 25,
+          "params": [
+            "message"
+          ]
+        },
+        {
+          "name": "BrickUnsatisfiedVersionConstraint",
+          "startLine": 33,
+          "endLine": 33,
+          "params": [
+            "message"
+          ]
+        },
+        {
+          "name": "BrickIncompatibleMasonexVersion",
+          "startLine": 49,
+          "endLine": 54,
+          "params": [
+            "brickName",
+            "constraint"
+          ]
+        },
+        {
+          "name": "BricksJson.global",
+          "startLine": 88,
+          "endLine": 88,
+          "params": []
+        },
+        {
+          "name": "BricksJson.temp",
+          "startLine": 91,
+          "endLine": 91,
+          "params": []
+        },
+        {
+          "name": "cache",
+          "startLine": 109,
+          "endLine": 109,
+          "params": []
+        },
+        {
+          "name": "clear",
+          "startLine": 112,
+          "endLine": 112,
+          "params": []
+        },
+        {
+          "name": "_fromFile",
+          "startLine": 120,
+          "endLine": 120,
+          "params": [
+            "bricksJson"
+          ]
+        },
+        {
+          "name": "encode",
+          "startLine": 136,
+          "endLine": 136,
+          "params": []
+        },
+        {
+          "name": "remove",
+          "startLine": 139,
+          "endLine": 139,
+          "params": [
+            "brick"
+          ]
+        },
+        {
+          "name": "flush",
+          "startLine": 142,
+          "endLine": 142,
+          "params": []
+        },
+        {
+          "name": "getPath",
+          "startLine": 152,
+          "endLine": 152,
+          "params": [
+            "brick"
+          ]
+        },
+        {
+          "name": "add",
+          "startLine": 159,
+          "endLine": 159,
+          "params": [
+            "brick"
+          ]
+        },
+        {
+          "name": "_addLocalBrick",
+          "startLine": 173,
+          "endLine": 173,
+          "params": [
+            "brick"
+          ]
+        },
+        {
+          "name": "_addRemoteBrickFromGit",
+          "startLine": 203,
+          "endLine": 203,
+          "params": [
+            "brick"
+          ]
+        },
+        {
+          "name": "_clone",
+          "startLine": 279,
+          "endLine": 279,
+          "params": [
+            "gitPath"
+          ]
+        },
+        {
+          "name": "_revParse",
+          "startLine": 291,
+          "endLine": 291,
+          "params": [
+            "directory"
+          ]
+        },
+        {
+          "name": "_addRemoteBrickFromRegistry",
+          "startLine": 301,
+          "endLine": 301,
+          "params": [
+            "brick"
+          ]
+        },
+        {
+          "name": "_resolveBrickVersion",
+          "startLine": 338,
+          "endLine": 338,
+          "params": [
+            "brick"
+          ]
+        },
+        {
+          "name": "_download",
+          "startLine": 411,
+          "endLine": 411,
+          "params": [
+            "brick",
+            "directory"
+          ]
+        },
+        {
+          "name": "bundled",
+          "startLine": 426,
+          "endLine": 426,
+          "params": []
+        },
+        {
+          "name": "globalDir",
+          "startLine": 429,
+          "endLine": 429,
+          "params": []
+        },
+        {
+          "name": "hostedUri",
+          "startLine": 432,
+          "endLine": 432,
+          "params": []
+        },
+        {
+          "name": "rootDir",
+          "startLine": 440,
+          "endLine": 440,
+          "params": []
+        },
+        {
+          "name": "_encodedGitDir",
+          "startLine": 457,
+          "endLine": 457,
+          "params": [
+            "git",
+            "commitHash"
+          ]
+        },
+        {
+          "name": "_verifyMasonexVersionConstraint",
+          "startLine": 464,
+          "endLine": 464,
+          "params": [
+            "brickYaml"
+          ]
+        },
+        {
+          "name": "_copyPath",
+          "startLine": 473,
+          "endLine": 473,
+          "params": [
+            "from",
+            "to"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "BrickResolveVersionException",
+          "startLine": 14,
+          "endLine": 17,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "MasonexYamlNameMismatch",
+          "startLine": 23,
+          "endLine": 26,
+          "methods": [
+            "MasonexYamlNameMismatch"
+          ],
+          "properties": []
+        },
+        {
+          "name": "BrickUnsatisfiedVersionConstraint",
+          "startLine": 31,
+          "endLine": 34,
+          "methods": [
+            "BrickUnsatisfiedVersionConstraint"
+          ],
+          "properties": []
+        },
+        {
+          "name": "MalformedBricksJson",
+          "startLine": 39,
+          "endLine": 42,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "BrickIncompatibleMasonexVersion",
+          "startLine": 47,
+          "endLine": 55,
+          "methods": [
+            "BrickIncompatibleMasonexVersion"
+          ],
+          "properties": []
+        },
+        {
+          "name": "CachedBrick",
+          "startLine": 61,
+          "endLine": 70,
+          "methods": [],
+          "properties": [
+            "brick",
+            "path"
+          ]
+        },
+        {
+          "name": "BricksJson",
+          "startLine": 77,
+          "endLine": 455,
+          "methods": [
+            "BricksJson.global",
+            "BricksJson.temp",
+            "cache",
+            "clear",
+            "_fromFile",
+            "encode",
+            "remove",
+            "flush",
+            "getPath",
+            "add",
+            "_addLocalBrick",
+            "_addRemoteBrickFromGit",
+            "_clone",
+            "_revParse",
+            "_addRemoteBrickFromRegistry",
+            "_resolveBrickVersion",
+            "_download",
+            "bundled",
+            "globalDir",
+            "hostedUri",
+            "rootDir"
+          ],
+          "properties": [
+            "testEnvironment",
+            "testIsWindows",
+            "_cache",
+            "_bricksJsonFile"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "BrickResolveVersionException",
+          "line": 14,
+          "isDefault": false
+        },
+        {
+          "name": "MasonexYamlNameMismatch",
+          "line": 25,
+          "isDefault": false
+        },
+        {
+          "name": "MasonexYamlNameMismatch",
+          "line": 23,
+          "isDefault": false
+        },
+        {
+          "name": "BrickUnsatisfiedVersionConstraint",
+          "line": 33,
+          "isDefault": false
+        },
+        {
+          "name": "BrickUnsatisfiedVersionConstraint",
+          "line": 31,
+          "isDefault": false
+        },
+        {
+          "name": "MalformedBricksJson",
+          "line": 39,
+          "isDefault": false
+        },
+        {
+          "name": "BrickIncompatibleMasonexVersion",
+          "line": 49,
+          "isDefault": false
+        },
+        {
+          "name": "BrickIncompatibleMasonexVersion",
+          "line": 47,
+          "isDefault": false
+        },
+        {
+          "name": "CachedBrick",
+          "line": 61,
+          "isDefault": false
+        },
+        {
+          "name": "BricksJson.global",
+          "line": 88,
+          "isDefault": false
+        },
+        {
+          "name": "BricksJson.temp",
+          "line": 91,
+          "isDefault": false
+        },
+        {
+          "name": "cache",
+          "line": 109,
+          "isDefault": false
+        },
+        {
+          "name": "clear",
+          "line": 112,
+          "isDefault": false
+        },
+        {
+          "name": "encode",
+          "line": 136,
+          "isDefault": false
+        },
+        {
+          "name": "remove",
+          "line": 139,
+          "isDefault": false
+        },
+        {
+          "name": "flush",
+          "line": 142,
+          "isDefault": false
+        },
+        {
+          "name": "getPath",
+          "line": 152,
+          "isDefault": false
+        },
+        {
+          "name": "add",
+          "line": 159,
+          "isDefault": false
+        },
+        {
+          "name": "bundled",
+          "line": 426,
+          "isDefault": false
+        },
+        {
+          "name": "globalDir",
+          "line": 429,
+          "isDefault": false
+        },
+        {
+          "name": "hostedUri",
+          "line": 432,
+          "isDefault": false
+        },
+        {
+          "name": "rootDir",
+          "line": 440,
+          "isDefault": false
+        },
+        {
+          "name": "BricksJson",
+          "line": 77,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "BricksJson",
+          "callee": "File",
+          "lineNumber": 80
+        },
+        {
+          "caller": "BricksJson",
+          "callee": "join",
+          "lineNumber": 80
+        },
+        {
+          "caller": "BricksJson",
+          "callee": "createSync",
+          "lineNumber": 82
+        },
+        {
+          "caller": "BricksJson",
+          "callee": "_fromFile",
+          "lineNumber": 84
+        },
+        {
+          "caller": "clear",
+          "callee": "clear",
+          "lineNumber": 113
+        },
+        {
+          "caller": "clear",
+          "callee": "deleteSync",
+          "lineNumber": 115
+        },
+        {
+          "caller": "_fromFile",
+          "callee": "existsSync",
+          "lineNumber": 121
+        },
+        {
+          "caller": "_fromFile",
+          "callee": "readAsStringSync",
+          "lineNumber": 122
+        },
+        {
+          "caller": "_fromFile",
+          "callee": "castFrom",
+          "lineNumber": 125
+        },
+        {
+          "caller": "_fromFile",
+          "callee": "decode",
+          "lineNumber": 126
+        },
+        {
+          "caller": "_fromFile",
+          "callee": "MalformedBricksJson",
+          "lineNumber": 129
+        },
+        {
+          "caller": "encode",
+          "callee": "encode",
+          "lineNumber": 136
+        },
+        {
+          "caller": "remove",
+          "callee": "remove",
+          "lineNumber": 139
+        },
+        {
+          "caller": "flush",
+          "callee": "create",
+          "lineNumber": 143
+        },
+        {
+          "caller": "flush",
+          "callee": "fromEntries",
+          "lineNumber": 144
+        },
+        {
+          "caller": "flush",
+          "callee": "toList",
+          "lineNumber": 145
+        },
+        {
+          "caller": "flush",
+          "callee": "compareTo",
+          "lineNumber": 145
+        },
+        {
+          "caller": "flush",
+          "callee": "writeAsString",
+          "lineNumber": 147
+        },
+        {
+          "caller": "add",
+          "callee": "_addLocalBrick",
+          "lineNumber": 161
+        },
+        {
+          "caller": "add",
+          "callee": "_addRemoteBrickFromGit",
+          "lineNumber": 165
+        },
+        {
+          "caller": "add",
+          "callee": "_addRemoteBrickFromRegistry",
+          "lineNumber": 168
+        },
+        {
+          "caller": "_addLocalBrick",
+          "callee": "File",
+          "lineNumber": 175
+        },
+        {
+          "caller": "_addLocalBrick",
+          "callee": "join",
+          "lineNumber": 175
+        },
+        {
+          "caller": "_addLocalBrick",
+          "callee": "existsSync",
+          "lineNumber": 177
+        },
+        {
+          "caller": "_addLocalBrick",
+          "callee": "BrickNotFoundException",
+          "lineNumber": 178
+        },
+        {
+          "caller": "_addLocalBrick",
+          "callee": "canonicalize",
+          "lineNumber": 178
+        },
+        {
+          "caller": "_addLocalBrick",
+          "callee": "checkedYamlDecode",
+          "lineNumber": 181
+        },
+        {
+          "caller": "_addLocalBrick",
+          "callee": "readAsStringSync",
+          "lineNumber": 182
+        },
+        {
+          "caller": "_addLocalBrick",
+          "callee": "fromJson",
+          "lineNumber": 183
+        },
+        {
+          "caller": "_addLocalBrick",
+          "callee": "MasonexYamlNameMismatch",
+          "lineNumber": 188
+        },
+        {
+          "caller": "_addLocalBrick",
+          "callee": "_verifyMasonexVersionConstraint",
+          "lineNumber": 194
+        },
+        {
+          "caller": "_addLocalBrick",
+          "callee": "getPath",
+          "lineNumber": 196
+        },
+        {
+          "caller": "_addLocalBrick",
+          "callee": "canonicalize",
+          "lineNumber": 196
+        },
+        {
+          "caller": "_addLocalBrick",
+          "callee": "CachedBrick",
+          "lineNumber": 198
+        },
+        {
+          "caller": "_getBrickYaml",
+          "callee": "File",
+          "lineNumber": 206
+        },
+        {
+          "caller": "_getBrickYaml",
+          "callee": "join",
+          "lineNumber": 207
+        },
+        {
+          "caller": "_getBrickYaml",
+          "callee": "existsSync",
+          "lineNumber": 210
+        },
+        {
+          "caller": "_getBrickYaml",
+          "callee": "existsSync",
+          "lineNumber": 211
+        },
+        {
+          "caller": "_getBrickYaml",
+          "callee": "deleteSync",
+          "lineNumber": 211
+        },
+        {
+          "caller": "_getBrickYaml",
+          "callee": "BrickNotFoundException",
+          "lineNumber": 215
+        },
+        {
+          "caller": "_getBrickYaml",
+          "callee": "checkedYamlDecode",
+          "lineNumber": 218
+        },
+        {
+          "caller": "_getBrickYaml",
+          "callee": "readAsStringSync",
+          "lineNumber": 219
+        },
+        {
+          "caller": "_getBrickYaml",
+          "callee": "fromJson",
+          "lineNumber": 220
+        },
+        {
+          "caller": "_addRemoteBrickFromGit",
+          "callee": "_encodedGitDir",
+          "lineNumber": 231
+        },
+        {
+          "caller": "_addRemoteBrickFromGit",
+          "callee": "Directory",
+          "lineNumber": 232
+        },
+        {
+          "caller": "_addRemoteBrickFromGit",
+          "callee": "join",
+          "lineNumber": 232
+        },
+        {
+          "caller": "_addRemoteBrickFromGit",
+          "callee": "existsSync",
+          "lineNumber": 234
+        },
+        {
+          "caller": "_addRemoteBrickFromGit",
+          "callee": "_getBrickYaml",
+          "lineNumber": 235
+        },
+        {
+          "caller": "_addRemoteBrickFromGit",
+          "callee": "canonicalize",
+          "lineNumber": 238
+        },
+        {
+          "caller": "_addRemoteBrickFromGit",
+          "callee": "join",
+          "lineNumber": 238
+        },
+        {
+          "caller": "_addRemoteBrickFromGit",
+          "callee": "CachedBrick",
+          "lineNumber": 242
+        },
+        {
+          "caller": "_addRemoteBrickFromGit",
+          "callee": "_clone",
+          "lineNumber": 247
+        },
+        {
+          "caller": "_addRemoteBrickFromGit",
+          "callee": "_revParse",
+          "lineNumber": 248
+        },
+        {
+          "caller": "_addRemoteBrickFromGit",
+          "callee": "git",
+          "lineNumber": 249
+        },
+        {
+          "caller": "_addRemoteBrickFromGit",
+          "callee": "GitPath",
+          "lineNumber": 250
+        },
+        {
+          "caller": "_addRemoteBrickFromGit",
+          "callee": "_encodedGitDir",
+          "lineNumber": 252
+        },
+        {
+          "caller": "_addRemoteBrickFromGit",
+          "callee": "Directory",
+          "lineNumber": 254
+        },
+        {
+          "caller": "_addRemoteBrickFromGit",
+          "callee": "join",
+          "lineNumber": 254
+        },
+        {
+          "caller": "_addRemoteBrickFromGit",
+          "callee": "existsSync",
+          "lineNumber": 255
+        },
+        {
+          "caller": "_addRemoteBrickFromGit",
+          "callee": "delete",
+          "lineNumber": 257
+        },
+        {
+          "caller": "_addRemoteBrickFromGit",
+          "callee": "create",
+          "lineNumber": 259
+        },
+        {
+          "caller": "_addRemoteBrickFromGit",
+          "callee": "_copyPath",
+          "lineNumber": 260
+        },
+        {
+          "caller": "_addRemoteBrickFromGit",
+          "callee": "_getBrickYaml",
+          "lineNumber": 262
+        },
+        {
+          "caller": "_addRemoteBrickFromGit",
+          "callee": "MasonexYamlNameMismatch",
+          "lineNumber": 266
+        },
+        {
+          "caller": "_addRemoteBrickFromGit",
+          "callee": "_verifyMasonexVersionConstraint",
+          "lineNumber": 272
+        },
+        {
+          "caller": "_addRemoteBrickFromGit",
+          "callee": "canonicalize",
+          "lineNumber": 274
+        },
+        {
+          "caller": "_addRemoteBrickFromGit",
+          "callee": "join",
+          "lineNumber": 274
+        },
+        {
+          "caller": "_addRemoteBrickFromGit",
+          "callee": "CachedBrick",
+          "lineNumber": 276
+        },
+        {
+          "caller": "_clone",
+          "callee": "createTempSync",
+          "lineNumber": 280
+        },
+        {
+          "caller": "_clone",
+          "callee": "run",
+          "lineNumber": 281
+        },
+        {
+          "caller": "_clone",
+          "callee": "run",
+          "lineNumber": 283
+        },
+        {
+          "caller": "_revParse",
+          "callee": "run",
+          "lineNumber": 292
+        },
+        {
+          "caller": "_revParse",
+          "callee": "trim",
+          "lineNumber": 296
+        },
+        {
+          "caller": "_addRemoteBrickFromRegistry",
+          "callee": "_resolveBrickVersion",
+          "lineNumber": 303
+        },
+        {
+          "caller": "_addRemoteBrickFromRegistry",
+          "callee": "version",
+          "lineNumber": 304
+        },
+        {
+          "caller": "_addRemoteBrickFromRegistry",
+          "callee": "Directory",
+          "lineNumber": 306
+        },
+        {
+          "caller": "_addRemoteBrickFromRegistry",
+          "callee": "join",
+          "lineNumber": 307
+        },
+        {
+          "caller": "_addRemoteBrickFromRegistry",
+          "callee": "existsSync",
+          "lineNumber": 309
+        },
+        {
+          "caller": "_addRemoteBrickFromRegistry",
+          "callee": "listSync",
+          "lineNumber": 311
+        },
+        {
+          "caller": "_addRemoteBrickFromRegistry",
+          "callee": "canonicalize",
+          "lineNumber": 315
+        },
+        {
+          "caller": "_addRemoteBrickFromRegistry",
+          "callee": "CachedBrick",
+          "lineNumber": 317
+        },
+        {
+          "caller": "_addRemoteBrickFromRegistry",
+          "callee": "delete",
+          "lineNumber": 320
+        },
+        {
+          "caller": "_addRemoteBrickFromRegistry",
+          "callee": "create",
+          "lineNumber": 322
+        },
+        {
+          "caller": "_addRemoteBrickFromRegistry",
+          "callee": "_download",
+          "lineNumber": 323
+        },
+        {
+          "caller": "_addRemoteBrickFromRegistry",
+          "callee": "File",
+          "lineNumber": 325
+        },
+        {
+          "caller": "_addRemoteBrickFromRegistry",
+          "callee": "join",
+          "lineNumber": 325
+        },
+        {
+          "caller": "_addRemoteBrickFromRegistry",
+          "callee": "checkedYamlDecode",
+          "lineNumber": 326
+        },
+        {
+          "caller": "_addRemoteBrickFromRegistry",
+          "callee": "readAsStringSync",
+          "lineNumber": 327
+        },
+        {
+          "caller": "_addRemoteBrickFromRegistry",
+          "callee": "fromJson",
+          "lineNumber": 328
+        },
+        {
+          "caller": "_addRemoteBrickFromRegistry",
+          "callee": "_verifyMasonexVersionConstraint",
+          "lineNumber": 331
+        },
+        {
+          "caller": "_addRemoteBrickFromRegistry",
+          "callee": "canonicalize",
+          "lineNumber": 333
+        },
+        {
+          "caller": "_addRemoteBrickFromRegistry",
+          "callee": "CachedBrick",
+          "lineNumber": 335
+        },
+        {
+          "caller": "_resolveBrickVersion",
+          "callee": "parse",
+          "lineNumber": 342
+        },
+        {
+          "caller": "_resolveBrickVersion",
+          "callee": "toString",
+          "lineNumber": 343
+        },
+        {
+          "caller": "_resolveBrickVersion",
+          "callee": "parse",
+          "lineNumber": 346
+        },
+        {
+          "caller": "_resolveBrickVersion",
+          "callee": "parse",
+          "lineNumber": 347
+        },
+        {
+          "caller": "_resolveBrickVersion",
+          "callee": "get",
+          "lineNumber": 351
+        },
+        {
+          "caller": "_resolveBrickVersion",
+          "callee": "BrickResolveVersionException",
+          "lineNumber": 353
+        },
+        {
+          "caller": "_resolveBrickVersion",
+          "callee": "BrickResolveVersionException",
+          "lineNumber": 358
+        },
+        {
+          "caller": "_resolveBrickVersion",
+          "callee": "BrickResolveVersionException",
+          "lineNumber": 364
+        },
+        {
+          "caller": "_resolveBrickVersion",
+          "callee": "decode",
+          "lineNumber": 372
+        },
+        {
+          "caller": "_resolveBrickVersion",
+          "callee": "parse",
+          "lineNumber": 375
+        },
+        {
+          "caller": "_resolveBrickVersion",
+          "callee": "BrickResolveVersionException",
+          "lineNumber": 377
+        },
+        {
+          "caller": "_resolveBrickVersion",
+          "callee": "toString",
+          "lineNumber": 382
+        },
+        {
+          "caller": "_resolveBrickVersion",
+          "callee": "allows",
+          "lineNumber": 383
+        },
+        {
+          "caller": "_resolveBrickVersion",
+          "callee": "toString",
+          "lineNumber": 383
+        },
+        {
+          "caller": "_resolveBrickVersion",
+          "callee": "map",
+          "lineNumber": 390
+        },
+        {
+          "caller": "_resolveBrickVersion",
+          "callee": "parse",
+          "lineNumber": 391
+        },
+        {
+          "caller": "_resolveBrickVersion",
+          "callee": "toList",
+          "lineNumber": 393
+        },
+        {
+          "caller": "_resolveBrickVersion",
+          "callee": "BrickResolveVersionException",
+          "lineNumber": 396
+        },
+        {
+          "caller": "_resolveBrickVersion",
+          "callee": "allows",
+          "lineNumber": 402
+        },
+        {
+          "caller": "_resolveBrickVersion",
+          "callee": "toString",
+          "lineNumber": 402
+        },
+        {
+          "caller": "_resolveBrickVersion",
+          "callee": "BrickUnsatisfiedVersionConstraint",
+          "lineNumber": 405
+        },
+        {
+          "caller": "_download",
+          "callee": "parse",
+          "lineNumber": 412
+        },
+        {
+          "caller": "_download",
+          "callee": "get",
+          "lineNumber": 415
+        },
+        {
+          "caller": "_download",
+          "callee": "BrickNotFoundException",
+          "lineNumber": 417
+        },
+        {
+          "caller": "_download",
+          "callee": "toString",
+          "lineNumber": 417
+        },
+        {
+          "caller": "_download",
+          "callee": "fromUniversalBundle",
+          "lineNumber": 420
+        },
+        {
+          "caller": "_download",
+          "callee": "unpackBundle",
+          "lineNumber": 422
+        },
+        {
+          "caller": "bundled",
+          "callee": "Directory",
+          "lineNumber": 426
+        },
+        {
+          "caller": "bundled",
+          "callee": "join",
+          "lineNumber": 426
+        },
+        {
+          "caller": "globalDir",
+          "callee": "Directory",
+          "lineNumber": 429
+        },
+        {
+          "caller": "globalDir",
+          "callee": "join",
+          "lineNumber": 429
+        },
+        {
+          "caller": "hostedUri",
+          "callee": "parse",
+          "lineNumber": 434
+        },
+        {
+          "caller": "rootDir",
+          "callee": "containsKey",
+          "lineNumber": 443
+        },
+        {
+          "caller": "rootDir",
+          "callee": "Directory",
+          "lineNumber": 444
+        },
+        {
+          "caller": "rootDir",
+          "callee": "Directory",
+          "lineNumber": 447
+        },
+        {
+          "caller": "rootDir",
+          "callee": "join",
+          "lineNumber": 447
+        },
+        {
+          "caller": "rootDir",
+          "callee": "existsSync",
+          "lineNumber": 448
+        },
+        {
+          "caller": "rootDir",
+          "callee": "Directory",
+          "lineNumber": 448
+        },
+        {
+          "caller": "rootDir",
+          "callee": "Directory",
+          "lineNumber": 450
+        },
+        {
+          "caller": "rootDir",
+          "callee": "join",
+          "lineNumber": 450
+        },
+        {
+          "caller": "rootDir",
+          "callee": "Directory",
+          "lineNumber": 452
+        },
+        {
+          "caller": "rootDir",
+          "callee": "join",
+          "lineNumber": 452
+        },
+        {
+          "caller": "_encodedGitDir",
+          "callee": "basenameWithoutExtension",
+          "lineNumber": 458
+        },
+        {
+          "caller": "_encodedGitDir",
+          "callee": "replaceAll",
+          "lineNumber": 459
+        },
+        {
+          "caller": "_encodedGitDir",
+          "callee": "encode",
+          "lineNumber": 460
+        },
+        {
+          "caller": "_encodedGitDir",
+          "callee": "encode",
+          "lineNumber": 460
+        },
+        {
+          "caller": "_verifyMasonexVersionConstraint",
+          "callee": "isBrickCompatibleWithMasonex",
+          "lineNumber": 465
+        },
+        {
+          "caller": "_verifyMasonexVersionConstraint",
+          "callee": "BrickIncompatibleMasonexVersion",
+          "lineNumber": 466
+        },
+        {
+          "caller": "_copyPath",
+          "callee": "Directory",
+          "lineNumber": 474
+        },
+        {
+          "caller": "_copyPath",
+          "callee": "create",
+          "lineNumber": 474
+        },
+        {
+          "caller": "_copyPath",
+          "callee": "Directory",
+          "lineNumber": 475
+        },
+        {
+          "caller": "_copyPath",
+          "callee": "list",
+          "lineNumber": 475
+        },
+        {
+          "caller": "_copyPath",
+          "callee": "join",
+          "lineNumber": 476
+        },
+        {
+          "caller": "_copyPath",
+          "callee": "relative",
+          "lineNumber": 476
+        },
+        {
+          "caller": "_copyPath",
+          "callee": "Directory",
+          "lineNumber": 478
+        },
+        {
+          "caller": "_copyPath",
+          "callee": "create",
+          "lineNumber": 478
+        },
+        {
+          "caller": "_copyPath",
+          "callee": "File",
+          "lineNumber": 480
+        },
+        {
+          "caller": "_copyPath",
+          "callee": "copy",
+          "lineNumber": 480
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 23,
+        "functionCount": 27,
+        "classCount": 7
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/builders/in_file_generation_builder.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 49,
+      "nonEmptyLines": 44,
+      "functions": [
+        {
+          "name": "build",
+          "startLine": 15,
+          "endLine": 15,
+          "params": [
+            "buildStep"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "InFileGenerationBuilder",
+          "startLine": 8,
+          "endLine": 49,
+          "methods": [
+            "build"
+          ],
+          "properties": [
+            "buildExtensions"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "build",
+          "line": 15,
+          "isDefault": false
+        },
+        {
+          "name": "InFileGenerationBuilder",
+          "line": 8,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "build",
+          "callee": "findAssets",
+          "lineNumber": 18
+        },
+        {
+          "caller": "build",
+          "callee": "Glob",
+          "lineNumber": 18
+        },
+        {
+          "caller": "build",
+          "callee": "readAsString",
+          "lineNumber": 20
+        },
+        {
+          "caller": "build",
+          "callee": "split",
+          "lineNumber": 21
+        },
+        {
+          "caller": "build",
+          "callee": "contains",
+          "lineNumber": 25
+        },
+        {
+          "caller": "build",
+          "callee": "contains",
+          "lineNumber": 26
+        },
+        {
+          "caller": "build",
+          "callee": "contains",
+          "lineNumber": 27
+        },
+        {
+          "caller": "build",
+          "callee": "RegExp",
+          "lineNumber": 28
+        },
+        {
+          "caller": "build",
+          "callee": "firstMatch",
+          "lineNumber": 28
+        },
+        {
+          "caller": "build",
+          "callee": "group",
+          "lineNumber": 30
+        },
+        {
+          "caller": "build",
+          "callee": "substring",
+          "lineNumber": 31
+        },
+        {
+          "caller": "build",
+          "callee": "indexOf",
+          "lineNumber": 31
+        },
+        {
+          "caller": "build",
+          "callee": "trim",
+          "lineNumber": 31
+        },
+        {
+          "caller": "build",
+          "callee": "writeAsString",
+          "lineNumber": 43
+        },
+        {
+          "caller": "build",
+          "callee": "encode",
+          "lineNumber": 45
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 1,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/bundler.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 124,
+      "nonEmptyLines": 111,
+      "functions": [
+        {
+          "name": "unpackBundle",
+          "startLine": 17,
+          "endLine": 17,
+          "params": [
+            "bundle",
+            "target"
+          ]
+        },
+        {
+          "name": "createBundle",
+          "startLine": 48,
+          "endLine": 48,
+          "params": [
+            "brick"
+          ]
+        },
+        {
+          "name": "_comparePaths",
+          "startLine": 90,
+          "endLine": 90,
+          "params": [
+            "a",
+            "b"
+          ]
+        },
+        {
+          "name": "_bundleTopLevelFile",
+          "startLine": 94,
+          "endLine": 94,
+          "params": [
+            "brick",
+            "fileName"
+          ]
+        },
+        {
+          "name": "_bundleBrickFile",
+          "startLine": 101,
+          "endLine": 101,
+          "params": [
+            "file"
+          ]
+        },
+        {
+          "name": "_bundleHookFile",
+          "startLine": 112,
+          "endLine": 112,
+          "params": [
+            "file",
+            "hooksDirectory"
+          ]
+        },
+        {
+          "name": "_unbundleFile",
+          "startLine": 118,
+          "endLine": 118,
+          "params": [
+            "file",
+            "target"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "unpackBundle",
+          "line": 17,
+          "isDefault": false
+        },
+        {
+          "name": "createBundle",
+          "line": 48,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "unpackBundle",
+          "callee": "_unbundleFile",
+          "lineNumber": 19
+        },
+        {
+          "caller": "unpackBundle",
+          "callee": "join",
+          "lineNumber": 19
+        },
+        {
+          "caller": "unpackBundle",
+          "callee": "_unbundleFile",
+          "lineNumber": 22
+        },
+        {
+          "caller": "unpackBundle",
+          "callee": "join",
+          "lineNumber": 22
+        },
+        {
+          "caller": "unpackBundle",
+          "callee": "BrickYaml",
+          "lineNumber": 24
+        },
+        {
+          "caller": "unpackBundle",
+          "callee": "File",
+          "lineNumber": 33
+        },
+        {
+          "caller": "unpackBundle",
+          "callee": "join",
+          "lineNumber": 34
+        },
+        {
+          "caller": "unpackBundle",
+          "callee": "writeAsStringSync",
+          "lineNumber": 35
+        },
+        {
+          "caller": "unpackBundle",
+          "callee": "encode",
+          "lineNumber": 35
+        },
+        {
+          "caller": "unpackBundle",
+          "callee": "toJson",
+          "lineNumber": 35
+        },
+        {
+          "caller": "unpackBundle",
+          "callee": "_unbundleFile",
+          "lineNumber": 38
+        },
+        {
+          "caller": "unpackBundle",
+          "callee": "_unbundleFile",
+          "lineNumber": 41
+        },
+        {
+          "caller": "unpackBundle",
+          "callee": "_unbundleFile",
+          "lineNumber": 44
+        },
+        {
+          "caller": "createBundle",
+          "callee": "File",
+          "lineNumber": 49
+        },
+        {
+          "caller": "createBundle",
+          "callee": "join",
+          "lineNumber": 49
+        },
+        {
+          "caller": "createBundle",
+          "callee": "existsSync",
+          "lineNumber": 50
+        },
+        {
+          "caller": "createBundle",
+          "callee": "BrickNotFoundException",
+          "lineNumber": 51
+        },
+        {
+          "caller": "createBundle",
+          "callee": "checkedYamlDecode",
+          "lineNumber": 53
+        },
+        {
+          "caller": "createBundle",
+          "callee": "readAsStringSync",
+          "lineNumber": 54
+        },
+        {
+          "caller": "createBundle",
+          "callee": "fromJson",
+          "lineNumber": 55
+        },
+        {
+          "caller": "createBundle",
+          "callee": "Directory",
+          "lineNumber": 57
+        },
+        {
+          "caller": "createBundle",
+          "callee": "join",
+          "lineNumber": 57
+        },
+        {
+          "caller": "createBundle",
+          "callee": "existsSync",
+          "lineNumber": 58
+        },
+        {
+          "caller": "createBundle",
+          "callee": "listSync",
+          "lineNumber": 60
+        },
+        {
+          "caller": "createBundle",
+          "callee": "whereType",
+          "lineNumber": 61
+        },
+        {
+          "caller": "createBundle",
+          "callee": "map",
+          "lineNumber": 62
+        },
+        {
+          "caller": "createBundle",
+          "callee": "toList",
+          "lineNumber": 63
+        },
+        {
+          "caller": "createBundle",
+          "callee": "Directory",
+          "lineNumber": 65
+        },
+        {
+          "caller": "createBundle",
+          "callee": "join",
+          "lineNumber": 65
+        },
+        {
+          "caller": "createBundle",
+          "callee": "existsSync",
+          "lineNumber": 66
+        },
+        {
+          "caller": "createBundle",
+          "callee": "listSync",
+          "lineNumber": 68
+        },
+        {
+          "caller": "createBundle",
+          "callee": "whereType",
+          "lineNumber": 69
+        },
+        {
+          "caller": "createBundle",
+          "callee": "where",
+          "lineNumber": 70
+        },
+        {
+          "caller": "createBundle",
+          "callee": "hasMatch",
+          "lineNumber": 70
+        },
+        {
+          "caller": "createBundle",
+          "callee": "basename",
+          "lineNumber": 70
+        },
+        {
+          "caller": "createBundle",
+          "callee": "map",
+          "lineNumber": 71
+        },
+        {
+          "caller": "createBundle",
+          "callee": "_bundleHookFile",
+          "lineNumber": 71
+        },
+        {
+          "caller": "createBundle",
+          "callee": "toList",
+          "lineNumber": 72
+        },
+        {
+          "caller": "createBundle",
+          "callee": "MasonexBundle",
+          "lineNumber": 74
+        },
+        {
+          "caller": "createBundle",
+          "callee": "_bundleTopLevelFile",
+          "lineNumber": 84
+        },
+        {
+          "caller": "createBundle",
+          "callee": "_bundleTopLevelFile",
+          "lineNumber": 85
+        },
+        {
+          "caller": "createBundle",
+          "callee": "_bundleTopLevelFile",
+          "lineNumber": 86
+        },
+        {
+          "caller": "_comparePaths",
+          "callee": "toLowerCase",
+          "lineNumber": 91
+        },
+        {
+          "caller": "_comparePaths",
+          "callee": "compareTo",
+          "lineNumber": 91
+        },
+        {
+          "caller": "_comparePaths",
+          "callee": "toLowerCase",
+          "lineNumber": 91
+        },
+        {
+          "caller": "_bundleTopLevelFile",
+          "callee": "File",
+          "lineNumber": 95
+        },
+        {
+          "caller": "_bundleTopLevelFile",
+          "callee": "join",
+          "lineNumber": 95
+        },
+        {
+          "caller": "_bundleTopLevelFile",
+          "callee": "existsSync",
+          "lineNumber": 96
+        },
+        {
+          "caller": "_bundleTopLevelFile",
+          "callee": "encode",
+          "lineNumber": 97
+        },
+        {
+          "caller": "_bundleTopLevelFile",
+          "callee": "readAsBytesSync",
+          "lineNumber": 97
+        },
+        {
+          "caller": "_bundleTopLevelFile",
+          "callee": "MasonexBundledFile",
+          "lineNumber": 98
+        },
+        {
+          "caller": "_bundleTopLevelFile",
+          "callee": "basename",
+          "lineNumber": 98
+        },
+        {
+          "caller": "_bundleBrickFile",
+          "callee": "hasMatch",
+          "lineNumber": 102
+        },
+        {
+          "caller": "_bundleBrickFile",
+          "callee": "basename",
+          "lineNumber": 102
+        },
+        {
+          "caller": "_bundleBrickFile",
+          "callee": "encode",
+          "lineNumber": 105
+        },
+        {
+          "caller": "_bundleBrickFile",
+          "callee": "readAsBytesSync",
+          "lineNumber": 105
+        },
+        {
+          "caller": "_bundleBrickFile",
+          "callee": "joinAll",
+          "lineNumber": 106
+        },
+        {
+          "caller": "_bundleBrickFile",
+          "callee": "split",
+          "lineNumber": 107
+        },
+        {
+          "caller": "_bundleBrickFile",
+          "callee": "skipWhile",
+          "lineNumber": 107
+        },
+        {
+          "caller": "_bundleBrickFile",
+          "callee": "skip",
+          "lineNumber": 107
+        },
+        {
+          "caller": "_bundleBrickFile",
+          "callee": "MasonexBundledFile",
+          "lineNumber": 109
+        },
+        {
+          "caller": "_bundleBrickFile",
+          "callee": "normalize",
+          "lineNumber": 109
+        },
+        {
+          "caller": "_bundleHookFile",
+          "callee": "encode",
+          "lineNumber": 113
+        },
+        {
+          "caller": "_bundleHookFile",
+          "callee": "readAsBytesSync",
+          "lineNumber": 113
+        },
+        {
+          "caller": "_bundleHookFile",
+          "callee": "relative",
+          "lineNumber": 114
+        },
+        {
+          "caller": "_bundleHookFile",
+          "callee": "MasonexBundledFile",
+          "lineNumber": 115
+        },
+        {
+          "caller": "_bundleHookFile",
+          "callee": "normalize",
+          "lineNumber": 115
+        },
+        {
+          "caller": "_unbundleFile",
+          "callee": "decode",
+          "lineNumber": 119
+        },
+        {
+          "caller": "_unbundleFile",
+          "callee": "normalize",
+          "lineNumber": 120
+        },
+        {
+          "caller": "_unbundleFile",
+          "callee": "join",
+          "lineNumber": 120
+        },
+        {
+          "caller": "_unbundleFile",
+          "callee": "File",
+          "lineNumber": 121
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 7,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/cli/command_runner.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 135,
+      "nonEmptyLines": 124,
+      "functions": [
+        {
+          "name": "run",
+          "startLine": 61,
+          "endLine": 61,
+          "params": [
+            "args"
+          ]
+        },
+        {
+          "name": "runCommand",
+          "startLine": 89,
+          "endLine": 89,
+          "params": [
+            "topLevelResults"
+          ]
+        },
+        {
+          "name": "_checkForUpdates",
+          "startLine": 106,
+          "endLine": 106,
+          "params": []
+        },
+        {
+          "name": "addFlags",
+          "startLine": 132,
+          "endLine": 132,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "MasonexCommandRunner",
+          "startLine": 23,
+          "endLine": 129,
+          "methods": [
+            "run",
+            "runCommand",
+            "_checkForUpdates"
+          ],
+          "properties": [
+            "_logger",
+            "_pubUpdater"
+          ]
+        },
+        {
+          "name": "on ArgParser",
+          "startLine": 131,
+          "endLine": 135,
+          "methods": [
+            "addFlags"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "run",
+          "line": 61,
+          "isDefault": false
+        },
+        {
+          "name": "runCommand",
+          "line": 89,
+          "isDefault": false
+        },
+        {
+          "name": "MasonexCommandRunner",
+          "line": 23,
+          "isDefault": false
+        },
+        {
+          "name": "addFlags",
+          "line": 132,
+          "isDefault": false
+        },
+        {
+          "name": "on ArgParser",
+          "line": 131,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "addFlags",
+          "lineNumber": 29
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "addCommand",
+          "lineNumber": 30
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "AddCommand",
+          "lineNumber": 30
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "addCommand",
+          "lineNumber": 31
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "AiBudgetCommand",
+          "lineNumber": 31
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "addCommand",
+          "lineNumber": 32
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "AiCacheCommand",
+          "lineNumber": 32
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "addCommand",
+          "lineNumber": 33
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "AiContextPreviewCommand",
+          "lineNumber": 33
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "addCommand",
+          "lineNumber": 34
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "AiTraceCommand",
+          "lineNumber": 34
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "addCommand",
+          "lineNumber": 35
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "AiValidateCommand",
+          "lineNumber": 35
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "addCommand",
+          "lineNumber": 36
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "AuditAiCommand",
+          "lineNumber": 36
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "addCommand",
+          "lineNumber": 37
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "BuildCommand",
+          "lineNumber": 37
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "addCommand",
+          "lineNumber": 38
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "CacheCommand",
+          "lineNumber": 38
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "addCommand",
+          "lineNumber": 39
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "BundleCommand",
+          "lineNumber": 39
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "addCommand",
+          "lineNumber": 40
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "GetCommand",
+          "lineNumber": 40
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "addCommand",
+          "lineNumber": 41
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "InitCommand",
+          "lineNumber": 41
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "addCommand",
+          "lineNumber": 42
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "ListCommand",
+          "lineNumber": 42
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "addCommand",
+          "lineNumber": 43
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "LoginCommand",
+          "lineNumber": 43
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "addCommand",
+          "lineNumber": 44
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "LogoutCommand",
+          "lineNumber": 44
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "addCommand",
+          "lineNumber": 45
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "MakeCommand",
+          "lineNumber": 45
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "addCommand",
+          "lineNumber": 46
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "NewCommand",
+          "lineNumber": 46
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "addCommand",
+          "lineNumber": 47
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "PlaceholderCommand",
+          "lineNumber": 47
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "addCommand",
+          "lineNumber": 48
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "ProviderCommand",
+          "lineNumber": 48
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "addCommand",
+          "lineNumber": 49
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "PublishCommand",
+          "lineNumber": 49
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "addCommand",
+          "lineNumber": 50
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "RemoveCommand",
+          "lineNumber": 50
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "addCommand",
+          "lineNumber": 51
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "SearchCommand",
+          "lineNumber": 51
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "addCommand",
+          "lineNumber": 52
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "UnbundleCommand",
+          "lineNumber": 52
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "addCommand",
+          "lineNumber": 53
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "UpdateCommand",
+          "lineNumber": 53
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "addCommand",
+          "lineNumber": 54
+        },
+        {
+          "caller": "MasonexCommandRunner",
+          "callee": "UpgradeCommand",
+          "lineNumber": 54
+        },
+        {
+          "caller": "run",
+          "callee": "runCommand",
+          "lineNumber": 63
+        },
+        {
+          "caller": "run",
+          "callee": "parse",
+          "lineNumber": 63
+        },
+        {
+          "caller": "run",
+          "callee": "err",
+          "lineNumber": 77
+        },
+        {
+          "caller": "run",
+          "callee": "err",
+          "lineNumber": 80
+        },
+        {
+          "caller": "run",
+          "callee": "err",
+          "lineNumber": 83
+        },
+        {
+          "caller": "runCommand",
+          "callee": "info",
+          "lineNumber": 97
+        },
+        {
+          "caller": "runCommand",
+          "callee": "_checkForUpdates",
+          "lineNumber": 102
+        },
+        {
+          "caller": "_checkForUpdates",
+          "callee": "getLatestVersion",
+          "lineNumber": 108
+        },
+        {
+          "caller": "_checkForUpdates",
+          "callee": "wrap",
+          "lineNumber": 111
+        },
+        {
+          "caller": "_checkForUpdates",
+          "callee": "wrap",
+          "lineNumber": 112
+        },
+        {
+          "caller": "_checkForUpdates",
+          "callee": "link",
+          "lineNumber": 113
+        },
+        {
+          "caller": "_checkForUpdates",
+          "callee": "parse",
+          "lineNumber": 114
+        },
+        {
+          "caller": "_checkForUpdates",
+          "callee": "wrap",
+          "lineNumber": 123
+        },
+        {
+          "caller": "_checkForUpdates",
+          "callee": "wrap",
+          "lineNumber": 123
+        },
+        {
+          "caller": "_checkForUpdates",
+          "callee": "wrap",
+          "lineNumber": 123
+        },
+        {
+          "caller": "_checkForUpdates",
+          "callee": "wrap",
+          "lineNumber": 124
+        },
+        {
+          "caller": "_checkForUpdates",
+          "callee": "wrap",
+          "lineNumber": 125
+        },
+        {
+          "caller": "addFlags",
+          "callee": "addFlag",
+          "lineNumber": 133
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 4,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/cli/command.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 258,
+      "nonEmptyLines": 214,
+      "functions": [
+        {
+          "name": "MasonexCommand",
+          "startLine": 42,
+          "endLine": 42,
+          "params": [
+            "logger"
+          ]
+        },
+        {
+          "name": "results",
+          "startLine": 49,
+          "endLine": 49,
+          "params": []
+        },
+        {
+          "name": "localBricksJson",
+          "startLine": 52,
+          "endLine": 52,
+          "params": []
+        },
+        {
+          "name": "globalBricksJson",
+          "startLine": 55,
+          "endLine": 55,
+          "params": []
+        },
+        {
+          "name": "__entryPoint",
+          "startLine": 63,
+          "endLine": 63,
+          "params": []
+        },
+        {
+          "name": "entryPoint",
+          "startLine": 71,
+          "endLine": 71,
+          "params": []
+        },
+        {
+          "name": "bricks",
+          "startLine": 85,
+          "endLine": 85,
+          "params": []
+        },
+        {
+          "name": "globalBricks",
+          "startLine": 90,
+          "endLine": 90,
+          "params": []
+        },
+        {
+          "name": "localBricks",
+          "startLine": 98,
+          "endLine": 98,
+          "params": []
+        },
+        {
+          "name": "masonexInitialized",
+          "startLine": 109,
+          "endLine": 109,
+          "params": []
+        },
+        {
+          "name": "_getMasonexYamlFile",
+          "startLine": 117,
+          "endLine": 117,
+          "params": [
+            "entryPointPath"
+          ]
+        },
+        {
+          "name": "localMasonexYamlFile",
+          "startLine": 124,
+          "endLine": 124,
+          "params": []
+        },
+        {
+          "name": "globalMasonexYamlFile",
+          "startLine": 134,
+          "endLine": 134,
+          "params": []
+        },
+        {
+          "name": "globalMasonexYaml",
+          "startLine": 144,
+          "endLine": 144,
+          "params": []
+        },
+        {
+          "name": "localMasonexYaml",
+          "startLine": 152,
+          "endLine": 152,
+          "params": []
+        },
+        {
+          "name": "_getMasonexYaml",
+          "startLine": 157,
+          "endLine": 157,
+          "params": [
+            "file"
+          ]
+        },
+        {
+          "name": "_getMasonexLockJsonFile",
+          "startLine": 172,
+          "endLine": 172,
+          "params": [
+            "entryPointPath"
+          ]
+        },
+        {
+          "name": "localMasonexLockJsonFile",
+          "startLine": 179,
+          "endLine": 179,
+          "params": []
+        },
+        {
+          "name": "globalMasonexLockJsonFile",
+          "startLine": 188,
+          "endLine": 188,
+          "params": []
+        },
+        {
+          "name": "globalMasonexLockJson",
+          "startLine": 198,
+          "endLine": 198,
+          "params": []
+        },
+        {
+          "name": "localMasonexLockJson",
+          "startLine": 208,
+          "endLine": 208,
+          "params": []
+        },
+        {
+          "name": "_getMasonexLockJson",
+          "startLine": 215,
+          "endLine": 215,
+          "params": [
+            "file"
+          ]
+        },
+        {
+          "name": "logger",
+          "startLine": 229,
+          "endLine": 229,
+          "params": []
+        },
+        {
+          "name": "cwd",
+          "startLine": 234,
+          "endLine": 234,
+          "params": []
+        },
+        {
+          "name": "_getBricks",
+          "startLine": 237,
+          "endLine": 237,
+          "params": [
+            "bricksJson"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "MasonexYamlNotFoundException",
+          "startLine": 13,
+          "endLine": 19,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "MasonexYamlParseException",
+          "startLine": 24,
+          "endLine": 27,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "BrickYamlParseException",
+          "startLine": 32,
+          "endLine": 35,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "MasonexCommand",
+          "startLine": 40,
+          "endLine": 258,
+          "methods": [
+            "MasonexCommand",
+            "results",
+            "localBricksJson",
+            "globalBricksJson",
+            "__entryPoint",
+            "entryPoint",
+            "bricks",
+            "globalBricks",
+            "localBricks",
+            "masonexInitialized",
+            "_getMasonexYamlFile",
+            "localMasonexYamlFile",
+            "globalMasonexYamlFile",
+            "globalMasonexYaml",
+            "localMasonexYaml",
+            "_getMasonexYaml",
+            "_getMasonexLockJsonFile",
+            "localMasonexLockJsonFile",
+            "globalMasonexLockJsonFile",
+            "globalMasonexLockJson",
+            "localMasonexLockJson",
+            "_getMasonexLockJson",
+            "logger",
+            "cwd",
+            "_getBricks"
+          ],
+          "properties": [
+            "testArgResults",
+            "_globalBricksJson",
+            "_localBricksJson",
+            "_entryPoint",
+            "_globalBricks",
+            "_localBricks",
+            "_localMasonexYamlFile",
+            "_globalMasonexYamlFile",
+            "_globalMasonexYaml",
+            "_masonexYaml",
+            "_localMasonexLockJsonFile",
+            "_globalMasonexLockJsonFile",
+            "_globalMasonexLockJson",
+            "_localMasonexLockJson",
+            "_logger"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "MasonexYamlNotFoundException",
+          "line": 13,
+          "isDefault": false
+        },
+        {
+          "name": "MasonexYamlParseException",
+          "line": 24,
+          "isDefault": false
+        },
+        {
+          "name": "BrickYamlParseException",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "MasonexCommand",
+          "line": 42,
+          "isDefault": false
+        },
+        {
+          "name": "results",
+          "line": 49,
+          "isDefault": false
+        },
+        {
+          "name": "localBricksJson",
+          "line": 52,
+          "isDefault": false
+        },
+        {
+          "name": "globalBricksJson",
+          "line": 55,
+          "isDefault": false
+        },
+        {
+          "name": "entryPoint",
+          "line": 71,
+          "isDefault": false
+        },
+        {
+          "name": "bricks",
+          "line": 85,
+          "isDefault": false
+        },
+        {
+          "name": "globalBricks",
+          "line": 90,
+          "isDefault": false
+        },
+        {
+          "name": "localBricks",
+          "line": 98,
+          "isDefault": false
+        },
+        {
+          "name": "masonexInitialized",
+          "line": 109,
+          "isDefault": false
+        },
+        {
+          "name": "localMasonexYamlFile",
+          "line": 124,
+          "isDefault": false
+        },
+        {
+          "name": "globalMasonexYamlFile",
+          "line": 134,
+          "isDefault": false
+        },
+        {
+          "name": "globalMasonexYaml",
+          "line": 144,
+          "isDefault": false
+        },
+        {
+          "name": "localMasonexYaml",
+          "line": 152,
+          "isDefault": false
+        },
+        {
+          "name": "localMasonexLockJsonFile",
+          "line": 179,
+          "isDefault": false
+        },
+        {
+          "name": "globalMasonexLockJsonFile",
+          "line": 188,
+          "isDefault": false
+        },
+        {
+          "name": "globalMasonexLockJson",
+          "line": 198,
+          "isDefault": false
+        },
+        {
+          "name": "localMasonexLockJson",
+          "line": 208,
+          "isDefault": false
+        },
+        {
+          "name": "logger",
+          "line": 229,
+          "isDefault": false
+        },
+        {
+          "name": "cwd",
+          "line": 234,
+          "isDefault": false
+        },
+        {
+          "name": "MasonexCommand",
+          "line": 40,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "entryPoint",
+          "callee": "findNearest",
+          "lineNumber": 73
+        },
+        {
+          "caller": "entryPoint",
+          "callee": "MasonexYamlNotFoundException",
+          "lineNumber": 76
+        },
+        {
+          "caller": "globalBricks",
+          "callee": "_getBricks",
+          "lineNumber": 92
+        },
+        {
+          "caller": "localBricks",
+          "callee": "_getBricks",
+          "lineNumber": 101
+        },
+        {
+          "caller": "_getMasonexYamlFile",
+          "callee": "File",
+          "lineNumber": 118
+        },
+        {
+          "caller": "_getMasonexYamlFile",
+          "callee": "join",
+          "lineNumber": 118
+        },
+        {
+          "caller": "localMasonexYamlFile",
+          "callee": "File",
+          "lineNumber": 126
+        },
+        {
+          "caller": "localMasonexYamlFile",
+          "callee": "join",
+          "lineNumber": 126
+        },
+        {
+          "caller": "localMasonexYamlFile",
+          "callee": "existsSync",
+          "lineNumber": 127
+        },
+        {
+          "caller": "localMasonexYamlFile",
+          "callee": "MasonexYamlNotFoundException",
+          "lineNumber": 127
+        },
+        {
+          "caller": "globalMasonexYamlFile",
+          "callee": "_getMasonexYamlFile",
+          "lineNumber": 136
+        },
+        {
+          "caller": "globalMasonexYaml",
+          "callee": "_getMasonexYaml",
+          "lineNumber": 146
+        },
+        {
+          "caller": "localMasonexYaml",
+          "callee": "_getMasonexYaml",
+          "lineNumber": 154
+        },
+        {
+          "caller": "_getMasonexYaml",
+          "callee": "existsSync",
+          "lineNumber": 158
+        },
+        {
+          "caller": "_getMasonexYaml",
+          "callee": "readAsStringSync",
+          "lineNumber": 159
+        },
+        {
+          "caller": "_getMasonexYaml",
+          "callee": "checkedYamlDecode",
+          "lineNumber": 161
+        },
+        {
+          "caller": "_getMasonexYaml",
+          "callee": "fromJson",
+          "lineNumber": 163
+        },
+        {
+          "caller": "_getMasonexYaml",
+          "callee": "MasonexYamlParseException",
+          "lineNumber": 166
+        },
+        {
+          "caller": "_getMasonexLockJsonFile",
+          "callee": "File",
+          "lineNumber": 173
+        },
+        {
+          "caller": "_getMasonexLockJsonFile",
+          "callee": "join",
+          "lineNumber": 173
+        },
+        {
+          "caller": "localMasonexLockJsonFile",
+          "callee": "_getMasonexLockJsonFile",
+          "lineNumber": 181
+        },
+        {
+          "caller": "globalMasonexLockJsonFile",
+          "callee": "_getMasonexLockJsonFile",
+          "lineNumber": 190
+        },
+        {
+          "caller": "globalMasonexLockJson",
+          "callee": "_getMasonexLockJson",
+          "lineNumber": 200
+        },
+        {
+          "caller": "localMasonexLockJson",
+          "callee": "_getMasonexLockJson",
+          "lineNumber": 210
+        },
+        {
+          "caller": "_getMasonexLockJson",
+          "callee": "existsSync",
+          "lineNumber": 216
+        },
+        {
+          "caller": "_getMasonexLockJson",
+          "callee": "readAsStringSync",
+          "lineNumber": 217
+        },
+        {
+          "caller": "_getMasonexLockJson",
+          "callee": "checkedYamlDecode",
+          "lineNumber": 219
+        },
+        {
+          "caller": "_getMasonexLockJson",
+          "callee": "fromJson",
+          "lineNumber": 221
+        },
+        {
+          "caller": "logger",
+          "callee": "Logger",
+          "lineNumber": 229
+        },
+        {
+          "caller": "_getBricks",
+          "callee": "join",
+          "lineNumber": 241
+        },
+        {
+          "caller": "_getBricks",
+          "callee": "File",
+          "lineNumber": 242
+        },
+        {
+          "caller": "_getBricks",
+          "callee": "existsSync",
+          "lineNumber": 243
+        },
+        {
+          "caller": "_getBricks",
+          "callee": "BrickNotFoundException",
+          "lineNumber": 243
+        },
+        {
+          "caller": "_getBricks",
+          "callee": "checkedYamlDecode",
+          "lineNumber": 245
+        },
+        {
+          "caller": "_getBricks",
+          "callee": "readAsStringSync",
+          "lineNumber": 246
+        },
+        {
+          "caller": "_getBricks",
+          "callee": "fromJson",
+          "lineNumber": 247
+        },
+        {
+          "caller": "_getBricks",
+          "callee": "copyWith",
+          "lineNumber": 248
+        },
+        {
+          "caller": "_getBricks",
+          "callee": "add",
+          "lineNumber": 249
+        },
+        {
+          "caller": "_getBricks",
+          "callee": "BrickYamlParseException",
+          "lineNumber": 251
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 23,
+        "functionCount": 25,
+        "classCount": 4
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/cli/commands/add.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 181,
+      "nonEmptyLines": 165,
+      "functions": [
+        {
+          "name": "run",
+          "startLine": 31,
+          "endLine": 31,
+          "params": []
+        },
+        {
+          "name": "_addBrick",
+          "startLine": 151,
+          "endLine": 151,
+          "params": [
+            "brick",
+            "global"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "AddCommand",
+          "startLine": 13,
+          "endLine": 181,
+          "methods": [
+            "run",
+            "_addBrick"
+          ],
+          "properties": [
+            "description",
+            "name"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "run",
+          "line": 31,
+          "isDefault": false
+        },
+        {
+          "name": "AddCommand",
+          "line": 13,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "run",
+          "callee": "usageException",
+          "lineNumber": 32
+        },
+        {
+          "caller": "run",
+          "callee": "Brick",
+          "lineNumber": 41
+        },
+        {
+          "caller": "run",
+          "callee": "BrickLocation",
+          "lineNumber": 43
+        },
+        {
+          "caller": "run",
+          "callee": "Brick",
+          "lineNumber": 46
+        },
+        {
+          "caller": "run",
+          "callee": "BrickLocation",
+          "lineNumber": 48
+        },
+        {
+          "caller": "run",
+          "callee": "GitPath",
+          "lineNumber": 49
+        },
+        {
+          "caller": "run",
+          "callee": "usageException",
+          "lineNumber": 58
+        },
+        {
+          "caller": "run",
+          "callee": "Brick",
+          "lineNumber": 63
+        },
+        {
+          "caller": "run",
+          "callee": "BrickLocation",
+          "lineNumber": 65
+        },
+        {
+          "caller": "run",
+          "callee": "MasonexYamlNotFoundException",
+          "lineNumber": 79
+        },
+        {
+          "caller": "run",
+          "callee": "getPath",
+          "lineNumber": 80
+        },
+        {
+          "caller": "run",
+          "callee": "info",
+          "lineNumber": 82
+        },
+        {
+          "caller": "run",
+          "callee": "wrap",
+          "lineNumber": 83
+        },
+        {
+          "caller": "run",
+          "callee": "wrap",
+          "lineNumber": 83
+        },
+        {
+          "caller": "run",
+          "callee": "wrap",
+          "lineNumber": 83
+        },
+        {
+          "caller": "run",
+          "callee": "confirm",
+          "lineNumber": 85
+        },
+        {
+          "caller": "run",
+          "callee": "wrap",
+          "lineNumber": 86
+        },
+        {
+          "caller": "run",
+          "callee": "remove",
+          "lineNumber": 90
+        },
+        {
+          "caller": "run",
+          "callee": "flush",
+          "lineNumber": 91
+        },
+        {
+          "caller": "run",
+          "callee": "of",
+          "lineNumber": 93
+        },
+        {
+          "caller": "run",
+          "callee": "writeAsStringSync",
+          "lineNumber": 95
+        },
+        {
+          "caller": "run",
+          "callee": "encode",
+          "lineNumber": 96
+        },
+        {
+          "caller": "run",
+          "callee": "MasonexYaml",
+          "lineNumber": 96
+        },
+        {
+          "caller": "run",
+          "callee": "toJson",
+          "lineNumber": 96
+        },
+        {
+          "caller": "run",
+          "callee": "writeAsString",
+          "lineNumber": 101
+        },
+        {
+          "caller": "run",
+          "callee": "encode",
+          "lineNumber": 102
+        },
+        {
+          "caller": "run",
+          "callee": "MasonexLockJson",
+          "lineNumber": 102
+        },
+        {
+          "caller": "run",
+          "callee": "toJson",
+          "lineNumber": 102
+        },
+        {
+          "caller": "run",
+          "callee": "progress",
+          "lineNumber": 106
+        },
+        {
+          "caller": "run",
+          "callee": "_addBrick",
+          "lineNumber": 107
+        },
+        {
+          "caller": "run",
+          "callee": "File",
+          "lineNumber": 108
+        },
+        {
+          "caller": "run",
+          "callee": "join",
+          "lineNumber": 108
+        },
+        {
+          "caller": "run",
+          "callee": "fromBrick",
+          "lineNumber": 109
+        },
+        {
+          "caller": "run",
+          "callee": "path",
+          "lineNumber": 110
+        },
+        {
+          "caller": "run",
+          "callee": "update",
+          "lineNumber": 113
+        },
+        {
+          "caller": "run",
+          "callee": "compile",
+          "lineNumber": 115
+        },
+        {
+          "caller": "run",
+          "callee": "fail",
+          "lineNumber": 117
+        },
+        {
+          "caller": "run",
+          "callee": "checkedYamlDecode",
+          "lineNumber": 121
+        },
+        {
+          "caller": "run",
+          "callee": "readAsStringSync",
+          "lineNumber": 122
+        },
+        {
+          "caller": "run",
+          "callee": "fromJson",
+          "lineNumber": 123
+        },
+        {
+          "caller": "run",
+          "callee": "copyWith",
+          "lineNumber": 124
+        },
+        {
+          "caller": "run",
+          "callee": "BrickLocation",
+          "lineNumber": 127
+        },
+        {
+          "caller": "run",
+          "callee": "BrickLocation",
+          "lineNumber": 129
+        },
+        {
+          "caller": "run",
+          "callee": "relative",
+          "lineNumber": 130
+        },
+        {
+          "caller": "run",
+          "callee": "canonicalize",
+          "lineNumber": 131
+        },
+        {
+          "caller": "run",
+          "callee": "Directory",
+          "lineNumber": 131
+        },
+        {
+          "caller": "run",
+          "callee": "of",
+          "lineNumber": 136
+        },
+        {
+          "caller": "run",
+          "callee": "update",
+          "lineNumber": 137
+        },
+        {
+          "caller": "run",
+          "callee": "MasonexYaml",
+          "lineNumber": 139
+        },
+        {
+          "caller": "run",
+          "callee": "encode",
+          "lineNumber": 140
+        },
+        {
+          "caller": "run",
+          "callee": "toJson",
+          "lineNumber": 140
+        },
+        {
+          "caller": "run",
+          "callee": "writeAsString",
+          "lineNumber": 141
+        },
+        {
+          "caller": "run",
+          "callee": "complete",
+          "lineNumber": 142
+        },
+        {
+          "caller": "run",
+          "callee": "fail",
+          "lineNumber": 144
+        },
+        {
+          "caller": "_addBrick",
+          "callee": "MasonexYamlNotFoundException",
+          "lineNumber": 153
+        },
+        {
+          "caller": "_addBrick",
+          "callee": "resolveBrickLocation",
+          "lineNumber": 161
+        },
+        {
+          "caller": "_addBrick",
+          "callee": "add",
+          "lineNumber": 165
+        },
+        {
+          "caller": "_addBrick",
+          "callee": "Brick",
+          "lineNumber": 166
+        },
+        {
+          "caller": "_addBrick",
+          "callee": "flush",
+          "lineNumber": 168
+        },
+        {
+          "caller": "_addBrick",
+          "callee": "writeAsString",
+          "lineNumber": 169
+        },
+        {
+          "caller": "_addBrick",
+          "callee": "encode",
+          "lineNumber": 170
+        },
+        {
+          "caller": "_addBrick",
+          "callee": "MasonexLockJson",
+          "lineNumber": 171
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 2,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/cli/commands/ai_budget.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 113,
+      "nonEmptyLines": 103,
+      "functions": [
+        {
+          "name": "description",
+          "startLine": 33,
+          "endLine": 33,
+          "params": []
+        },
+        {
+          "name": "name",
+          "startLine": 37,
+          "endLine": 37,
+          "params": []
+        },
+        {
+          "name": "run",
+          "startLine": 40,
+          "endLine": 40,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "AiBudgetCommand",
+          "startLine": 17,
+          "endLine": 113,
+          "methods": [
+            "description",
+            "name",
+            "run"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "description",
+          "line": 33,
+          "isDefault": false
+        },
+        {
+          "name": "name",
+          "line": 37,
+          "isDefault": false
+        },
+        {
+          "name": "run",
+          "line": 40,
+          "isDefault": false
+        },
+        {
+          "name": "AiBudgetCommand",
+          "line": 17,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "run",
+          "callee": "Directory",
+          "lineNumber": 43
+        },
+        {
+          "caller": "run",
+          "callee": "join",
+          "lineNumber": 43
+        },
+        {
+          "caller": "run",
+          "callee": "existsSync",
+          "lineNumber": 44
+        },
+        {
+          "caller": "run",
+          "callee": "err",
+          "lineNumber": 45
+        },
+        {
+          "caller": "run",
+          "callee": "tryParse",
+          "lineNumber": 49
+        },
+        {
+          "caller": "run",
+          "callee": "EnvelopeBuilder",
+          "lineNumber": 51
+        },
+        {
+          "caller": "run",
+          "callee": "EnvelopeSerializer",
+          "lineNumber": 52
+        },
+        {
+          "caller": "run",
+          "callee": "BrickContext",
+          "lineNumber": 54
+        },
+        {
+          "caller": "run",
+          "callee": "basename",
+          "lineNumber": 55
+        },
+        {
+          "caller": "run",
+          "callee": "list",
+          "lineNumber": 66
+        },
+        {
+          "caller": "run",
+          "callee": "readAsString",
+          "lineNumber": 70
+        },
+        {
+          "caller": "run",
+          "callee": "relative",
+          "lineNumber": 74
+        },
+        {
+          "caller": "run",
+          "callee": "TagFinder",
+          "lineNumber": 75
+        },
+        {
+          "caller": "run",
+          "callee": "find",
+          "lineNumber": 75
+        },
+        {
+          "caller": "run",
+          "callee": "fromTag",
+          "lineNumber": 76
+        },
+        {
+          "caller": "run",
+          "callee": "parse",
+          "lineNumber": 76
+        },
+        {
+          "caller": "run",
+          "callee": "AiTagRequest",
+          "lineNumber": 81
+        },
+        {
+          "caller": "run",
+          "callee": "build",
+          "lineNumber": 92
+        },
+        {
+          "caller": "run",
+          "callee": "serialize",
+          "lineNumber": 97
+        },
+        {
+          "caller": "run",
+          "callee": "round",
+          "lineNumber": 100
+        },
+        {
+          "caller": "run",
+          "callee": "wrap",
+          "lineNumber": 101
+        },
+        {
+          "caller": "run",
+          "callee": "info",
+          "lineNumber": 103
+        },
+        {
+          "caller": "run",
+          "callee": "toString",
+          "lineNumber": 104
+        },
+        {
+          "caller": "run",
+          "callee": "padLeft",
+          "lineNumber": 104
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 3,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/cli/commands/ai_cache.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 66,
+      "nonEmptyLines": 53,
+      "functions": [
+        {
+          "name": "description",
+          "startLine": 18,
+          "endLine": 18,
+          "params": []
+        },
+        {
+          "name": "name",
+          "startLine": 21,
+          "endLine": 21,
+          "params": []
+        },
+        {
+          "name": "_AiCacheStatsCommand",
+          "startLine": 25,
+          "endLine": 25,
+          "params": [
+            "logger"
+          ]
+        },
+        {
+          "name": "description",
+          "startLine": 28,
+          "endLine": 28,
+          "params": []
+        },
+        {
+          "name": "name",
+          "startLine": 31,
+          "endLine": 31,
+          "params": []
+        },
+        {
+          "name": "run",
+          "startLine": 34,
+          "endLine": 34,
+          "params": []
+        },
+        {
+          "name": "_AiCacheClearCommand",
+          "startLine": 51,
+          "endLine": 51,
+          "params": [
+            "logger"
+          ]
+        },
+        {
+          "name": "description",
+          "startLine": 54,
+          "endLine": 54,
+          "params": []
+        },
+        {
+          "name": "name",
+          "startLine": 57,
+          "endLine": 57,
+          "params": []
+        },
+        {
+          "name": "run",
+          "startLine": 60,
+          "endLine": 60,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "AiCacheCommand",
+          "startLine": 11,
+          "endLine": 22,
+          "methods": [
+            "description",
+            "name"
+          ],
+          "properties": []
+        },
+        {
+          "name": "_AiCacheStatsCommand",
+          "startLine": 24,
+          "endLine": 48,
+          "methods": [
+            "_AiCacheStatsCommand",
+            "description",
+            "name",
+            "run"
+          ],
+          "properties": []
+        },
+        {
+          "name": "_AiCacheClearCommand",
+          "startLine": 50,
+          "endLine": 66,
+          "methods": [
+            "_AiCacheClearCommand",
+            "description",
+            "name",
+            "run"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "description",
+          "line": 18,
+          "isDefault": false
+        },
+        {
+          "name": "name",
+          "line": 21,
+          "isDefault": false
+        },
+        {
+          "name": "AiCacheCommand",
+          "line": 11,
+          "isDefault": false
+        },
+        {
+          "name": "description",
+          "line": 28,
+          "isDefault": false
+        },
+        {
+          "name": "name",
+          "line": 31,
+          "isDefault": false
+        },
+        {
+          "name": "run",
+          "line": 34,
+          "isDefault": false
+        },
+        {
+          "name": "description",
+          "line": 54,
+          "isDefault": false
+        },
+        {
+          "name": "name",
+          "line": 57,
+          "isDefault": false
+        },
+        {
+          "name": "run",
+          "line": 60,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "AiCacheCommand",
+          "callee": "addSubcommand",
+          "lineNumber": 13
+        },
+        {
+          "caller": "AiCacheCommand",
+          "callee": "_AiCacheStatsCommand",
+          "lineNumber": 13
+        },
+        {
+          "caller": "AiCacheCommand",
+          "callee": "addSubcommand",
+          "lineNumber": 14
+        },
+        {
+          "caller": "AiCacheCommand",
+          "callee": "_AiCacheClearCommand",
+          "lineNumber": 14
+        },
+        {
+          "caller": "run",
+          "callee": "join",
+          "lineNumber": 35
+        },
+        {
+          "caller": "run",
+          "callee": "AiCache",
+          "lineNumber": 36
+        },
+        {
+          "caller": "run",
+          "callee": "sizeBytes",
+          "lineNumber": 37
+        },
+        {
+          "caller": "run",
+          "callee": "Directory",
+          "lineNumber": 38
+        },
+        {
+          "caller": "run",
+          "callee": "join",
+          "lineNumber": 38
+        },
+        {
+          "caller": "run",
+          "callee": "existsSync",
+          "lineNumber": 39
+        },
+        {
+          "caller": "run",
+          "callee": "listSync",
+          "lineNumber": 40
+        },
+        {
+          "caller": "run",
+          "callee": "whereType",
+          "lineNumber": 40
+        },
+        {
+          "caller": "run",
+          "callee": "toStringAsFixed",
+          "lineNumber": 45
+        },
+        {
+          "caller": "run",
+          "callee": "join",
+          "lineNumber": 61
+        },
+        {
+          "caller": "run",
+          "callee": "AiCache",
+          "lineNumber": 62
+        },
+        {
+          "caller": "run",
+          "callee": "clear",
+          "lineNumber": 62
+        },
+        {
+          "caller": "run",
+          "callee": "info",
+          "lineNumber": 63
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 9,
+        "functionCount": 10,
+        "classCount": 3
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/cli/commands/ai_context_preview.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 124,
+      "nonEmptyLines": 114,
+      "functions": [
+        {
+          "name": "description",
+          "startLine": 28,
+          "endLine": 28,
+          "params": []
+        },
+        {
+          "name": "name",
+          "startLine": 32,
+          "endLine": 32,
+          "params": []
+        },
+        {
+          "name": "run",
+          "startLine": 35,
+          "endLine": 35,
+          "params": []
+        },
+        {
+          "name": "_ownLine",
+          "startLine": 107,
+          "endLine": 107,
+          "params": [
+            "src",
+            "start",
+            "end"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "AiContextPreviewCommand",
+          "startLine": 13,
+          "endLine": 124,
+          "methods": [
+            "description",
+            "name",
+            "run",
+            "_ownLine"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "description",
+          "line": 28,
+          "isDefault": false
+        },
+        {
+          "name": "name",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "run",
+          "line": 35,
+          "isDefault": false
+        },
+        {
+          "name": "AiContextPreviewCommand",
+          "line": 13,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "run",
+          "callee": "Directory",
+          "lineNumber": 38
+        },
+        {
+          "caller": "run",
+          "callee": "join",
+          "lineNumber": 38
+        },
+        {
+          "caller": "run",
+          "callee": "existsSync",
+          "lineNumber": 39
+        },
+        {
+          "caller": "run",
+          "callee": "err",
+          "lineNumber": 40
+        },
+        {
+          "caller": "run",
+          "callee": "EnvelopeBuilder",
+          "lineNumber": 45
+        },
+        {
+          "caller": "run",
+          "callee": "EnvelopeSerializer",
+          "lineNumber": 46
+        },
+        {
+          "caller": "run",
+          "callee": "BrickContext",
+          "lineNumber": 47
+        },
+        {
+          "caller": "run",
+          "callee": "basename",
+          "lineNumber": 48
+        },
+        {
+          "caller": "run",
+          "callee": "list",
+          "lineNumber": 58
+        },
+        {
+          "caller": "run",
+          "callee": "readAsString",
+          "lineNumber": 62
+        },
+        {
+          "caller": "run",
+          "callee": "relative",
+          "lineNumber": 66
+        },
+        {
+          "caller": "run",
+          "callee": "TagFinder",
+          "lineNumber": 67
+        },
+        {
+          "caller": "run",
+          "callee": "find",
+          "lineNumber": 67
+        },
+        {
+          "caller": "run",
+          "callee": "fromTag",
+          "lineNumber": 69
+        },
+        {
+          "caller": "run",
+          "callee": "parse",
+          "lineNumber": 69
+        },
+        {
+          "caller": "run",
+          "callee": "contains",
+          "lineNumber": 72
+        },
+        {
+          "caller": "run",
+          "callee": "firstWhere",
+          "lineNumber": 75
+        },
+        {
+          "caller": "run",
+          "callee": "AiTagRequest",
+          "lineNumber": 76
+        },
+        {
+          "caller": "run",
+          "callee": "_ownLine",
+          "lineNumber": 85
+        },
+        {
+          "caller": "run",
+          "callee": "build",
+          "lineNumber": 87
+        },
+        {
+          "caller": "run",
+          "callee": "serialize",
+          "lineNumber": 92
+        },
+        {
+          "caller": "run",
+          "callee": "wrap",
+          "lineNumber": 95
+        },
+        {
+          "caller": "run",
+          "callee": "toSyntax",
+          "lineNumber": 96
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 4,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/cli/commands/ai_trace.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 62,
+      "nonEmptyLines": 55,
+      "functions": [
+        {
+          "name": "description",
+          "startLine": 27,
+          "endLine": 27,
+          "params": []
+        },
+        {
+          "name": "name",
+          "startLine": 30,
+          "endLine": 30,
+          "params": []
+        },
+        {
+          "name": "run",
+          "startLine": 33,
+          "endLine": 33,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "AiTraceCommand",
+          "startLine": 12,
+          "endLine": 62,
+          "methods": [
+            "description",
+            "name",
+            "run"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "description",
+          "line": 27,
+          "isDefault": false
+        },
+        {
+          "name": "name",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "run",
+          "line": 33,
+          "isDefault": false
+        },
+        {
+          "name": "AiTraceCommand",
+          "line": 12,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "run",
+          "callee": "join",
+          "lineNumber": 34
+        },
+        {
+          "caller": "run",
+          "callee": "AiTrace",
+          "lineNumber": 35
+        },
+        {
+          "caller": "run",
+          "callee": "tryParse",
+          "lineNumber": 38
+        },
+        {
+          "caller": "run",
+          "callee": "readAll",
+          "lineNumber": 40
+        },
+        {
+          "caller": "run",
+          "callee": "info",
+          "lineNumber": 42
+        },
+        {
+          "caller": "run",
+          "callee": "contains",
+          "lineNumber": 48
+        },
+        {
+          "caller": "run",
+          "callee": "info",
+          "lineNumber": 50
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 3,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/cli/commands/ai_validate.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 95,
+      "nonEmptyLines": 85,
+      "functions": [
+        {
+          "name": "description",
+          "startLine": 22,
+          "endLine": 22,
+          "params": []
+        },
+        {
+          "name": "name",
+          "startLine": 26,
+          "endLine": 26,
+          "params": []
+        },
+        {
+          "name": "run",
+          "startLine": 29,
+          "endLine": 29,
+          "params": []
+        },
+        {
+          "name": "_pathHasAi",
+          "startLine": 81,
+          "endLine": 81,
+          "params": [
+            "relativePath"
+          ]
+        },
+        {
+          "name": "_looksBinary",
+          "startLine": 87,
+          "endLine": 87,
+          "params": [
+            "f"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "AiValidateCommand",
+          "startLine": 12,
+          "endLine": 95,
+          "methods": [
+            "description",
+            "name",
+            "run",
+            "_pathHasAi",
+            "_looksBinary"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "description",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "name",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "run",
+          "line": 29,
+          "isDefault": false
+        },
+        {
+          "name": "AiValidateCommand",
+          "line": 12,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "AiValidateCommand",
+          "callee": "addOption",
+          "lineNumber": 14
+        },
+        {
+          "caller": "run",
+          "callee": "Directory",
+          "lineNumber": 31
+        },
+        {
+          "caller": "run",
+          "callee": "join",
+          "lineNumber": 31
+        },
+        {
+          "caller": "run",
+          "callee": "existsSync",
+          "lineNumber": 32
+        },
+        {
+          "caller": "run",
+          "callee": "err",
+          "lineNumber": 33
+        },
+        {
+          "caller": "run",
+          "callee": "list",
+          "lineNumber": 38
+        },
+        {
+          "caller": "run",
+          "callee": "relative",
+          "lineNumber": 40
+        },
+        {
+          "caller": "run",
+          "callee": "_looksBinary",
+          "lineNumber": 41
+        },
+        {
+          "caller": "run",
+          "callee": "readAsString",
+          "lineNumber": 44
+        },
+        {
+          "caller": "run",
+          "callee": "_pathHasAi",
+          "lineNumber": 50
+        },
+        {
+          "caller": "run",
+          "callee": "err",
+          "lineNumber": 51
+        },
+        {
+          "caller": "run",
+          "callee": "TagFinder",
+          "lineNumber": 56
+        },
+        {
+          "caller": "run",
+          "callee": "find",
+          "lineNumber": 56
+        },
+        {
+          "caller": "run",
+          "callee": "fromTag",
+          "lineNumber": 59
+        },
+        {
+          "caller": "run",
+          "callee": "parse",
+          "lineNumber": 59
+        },
+        {
+          "caller": "run",
+          "callee": "err",
+          "lineNumber": 64
+        },
+        {
+          "caller": "run",
+          "callee": "info",
+          "lineNumber": 72
+        },
+        {
+          "caller": "run",
+          "callee": "wrap",
+          "lineNumber": 73
+        },
+        {
+          "caller": "run",
+          "callee": "err",
+          "lineNumber": 77
+        },
+        {
+          "caller": "_pathHasAi",
+          "callee": "RegExp",
+          "lineNumber": 84
+        },
+        {
+          "caller": "_pathHasAi",
+          "callee": "hasMatch",
+          "lineNumber": 84
+        },
+        {
+          "caller": "_looksBinary",
+          "callee": "openRead",
+          "lineNumber": 89
+        },
+        {
+          "caller": "_looksBinary",
+          "callee": "then",
+          "lineNumber": 90
+        },
+        {
+          "caller": "_looksBinary",
+          "callee": "contains",
+          "lineNumber": 90
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 5,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/cli/commands/audit_ai.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 78,
+      "nonEmptyLines": 72,
+      "functions": [
+        {
+          "name": "description",
+          "startLine": 23,
+          "endLine": 23,
+          "params": []
+        },
+        {
+          "name": "name",
+          "startLine": 27,
+          "endLine": 27,
+          "params": []
+        },
+        {
+          "name": "run",
+          "startLine": 30,
+          "endLine": 30,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "AuditAiCommand",
+          "startLine": 13,
+          "endLine": 78,
+          "methods": [
+            "description",
+            "name",
+            "run"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "description",
+          "line": 23,
+          "isDefault": false
+        },
+        {
+          "name": "name",
+          "line": 27,
+          "isDefault": false
+        },
+        {
+          "name": "run",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "AuditAiCommand",
+          "line": 13,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "AuditAiCommand",
+          "callee": "addOption",
+          "lineNumber": 15
+        },
+        {
+          "caller": "run",
+          "callee": "Directory",
+          "lineNumber": 32
+        },
+        {
+          "caller": "run",
+          "callee": "join",
+          "lineNumber": 32
+        },
+        {
+          "caller": "run",
+          "callee": "existsSync",
+          "lineNumber": 33
+        },
+        {
+          "caller": "run",
+          "callee": "err",
+          "lineNumber": 34
+        },
+        {
+          "caller": "run",
+          "callee": "list",
+          "lineNumber": 38
+        },
+        {
+          "caller": "run",
+          "callee": "readAsString",
+          "lineNumber": 42
+        },
+        {
+          "caller": "run",
+          "callee": "relative",
+          "lineNumber": 46
+        },
+        {
+          "caller": "run",
+          "callee": "TagFinder",
+          "lineNumber": 47
+        },
+        {
+          "caller": "run",
+          "callee": "find",
+          "lineNumber": 47
+        },
+        {
+          "caller": "run",
+          "callee": "fromTag",
+          "lineNumber": 50
+        },
+        {
+          "caller": "run",
+          "callee": "parse",
+          "lineNumber": 50
+        },
+        {
+          "caller": "run",
+          "callee": "firstWhere",
+          "lineNumber": 53
+        },
+        {
+          "caller": "run",
+          "callee": "wrap",
+          "lineNumber": 57
+        },
+        {
+          "caller": "run",
+          "callee": "trim",
+          "lineNumber": 59
+        },
+        {
+          "caller": "run",
+          "callee": "toSyntax",
+          "lineNumber": 61
+        },
+        {
+          "caller": "run",
+          "callee": "map",
+          "lineNumber": 63
+        },
+        {
+          "caller": "run",
+          "callee": "toSyntax",
+          "lineNumber": 63
+        },
+        {
+          "caller": "run",
+          "callee": "join",
+          "lineNumber": 63
+        },
+        {
+          "caller": "run",
+          "callee": "warn",
+          "lineNumber": 66
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 3,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/cli/commands/build.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 40,
+      "nonEmptyLines": 33,
+      "functions": [
+        {
+          "name": "BuildCommand",
+          "startLine": 10,
+          "endLine": 10,
+          "params": [
+            "logger"
+          ]
+        },
+        {
+          "name": "run",
+          "startLine": 19,
+          "endLine": 19,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "BuildCommand",
+          "startLine": 8,
+          "endLine": 40,
+          "methods": [
+            "BuildCommand",
+            "run"
+          ],
+          "properties": [
+            "description",
+            "name"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "BuildCommand",
+          "line": 10,
+          "isDefault": false
+        },
+        {
+          "name": "run",
+          "line": 19,
+          "isDefault": false
+        },
+        {
+          "name": "BuildCommand",
+          "line": 8,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "run",
+          "callee": "progress",
+          "lineNumber": 20
+        },
+        {
+          "caller": "run",
+          "callee": "run",
+          "lineNumber": 21
+        },
+        {
+          "caller": "run",
+          "callee": "complete",
+          "lineNumber": 30
+        },
+        {
+          "caller": "run",
+          "callee": "fail",
+          "lineNumber": 32
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 2,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/cli/commands/bundle.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 262,
+      "nonEmptyLines": 234,
+      "functions": [
+        {
+          "name": "run",
+          "startLine": 71,
+          "endLine": 71,
+          "params": []
+        },
+        {
+          "name": "toBundleType",
+          "startLine": 181,
+          "endLine": 181,
+          "params": []
+        },
+        {
+          "name": "generate",
+          "startLine": 217,
+          "endLine": 217,
+          "params": []
+        },
+        {
+          "name": "_BrickDartBundleGenerator",
+          "startLine": 225,
+          "endLine": 232,
+          "params": [
+            "outputDirectoryPath",
+            "bundle"
+          ]
+        },
+        {
+          "name": "generate",
+          "startLine": 235,
+          "endLine": 235,
+          "params": []
+        },
+        {
+          "name": "_BrickUniversalBundleGenerator",
+          "startLine": 248,
+          "endLine": 255,
+          "params": [
+            "outputDirectoryPath",
+            "bundle"
+          ]
+        },
+        {
+          "name": "generate",
+          "startLine": 258,
+          "endLine": 258,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "BundleType",
+          "startLine": 9,
+          "endLine": 15,
+          "methods": [],
+          "properties": [
+            "universal",
+            "dart"
+          ]
+        },
+        {
+          "name": "BundleCommand",
+          "startLine": 21,
+          "endLine": 178,
+          "methods": [
+            "run"
+          ],
+          "properties": [
+            "description",
+            "name"
+          ]
+        },
+        {
+          "name": "on String",
+          "startLine": 180,
+          "endLine": 190,
+          "methods": [
+            "toBundleType"
+          ],
+          "properties": []
+        },
+        {
+          "name": "_BrickBundleGenerator",
+          "startLine": 203,
+          "endLine": 218,
+          "methods": [
+            "generate"
+          ],
+          "properties": [
+            "_bundle",
+            "bundleFile"
+          ]
+        },
+        {
+          "name": "_BrickDartBundleGenerator",
+          "startLine": 223,
+          "endLine": 241,
+          "methods": [
+            "_BrickDartBundleGenerator",
+            "generate"
+          ],
+          "properties": []
+        },
+        {
+          "name": "_BrickUniversalBundleGenerator",
+          "startLine": 246,
+          "endLine": 262,
+          "methods": [
+            "_BrickUniversalBundleGenerator",
+            "generate"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "BundleType",
+          "line": 9,
+          "isDefault": false
+        },
+        {
+          "name": "run",
+          "line": 71,
+          "isDefault": false
+        },
+        {
+          "name": "BundleCommand",
+          "line": 21,
+          "isDefault": false
+        },
+        {
+          "name": "toBundleType",
+          "line": 181,
+          "isDefault": false
+        },
+        {
+          "name": "on String",
+          "line": 180,
+          "isDefault": false
+        },
+        {
+          "name": "generate",
+          "line": 217,
+          "isDefault": false
+        },
+        {
+          "name": "generate",
+          "line": 235,
+          "isDefault": false
+        },
+        {
+          "name": "generate",
+          "line": 258,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "run",
+          "callee": "usageException",
+          "lineNumber": 78
+        },
+        {
+          "caller": "run",
+          "callee": "Brick",
+          "lineNumber": 80
+        },
+        {
+          "caller": "run",
+          "callee": "BrickLocation",
+          "lineNumber": 81
+        },
+        {
+          "caller": "run",
+          "callee": "GitPath",
+          "lineNumber": 82
+        },
+        {
+          "caller": "run",
+          "callee": "usageException",
+          "lineNumber": 91
+        },
+        {
+          "caller": "run",
+          "callee": "Brick",
+          "lineNumber": 93
+        },
+        {
+          "caller": "run",
+          "callee": "BrickLocation",
+          "lineNumber": 95
+        },
+        {
+          "caller": "run",
+          "callee": "usageException",
+          "lineNumber": 99
+        },
+        {
+          "caller": "run",
+          "callee": "Brick",
+          "lineNumber": 101
+        },
+        {
+          "caller": "run",
+          "callee": "BrickLocation",
+          "lineNumber": 101
+        },
+        {
+          "caller": "run",
+          "callee": "Directory",
+          "lineNumber": 108
+        },
+        {
+          "caller": "run",
+          "callee": "temp",
+          "lineNumber": 110
+        },
+        {
+          "caller": "run",
+          "callee": "add",
+          "lineNumber": 111
+        },
+        {
+          "caller": "run",
+          "callee": "Directory",
+          "lineNumber": 112
+        },
+        {
+          "caller": "run",
+          "callee": "existsSync",
+          "lineNumber": 115
+        },
+        {
+          "caller": "run",
+          "callee": "BrickNotFoundException",
+          "lineNumber": 116
+        },
+        {
+          "caller": "run",
+          "callee": "createBundle",
+          "lineNumber": 119
+        },
+        {
+          "caller": "run",
+          "callee": "toBundleType",
+          "lineNumber": 121
+        },
+        {
+          "caller": "run",
+          "callee": "progress",
+          "lineNumber": 122
+        },
+        {
+          "caller": "run",
+          "callee": "_BrickDartBundleGenerator",
+          "lineNumber": 127
+        },
+        {
+          "caller": "run",
+          "callee": "_BrickUniversalBundleGenerator",
+          "lineNumber": 132
+        },
+        {
+          "caller": "run",
+          "callee": "existsSync",
+          "lineNumber": 139
+        },
+        {
+          "caller": "run",
+          "callee": "fromDartBundle",
+          "lineNumber": 142
+        },
+        {
+          "caller": "run",
+          "callee": "readAsString",
+          "lineNumber": 143
+        },
+        {
+          "caller": "run",
+          "callee": "fromUniversalBundle",
+          "lineNumber": 146
+        },
+        {
+          "caller": "run",
+          "callee": "readAsBytes",
+          "lineNumber": 147
+        },
+        {
+          "caller": "run",
+          "callee": "generate",
+          "lineNumber": 153
+        },
+        {
+          "caller": "run",
+          "callee": "complete",
+          "lineNumber": 154
+        },
+        {
+          "caller": "run",
+          "callee": "canonicalize",
+          "lineNumber": 155
+        },
+        {
+          "caller": "run",
+          "callee": "info",
+          "lineNumber": 157
+        },
+        {
+          "caller": "run",
+          "callee": "wrap",
+          "lineNumber": 157
+        },
+        {
+          "caller": "run",
+          "callee": "fail",
+          "lineNumber": 159
+        },
+        {
+          "caller": "run",
+          "callee": "jsonEncode",
+          "lineNumber": 166
+        },
+        {
+          "caller": "run",
+          "callee": "jsonEncode",
+          "lineNumber": 167
+        },
+        {
+          "caller": "run",
+          "callee": "toJson",
+          "lineNumber": 167
+        },
+        {
+          "caller": "run",
+          "callee": "err",
+          "lineNumber": 170
+        },
+        {
+          "caller": "run",
+          "callee": "wrap",
+          "lineNumber": 170
+        },
+        {
+          "caller": "run",
+          "callee": "info",
+          "lineNumber": 173
+        },
+        {
+          "caller": "run",
+          "callee": "wrap",
+          "lineNumber": 173
+        },
+        {
+          "caller": "generate",
+          "callee": "create",
+          "lineNumber": 236
+        },
+        {
+          "caller": "generate",
+          "callee": "writeAsString",
+          "lineNumber": 237
+        },
+        {
+          "caller": "generate",
+          "callee": "encode",
+          "lineNumber": 238
+        },
+        {
+          "caller": "generate",
+          "callee": "toJson",
+          "lineNumber": 238
+        },
+        {
+          "caller": "generate",
+          "callee": "create",
+          "lineNumber": 259
+        },
+        {
+          "caller": "generate",
+          "callee": "writeAsBytes",
+          "lineNumber": 260
+        },
+        {
+          "caller": "generate",
+          "callee": "toUniversalBundle",
+          "lineNumber": 260
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 8,
+        "functionCount": 7,
+        "classCount": 6
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/cli/commands/cache.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 45,
+      "nonEmptyLines": 36,
+      "functions": [
+        {
+          "name": "ClearCacheCommand",
+          "startLine": 25,
+          "endLine": 25,
+          "params": [
+            "logger"
+          ]
+        },
+        {
+          "name": "run",
+          "startLine": 34,
+          "endLine": 34,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "CacheCommand",
+          "startLine": 7,
+          "endLine": 18,
+          "methods": [],
+          "properties": [
+            "description",
+            "name"
+          ]
+        },
+        {
+          "name": "ClearCacheCommand",
+          "startLine": 23,
+          "endLine": 45,
+          "methods": [
+            "ClearCacheCommand",
+            "run"
+          ],
+          "properties": [
+            "description",
+            "name"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "CacheCommand",
+          "line": 7,
+          "isDefault": false
+        },
+        {
+          "name": "ClearCacheCommand",
+          "line": 25,
+          "isDefault": false
+        },
+        {
+          "name": "run",
+          "line": 34,
+          "isDefault": false
+        },
+        {
+          "name": "ClearCacheCommand",
+          "line": 23,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "CacheCommand",
+          "callee": "addSubcommand",
+          "lineNumber": 10
+        },
+        {
+          "caller": "CacheCommand",
+          "callee": "ClearCacheCommand",
+          "lineNumber": 10
+        },
+        {
+          "caller": "run",
+          "callee": "progress",
+          "lineNumber": 35
+        },
+        {
+          "caller": "run",
+          "callee": "deleteSync",
+          "lineNumber": 39
+        },
+        {
+          "caller": "run",
+          "callee": "complete",
+          "lineNumber": 42
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 2,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/cli/commands/commands.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 25,
+      "nonEmptyLines": 25,
+      "exports": [
+        {
+          "name": "add.dart",
+          "line": 1,
+          "isDefault": false
+        },
+        {
+          "name": "ai_budget.dart",
+          "line": 2,
+          "isDefault": false
+        },
+        {
+          "name": "ai_cache.dart",
+          "line": 3,
+          "isDefault": false
+        },
+        {
+          "name": "ai_context_preview.dart",
+          "line": 4,
+          "isDefault": false
+        },
+        {
+          "name": "ai_trace.dart",
+          "line": 5,
+          "isDefault": false
+        },
+        {
+          "name": "ai_validate.dart",
+          "line": 6,
+          "isDefault": false
+        },
+        {
+          "name": "audit_ai.dart",
+          "line": 7,
+          "isDefault": false
+        },
+        {
+          "name": "build.dart",
+          "line": 8,
+          "isDefault": false
+        },
+        {
+          "name": "bundle.dart",
+          "line": 9,
+          "isDefault": false
+        },
+        {
+          "name": "cache.dart",
+          "line": 10,
+          "isDefault": false
+        },
+        {
+          "name": "get.dart",
+          "line": 11,
+          "isDefault": false
+        },
+        {
+          "name": "init.dart",
+          "line": 12,
+          "isDefault": false
+        },
+        {
+          "name": "list.dart",
+          "line": 13,
+          "isDefault": false
+        },
+        {
+          "name": "login.dart",
+          "line": 14,
+          "isDefault": false
+        },
+        {
+          "name": "logout.dart",
+          "line": 15,
+          "isDefault": false
+        },
+        {
+          "name": "make.dart",
+          "line": 16,
+          "isDefault": false
+        },
+        {
+          "name": "new.dart",
+          "line": 17,
+          "isDefault": false
+        },
+        {
+          "name": "placeholder.dart",
+          "line": 18,
+          "isDefault": false
+        },
+        {
+          "name": "provider.dart",
+          "line": 19,
+          "isDefault": false
+        },
+        {
+          "name": "publish.dart",
+          "line": 20,
+          "isDefault": false
+        },
+        {
+          "name": "remove.dart",
+          "line": 21,
+          "isDefault": false
+        },
+        {
+          "name": "search.dart",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "unbundle.dart",
+          "line": 23,
+          "isDefault": false
+        },
+        {
+          "name": "update.dart",
+          "line": 24,
+          "isDefault": false
+        },
+        {
+          "name": "upgrade.dart",
+          "line": 25,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 25,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/cli/commands/get.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 30,
+      "nonEmptyLines": 26,
+      "functions": [
+        {
+          "name": "GetCommand",
+          "startLine": 10,
+          "endLine": 10,
+          "params": [
+            "logger"
+          ]
+        },
+        {
+          "name": "run",
+          "startLine": 19,
+          "endLine": 19,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "GetCommand",
+          "startLine": 8,
+          "endLine": 30,
+          "methods": [
+            "GetCommand",
+            "run"
+          ],
+          "properties": [
+            "description",
+            "name"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "GetCommand",
+          "line": 10,
+          "isDefault": false
+        },
+        {
+          "name": "run",
+          "line": 19,
+          "isDefault": false
+        },
+        {
+          "name": "GetCommand",
+          "line": 8,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "run",
+          "callee": "progress",
+          "lineNumber": 20
+        },
+        {
+          "caller": "run",
+          "callee": "getBricks",
+          "lineNumber": 22
+        },
+        {
+          "caller": "run",
+          "callee": "fail",
+          "lineNumber": 24
+        },
+        {
+          "caller": "run",
+          "callee": "complete",
+          "lineNumber": 27
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 2,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/cli/commands/init.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 67,
+      "nonEmptyLines": 59,
+      "functions": [
+        {
+          "name": "InitCommand",
+          "startLine": 13,
+          "endLine": 13,
+          "params": [
+            "logger"
+          ]
+        },
+        {
+          "name": "run",
+          "startLine": 22,
+          "endLine": 22,
+          "params": []
+        },
+        {
+          "name": "_MasonexYamlGenerator",
+          "startLine": 45,
+          "endLine": 50,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "InitCommand",
+          "startLine": 11,
+          "endLine": 42,
+          "methods": [
+            "InitCommand",
+            "run"
+          ],
+          "properties": [
+            "description",
+            "name"
+          ]
+        },
+        {
+          "name": "_MasonexYamlGenerator",
+          "startLine": 44,
+          "endLine": 67,
+          "methods": [
+            "_MasonexYamlGenerator"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "InitCommand",
+          "line": 13,
+          "isDefault": false
+        },
+        {
+          "name": "run",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "InitCommand",
+          "line": 11,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "run",
+          "callee": "File",
+          "lineNumber": 23
+        },
+        {
+          "caller": "run",
+          "callee": "join",
+          "lineNumber": 23
+        },
+        {
+          "caller": "run",
+          "callee": "existsSync",
+          "lineNumber": 23
+        },
+        {
+          "caller": "run",
+          "callee": "err",
+          "lineNumber": 24
+        },
+        {
+          "caller": "run",
+          "callee": "join",
+          "lineNumber": 25
+        },
+        {
+          "caller": "run",
+          "callee": "progress",
+          "lineNumber": 29
+        },
+        {
+          "caller": "run",
+          "callee": "DirectoryGeneratorTarget",
+          "lineNumber": 30
+        },
+        {
+          "caller": "run",
+          "callee": "_MasonexYamlGenerator",
+          "lineNumber": 31
+        },
+        {
+          "caller": "run",
+          "callee": "generate",
+          "lineNumber": 32
+        },
+        {
+          "caller": "run",
+          "callee": "complete",
+          "lineNumber": 38
+        },
+        {
+          "caller": "run",
+          "callee": "flush",
+          "lineNumber": 39
+        },
+        {
+          "caller": "run",
+          "callee": "info",
+          "lineNumber": 39
+        },
+        {
+          "caller": "run",
+          "callee": "wrap",
+          "lineNumber": 39
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 3,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/cli/commands/list.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 79,
+      "nonEmptyLines": 65,
+      "functions": [
+        {
+          "name": "aliases",
+          "startLine": 27,
+          "endLine": 27,
+          "params": []
+        },
+        {
+          "name": "run",
+          "startLine": 30,
+          "endLine": 30,
+          "params": []
+        },
+        {
+          "name": "prettyPrint",
+          "startLine": 55,
+          "endLine": 55,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "ListCommand",
+          "startLine": 10,
+          "endLine": 52,
+          "methods": [
+            "aliases",
+            "run"
+          ],
+          "properties": [
+            "description",
+            "name"
+          ]
+        },
+        {
+          "name": "on BrickYaml",
+          "startLine": 54,
+          "endLine": 79,
+          "methods": [
+            "prettyPrint"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "aliases",
+          "line": 27,
+          "isDefault": false
+        },
+        {
+          "name": "run",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "ListCommand",
+          "line": 10,
+          "isDefault": false
+        },
+        {
+          "name": "prettyPrint",
+          "line": 55,
+          "isDefault": false
+        },
+        {
+          "name": "on BrickYaml",
+          "line": 54,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ListCommand",
+          "callee": "addFlag",
+          "lineNumber": 13
+        },
+        {
+          "caller": "run",
+          "callee": "info",
+          "lineNumber": 34
+        },
+        {
+          "caller": "run",
+          "callee": "dirname",
+          "lineNumber": 34
+        },
+        {
+          "caller": "run",
+          "callee": "info",
+          "lineNumber": 37
+        },
+        {
+          "caller": "run",
+          "callee": "compareTo",
+          "lineNumber": 41
+        },
+        {
+          "caller": "run",
+          "callee": "elementAt",
+          "lineNumber": 44
+        },
+        {
+          "caller": "run",
+          "callee": "info",
+          "lineNumber": 47
+        },
+        {
+          "caller": "run",
+          "callee": "prettyPrint",
+          "lineNumber": 47
+        },
+        {
+          "caller": "prettyPrint",
+          "callee": "canonicalize",
+          "lineNumber": 56
+        },
+        {
+          "caller": "prettyPrint",
+          "callee": "dirname",
+          "lineNumber": 56
+        },
+        {
+          "caller": "prettyPrint",
+          "callee": "canonicalize",
+          "lineNumber": 57
+        },
+        {
+          "caller": "prettyPrint",
+          "callee": "join",
+          "lineNumber": 58
+        },
+        {
+          "caller": "prettyPrint",
+          "callee": "canonicalize",
+          "lineNumber": 60
+        },
+        {
+          "caller": "prettyPrint",
+          "callee": "join",
+          "lineNumber": 60
+        },
+        {
+          "caller": "prettyPrint",
+          "callee": "isWithin",
+          "lineNumber": 61
+        },
+        {
+          "caller": "prettyPrint",
+          "callee": "isWithin",
+          "lineNumber": 62
+        },
+        {
+          "caller": "prettyPrint",
+          "callee": "wrap",
+          "lineNumber": 64
+        },
+        {
+          "caller": "prettyPrint",
+          "callee": "split",
+          "lineNumber": 68
+        },
+        {
+          "caller": "prettyPrint",
+          "callee": "split",
+          "lineNumber": 69
+        },
+        {
+          "caller": "prettyPrint",
+          "callee": "split",
+          "lineNumber": 70
+        },
+        {
+          "caller": "prettyPrint",
+          "callee": "decode",
+          "lineNumber": 72
+        },
+        {
+          "caller": "prettyPrint",
+          "callee": "decode",
+          "lineNumber": 72
+        },
+        {
+          "caller": "prettyPrint",
+          "callee": "split",
+          "lineNumber": 76
+        },
+        {
+          "caller": "prettyPrint",
+          "callee": "split",
+          "lineNumber": 76
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 3,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/cli/commands/login.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 50,
+      "nonEmptyLines": 43,
+      "functions": [
+        {
+          "name": "LoginCommand",
+          "startLine": 11,
+          "endLine": 12,
+          "params": [
+            "logger",
+            "masonApiBuilder"
+          ]
+        },
+        {
+          "name": "run",
+          "startLine": 23,
+          "endLine": 23,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "LoginCommand",
+          "startLine": 9,
+          "endLine": 50,
+          "methods": [
+            "LoginCommand",
+            "run"
+          ],
+          "properties": [
+            "_masonApiBuilder",
+            "description",
+            "name"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "LoginCommand",
+          "line": 11,
+          "isDefault": false
+        },
+        {
+          "name": "run",
+          "line": 23,
+          "isDefault": false
+        },
+        {
+          "name": "LoginCommand",
+          "line": 9,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "run",
+          "callee": "_masonApiBuilder",
+          "lineNumber": 24
+        },
+        {
+          "caller": "run",
+          "callee": "prompt",
+          "lineNumber": 33
+        },
+        {
+          "caller": "run",
+          "callee": "prompt",
+          "lineNumber": 34
+        },
+        {
+          "caller": "run",
+          "callee": "progress",
+          "lineNumber": 36
+        },
+        {
+          "caller": "run",
+          "callee": "login",
+          "lineNumber": 38
+        },
+        {
+          "caller": "run",
+          "callee": "complete",
+          "lineNumber": 39
+        },
+        {
+          "caller": "run",
+          "callee": "success",
+          "lineNumber": 40
+        },
+        {
+          "caller": "run",
+          "callee": "fail",
+          "lineNumber": 43
+        },
+        {
+          "caller": "run",
+          "callee": "err",
+          "lineNumber": 44
+        },
+        {
+          "caller": "run",
+          "callee": "close",
+          "lineNumber": 47
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 2,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/cli/commands/logout.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 45,
+      "nonEmptyLines": 39,
+      "functions": [
+        {
+          "name": "LogoutCommand",
+          "startLine": 11,
+          "endLine": 12,
+          "params": [
+            "logger",
+            "masonApiBuilder"
+          ]
+        },
+        {
+          "name": "run",
+          "startLine": 23,
+          "endLine": 23,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "LogoutCommand",
+          "startLine": 9,
+          "endLine": 45,
+          "methods": [
+            "LogoutCommand",
+            "run"
+          ],
+          "properties": [
+            "_masonApiBuilder",
+            "description",
+            "name"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "LogoutCommand",
+          "line": 11,
+          "isDefault": false
+        },
+        {
+          "name": "run",
+          "line": 23,
+          "isDefault": false
+        },
+        {
+          "name": "LogoutCommand",
+          "line": 9,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "run",
+          "callee": "_masonApiBuilder",
+          "lineNumber": 24
+        },
+        {
+          "caller": "run",
+          "callee": "info",
+          "lineNumber": 27
+        },
+        {
+          "caller": "run",
+          "callee": "close",
+          "lineNumber": 28
+        },
+        {
+          "caller": "run",
+          "callee": "progress",
+          "lineNumber": 32
+        },
+        {
+          "caller": "run",
+          "callee": "logout",
+          "lineNumber": 34
+        },
+        {
+          "caller": "run",
+          "callee": "complete",
+          "lineNumber": 35
+        },
+        {
+          "caller": "run",
+          "callee": "fail",
+          "lineNumber": 38
+        },
+        {
+          "caller": "run",
+          "callee": "err",
+          "lineNumber": 39
+        },
+        {
+          "caller": "run",
+          "callee": "close",
+          "lineNumber": 42
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 2,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/cli/commands/make.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 482,
+      "nonEmptyLines": 443,
+      "functions": [
+        {
+          "name": "run",
+          "startLine": 42,
+          "endLine": 42,
+          "params": []
+        },
+        {
+          "name": "description",
+          "startLine": 70,
+          "endLine": 70,
+          "params": []
+        },
+        {
+          "name": "name",
+          "startLine": 73,
+          "endLine": 73,
+          "params": []
+        },
+        {
+          "name": "run",
+          "startLine": 76,
+          "endLine": 76,
+          "params": []
+        },
+        {
+          "name": "_decodeFile",
+          "startLine": 258,
+          "endLine": 258,
+          "params": [
+            "path"
+          ]
+        },
+        {
+          "name": "_maybeDecode",
+          "startLine": 264,
+          "endLine": 264,
+          "params": [
+            "value"
+          ]
+        },
+        {
+          "name": "hasChanged",
+          "startLine": 274,
+          "endLine": 274,
+          "params": []
+        },
+        {
+          "name": "name",
+          "startLine": 292,
+          "endLine": 292,
+          "params": []
+        },
+        {
+          "name": "toHelp",
+          "startLine": 311,
+          "endLine": 311,
+          "params": []
+        },
+        {
+          "name": "addOptions",
+          "startLine": 325,
+          "endLine": 325,
+          "params": []
+        },
+        {
+          "name": "createFile",
+          "startLine": 417,
+          "endLine": 422,
+          "params": [
+            "path",
+            "contents",
+            "logger",
+            "overwriteRule"
+          ]
+        },
+        {
+          "name": "_buildAiRenderOptions",
+          "startLine": 432,
+          "endLine": 432,
+          "params": [
+            "brick",
+            "results"
+          ]
+        },
+        {
+          "name": "toFileConflictResolution",
+          "startLine": 461,
+          "endLine": 461,
+          "params": []
+        },
+        {
+          "name": "logFilesChanged",
+          "startLine": 476,
+          "endLine": 476,
+          "params": [
+            "fileCount"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "MakeCommand",
+          "startLine": 14,
+          "endLine": 50,
+          "methods": [
+            "run"
+          ],
+          "properties": [
+            "_exception",
+            "description",
+            "name"
+          ]
+        },
+        {
+          "name": "_MakeCommand",
+          "startLine": 52,
+          "endLine": 271,
+          "methods": [
+            "description",
+            "name",
+            "run",
+            "_decodeFile",
+            "_maybeDecode"
+          ],
+          "properties": [
+            "_brick",
+            "_sigint"
+          ]
+        },
+        {
+          "name": "on GeneratedFile",
+          "startLine": 273,
+          "endLine": 289,
+          "methods": [
+            "hasChanged"
+          ],
+          "properties": []
+        },
+        {
+          "name": "on BrickVariableType",
+          "startLine": 291,
+          "endLine": 308,
+          "methods": [
+            "name"
+          ],
+          "properties": []
+        },
+        {
+          "name": "on BrickVariableProperties",
+          "startLine": 310,
+          "endLine": 322,
+          "methods": [
+            "toHelp"
+          ],
+          "properties": []
+        },
+        {
+          "name": "on ArgParser",
+          "startLine": 324,
+          "endLine": 409,
+          "methods": [
+            "addOptions"
+          ],
+          "properties": []
+        },
+        {
+          "name": "_NullGeneratorTarget",
+          "startLine": 415,
+          "endLine": 427,
+          "methods": [
+            "createFile"
+          ],
+          "properties": []
+        },
+        {
+          "name": "on String",
+          "startLine": 460,
+          "endLine": 473,
+          "methods": [
+            "toFileConflictResolution"
+          ],
+          "properties": []
+        },
+        {
+          "name": "on Logger",
+          "startLine": 475,
+          "endLine": 482,
+          "methods": [
+            "logFilesChanged"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "run",
+          "line": 42,
+          "isDefault": false
+        },
+        {
+          "name": "MakeCommand",
+          "line": 14,
+          "isDefault": false
+        },
+        {
+          "name": "description",
+          "line": 70,
+          "isDefault": false
+        },
+        {
+          "name": "name",
+          "line": 73,
+          "isDefault": false
+        },
+        {
+          "name": "run",
+          "line": 76,
+          "isDefault": false
+        },
+        {
+          "name": "hasChanged",
+          "line": 274,
+          "isDefault": false
+        },
+        {
+          "name": "on GeneratedFile",
+          "line": 273,
+          "isDefault": false
+        },
+        {
+          "name": "name",
+          "line": 292,
+          "isDefault": false
+        },
+        {
+          "name": "on BrickVariableType",
+          "line": 291,
+          "isDefault": false
+        },
+        {
+          "name": "toHelp",
+          "line": 311,
+          "isDefault": false
+        },
+        {
+          "name": "on BrickVariableProperties",
+          "line": 310,
+          "isDefault": false
+        },
+        {
+          "name": "addOptions",
+          "line": 325,
+          "isDefault": false
+        },
+        {
+          "name": "on ArgParser",
+          "line": 324,
+          "isDefault": false
+        },
+        {
+          "name": "createFile",
+          "line": 417,
+          "isDefault": false
+        },
+        {
+          "name": "toFileConflictResolution",
+          "line": 461,
+          "isDefault": false
+        },
+        {
+          "name": "on String",
+          "line": 460,
+          "isDefault": false
+        },
+        {
+          "name": "logFilesChanged",
+          "line": 476,
+          "isDefault": false
+        },
+        {
+          "name": "on Logger",
+          "line": 475,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "MakeCommand",
+          "callee": "addOptions",
+          "lineNumber": 17
+        },
+        {
+          "caller": "MakeCommand",
+          "callee": "addSubcommand",
+          "lineNumber": 20
+        },
+        {
+          "caller": "MakeCommand",
+          "callee": "_MakeCommand",
+          "lineNumber": 21
+        },
+        {
+          "caller": "run",
+          "callee": "usageException",
+          "lineNumber": 46
+        },
+        {
+          "caller": "_MakeCommand",
+          "callee": "addOption",
+          "lineNumber": 62
+        },
+        {
+          "caller": "_MakeCommand",
+          "callee": "toHelp",
+          "lineNumber": 62
+        },
+        {
+          "caller": "run",
+          "callee": "isBrickCompatibleWithMasonex",
+          "lineNumber": 77
+        },
+        {
+          "caller": "run",
+          "callee": "err",
+          "lineNumber": 78
+        },
+        {
+          "caller": "run",
+          "callee": "canonicalize",
+          "lineNumber": 85
+        },
+        {
+          "caller": "run",
+          "callee": "join",
+          "lineNumber": 86
+        },
+        {
+          "caller": "run",
+          "callee": "toFileConflictResolution",
+          "lineNumber": 90
+        },
+        {
+          "caller": "run",
+          "callee": "_NullGeneratorTarget",
+          "lineNumber": 94
+        },
+        {
+          "caller": "run",
+          "callee": "DirectoryGeneratorTarget",
+          "lineNumber": 95
+        },
+        {
+          "caller": "run",
+          "callee": "Directory",
+          "lineNumber": 95
+        },
+        {
+          "caller": "run",
+          "callee": "_buildAiRenderOptions",
+          "lineNumber": 100
+        },
+        {
+          "caller": "_make",
+          "callee": "File",
+          "lineNumber": 103
+        },
+        {
+          "caller": "_make",
+          "callee": "fromBrick",
+          "lineNumber": 104
+        },
+        {
+          "caller": "_make",
+          "callee": "path",
+          "lineNumber": 104
+        },
+        {
+          "caller": "_make",
+          "callee": "addAll",
+          "lineNumber": 108
+        },
+        {
+          "caller": "_make",
+          "callee": "_decodeFile",
+          "lineNumber": 108
+        },
+        {
+          "caller": "_make",
+          "callee": "err",
+          "lineNumber": 110
+        },
+        {
+          "caller": "_make",
+          "callee": "err",
+          "lineNumber": 113
+        },
+        {
+          "caller": "_make",
+          "callee": "containsKey",
+          "lineNumber": 120
+        },
+        {
+          "caller": "_make",
+          "callee": "addAll",
+          "lineNumber": 123
+        },
+        {
+          "caller": "_make",
+          "callee": "_maybeDecode",
+          "lineNumber": 123
+        },
+        {
+          "caller": "_make",
+          "callee": "wrap",
+          "lineNumber": 126
+        },
+        {
+          "caller": "_make",
+          "callee": "wrap",
+          "lineNumber": 126
+        },
+        {
+          "caller": "_make",
+          "callee": "_maybeDecode",
+          "lineNumber": 130
+        },
+        {
+          "caller": "_make",
+          "callee": "prompt",
+          "lineNumber": 131
+        },
+        {
+          "caller": "_make",
+          "callee": "prompt",
+          "lineNumber": 134
+        },
+        {
+          "caller": "_make",
+          "callee": "tryParse",
+          "lineNumber": 138
+        },
+        {
+          "caller": "_make",
+          "callee": "FormatException",
+          "lineNumber": 139
+        },
+        {
+          "caller": "_make",
+          "callee": "confirm",
+          "lineNumber": 144
+        },
+        {
+          "caller": "_make",
+          "callee": "FormatException",
+          "lineNumber": 151
+        },
+        {
+          "caller": "_make",
+          "callee": "chooseOne",
+          "lineNumber": 155
+        },
+        {
+          "caller": "_make",
+          "callee": "FormatException",
+          "lineNumber": 163
+        },
+        {
+          "caller": "_make",
+          "callee": "chooseAny",
+          "lineNumber": 167
+        },
+        {
+          "caller": "_make",
+          "callee": "promptAny",
+          "lineNumber": 174
+        },
+        {
+          "caller": "_make",
+          "callee": "addAll",
+          "lineNumber": 179
+        },
+        {
+          "caller": "_make",
+          "callee": "preGen",
+          "lineNumber": 186
+        },
+        {
+          "caller": "_make",
+          "callee": "progress",
+          "lineNumber": 194
+        },
+        {
+          "caller": "_make",
+          "callee": "generate",
+          "lineNumber": 196
+        },
+        {
+          "caller": "_make",
+          "callee": "complete",
+          "lineNumber": 203
+        },
+        {
+          "caller": "_make",
+          "callee": "flush",
+          "lineNumber": 208
+        },
+        {
+          "caller": "_make",
+          "callee": "info",
+          "lineNumber": 208
+        },
+        {
+          "caller": "_make",
+          "callee": "wrap",
+          "lineNumber": 208
+        },
+        {
+          "caller": "_make",
+          "callee": "postGen",
+          "lineNumber": 212
+        },
+        {
+          "caller": "_make",
+          "callee": "where",
+          "lineNumber": 220
+        },
+        {
+          "caller": "_make",
+          "callee": "logFilesChanged",
+          "lineNumber": 221
+        },
+        {
+          "caller": "_make",
+          "callee": "fail",
+          "lineNumber": 227
+        },
+        {
+          "caller": "run",
+          "callee": "_make",
+          "lineNumber": 232
+        },
+        {
+          "caller": "run",
+          "callee": "_make",
+          "lineNumber": 234
+        },
+        {
+          "caller": "run",
+          "callee": "dirname",
+          "lineNumber": 236
+        },
+        {
+          "caller": "run",
+          "callee": "DirectoryWatcher",
+          "lineNumber": 237
+        },
+        {
+          "caller": "run",
+          "callee": "listen",
+          "lineNumber": 238
+        },
+        {
+          "caller": "run",
+          "callee": "File",
+          "lineNumber": 240
+        },
+        {
+          "caller": "run",
+          "callee": "join",
+          "lineNumber": 241
+        },
+        {
+          "caller": "run",
+          "callee": "relative",
+          "lineNumber": 243
+        },
+        {
+          "caller": "run",
+          "callee": "join",
+          "lineNumber": 245
+        },
+        {
+          "caller": "run",
+          "callee": "deleteSync",
+          "lineNumber": 248
+        },
+        {
+          "caller": "run",
+          "callee": "_make",
+          "lineNumber": 250
+        },
+        {
+          "caller": "run",
+          "callee": "watch",
+          "lineNumber": 253
+        },
+        {
+          "caller": "run",
+          "callee": "cancel",
+          "lineNumber": 254
+        },
+        {
+          "caller": "_decodeFile",
+          "callee": "File",
+          "lineNumber": 260
+        },
+        {
+          "caller": "_decodeFile",
+          "callee": "readAsString",
+          "lineNumber": 260
+        },
+        {
+          "caller": "_decodeFile",
+          "callee": "decode",
+          "lineNumber": 261
+        },
+        {
+          "caller": "_maybeDecode",
+          "callee": "decode",
+          "lineNumber": 266
+        },
+        {
+          "caller": "toHelp",
+          "callee": "join",
+          "lineNumber": 317
+        },
+        {
+          "caller": "toHelp",
+          "callee": "join",
+          "lineNumber": 319
+        },
+        {
+          "caller": "toHelp",
+          "callee": "join",
+          "lineNumber": 320
+        },
+        {
+          "caller": "addOptions",
+          "callee": "addFlag",
+          "lineNumber": 326
+        },
+        {
+          "caller": "addOptions",
+          "callee": "addFlag",
+          "lineNumber": 332
+        },
+        {
+          "caller": "addOptions",
+          "callee": "addFlag",
+          "lineNumber": 333
+        },
+        {
+          "caller": "addOptions",
+          "callee": "addFlag",
+          "lineNumber": 338
+        },
+        {
+          "caller": "addOptions",
+          "callee": "addOption",
+          "lineNumber": 343
+        },
+        {
+          "caller": "addOptions",
+          "callee": "addOption",
+          "lineNumber": 348
+        },
+        {
+          "caller": "addOptions",
+          "callee": "addOption",
+          "lineNumber": 354
+        },
+        {
+          "caller": "addOptions",
+          "callee": "addFlag",
+          "lineNumber": 366
+        },
+        {
+          "caller": "addOptions",
+          "callee": "addFlag",
+          "lineNumber": 371
+        },
+        {
+          "caller": "addOptions",
+          "callee": "addFlag",
+          "lineNumber": 376
+        },
+        {
+          "caller": "addOptions",
+          "callee": "addFlag",
+          "lineNumber": 381
+        },
+        {
+          "caller": "addOptions",
+          "callee": "addOption",
+          "lineNumber": 387
+        },
+        {
+          "caller": "addOptions",
+          "callee": "addOption",
+          "lineNumber": 391
+        },
+        {
+          "caller": "addOptions",
+          "callee": "addFlag",
+          "lineNumber": 396
+        },
+        {
+          "caller": "addOptions",
+          "callee": "addOption",
+          "lineNumber": 402
+        },
+        {
+          "caller": "createFile",
+          "callee": "wrap",
+          "lineNumber": 423
+        },
+        {
+          "caller": "createFile",
+          "callee": "created",
+          "lineNumber": 425
+        },
+        {
+          "caller": "_buildAiRenderOptions",
+          "callee": "AiRenderOptions",
+          "lineNumber": 435
+        },
+        {
+          "caller": "_buildAiRenderOptions",
+          "callee": "tryParse",
+          "lineNumber": 437
+        },
+        {
+          "caller": "_buildAiRenderOptions",
+          "callee": "File",
+          "lineNumber": 443
+        },
+        {
+          "caller": "_buildAiRenderOptions",
+          "callee": "tryParse",
+          "lineNumber": 445
+        },
+        {
+          "caller": "_buildAiRenderOptions",
+          "callee": "AiRenderOptions",
+          "lineNumber": 446
+        },
+        {
+          "caller": "logFilesChanged",
+          "callee": "info",
+          "lineNumber": 477
+        },
+        {
+          "caller": "logFilesChanged",
+          "callee": "wrap",
+          "lineNumber": 477
+        },
+        {
+          "caller": "logFilesChanged",
+          "callee": "err",
+          "lineNumber": 479
+        },
+        {
+          "caller": "logFilesChanged",
+          "callee": "wrap",
+          "lineNumber": 479
+        },
+        {
+          "caller": "logFilesChanged",
+          "callee": "err",
+          "lineNumber": 480
+        },
+        {
+          "caller": "logFilesChanged",
+          "callee": "wrap",
+          "lineNumber": 480
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 18,
+        "functionCount": 14,
+        "classCount": 9
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/cli/commands/new.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 233,
+      "nonEmptyLines": 202,
+      "functions": [
+        {
+          "name": "run",
+          "startLine": 40,
+          "endLine": 40,
+          "params": []
+        },
+        {
+          "name": "_BrickGenerator",
+          "startLine": 73,
+          "endLine": 117,
+          "params": [
+            "brickName",
+            "brickDescription",
+            "createHooks"
+          ]
+        },
+        {
+          "name": "_brickYamlContent",
+          "startLine": 119,
+          "endLine": 119,
+          "params": [
+            "name",
+            "description"
+          ]
+        },
+        {
+          "name": "_brickReadmeContent",
+          "startLine": 156,
+          "endLine": 156,
+          "params": [
+            "name",
+            "description"
+          ]
+        },
+        {
+          "name": "_hooksPubspecContent",
+          "startLine": 197,
+          "endLine": 197,
+          "params": [
+            "name"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "NewCommand",
+          "startLine": 10,
+          "endLine": 70,
+          "methods": [
+            "run"
+          ],
+          "properties": [
+            "description",
+            "name"
+          ]
+        },
+        {
+          "name": "_BrickGenerator",
+          "startLine": 72,
+          "endLine": 233,
+          "methods": [
+            "_BrickGenerator",
+            "_brickYamlContent",
+            "_brickReadmeContent",
+            "_hooksPubspecContent"
+          ],
+          "properties": [
+            "brickName",
+            "brickDescription",
+            "createHooks"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "run",
+          "line": 40,
+          "isDefault": false
+        },
+        {
+          "name": "NewCommand",
+          "line": 10,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "run",
+          "callee": "usageException",
+          "lineNumber": 42
+        },
+        {
+          "caller": "run",
+          "callee": "canonicalize",
+          "lineNumber": 46
+        },
+        {
+          "caller": "run",
+          "callee": "join",
+          "lineNumber": 47
+        },
+        {
+          "caller": "run",
+          "callee": "Directory",
+          "lineNumber": 50
+        },
+        {
+          "caller": "run",
+          "callee": "DirectoryGeneratorTarget",
+          "lineNumber": 51
+        },
+        {
+          "caller": "run",
+          "callee": "_BrickGenerator",
+          "lineNumber": 53
+        },
+        {
+          "caller": "run",
+          "callee": "progress",
+          "lineNumber": 58
+        },
+        {
+          "caller": "run",
+          "callee": "generate",
+          "lineNumber": 61
+        },
+        {
+          "caller": "run",
+          "callee": "complete",
+          "lineNumber": 62
+        },
+        {
+          "caller": "run",
+          "callee": "flush",
+          "lineNumber": 63
+        },
+        {
+          "caller": "run",
+          "callee": "info",
+          "lineNumber": 63
+        },
+        {
+          "caller": "run",
+          "callee": "wrap",
+          "lineNumber": 63
+        },
+        {
+          "caller": "run",
+          "callee": "fail",
+          "lineNumber": 66
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 5,
+        "classCount": 2
+      }
+    }
+  ]
+}

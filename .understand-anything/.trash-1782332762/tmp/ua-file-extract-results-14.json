@@ -1,0 +1,351 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 4,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "packages/mason_logger/CHANGELOG.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 314,
+      "nonEmptyLines": 217,
+      "sections": [
+        {
+          "heading": "0.3.3",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "0.3.2",
+          "level": 1,
+          "line": 5
+        },
+        {
+          "heading": "0.3.1",
+          "level": 1,
+          "line": 9
+        },
+        {
+          "heading": "0.3.0",
+          "level": 1,
+          "line": 13
+        },
+        {
+          "heading": "0.2.16",
+          "level": 1,
+          "line": 19
+        },
+        {
+          "heading": "0.2.15",
+          "level": 1,
+          "line": 24
+        },
+        {
+          "heading": "0.2.14",
+          "level": 1,
+          "line": 29
+        },
+        {
+          "heading": "0.2.13",
+          "level": 1,
+          "line": 33
+        },
+        {
+          "heading": "0.2.12",
+          "level": 1,
+          "line": 38
+        },
+        {
+          "heading": "0.2.11",
+          "level": 1,
+          "line": 42
+        },
+        {
+          "heading": "0.2.10",
+          "level": 1,
+          "line": 47
+        },
+        {
+          "heading": "0.2.9",
+          "level": 1,
+          "line": 51
+        },
+        {
+          "heading": "0.2.8",
+          "level": 1,
+          "line": 58
+        },
+        {
+          "heading": "0.2.7",
+          "level": 1,
+          "line": 63
+        },
+        {
+          "heading": "0.2.6",
+          "level": 1,
+          "line": 80
+        },
+        {
+          "heading": "0.2.5",
+          "level": 1,
+          "line": 107
+        },
+        {
+          "heading": "0.2.4",
+          "level": 1,
+          "line": 111
+        },
+        {
+          "heading": "0.2.3",
+          "level": 1,
+          "line": 116
+        },
+        {
+          "heading": "0.2.2",
+          "level": 1,
+          "line": 120
+        },
+        {
+          "heading": "0.2.1",
+          "level": 1,
+          "line": 124
+        },
+        {
+          "heading": "0.2.0",
+          "level": 1,
+          "line": 128
+        },
+        {
+          "heading": "0.1.4",
+          "level": 1,
+          "line": 155
+        },
+        {
+          "heading": "0.1.3",
+          "level": 1,
+          "line": 180
+        },
+        {
+          "heading": "0.1.2",
+          "level": 1,
+          "line": 193
+        },
+        {
+          "heading": "0.1.1",
+          "level": 1,
+          "line": 199
+        },
+        {
+          "heading": "0.1.0",
+          "level": 1,
+          "line": 204
+        },
+        {
+          "heading": "0.1.0-dev.14",
+          "level": 1,
+          "line": 212
+        },
+        {
+          "heading": "0.1.0-dev.13",
+          "level": 1,
+          "line": 223
+        },
+        {
+          "heading": "0.1.0-dev.12",
+          "level": 1,
+          "line": 227
+        },
+        {
+          "heading": "0.1.0-dev.11",
+          "level": 1,
+          "line": 239
+        },
+        {
+          "heading": "0.1.0-dev.10",
+          "level": 1,
+          "line": 246
+        },
+        {
+          "heading": "0.1.0-dev.9",
+          "level": 1,
+          "line": 258
+        },
+        {
+          "heading": "0.1.0-dev.8",
+          "level": 1,
+          "line": 273
+        },
+        {
+          "heading": "0.1.0-dev.7",
+          "level": 1,
+          "line": 278
+        },
+        {
+          "heading": "0.1.0-dev.6",
+          "level": 1,
+          "line": 283
+        },
+        {
+          "heading": "0.1.0-dev.5",
+          "level": 1,
+          "line": 287
+        },
+        {
+          "heading": "0.1.0-dev.4",
+          "level": 1,
+          "line": 292
+        },
+        {
+          "heading": "0.1.0-dev.3",
+          "level": 1,
+          "line": 300
+        },
+        {
+          "heading": "0.1.0-dev.2",
+          "level": 1,
+          "line": 304
+        },
+        {
+          "heading": "0.1.0-dev.1",
+          "level": 1,
+          "line": 310
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 40
+      }
+    },
+    {
+      "path": "packages/mason_logger/README.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 89,
+      "nonEmptyLines": 73,
+      "sections": [
+        {
+          "heading": "mason_logger",
+          "level": 1,
+          "line": 1
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 1
+      }
+    },
+    {
+      "path": "packages/mason_logger/analysis_options.yaml",
+      "language": "yaml",
+      "fileCategory": "config",
+      "totalLines": 4,
+      "nonEmptyLines": 4,
+      "sections": [
+        {
+          "heading": "include",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "analyzer",
+          "level": 1,
+          "line": 2
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 2
+      }
+    },
+    {
+      "path": "packages/mason_logger/pubspec.yaml",
+      "language": "yaml",
+      "fileCategory": "config",
+      "totalLines": 29,
+      "nonEmptyLines": 25,
+      "sections": [
+        {
+          "heading": "name",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "description",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "version",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "homepage",
+          "level": 1,
+          "line": 4
+        },
+        {
+          "heading": "repository",
+          "level": 1,
+          "line": 5
+        },
+        {
+          "heading": "issue_tracker",
+          "level": 1,
+          "line": 6
+        },
+        {
+          "heading": "documentation",
+          "level": 1,
+          "line": 7
+        },
+        {
+          "heading": "topics",
+          "level": 1,
+          "line": 8
+        },
+        {
+          "heading": "funding",
+          "level": 1,
+          "line": 9
+        },
+        {
+          "heading": "platforms",
+          "level": 1,
+          "line": 11
+        },
+        {
+          "heading": "environment",
+          "level": 1,
+          "line": 18
+        },
+        {
+          "heading": "dependencies",
+          "level": 1,
+          "line": 21
+        },
+        {
+          "heading": "dev_dependencies",
+          "level": 1,
+          "line": 26
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 13
+      }
+    }
+  ]
+}

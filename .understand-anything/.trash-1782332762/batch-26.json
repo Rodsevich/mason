@@ -1,0 +1,496 @@
+{
+  "nodes": [
+    {
+      "id": "file:apps/example/06_ai_filter/__brick__/lib/{{taskName.snakeCase()}}.dart",
+      "type": "file",
+      "name": "{{taskName.snakeCase()}}.dart",
+      "filePath": "apps/example/06_ai_filter/__brick__/lib/{{taskName.snakeCase()}}.dart",
+      "summary": "Plantilla de brick que genera una clase Task cuyo dartdoc y tagline son producidos por IA mediante el filtro `| ai(...)` durante el renderizado.",
+      "tags": ["brick-template", "data-model", "ai-filter", "mustache", "example"],
+      "complexity": "simple",
+      "languageNotes": "Archivo de plantilla mustachex: el nombre del archivo usa el filtro `snakeCase()` sobre la variable `taskName`."
+    },
+    {
+      "id": "class:apps/example/06_ai_filter/__brick__/lib/{{taskName.snakeCase()}}.dart:Task",
+      "type": "class",
+      "name": "Task",
+      "filePath": "apps/example/06_ai_filter/__brick__/lib/{{taskName.snakeCase()}}.dart",
+      "lineRange": [7, 22],
+      "summary": "Clase de dominio Task con campos `id` y `title`, usada como salida del brick de ejemplo del filtro de IA.",
+      "tags": ["data-model", "domain-entity", "ai-filter", "example"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:apps/example/06_ai_filter/brick_test/ai_fixtures.yaml",
+      "type": "config",
+      "name": "ai_fixtures.yaml",
+      "filePath": "apps/example/06_ai_filter/brick_test/ai_fixtures.yaml",
+      "summary": "Fixtures de respuestas mock para el filtro de IA, reproducidas con `--use-mock-ai` para ejercitar el brick sin red en CI y en `dart test`.",
+      "tags": ["configuration", "ai-fixtures", "test", "mock", "example"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:apps/example/06_ai_filter/brick.yaml",
+      "type": "config",
+      "name": "brick.yaml",
+      "filePath": "apps/example/06_ai_filter/brick.yaml",
+      "summary": "Manifiesto del brick `taskflow_ai_task` que declara las variables `taskName` y `audience` para generar una clase Task con dartdoc y tagline producidos por IA.",
+      "tags": ["configuration", "brick-manifest", "ai-filter", "example"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:apps/example/06_ai_filter/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "apps/example/06_ai_filter/README.md",
+      "summary": "Guía del ejemplo 06 que explica el filtro `| ai(...)`, cómo correrlo con fixtures mock o contra un proveedor real, y los comandos relacionados.",
+      "tags": ["documentation", "ai-filter", "example", "guide"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:apps/example/07_workspace/bricks/task/__brick__/lib/{{name.snakeCase()}}.dart",
+      "type": "file",
+      "name": "{{name.snakeCase()}}.dart",
+      "filePath": "apps/example/07_workspace/bricks/task/__brick__/lib/{{name.snakeCase()}}.dart",
+      "summary": "Plantilla de brick que genera una clase Task simple a partir de la variable `name`, usada por el ejemplo de workspace.",
+      "tags": ["brick-template", "data-model", "mustache", "example"],
+      "complexity": "simple",
+      "languageNotes": "El nombre del archivo aplica el filtro mustachex `snakeCase()` sobre la variable `name`."
+    },
+    {
+      "id": "class:apps/example/07_workspace/bricks/task/__brick__/lib/{{name.snakeCase()}}.dart:Task",
+      "type": "class",
+      "name": "Task",
+      "filePath": "apps/example/07_workspace/bricks/task/__brick__/lib/{{name.snakeCase()}}.dart",
+      "lineRange": [7, 11],
+      "summary": "Clase de dominio Task con campos `id` y `title`, generada por el brick `task` del ejemplo de workspace.",
+      "tags": ["data-model", "domain-entity", "example"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:apps/example/07_workspace/bricks/task/brick.yaml",
+      "type": "config",
+      "name": "brick.yaml",
+      "filePath": "apps/example/07_workspace/bricks/task/brick.yaml",
+      "summary": "Manifiesto del brick local `task` declarado dentro del workspace, con la variable `name` para generar una clase Task.",
+      "tags": ["configuration", "brick-manifest", "example"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:apps/example/07_workspace/masonex.yaml",
+      "type": "config",
+      "name": "masonex.yaml",
+      "filePath": "apps/example/07_workspace/masonex.yaml",
+      "summary": "Configuración de workspace que registra los bricks visibles a `masonex make`, mostrando fuentes por path local, git y brickhub.dev (estas dos comentadas).",
+      "tags": ["configuration", "workspace", "masonex-yaml", "example"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:apps/example/07_workspace/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "apps/example/07_workspace/README.md",
+      "summary": "Guía del ejemplo 07 que describe cómo configurar un workspace con `masonex.yaml`, su estructura de directorios y cómo correrlo.",
+      "tags": ["documentation", "workspace", "example", "guide"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:apps/example/08_programmatic_api/bin/render.dart",
+      "type": "file",
+      "name": "render.dart",
+      "filePath": "apps/example/08_programmatic_api/bin/render.dart",
+      "summary": "Punto de entrada del ejemplo de API programática que renderiza el brick local `task` mediante `MasonexGenerator` sin pasar por la CLI.",
+      "tags": ["entry-point", "example", "programmatic-api", "generator"],
+      "complexity": "simple",
+      "languageNotes": "Demuestra las tres formas de declarar un Brick (path local, git y hosted) usando la API pública de masonex."
+    },
+    {
+      "id": "function:apps/example/08_programmatic_api/bin/render.dart:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "apps/example/08_programmatic_api/bin/render.dart",
+      "lineRange": [9, 45],
+      "summary": "Crea el directorio de salida, construye un MasonexGenerator desde el brick local `task` y genera los archivos imprimiendo su estado y ruta.",
+      "tags": ["entry-point", "generator", "programmatic-api", "example"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:apps/example/08_programmatic_api/pubspec.yaml",
+      "type": "config",
+      "name": "pubspec.yaml",
+      "filePath": "apps/example/08_programmatic_api/pubspec.yaml",
+      "summary": "Manifiesto del paquete Dart del ejemplo de API programática, con dependencia de masonex y dependency_overrides hacia el paquete local del monorepo.",
+      "tags": ["configuration", "pubspec", "dependencies", "example"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:apps/example/08_programmatic_api/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "apps/example/08_programmatic_api/README.md",
+      "summary": "Guía del ejemplo 08 que explica cómo usar masonex de forma programática vía `MasonexGenerator`, cómo correr el script y qué salida esperar.",
+      "tags": ["documentation", "programmatic-api", "example", "guide"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:apps/example/09_bundles/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "apps/example/09_bundles/README.md",
+      "summary": "Guía del ejemplo 09 que demuestra los comandos `masonex bundle` y `unbundle` para empaquetar y desempaquetar bricks, con instrucciones de ejecución y salida esperada.",
+      "tags": ["documentation", "bundle", "example", "guide"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:apps/example/10_cli_quickstart/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "apps/example/10_cli_quickstart/README.md",
+      "summary": "Guía de inicio rápido de la CLI que resume los comandos de masonex para crear y operar bricks, workspaces, distribución, build, IA y flags transversales de `make`.",
+      "tags": ["documentation", "cli", "quickstart", "reference", "example"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:apps/example/11_provider_setup/providers.example.yaml",
+      "type": "config",
+      "name": "providers.example.yaml",
+      "filePath": "apps/example/11_provider_setup/providers.example.yaml",
+      "summary": "Ejemplo de `~/.masonex/providers.yaml` que define proveedores de IA (claude, codex, llamafile, mock) como envoltorios delgados sobre CLIs externas con su modo de paso de prompt y timeout.",
+      "tags": ["configuration", "ai-providers", "provider-setup", "example"],
+      "complexity": "simple",
+      "languageNotes": "masonex no incluye SDKs de proveedores; canaliza el prompt al binario elegido vía stdin, archivo temporal o argumento posicional."
+    },
+    {
+      "id": "document:apps/example/11_provider_setup/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "apps/example/11_provider_setup/README.md",
+      "summary": "Guía del ejemplo 11 que explica cómo configurar proveedores de IA, los comandos del grupo `provider` y cómo el archivo de proveedores se conecta con un brick.",
+      "tags": ["documentation", "ai-providers", "provider-setup", "example", "guide"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:apps/example/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "apps/example/README.md",
+      "summary": "Índice de los ejemplos de masonex en torno al dominio `taskflow`, describiendo cada ejemplo, cómo se relacionan entre sí y cómo correrlos.",
+      "tags": ["documentation", "entry-point", "index", "example", "overview"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:bricks/ai_agent_configs/__brick__/.agent/>>>rules.md",
+      "type": "document",
+      "name": ">>>rules.md",
+      "filePath": "bricks/ai_agent_configs/__brick__/.agent/>>>rules.md",
+      "summary": "Plantilla de brick que genera reglas para agentes de IA (Antigravity, Kilo Code) y reglas generales de ejecución de bricks en un proyecto destino.",
+      "tags": ["brick-template", "ai-agent-config", "documentation", "example"],
+      "complexity": "simple",
+      "languageNotes": "El prefijo `>>>` en el nombre indica una directiva de prepend de masonex sobre el archivo destino."
+    },
+    {
+      "id": "document:bricks/ai_agent_configs/__brick__/.agent/>>>skills.md",
+      "type": "document",
+      "name": ">>>skills.md",
+      "filePath": "bricks/ai_agent_configs/__brick__/.agent/>>>skills.md",
+      "summary": "Plantilla de brick que genera definiciones de skills para agentes de IA (incluyendo `run_brick`, Antigravity y Kilo Code) en un proyecto destino.",
+      "tags": ["brick-template", "ai-agent-config", "documentation", "example"],
+      "complexity": "simple",
+      "languageNotes": "El prefijo `>>>` en el nombre indica una directiva de prepend de masonex sobre el archivo destino."
+    },
+    {
+      "id": "config:bricks/ai_agent_configs/brick.yaml",
+      "type": "config",
+      "name": "brick.yaml",
+      "filePath": "bricks/ai_agent_configs/brick.yaml",
+      "summary": "Manifiesto del brick `ai_agent_configs` que añade reglas y skills de agentes de IA a un proyecto, con flags booleanos para Antigravity y Kilo Code.",
+      "tags": ["configuration", "brick-manifest", "ai-agent-config"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:bricks/ai_codegen_example/__brick__/lib/{{className.snakeCase()}}.dart",
+      "type": "file",
+      "name": "{{className.snakeCase()}}.dart",
+      "filePath": "bricks/ai_codegen_example/__brick__/lib/{{className.snakeCase()}}.dart",
+      "summary": "Plantilla de brick que genera una clase (por defecto FooRepository) cuyo contenido se produce con el filtro `| ai` de masonex.",
+      "tags": ["brick-template", "ai-filter", "code-generation", "example"],
+      "complexity": "simple",
+      "languageNotes": "El nombre del archivo aplica el filtro mustachex `snakeCase()` sobre la variable `className`."
+    },
+    {
+      "id": "class:bricks/ai_codegen_example/__brick__/lib/{{className.snakeCase()}}.dart:FooRepository",
+      "type": "class",
+      "name": "FooRepository",
+      "filePath": "bricks/ai_codegen_example/__brick__/lib/{{className.snakeCase()}}.dart",
+      "lineRange": [7, 15],
+      "summary": "Clase de ejemplo (FooRepository) generada por el brick de referencia que ejercita el filtro `| ai` de extremo a extremo.",
+      "tags": ["data-model", "ai-filter", "code-generation", "example"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:bricks/ai_codegen_example/brick_test/ai_fixtures.yaml",
+      "type": "config",
+      "name": "ai_fixtures.yaml",
+      "filePath": "bricks/ai_codegen_example/brick_test/ai_fixtures.yaml",
+      "summary": "Fixtures de respuestas mock del brick de referencia de codegen IA, usadas como default de CI para correr el brick sin red.",
+      "tags": ["configuration", "ai-fixtures", "test", "mock"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:bricks/ai_codegen_example/brick.yaml",
+      "type": "config",
+      "name": "brick.yaml",
+      "filePath": "bricks/ai_codegen_example/brick.yaml",
+      "summary": "Manifiesto del brick de referencia `ai_codegen_example` que ejercita el filtro `| ai` de extremo a extremo, con variables `className` y `domain`.",
+      "tags": ["configuration", "brick-manifest", "ai-filter", "reference"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:bricks/ai_codegen_example/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "bricks/ai_codegen_example/README.md",
+      "summary": "Documentación del brick `ai_codegen_example` que explica cómo correrlo con fixtures mock o un proveedor real y qué genera el brick.",
+      "tags": ["documentation", "ai-filter", "reference", "guide"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:bricks/app_icon/__brick__/{{% url %}}",
+      "type": "file",
+      "name": "{{% url %}}",
+      "filePath": "bricks/app_icon/__brick__/{{% url %}}",
+      "summary": "Plantilla de archivo vacía del brick `app_icon` cuyo nombre usa la directiva de descarga `{{% url %}}` para materializar un icono desde una URL.",
+      "tags": ["brick-template", "app-icon", "download", "example"],
+      "complexity": "simple",
+      "languageNotes": "La sintaxis `{{% url %}}` es una directiva especial de masonex que descarga el contenido del archivo desde la URL de la variable."
+    },
+    {
+      "id": "config:bricks/app_icon/brick.yaml",
+      "type": "config",
+      "name": "brick.yaml",
+      "filePath": "bricks/app_icon/brick.yaml",
+      "summary": "Manifiesto del brick `app_icon` que crea un archivo de icono de aplicación a partir de una URL proporcionada por la variable `url`.",
+      "tags": ["configuration", "brick-manifest", "app-icon"],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:apps/example/06_ai_filter/__brick__/lib/{{taskName.snakeCase()}}.dart",
+      "target": "class:apps/example/06_ai_filter/__brick__/lib/{{taskName.snakeCase()}}.dart:Task",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:apps/example/06_ai_filter/__brick__/lib/{{taskName.snakeCase()}}.dart",
+      "target": "class:apps/example/06_ai_filter/__brick__/lib/{{taskName.snakeCase()}}.dart:Task",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "config:apps/example/06_ai_filter/brick.yaml",
+      "target": "file:apps/example/06_ai_filter/__brick__/lib/{{taskName.snakeCase()}}.dart",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:apps/example/06_ai_filter/brick_test/ai_fixtures.yaml",
+      "target": "file:apps/example/06_ai_filter/__brick__/lib/{{taskName.snakeCase()}}.dart",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "document:apps/example/06_ai_filter/README.md",
+      "target": "config:apps/example/06_ai_filter/brick.yaml",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:apps/example/07_workspace/bricks/task/__brick__/lib/{{name.snakeCase()}}.dart",
+      "target": "class:apps/example/07_workspace/bricks/task/__brick__/lib/{{name.snakeCase()}}.dart:Task",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:apps/example/07_workspace/bricks/task/__brick__/lib/{{name.snakeCase()}}.dart",
+      "target": "class:apps/example/07_workspace/bricks/task/__brick__/lib/{{name.snakeCase()}}.dart:Task",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "config:apps/example/07_workspace/bricks/task/brick.yaml",
+      "target": "file:apps/example/07_workspace/bricks/task/__brick__/lib/{{name.snakeCase()}}.dart",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:apps/example/07_workspace/masonex.yaml",
+      "target": "config:apps/example/07_workspace/bricks/task/brick.yaml",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "document:apps/example/07_workspace/README.md",
+      "target": "config:apps/example/07_workspace/masonex.yaml",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:apps/example/08_programmatic_api/bin/render.dart",
+      "target": "function:apps/example/08_programmatic_api/bin/render.dart:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:apps/example/08_programmatic_api/bin/render.dart",
+      "target": "function:apps/example/08_programmatic_api/bin/render.dart:main",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/example/08_programmatic_api/bin/render.dart",
+      "target": "config:apps/example/07_workspace/bricks/task/brick.yaml",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:apps/example/08_programmatic_api/pubspec.yaml",
+      "target": "file:apps/example/08_programmatic_api/bin/render.dart",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "document:apps/example/08_programmatic_api/README.md",
+      "target": "file:apps/example/08_programmatic_api/bin/render.dart",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:apps/example/README.md",
+      "target": "document:apps/example/06_ai_filter/README.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:apps/example/README.md",
+      "target": "document:apps/example/07_workspace/README.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:apps/example/README.md",
+      "target": "document:apps/example/08_programmatic_api/README.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:apps/example/README.md",
+      "target": "document:apps/example/09_bundles/README.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:apps/example/README.md",
+      "target": "document:apps/example/10_cli_quickstart/README.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:apps/example/README.md",
+      "target": "document:apps/example/11_provider_setup/README.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:apps/example/11_provider_setup/README.md",
+      "target": "config:apps/example/11_provider_setup/providers.example.yaml",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "config:apps/example/11_provider_setup/providers.example.yaml",
+      "target": "config:apps/example/06_ai_filter/brick.yaml",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:bricks/ai_agent_configs/brick.yaml",
+      "target": "document:bricks/ai_agent_configs/__brick__/.agent/>>>rules.md",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:bricks/ai_agent_configs/brick.yaml",
+      "target": "document:bricks/ai_agent_configs/__brick__/.agent/>>>skills.md",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:bricks/ai_codegen_example/__brick__/lib/{{className.snakeCase()}}.dart",
+      "target": "class:bricks/ai_codegen_example/__brick__/lib/{{className.snakeCase()}}.dart:FooRepository",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:bricks/ai_codegen_example/__brick__/lib/{{className.snakeCase()}}.dart",
+      "target": "class:bricks/ai_codegen_example/__brick__/lib/{{className.snakeCase()}}.dart:FooRepository",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "config:bricks/ai_codegen_example/brick.yaml",
+      "target": "file:bricks/ai_codegen_example/__brick__/lib/{{className.snakeCase()}}.dart",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:bricks/ai_codegen_example/brick_test/ai_fixtures.yaml",
+      "target": "file:bricks/ai_codegen_example/__brick__/lib/{{className.snakeCase()}}.dart",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "document:bricks/ai_codegen_example/README.md",
+      "target": "config:bricks/ai_codegen_example/brick.yaml",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "config:bricks/app_icon/brick.yaml",
+      "target": "file:bricks/app_icon/__brick__/{{% url %}}",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

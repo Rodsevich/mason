@@ -1,0 +1,82 @@
+{
+  "nodes": [
+    {
+      "id": "document:packages/mason_api/CHANGELOG.md",
+      "type": "document",
+      "name": "CHANGELOG.md",
+      "filePath": "packages/mason_api/CHANGELOG.md",
+      "summary": "Registro de cambios del paquete mason_api que documenta el historial de versiones desde 0.1.0-dev.1 hasta 0.1.1, incluyendo correcciones, dependencias actualizadas y mejoras del cliente de API.",
+      "tags": ["documentation", "changelog", "versioning"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/mason_api/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "packages/mason_api/README.md",
+      "summary": "Documentación de entrada del paquete mason_api que describe el cliente de API en Dart usado por mason_cli e incluye un ejemplo de uso con login, logout y cierre de sesión mediante la clase MasonApi.",
+      "tags": ["documentation", "entry-point", "overview"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:packages/mason_api/analysis_options.yaml",
+      "type": "config",
+      "name": "analysis_options.yaml",
+      "filePath": "packages/mason_api/analysis_options.yaml",
+      "summary": "Configuración del analizador estático de Dart para mason_api que hereda las reglas raíz del monorepo, ignora los TODO y excluye el ejemplo main.dart del análisis.",
+      "tags": ["configuration", "dart", "linting", "static-analysis"],
+      "complexity": "simple",
+      "languageNotes": "Hereda la configuración compartida del monorepo mediante 'include: ../../analysis_options.yaml', patrón habitual en monorepos melos de Dart."
+    },
+    {
+      "id": "config:packages/mason_api/build.yaml",
+      "type": "config",
+      "name": "build.yaml",
+      "filePath": "packages/mason_api/build.yaml",
+      "summary": "Configuración de build_runner para mason_api que ajusta la generación de código de json_serializable (modo checked y renombrado de campos a snake_case) e ignora ciertas reglas de lint en los archivos generados.",
+      "tags": ["configuration", "build-system", "code-generation", "dart"],
+      "complexity": "simple",
+      "languageNotes": "Controla el comportamiento de json_serializable/source_gen vía build_runner; 'field_rename: snake' mapea propiedades Dart camelCase a claves JSON snake_case."
+    },
+    {
+      "id": "config:packages/mason_api/pubspec.yaml",
+      "type": "config",
+      "name": "pubspec.yaml",
+      "filePath": "packages/mason_api/pubspec.yaml",
+      "summary": "Manifiesto del paquete mason_api (versión 0.1.1) que declara metadatos, el SDK de Dart ^3.5.4 y las dependencias del cliente de API como http, json_annotation, cli_util y platform, junto con dependencias de desarrollo para generación de código y testing.",
+      "tags": ["configuration", "dart", "dependencies", "package-manifest"],
+      "complexity": "simple",
+      "languageNotes": "pubspec.yaml es el manifiesto estándar de paquetes Dart/Flutter; separa dependencies de runtime de dev_dependencies (build_runner, json_serializable, mocktail, test)."
+    }
+  ],
+  "edges": [
+    {
+      "source": "config:packages/mason_api/build.yaml",
+      "target": "config:packages/mason_api/pubspec.yaml",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:packages/mason_api/analysis_options.yaml",
+      "target": "config:packages/mason_api/pubspec.yaml",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "document:packages/mason_api/README.md",
+      "target": "config:packages/mason_api/pubspec.yaml",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/mason_api/CHANGELOG.md",
+      "target": "config:packages/mason_api/pubspec.yaml",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

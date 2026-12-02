@@ -1,0 +1,74 @@
+{
+  "nodes": [
+    {
+      "id": "file:extensions/vscode/src/commands/index.ts",
+      "type": "file",
+      "name": "index.ts",
+      "filePath": "extensions/vscode/src/commands/index.ts",
+      "summary": "Barrel file que reexporta todos los comandos de la extensión de VS Code (add, init, make, new y remove brick) desde un único punto.",
+      "tags": ["barrel", "entry-point", "commands", "re-export"],
+      "complexity": "simple",
+      "languageNotes": "Barrel de TypeScript que usa 'export *' para agregar los módulos de comandos."
+    },
+    {
+      "id": "file:extensions/vscode/src/events/index.ts",
+      "type": "file",
+      "name": "index.ts",
+      "filePath": "extensions/vscode/src/events/index.ts",
+      "summary": "Barrel file que reexporta los manejadores de eventos de la extensión, actualmente el handler 'on-file-saved'.",
+      "tags": ["barrel", "entry-point", "event-handler", "re-export"],
+      "complexity": "simple",
+      "languageNotes": "Barrel de TypeScript con un único 'export *' hacia el handler de guardado de archivo."
+    },
+    {
+      "id": "file:extensions/vscode/src/extension.ts",
+      "type": "file",
+      "name": "extension.ts",
+      "filePath": "extensions/vscode/src/extension.ts",
+      "summary": "Punto de entrada de la extensión de VS Code para Mason: registra los comandos 'mason.*' y suscribe el evento de guardado de documentos durante la activación.",
+      "tags": ["entry-point", "vscode-extension", "command-registration", "event-handler"],
+      "complexity": "simple",
+      "languageNotes": "Sigue el contrato de activación de extensiones de VS Code exportando una función 'activate(context)' asíncrona."
+    },
+    {
+      "id": "function:extensions/vscode/src/extension.ts:activate",
+      "type": "function",
+      "name": "activate",
+      "filePath": "extensions/vscode/src/extension.ts",
+      "lineRange": [14, 32],
+      "summary": "Función de activación de la extensión que registra los nueve comandos 'mason.*' (init, new-brick, add/make/remove brick local y global) y suscribe el listener onFileSaved al ciclo de vida del contexto.",
+      "tags": ["entry-point", "command-registration", "event-handler", "vscode-extension"],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:extensions/vscode/src/extension.ts",
+      "target": "file:extensions/vscode/src/commands/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:extensions/vscode/src/extension.ts",
+      "target": "file:extensions/vscode/src/events/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:extensions/vscode/src/extension.ts",
+      "target": "function:extensions/vscode/src/extension.ts:activate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:extensions/vscode/src/extension.ts",
+      "target": "function:extensions/vscode/src/extension.ts:activate",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

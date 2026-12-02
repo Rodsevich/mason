@@ -2,6 +2,7 @@
 
 import 'dart:io';
 
+import 'package:mason_logger/mason_logger.dart' as ansi;
 import 'package:masonex/masonex.dart';
 import 'package:masonex/src/ai/ai.dart';
 import 'package:masonex/src/cli/command.dart';
@@ -54,7 +55,7 @@ class AuditAiCommand extends MasonexCommand {
           logger
             ..info('')
             ..info(
-              '${cyan.wrap(relative)}:${tag.line}:${tag.column}',
+              '${ansi.cyan.wrap(relative)}:${tag.line}:${tag.column}',
             )
             ..info('  tag    : ${tag.content.trim()}')
             ..info('  head   : ${node.head} (${node.headKind.name})')

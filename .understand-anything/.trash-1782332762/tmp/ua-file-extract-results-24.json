@@ -1,0 +1,201 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 4,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "packages/mustachex/CHANGELOG.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 69,
+      "nonEmptyLines": 48,
+      "sections": [
+        {
+          "heading": "2.0.0-dev.1",
+          "level": 2,
+          "line": 1
+        },
+        {
+          "heading": "1.1.0",
+          "level": 2,
+          "line": 25
+        },
+        {
+          "heading": "1.0.0",
+          "level": 2,
+          "line": 33
+        },
+        {
+          "heading": "0.9.9+1",
+          "level": 2,
+          "line": 37
+        },
+        {
+          "heading": "0.9.9",
+          "level": 2,
+          "line": 41
+        },
+        {
+          "heading": "0.1.4",
+          "level": 2,
+          "line": 45
+        },
+        {
+          "heading": "0.1.3",
+          "level": 2,
+          "line": 49
+        },
+        {
+          "heading": "0.1.2",
+          "level": 2,
+          "line": 54
+        },
+        {
+          "heading": "0.1.1",
+          "level": 2,
+          "line": 59
+        },
+        {
+          "heading": "0.1.0",
+          "level": 2,
+          "line": 63
+        },
+        {
+          "heading": "0.0.1",
+          "level": 2,
+          "line": 67
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 11
+      }
+    },
+    {
+      "path": "packages/mustachex/README.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 146,
+      "nonEmptyLines": 108,
+      "sections": [
+        {
+          "heading": "MUSTACHE EXtended for Dart",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Usage",
+          "level": 2,
+          "line": 13
+        },
+        {
+          "heading": "Features summary",
+          "level": 2,
+          "line": 40
+        },
+        {
+          "heading": "Variables recasing",
+          "level": 3,
+          "line": 42
+        },
+        {
+          "heading": "Missing variables fullfillment",
+          "level": 3,
+          "line": 61
+        },
+        {
+          "heading": "hasFoo guard",
+          "level": 3,
+          "line": 91
+        },
+        {
+          "heading": "Binary data support",
+          "level": 3,
+          "line": 122
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 7
+      }
+    },
+    {
+      "path": "packages/mustachex/analysis_options.yaml",
+      "language": "yaml",
+      "fileCategory": "config",
+      "totalLines": 9,
+      "nonEmptyLines": 8,
+      "sections": [
+        {
+          "heading": "analyzer",
+          "level": 1,
+          "line": 7
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 1
+      }
+    },
+    {
+      "path": "packages/mustachex/pubspec.yaml",
+      "language": "yaml",
+      "fileCategory": "config",
+      "totalLines": 17,
+      "nonEmptyLines": 15,
+      "sections": [
+        {
+          "heading": "name",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "description",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "version",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "repository",
+          "level": 1,
+          "line": 4
+        },
+        {
+          "heading": "environment",
+          "level": 1,
+          "line": 6
+        },
+        {
+          "heading": "dependencies",
+          "level": 1,
+          "line": 9
+        },
+        {
+          "heading": "dev_dependencies",
+          "level": 1,
+          "line": 16
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 7
+      }
+    }
+  ]
+}

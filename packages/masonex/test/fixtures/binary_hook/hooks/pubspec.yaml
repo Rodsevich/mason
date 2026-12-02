@@ -1,0 +1,14 @@
+name: binary_hook_hooks
+
+environment:
+  sdk: ">=2.12.0 <3.0.0"
+
+dependencies:
+  masonex:
+    path: ../../../../../masonex
+
+dependency_overrides:
+  mustachex:
+    path: ../../../../../mustachex
+  mason_logger:
+    path: ../../../../../mason_logger

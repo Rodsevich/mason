@@ -1,5 +1,6 @@
 import 'dart:convert';
 
+import 'package:mason_logger/mason_logger.dart' as ansi;
 import 'package:masonex/masonex.dart';
 import 'package:masonex/src/cli/command.dart';
 import 'package:path/path.dart' as path;
@@ -61,7 +62,7 @@ extension on BrickYaml {
     final isHosted = path.isWithin(hostedPath, brickPath);
     final isGit = path.isWithin(gitPath, brickPath);
     final isLocal = !isHosted && !isGit;
-    final nameAndVersion = '${styleBold.wrap(name)} $version';
+    final nameAndVersion = '${ansi.styleBold.wrap(name)} $version';
 
     if (isLocal) return '$nameAndVersion -> $brickPath';
     if (isGit) {

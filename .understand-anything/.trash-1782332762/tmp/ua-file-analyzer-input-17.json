@@ -1,0 +1,19 @@
+{
+  "projectRoot": "/Users/nicolas.rodsevich/src/mason",
+  "batchFiles": [
+    {"path": "packages/masonex/doc/ai/providers/aider.md", "language": "markdown", "sizeLines": 32, "fileCategory": "docs"},
+    {"path": "packages/masonex/doc/ai/providers/claude.md", "language": "markdown", "sizeLines": 49, "fileCategory": "docs"},
+    {"path": "packages/masonex/doc/ai/providers/codex.md", "language": "markdown", "sizeLines": 30, "fileCategory": "docs"},
+    {"path": "packages/masonex/doc/ai/providers/cursor-agent.md", "language": "markdown", "sizeLines": 25, "fileCategory": "docs"},
+    {"path": "packages/masonex/doc/ai/providers/gemini.md", "language": "markdown", "sizeLines": 34, "fileCategory": "docs"},
+    {"path": "packages/masonex/doc/ai/providers/ollama.md", "language": "markdown", "sizeLines": 45, "fileCategory": "docs"}
+  ],
+  "batchImportData": {
+    "packages/masonex/doc/ai/providers/aider.md": [],
+    "packages/masonex/doc/ai/providers/claude.md": [],
+    "packages/masonex/doc/ai/providers/codex.md": [],
+    "packages/masonex/doc/ai/providers/cursor-agent.md": [],
+    "packages/masonex/doc/ai/providers/gemini.md": [],
+    "packages/masonex/doc/ai/providers/ollama.md": []
+  }
+}

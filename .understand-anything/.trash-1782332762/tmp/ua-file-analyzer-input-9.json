@@ -1,0 +1,13 @@
+{
+  "projectRoot": "/Users/nicolas.rodsevich/src/mason",
+  "batchFiles": [
+    {"path": "apps/example/05_in_file_generation/README.md", "language": "markdown", "sizeLines": 42, "fileCategory": "docs"},
+    {"path": "apps/example/05_in_file_generation/build.yaml", "language": "yaml", "sizeLines": 7, "fileCategory": "config"},
+    {"path": "apps/example/05_in_file_generation/pubspec.yaml", "language": "yaml", "sizeLines": 23, "fileCategory": "config"}
+  ],
+  "batchImportData": {
+    "apps/example/05_in_file_generation/README.md": [],
+    "apps/example/05_in_file_generation/build.yaml": [],
+    "apps/example/05_in_file_generation/pubspec.yaml": []
+  }
+}

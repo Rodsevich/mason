@@ -1,0 +1,752 @@
+{
+  "nodes": [
+    {
+      "id": "file:packages/masonex/test/src/mason_yaml_test.dart",
+      "type": "file",
+      "name": "mason_yaml_test.dart",
+      "filePath": "packages/masonex/test/src/mason_yaml_test.dart",
+      "summary": "Pruebas unitarias para el modelo MasonexYaml, BrickLocation y GitPath: serialización fromJson/toJson y la lógica findNearest que localiza el masonex.yaml más cercano.",
+      "tags": ["test", "serialization", "data-model", "yaml"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/masonex/test/src/merger_test.dart",
+      "type": "file",
+      "name": "merger_test.dart",
+      "filePath": "packages/masonex/test/src/merger_test.dart",
+      "summary": "Pruebas de los distintos mergers (append, JSON, YAML, Dart recursivo) que combinan archivos generados con archivos existentes durante la generación in-file de bricks.",
+      "tags": ["test", "merge", "generation", "integration"],
+      "complexity": "complex",
+      "languageNotes": "El test escribe fixtures en directorios temporales y verifica el contenido fusionado generado por fromBrick + DirectoryGeneratorTarget."
+    },
+    {
+      "id": "file:packages/masonex/test/src/placeholder/preprocessor_test.dart",
+      "type": "file",
+      "name": "preprocessor_test.dart",
+      "filePath": "packages/masonex/test/src/placeholder/preprocessor_test.dart",
+      "summary": "Pruebas de preprocessPlaceholderDart, que reescribe placeholders y pragmas en código Dart, incluyendo casos de error que lanzan excepciones de parseo.",
+      "tags": ["test", "placeholder", "preprocessing", "validation"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:packages/masonex/test/src/render_test.dart",
+      "type": "file",
+      "name": "render_test.dart",
+      "filePath": "packages/masonex/test/src/render_test.dart",
+      "summary": "Suite extensa de pruebas del motor de render de plantillas mustachex: variables, filtros de caso, resolución de parciales y codificación de valores.",
+      "tags": ["test", "rendering", "template", "mustachex"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:packages/masonex/test/src/string_case_extensions_test.dart",
+      "type": "file",
+      "name": "string_case_extensions_test.dart",
+      "filePath": "packages/masonex/test/src/string_case_extensions_test.dart",
+      "summary": "Pruebas de las extensiones de String que transforman cadenas entre estilos de caso (camelCase, snakeCase, pascalCase, etc.) usados por los filtros de plantilla.",
+      "tags": ["test", "utility", "string-case", "extensions"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/masonex/test/src/yaml_encode_test.dart",
+      "type": "file",
+      "name": "yaml_encode_test.dart",
+      "filePath": "packages/masonex/test/src/yaml_encode_test.dart",
+      "summary": "Pruebas de MasonexYamlEncoder, que serializa estructuras Dart a YAML respetando el formato esperado por los archivos masonex.yaml.",
+      "tags": ["test", "yaml", "serialization", "encoder"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:packages/masonex/todos/todos.json",
+      "type": "config",
+      "name": "todos.json",
+      "filePath": "packages/masonex/todos/todos.json",
+      "summary": "Archivo JSON de estado de tareas pendientes generado por un brick de ejemplo; actualmente contiene un objeto malformado/placeholder.",
+      "tags": ["configuration", "data", "generated", "placeholder"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/tool/generate_test_bundles.dart",
+      "type": "file",
+      "name": "generate_test_bundles.dart",
+      "filePath": "packages/masonex/tool/generate_test_bundles.dart",
+      "summary": "Script de utilidad que empaqueta los bricks de ejemplo (greeting, hooks, photos, relative_imports) en bundles usados como fixtures de prueba.",
+      "tags": ["script", "build-system", "bundle", "tooling"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/masonex/tool/migrate_fixtures.dart",
+      "type": "file",
+      "name": "migrate_fixtures.dart",
+      "filePath": "packages/masonex/tool/migrate_fixtures.dart",
+      "summary": "Script de migración que recorre los fixtures de prueba y reescribe archivos (md, yaml, etc.) para mantenerlos al día con el formato esperado.",
+      "tags": ["script", "migration", "tooling", "fixtures"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/mcp_masonex/bin/mcp_masonex.dart",
+      "type": "file",
+      "name": "mcp_masonex.dart",
+      "filePath": "packages/mcp_masonex/bin/mcp_masonex.dart",
+      "summary": "Punto de entrada del servidor MCP mcp_masonex: parsea flags de CLI (--masonex-bin, --workspace, --verbose), construye el servidor y lo conecta sobre stdio.",
+      "tags": ["entry-point", "mcp", "cli", "server"],
+      "complexity": "moderate",
+      "languageNotes": "Usa StdioServerTransport; STDOUT queda reservado para frames MCP y los diagnósticos van a STDERR."
+    },
+    {
+      "id": "config:packages/mcp_masonex/example/claude_desktop_config.json",
+      "type": "config",
+      "name": "claude_desktop_config.json",
+      "filePath": "packages/mcp_masonex/example/claude_desktop_config.json",
+      "summary": "Configuración de ejemplo para registrar mcp_masonex como servidor MCP en Claude Desktop bajo la clave mcpServers.",
+      "tags": ["configuration", "mcp", "claude", "example"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/mcp_masonex/example/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "packages/mcp_masonex/example/README.md",
+      "summary": "Guía en español para conectar mcp_masonex a un agente (Claude Desktop y Claude Code), con pasos de instalación, ejecución local y un prompt de ejemplo.",
+      "tags": ["documentation", "mcp", "example", "guide"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/mcp_masonex/lib/mcp_masonex.dart",
+      "type": "file",
+      "name": "mcp_masonex.dart",
+      "filePath": "packages/mcp_masonex/lib/mcp_masonex.dart",
+      "summary": "Barrel del paquete mcp_masonex que reexporta el MasonexRunner y la función buildServer como API pública.",
+      "tags": ["barrel", "entry-point", "exports", "mcp"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/mcp_masonex/lib/src/runner/masonex_runner.dart",
+      "type": "file",
+      "name": "masonex_runner.dart",
+      "filePath": "packages/mcp_masonex/lib/src/runner/masonex_runner.dart",
+      "summary": "Envoltorio del binario masonex que gestiona directorio de trabajo, entorno, timeouts y recolección de stdout/stderr, devolviendo siempre un MasonexResult.",
+      "tags": ["service", "process-runner", "mcp", "cli-wrapper"],
+      "complexity": "moderate",
+      "languageNotes": "Inyecta un ProcessSpawner para permitir sustituir el proceso real en pruebas; aplica un Timer para imponer el timeout."
+    },
+    {
+      "id": "file:packages/mcp_masonex/lib/src/schema/common.dart",
+      "type": "file",
+      "name": "common.dart",
+      "filePath": "packages/mcp_masonex/lib/src/schema/common.dart",
+      "summary": "Utilidades compartidas por las herramientas MCP: esquemas JSON reutilizables, validadores de argumentos y constructores de CallToolResult a partir de un MasonexResult.",
+      "tags": ["utility", "validation", "schema-definition", "mcp"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/mcp_masonex/lib/src/server.dart",
+      "type": "file",
+      "name": "server.dart",
+      "filePath": "packages/mcp_masonex/lib/src/server.dart",
+      "summary": "Construye el McpServer y registra todas las herramientas masonex (meta, bricks, make, bundle, build, ai, auth) sobre un MasonexRunner inyectable.",
+      "tags": ["factory", "mcp", "server", "registry"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/mcp_masonex/lib/src/tools/ai.dart",
+      "type": "file",
+      "name": "ai.dart",
+      "filePath": "packages/mcp_masonex/lib/src/tools/ai.dart",
+      "summary": "Registra las herramientas MCP relacionadas con IA (audit-ai, validate, ai-budget, ai-context-preview, ai-trace, ai-cache y comandos de provider) delegando en el MasonexRunner.",
+      "tags": ["mcp", "tool-registration", "ai", "service"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:packages/mcp_masonex/lib/src/tools/auth.dart",
+      "type": "file",
+      "name": "auth.dart",
+      "filePath": "packages/mcp_masonex/lib/src/tools/auth.dart",
+      "summary": "Registra la herramienta MCP de autenticación que ejecuta login/logout contra BrickHub a través del MasonexRunner.",
+      "tags": ["mcp", "tool-registration", "auth", "service"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/mcp_masonex/lib/src/tools/bricks.dart",
+      "type": "file",
+      "name": "bricks.dart",
+      "filePath": "packages/mcp_masonex/lib/src/tools/bricks.dart",
+      "summary": "Registra las herramientas MCP de descubrimiento y ciclo de vida de bricks (init, list, search, add, remove, get, describe), incluyendo el resumen de brick.yaml.",
+      "tags": ["mcp", "tool-registration", "brick", "service"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:packages/mcp_masonex/lib/src/tools/build.dart",
+      "type": "file",
+      "name": "build.dart",
+      "filePath": "packages/mcp_masonex/lib/src/tools/build.dart",
+      "summary": "Registra la herramienta MCP de build que compila los hooks de un brick mediante el MasonexRunner.",
+      "tags": ["mcp", "tool-registration", "build", "service"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/mcp_masonex/lib/src/tools/bundle.dart",
+      "type": "file",
+      "name": "bundle.dart",
+      "filePath": "packages/mcp_masonex/lib/src/tools/bundle.dart",
+      "summary": "Registra las herramientas MCP de empaquetado (bundle, unbundle y publish) que serializan y publican bricks a través del MasonexRunner.",
+      "tags": ["mcp", "tool-registration", "bundle", "service"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/mcp_masonex/lib/src/tools/make.dart",
+      "type": "file",
+      "name": "make.dart",
+      "filePath": "packages/mcp_masonex/lib/src/tools/make.dart",
+      "summary": "Registra las herramientas MCP make y new que generan código a partir de un brick y crean nuevos bricks, manejando variables JSON y rutas de salida.",
+      "tags": ["mcp", "tool-registration", "generation", "service"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/mcp_masonex/lib/src/tools/meta.dart",
+      "type": "file",
+      "name": "meta.dart",
+      "filePath": "packages/mcp_masonex/lib/src/tools/meta.dart",
+      "summary": "Registra herramientas MCP de metadatos que reportan la versión y el estado del binario masonex disponible para el agente.",
+      "tags": ["mcp", "tool-registration", "meta", "service"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/mcp_masonex/test/masonex_runner_test.dart",
+      "type": "file",
+      "name": "masonex_runner_test.dart",
+      "filePath": "packages/mcp_masonex/test/masonex_runner_test.dart",
+      "summary": "Pruebas del MasonexRunner que inyectan un ProcessSpawner falso para verificar manejo de exit codes, timeouts y errores de spawn sin lanzar el binario real.",
+      "tags": ["test", "process-runner", "mcp", "mocking"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/mcp_masonex/test/tools_smoke_test.dart",
+      "type": "file",
+      "name": "tools_smoke_test.dart",
+      "filePath": "packages/mcp_masonex/test/tools_smoke_test.dart",
+      "summary": "Prueba de humo que construye el servidor MCP y verifica que todas las herramientas masonex quedan registradas correctamente.",
+      "tags": ["test", "smoke-test", "mcp", "server"],
+      "complexity": "simple"
+    },
+
+    {
+      "id": "class:packages/mcp_masonex/lib/src/runner/masonex_runner.dart:MasonexResult",
+      "type": "class",
+      "name": "MasonexResult",
+      "filePath": "packages/mcp_masonex/lib/src/runner/masonex_runner.dart",
+      "lineRange": [6, 33],
+      "summary": "Resultado inmutable de una invocación al CLI masonex: exit code, stdout, stderr, duración, flag de timeout y comando; expone success y toJson.",
+      "tags": ["data-model", "value-object", "serialization", "mcp"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/mcp_masonex/lib/src/runner/masonex_runner.dart:MasonexRunner",
+      "type": "class",
+      "name": "MasonexRunner",
+      "filePath": "packages/mcp_masonex/lib/src/runner/masonex_runner.dart",
+      "lineRange": [47, 155],
+      "summary": "Servicio que ejecuta el binario masonex aplicando directorio de trabajo, entorno, timeout y recolección de streams; permite inyectar un ProcessSpawner para pruebas.",
+      "tags": ["service", "process-runner", "cli-wrapper", "mcp"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:packages/mcp_masonex/lib/src/runner/masonex_runner.dart:run",
+      "type": "function",
+      "name": "run",
+      "filePath": "packages/mcp_masonex/lib/src/runner/masonex_runner.dart",
+      "lineRange": [89, 154],
+      "summary": "Lanza masonex con los argumentos dados, aplica timeout mediante un Timer, recolecta stdout/stderr y devuelve un MasonexResult incluso ante fallos de spawn.",
+      "tags": ["process-runner", "async", "timeout", "mcp"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:packages/mcp_masonex/lib/src/schema/common.dart:processResultContent",
+      "type": "function",
+      "name": "processResultContent",
+      "filePath": "packages/mcp_masonex/lib/src/schema/common.dart",
+      "lineRange": [30, 61],
+      "summary": "Construye los bloques de contenido de texto (resumen legible más JSON estructurado) que se devuelven al agente a partir de un MasonexResult.",
+      "tags": ["serialization", "mcp", "utility", "formatting"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:packages/mcp_masonex/lib/src/schema/common.dart:callToolResultFor",
+      "type": "function",
+      "name": "callToolResultFor",
+      "filePath": "packages/mcp_masonex/lib/src/schema/common.dart",
+      "lineRange": [65, 75],
+      "summary": "Crea un CallToolResult a partir de un MasonexResult, marcando isError según el exit code salvo que se sobrescriba.",
+      "tags": ["mcp", "utility", "factory", "tool-result"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:packages/mcp_masonex/lib/src/schema/common.dart:optionalBool",
+      "type": "function",
+      "name": "optionalBool",
+      "filePath": "packages/mcp_masonex/lib/src/schema/common.dart",
+      "lineRange": [108, 121],
+      "summary": "Valida y normaliza un argumento booleano opcional (acepta bool o las cadenas 'true'/'false') devolviendo un fallback configurable.",
+      "tags": ["validation", "utility", "mcp", "argument-parsing"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/mcp_masonex/lib/src/schema/common.dart:ToolArgumentException",
+      "type": "class",
+      "name": "ToolArgumentException",
+      "filePath": "packages/mcp_masonex/lib/src/schema/common.dart",
+      "lineRange": [80, 85],
+      "summary": "Excepción (no Error) lanzada por los validadores de argumentos para poder capturarla sin disparar el lint avoid_catching_errors.",
+      "tags": ["exception", "validation", "mcp", "error-handling"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:packages/mcp_masonex/lib/src/server.dart:buildServer",
+      "type": "function",
+      "name": "buildServer",
+      "filePath": "packages/mcp_masonex/lib/src/server.dart",
+      "lineRange": [20, 40],
+      "summary": "Construye el McpServer con la implementación y capabilities de mcp_masonex y registra todas las herramientas sobre un MasonexRunner (inyectable).",
+      "tags": ["factory", "mcp", "server", "registry"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:packages/mcp_masonex/lib/src/tools/ai.dart:register",
+      "type": "function",
+      "name": "register",
+      "filePath": "packages/mcp_masonex/lib/src/tools/ai.dart",
+      "lineRange": [7, 16],
+      "summary": "Registra en el servidor MCP el conjunto de herramientas de IA (audit-ai, validate, ai-budget, ai-context-preview, ai-trace, ai-cache y comandos de provider).",
+      "tags": ["mcp", "tool-registration", "ai", "registry"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:packages/mcp_masonex/lib/src/tools/bricks.dart:register",
+      "type": "function",
+      "name": "register",
+      "filePath": "packages/mcp_masonex/lib/src/tools/bricks.dart",
+      "lineRange": [11, 19],
+      "summary": "Registra en el servidor MCP las herramientas de gestión de bricks (init, list, search, add, remove, get, describe).",
+      "tags": ["mcp", "tool-registration", "brick", "registry"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:packages/mcp_masonex/lib/src/tools/bundle.dart:register",
+      "type": "function",
+      "name": "register",
+      "filePath": "packages/mcp_masonex/lib/src/tools/bundle.dart",
+      "lineRange": [6, 11],
+      "summary": "Registra en el servidor MCP las herramientas de empaquetado de bricks (bundle, unbundle y publish).",
+      "tags": ["mcp", "tool-registration", "bundle", "registry"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:packages/mcp_masonex/lib/src/tools/make.dart:register",
+      "type": "function",
+      "name": "register",
+      "filePath": "packages/mcp_masonex/lib/src/tools/make.dart",
+      "lineRange": [10, 14],
+      "summary": "Registra en el servidor MCP las herramientas de generación a partir de bricks (make) y de creación de nuevos bricks (new).",
+      "tags": ["mcp", "tool-registration", "generation", "registry"],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:packages/masonex/test/src/mason_yaml_test.dart",
+      "target": "function:packages/masonex/test/src/mason_yaml_test.dart:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/mcp_masonex/lib/mcp_masonex.dart",
+      "target": "file:packages/mcp_masonex/lib/src/runner/masonex_runner.dart",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mcp_masonex/lib/mcp_masonex.dart",
+      "target": "file:packages/mcp_masonex/lib/src/server.dart",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mcp_masonex/bin/mcp_masonex.dart",
+      "target": "file:packages/mcp_masonex/lib/mcp_masonex.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/mcp_masonex/bin/mcp_masonex.dart",
+      "target": "function:packages/mcp_masonex/lib/src/server.dart:buildServer",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mcp_masonex/bin/mcp_masonex.dart",
+      "target": "class:packages/mcp_masonex/lib/src/runner/masonex_runner.dart:MasonexRunner",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+
+    {
+      "source": "file:packages/mcp_masonex/lib/src/runner/masonex_runner.dart",
+      "target": "class:packages/mcp_masonex/lib/src/runner/masonex_runner.dart:MasonexResult",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/mcp_masonex/lib/src/runner/masonex_runner.dart",
+      "target": "class:packages/mcp_masonex/lib/src/runner/masonex_runner.dart:MasonexResult",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mcp_masonex/lib/src/runner/masonex_runner.dart",
+      "target": "class:packages/mcp_masonex/lib/src/runner/masonex_runner.dart:MasonexRunner",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/mcp_masonex/lib/src/runner/masonex_runner.dart",
+      "target": "class:packages/mcp_masonex/lib/src/runner/masonex_runner.dart:MasonexRunner",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "class:packages/mcp_masonex/lib/src/runner/masonex_runner.dart:MasonexRunner",
+      "target": "function:packages/mcp_masonex/lib/src/runner/masonex_runner.dart:run",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+
+    {
+      "source": "file:packages/mcp_masonex/lib/src/schema/common.dart",
+      "target": "function:packages/mcp_masonex/lib/src/schema/common.dart:processResultContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/mcp_masonex/lib/src/schema/common.dart",
+      "target": "function:packages/mcp_masonex/lib/src/schema/common.dart:processResultContent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mcp_masonex/lib/src/schema/common.dart",
+      "target": "function:packages/mcp_masonex/lib/src/schema/common.dart:callToolResultFor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/mcp_masonex/lib/src/schema/common.dart",
+      "target": "function:packages/mcp_masonex/lib/src/schema/common.dart:callToolResultFor",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mcp_masonex/lib/src/schema/common.dart",
+      "target": "function:packages/mcp_masonex/lib/src/schema/common.dart:optionalBool",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/mcp_masonex/lib/src/schema/common.dart",
+      "target": "class:packages/mcp_masonex/lib/src/schema/common.dart:ToolArgumentException",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/mcp_masonex/lib/src/schema/common.dart",
+      "target": "class:packages/mcp_masonex/lib/src/schema/common.dart:ToolArgumentException",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:packages/mcp_masonex/lib/src/schema/common.dart:callToolResultFor",
+      "target": "function:packages/mcp_masonex/lib/src/schema/common.dart:processResultContent",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:packages/mcp_masonex/lib/src/schema/common.dart:processResultContent",
+      "target": "class:packages/mcp_masonex/lib/src/runner/masonex_runner.dart:MasonexResult",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+
+    {
+      "source": "file:packages/mcp_masonex/lib/src/server.dart",
+      "target": "function:packages/mcp_masonex/lib/src/server.dart:buildServer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/mcp_masonex/lib/src/server.dart",
+      "target": "function:packages/mcp_masonex/lib/src/server.dart:buildServer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mcp_masonex/lib/src/server.dart",
+      "target": "class:packages/mcp_masonex/lib/src/runner/masonex_runner.dart:MasonexRunner",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "function:packages/mcp_masonex/lib/src/server.dart:buildServer",
+      "target": "function:packages/mcp_masonex/lib/src/tools/meta.dart:register",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:packages/mcp_masonex/lib/src/server.dart:buildServer",
+      "target": "function:packages/mcp_masonex/lib/src/tools/bricks.dart:register",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:packages/mcp_masonex/lib/src/server.dart:buildServer",
+      "target": "function:packages/mcp_masonex/lib/src/tools/make.dart:register",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:packages/mcp_masonex/lib/src/server.dart:buildServer",
+      "target": "function:packages/mcp_masonex/lib/src/tools/bundle.dart:register",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:packages/mcp_masonex/lib/src/server.dart:buildServer",
+      "target": "function:packages/mcp_masonex/lib/src/tools/ai.dart:register",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+
+    {
+      "source": "file:packages/mcp_masonex/lib/src/tools/ai.dart",
+      "target": "function:packages/mcp_masonex/lib/src/tools/ai.dart:register",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/mcp_masonex/lib/src/tools/ai.dart",
+      "target": "function:packages/mcp_masonex/lib/src/tools/ai.dart:register",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mcp_masonex/lib/src/tools/ai.dart",
+      "target": "file:packages/mcp_masonex/lib/src/runner/masonex_runner.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/mcp_masonex/lib/src/tools/ai.dart",
+      "target": "file:packages/mcp_masonex/lib/src/schema/common.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+
+    {
+      "source": "file:packages/mcp_masonex/lib/src/tools/auth.dart",
+      "target": "file:packages/mcp_masonex/lib/src/runner/masonex_runner.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/mcp_masonex/lib/src/tools/auth.dart",
+      "target": "file:packages/mcp_masonex/lib/src/schema/common.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+
+    {
+      "source": "file:packages/mcp_masonex/lib/src/tools/bricks.dart",
+      "target": "function:packages/mcp_masonex/lib/src/tools/bricks.dart:register",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/mcp_masonex/lib/src/tools/bricks.dart",
+      "target": "function:packages/mcp_masonex/lib/src/tools/bricks.dart:register",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mcp_masonex/lib/src/tools/bricks.dart",
+      "target": "file:packages/mcp_masonex/lib/src/runner/masonex_runner.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/mcp_masonex/lib/src/tools/bricks.dart",
+      "target": "file:packages/mcp_masonex/lib/src/schema/common.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+
+    {
+      "source": "file:packages/mcp_masonex/lib/src/tools/build.dart",
+      "target": "file:packages/mcp_masonex/lib/src/runner/masonex_runner.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/mcp_masonex/lib/src/tools/build.dart",
+      "target": "file:packages/mcp_masonex/lib/src/schema/common.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+
+    {
+      "source": "file:packages/mcp_masonex/lib/src/tools/bundle.dart",
+      "target": "function:packages/mcp_masonex/lib/src/tools/bundle.dart:register",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/mcp_masonex/lib/src/tools/bundle.dart",
+      "target": "function:packages/mcp_masonex/lib/src/tools/bundle.dart:register",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mcp_masonex/lib/src/tools/bundle.dart",
+      "target": "file:packages/mcp_masonex/lib/src/runner/masonex_runner.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/mcp_masonex/lib/src/tools/bundle.dart",
+      "target": "file:packages/mcp_masonex/lib/src/schema/common.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+
+    {
+      "source": "file:packages/mcp_masonex/lib/src/tools/make.dart",
+      "target": "function:packages/mcp_masonex/lib/src/tools/make.dart:register",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/mcp_masonex/lib/src/tools/make.dart",
+      "target": "function:packages/mcp_masonex/lib/src/tools/make.dart:register",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mcp_masonex/lib/src/tools/make.dart",
+      "target": "file:packages/mcp_masonex/lib/src/runner/masonex_runner.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/mcp_masonex/lib/src/tools/make.dart",
+      "target": "file:packages/mcp_masonex/lib/src/schema/common.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+
+    {
+      "source": "file:packages/mcp_masonex/lib/src/tools/meta.dart",
+      "target": "file:packages/mcp_masonex/lib/src/runner/masonex_runner.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/mcp_masonex/lib/src/tools/meta.dart",
+      "target": "file:packages/mcp_masonex/lib/src/schema/common.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+
+    {
+      "source": "file:packages/mcp_masonex/test/masonex_runner_test.dart",
+      "target": "file:packages/mcp_masonex/lib/src/runner/masonex_runner.dart",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/mcp_masonex/lib/src/server.dart",
+      "target": "file:packages/mcp_masonex/test/tools_smoke_test.dart",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+
+    {
+      "source": "document:packages/mcp_masonex/example/README.md",
+      "target": "file:packages/mcp_masonex/bin/mcp_masonex.dart",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/mcp_masonex/example/README.md",
+      "target": "config:packages/mcp_masonex/example/claude_desktop_config.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "config:packages/mcp_masonex/example/claude_desktop_config.json",
+      "target": "file:packages/mcp_masonex/bin/mcp_masonex.dart",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

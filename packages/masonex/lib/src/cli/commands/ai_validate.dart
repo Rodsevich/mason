@@ -2,6 +2,7 @@
 
 import 'dart:io';
 
+import 'package:mason_logger/mason_logger.dart' as ansi;
 import 'package:masonex/masonex.dart';
 import 'package:masonex/src/ai/ai.dart';
 import 'package:masonex/src/cli/command.dart';
@@ -70,7 +71,7 @@ class AiValidateCommand extends MasonexCommand {
     }
     if (errors == 0) {
       logger.info(
-        'Validated ${green.wrap("OK")} — $aiTagsFound AI tag(s) found.',
+        'Validated ${ansi.green.wrap("OK")} — $aiTagsFound AI tag(s) found.',
       );
       return ExitCode.success.code;
     }

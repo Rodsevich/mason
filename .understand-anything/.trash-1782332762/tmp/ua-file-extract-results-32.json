@@ -1,0 +1,3722 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 25,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "packages/masonex/lib/src/ai/pipeline/tag_finder.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 149,
+      "nonEmptyLines": 139,
+      "functions": [
+        {
+          "name": "TagFinder",
+          "startLine": 35,
+          "endLine": 35,
+          "params": [
+            "_source"
+          ]
+        },
+        {
+          "name": "find",
+          "startLine": 39,
+          "endLine": 39,
+          "params": []
+        },
+        {
+          "name": "_matchBraces",
+          "startLine": 61,
+          "endLine": 61,
+          "params": [
+            "src",
+            "start",
+            "openLen"
+          ]
+        },
+        {
+          "name": "_consumeTag",
+          "startLine": 72,
+          "endLine": 72,
+          "params": [
+            "tagStart",
+            "openLen"
+          ]
+        },
+        {
+          "name": "_skipQuoted",
+          "startLine": 118,
+          "endLine": 118,
+          "params": [
+            "start"
+          ]
+        },
+        {
+          "name": "_lineColOf",
+          "startLine": 134,
+          "endLine": 136,
+          "params": [
+            "offset"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "FoundTag",
+          "startLine": 10,
+          "endLine": 32,
+          "methods": [],
+          "properties": [
+            "openLen",
+            "closeLen",
+            "tagStart",
+            "contentStart",
+            "contentEnd",
+            "tagEnd",
+            "content",
+            "line",
+            "column"
+          ]
+        },
+        {
+          "name": "TagFinder",
+          "startLine": 34,
+          "endLine": 149,
+          "methods": [
+            "TagFinder",
+            "find",
+            "_matchBraces",
+            "_consumeTag",
+            "_skipQuoted",
+            "_lineColOf"
+          ],
+          "properties": [
+            "_source"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "FoundTag",
+          "line": 10,
+          "isDefault": false
+        },
+        {
+          "name": "TagFinder",
+          "line": 35,
+          "isDefault": false
+        },
+        {
+          "name": "find",
+          "line": 39,
+          "isDefault": false
+        },
+        {
+          "name": "TagFinder",
+          "line": 34,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "find",
+          "callee": "_matchBraces",
+          "lineNumber": 45
+        },
+        {
+          "caller": "find",
+          "callee": "_consumeTag",
+          "lineNumber": 47
+        },
+        {
+          "caller": "_consumeTag",
+          "callee": "_skipQuoted",
+          "lineNumber": 81
+        },
+        {
+          "caller": "_consumeTag",
+          "callee": "_matchBraces",
+          "lineNumber": 86
+        },
+        {
+          "caller": "_consumeTag",
+          "callee": "substring",
+          "lineNumber": 93
+        },
+        {
+          "caller": "_consumeTag",
+          "callee": "_lineColOf",
+          "lineNumber": 94
+        },
+        {
+          "caller": "_consumeTag",
+          "callee": "FoundTag",
+          "lineNumber": 95
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 6,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/ai/provider/adapter.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 23,
+      "nonEmptyLines": 19,
+      "functions": [
+        {
+          "name": "descriptor",
+          "startLine": 8,
+          "endLine": 8,
+          "params": []
+        },
+        {
+          "name": "isAvailable",
+          "startLine": 13,
+          "endLine": 13,
+          "params": []
+        },
+        {
+          "name": "invoke",
+          "startLine": 19,
+          "endLine": 22,
+          "params": [
+            "request",
+            "timeout"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "AiProviderAdapter",
+          "startLine": 7,
+          "endLine": 23,
+          "methods": [
+            "descriptor",
+            "isAvailable",
+            "invoke"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "descriptor",
+          "line": 8,
+          "isDefault": false
+        },
+        {
+          "name": "isAvailable",
+          "line": 13,
+          "isDefault": false
+        },
+        {
+          "name": "invoke",
+          "line": 19,
+          "isDefault": false
+        },
+        {
+          "name": "AiProviderAdapter",
+          "line": 7,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 3,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/ai/provider/builtin/aider.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 56,
+      "nonEmptyLines": 47,
+      "functions": [
+        {
+          "name": "AiderProviderAdapter",
+          "startLine": 16,
+          "endLine": 17,
+          "params": [
+            "config"
+          ]
+        },
+        {
+          "name": "descriptor",
+          "startLine": 37,
+          "endLine": 37,
+          "params": []
+        },
+        {
+          "name": "isAvailable",
+          "startLine": 40,
+          "endLine": 40,
+          "params": []
+        },
+        {
+          "name": "invoke",
+          "startLine": 50,
+          "endLine": 53,
+          "params": [
+            "request",
+            "timeout"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "AiderProviderAdapter",
+          "startLine": 15,
+          "endLine": 56,
+          "methods": [
+            "AiderProviderAdapter",
+            "descriptor",
+            "isAvailable",
+            "invoke"
+          ],
+          "properties": [
+            "config"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "AiderProviderAdapter",
+          "line": 16,
+          "isDefault": false
+        },
+        {
+          "name": "descriptor",
+          "line": 37,
+          "isDefault": false
+        },
+        {
+          "name": "isAvailable",
+          "line": 40,
+          "isDefault": false
+        },
+        {
+          "name": "invoke",
+          "line": 50,
+          "isDefault": false
+        },
+        {
+          "name": "AiderProviderAdapter",
+          "line": 15,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "isAvailable",
+          "callee": "run",
+          "lineNumber": 42
+        },
+        {
+          "caller": "invoke",
+          "callee": "CliProviderRunner",
+          "lineNumber": 54
+        },
+        {
+          "caller": "invoke",
+          "callee": "run",
+          "lineNumber": 54
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 4,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/ai/provider/builtin/claude.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 58,
+      "nonEmptyLines": 49,
+      "functions": [
+        {
+          "name": "ClaudeProviderAdapter",
+          "startLine": 17,
+          "endLine": 18,
+          "params": [
+            "config"
+          ]
+        },
+        {
+          "name": "descriptor",
+          "startLine": 39,
+          "endLine": 39,
+          "params": []
+        },
+        {
+          "name": "isAvailable",
+          "startLine": 42,
+          "endLine": 42,
+          "params": []
+        },
+        {
+          "name": "invoke",
+          "startLine": 52,
+          "endLine": 55,
+          "params": [
+            "request",
+            "timeout"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "ClaudeProviderAdapter",
+          "startLine": 16,
+          "endLine": 58,
+          "methods": [
+            "ClaudeProviderAdapter",
+            "descriptor",
+            "isAvailable",
+            "invoke"
+          ],
+          "properties": [
+            "config"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "ClaudeProviderAdapter",
+          "line": 17,
+          "isDefault": false
+        },
+        {
+          "name": "descriptor",
+          "line": 39,
+          "isDefault": false
+        },
+        {
+          "name": "isAvailable",
+          "line": 42,
+          "isDefault": false
+        },
+        {
+          "name": "invoke",
+          "line": 52,
+          "isDefault": false
+        },
+        {
+          "name": "ClaudeProviderAdapter",
+          "line": 16,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "isAvailable",
+          "callee": "run",
+          "lineNumber": 44
+        },
+        {
+          "caller": "invoke",
+          "callee": "CliProviderRunner",
+          "lineNumber": 56
+        },
+        {
+          "caller": "invoke",
+          "callee": "run",
+          "lineNumber": 56
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 4,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/ai/provider/builtin/cli_runner.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 144,
+      "nonEmptyLines": 126,
+      "functions": [
+        {
+          "name": "run",
+          "startLine": 22,
+          "endLine": 25,
+          "params": [
+            "invocation",
+            "timeout"
+          ]
+        },
+        {
+          "name": "_writeTmp",
+          "startLine": 124,
+          "endLine": 124,
+          "params": [
+            "content"
+          ]
+        },
+        {
+          "name": "_previewStderr",
+          "startLine": 131,
+          "endLine": 131,
+          "params": [
+            "s"
+          ]
+        },
+        {
+          "name": "_looksLikeAuthFailure",
+          "startLine": 137,
+          "endLine": 137,
+          "params": [
+            "s"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "CliProviderRunner",
+          "startLine": 17,
+          "endLine": 144,
+          "methods": [
+            "run",
+            "_writeTmp",
+            "_previewStderr",
+            "_looksLikeAuthFailure"
+          ],
+          "properties": [
+            "config"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "run",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "CliProviderRunner",
+          "line": 17,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "run",
+          "callee": "Stopwatch",
+          "lineNumber": 26
+        },
+        {
+          "caller": "run",
+          "callee": "skip",
+          "lineNumber": 27
+        },
+        {
+          "caller": "run",
+          "callee": "contains",
+          "lineNumber": 40
+        },
+        {
+          "caller": "run",
+          "callee": "add",
+          "lineNumber": 41
+        },
+        {
+          "caller": "run",
+          "callee": "replaceAll",
+          "lineNumber": 41
+        },
+        {
+          "caller": "run",
+          "callee": "add",
+          "lineNumber": 47
+        },
+        {
+          "caller": "run",
+          "callee": "add",
+          "lineNumber": 49
+        },
+        {
+          "caller": "run",
+          "callee": "add",
+          "lineNumber": 55
+        },
+        {
+          "caller": "run",
+          "callee": "_writeTmp",
+          "lineNumber": 65
+        },
+        {
+          "caller": "run",
+          "callee": "add",
+          "lineNumber": 67
+        },
+        {
+          "caller": "run",
+          "callee": "add",
+          "lineNumber": 69
+        },
+        {
+          "caller": "run",
+          "callee": "start",
+          "lineNumber": 77
+        },
+        {
+          "caller": "run",
+          "callee": "AiProviderUnavailableError",
+          "lineNumber": 79
+        },
+        {
+          "caller": "run",
+          "callee": "add",
+          "lineNumber": 83
+        },
+        {
+          "caller": "run",
+          "callee": "encode",
+          "lineNumber": 83
+        },
+        {
+          "caller": "run",
+          "callee": "close",
+          "lineNumber": 84
+        },
+        {
+          "caller": "run",
+          "callee": "transform",
+          "lineNumber": 87
+        },
+        {
+          "caller": "run",
+          "callee": "join",
+          "lineNumber": 87
+        },
+        {
+          "caller": "run",
+          "callee": "transform",
+          "lineNumber": 88
+        },
+        {
+          "caller": "run",
+          "callee": "join",
+          "lineNumber": 88
+        },
+        {
+          "caller": "run",
+          "callee": "timeout",
+          "lineNumber": 92
+        },
+        {
+          "caller": "run",
+          "callee": "kill",
+          "lineNumber": 94
+        },
+        {
+          "caller": "run",
+          "callee": "AiTimeoutError",
+          "lineNumber": 95
+        },
+        {
+          "caller": "run",
+          "callee": "existsSync",
+          "lineNumber": 100
+        },
+        {
+          "caller": "run",
+          "callee": "deleteSync",
+          "lineNumber": 102
+        },
+        {
+          "caller": "run",
+          "callee": "_previewStderr",
+          "lineNumber": 109
+        },
+        {
+          "caller": "run",
+          "callee": "_looksLikeAuthFailure",
+          "lineNumber": 110
+        },
+        {
+          "caller": "run",
+          "callee": "AiAuthError",
+          "lineNumber": 111
+        },
+        {
+          "caller": "run",
+          "callee": "AiProviderInvocationError",
+          "lineNumber": 113
+        },
+        {
+          "caller": "run",
+          "callee": "stop",
+          "lineNumber": 116
+        },
+        {
+          "caller": "run",
+          "callee": "AiInvocationResult",
+          "lineNumber": 117
+        },
+        {
+          "caller": "_writeTmp",
+          "callee": "createTemp",
+          "lineNumber": 125
+        },
+        {
+          "caller": "_writeTmp",
+          "callee": "File",
+          "lineNumber": 126
+        },
+        {
+          "caller": "_writeTmp",
+          "callee": "join",
+          "lineNumber": 126
+        },
+        {
+          "caller": "_writeTmp",
+          "callee": "writeAsString",
+          "lineNumber": 127
+        },
+        {
+          "caller": "_previewStderr",
+          "callee": "trim",
+          "lineNumber": 132
+        },
+        {
+          "caller": "_previewStderr",
+          "callee": "substring",
+          "lineNumber": 134
+        },
+        {
+          "caller": "_looksLikeAuthFailure",
+          "callee": "toLowerCase",
+          "lineNumber": 138
+        },
+        {
+          "caller": "_looksLikeAuthFailure",
+          "callee": "contains",
+          "lineNumber": 139
+        },
+        {
+          "caller": "_looksLikeAuthFailure",
+          "callee": "contains",
+          "lineNumber": 140
+        },
+        {
+          "caller": "_looksLikeAuthFailure",
+          "callee": "contains",
+          "lineNumber": 141
+        },
+        {
+          "caller": "_looksLikeAuthFailure",
+          "callee": "contains",
+          "lineNumber": 142
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 4,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/ai/provider/builtin/codex.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 57,
+      "nonEmptyLines": 48,
+      "functions": [
+        {
+          "name": "CodexProviderAdapter",
+          "startLine": 17,
+          "endLine": 18,
+          "params": [
+            "config"
+          ]
+        },
+        {
+          "name": "descriptor",
+          "startLine": 38,
+          "endLine": 38,
+          "params": []
+        },
+        {
+          "name": "isAvailable",
+          "startLine": 41,
+          "endLine": 41,
+          "params": []
+        },
+        {
+          "name": "invoke",
+          "startLine": 51,
+          "endLine": 54,
+          "params": [
+            "request",
+            "timeout"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "CodexProviderAdapter",
+          "startLine": 16,
+          "endLine": 57,
+          "methods": [
+            "CodexProviderAdapter",
+            "descriptor",
+            "isAvailable",
+            "invoke"
+          ],
+          "properties": [
+            "config"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "CodexProviderAdapter",
+          "line": 17,
+          "isDefault": false
+        },
+        {
+          "name": "descriptor",
+          "line": 38,
+          "isDefault": false
+        },
+        {
+          "name": "isAvailable",
+          "line": 41,
+          "isDefault": false
+        },
+        {
+          "name": "invoke",
+          "line": 51,
+          "isDefault": false
+        },
+        {
+          "name": "CodexProviderAdapter",
+          "line": 16,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "isAvailable",
+          "callee": "run",
+          "lineNumber": 43
+        },
+        {
+          "caller": "invoke",
+          "callee": "CliProviderRunner",
+          "lineNumber": 55
+        },
+        {
+          "caller": "invoke",
+          "callee": "run",
+          "lineNumber": 55
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 4,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/ai/provider/builtin/cursor_agent.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 58,
+      "nonEmptyLines": 49,
+      "functions": [
+        {
+          "name": "CursorAgentProviderAdapter",
+          "startLine": 18,
+          "endLine": 19,
+          "params": [
+            "config"
+          ]
+        },
+        {
+          "name": "descriptor",
+          "startLine": 39,
+          "endLine": 39,
+          "params": []
+        },
+        {
+          "name": "isAvailable",
+          "startLine": 42,
+          "endLine": 42,
+          "params": []
+        },
+        {
+          "name": "invoke",
+          "startLine": 52,
+          "endLine": 55,
+          "params": [
+            "request",
+            "timeout"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "CursorAgentProviderAdapter",
+          "startLine": 17,
+          "endLine": 58,
+          "methods": [
+            "CursorAgentProviderAdapter",
+            "descriptor",
+            "isAvailable",
+            "invoke"
+          ],
+          "properties": [
+            "config"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "CursorAgentProviderAdapter",
+          "line": 18,
+          "isDefault": false
+        },
+        {
+          "name": "descriptor",
+          "line": 39,
+          "isDefault": false
+        },
+        {
+          "name": "isAvailable",
+          "line": 42,
+          "isDefault": false
+        },
+        {
+          "name": "invoke",
+          "line": 52,
+          "isDefault": false
+        },
+        {
+          "name": "CursorAgentProviderAdapter",
+          "line": 17,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "isAvailable",
+          "callee": "run",
+          "lineNumber": 44
+        },
+        {
+          "caller": "invoke",
+          "callee": "CliProviderRunner",
+          "lineNumber": 56
+        },
+        {
+          "caller": "invoke",
+          "callee": "run",
+          "lineNumber": 56
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 4,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/ai/provider/builtin/custom.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 46,
+      "nonEmptyLines": 39,
+      "functions": [
+        {
+          "name": "CustomProviderAdapter",
+          "startLine": 15,
+          "endLine": 15,
+          "params": [
+            "config"
+          ]
+        },
+        {
+          "name": "descriptor",
+          "startLine": 20,
+          "endLine": 20,
+          "params": []
+        },
+        {
+          "name": "isAvailable",
+          "startLine": 28,
+          "endLine": 28,
+          "params": []
+        },
+        {
+          "name": "invoke",
+          "startLine": 40,
+          "endLine": 43,
+          "params": [
+            "request",
+            "timeout"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "CustomProviderAdapter",
+          "startLine": 14,
+          "endLine": 46,
+          "methods": [
+            "CustomProviderAdapter",
+            "descriptor",
+            "isAvailable",
+            "invoke"
+          ],
+          "properties": [
+            "config"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "CustomProviderAdapter",
+          "line": 15,
+          "isDefault": false
+        },
+        {
+          "name": "descriptor",
+          "line": 20,
+          "isDefault": false
+        },
+        {
+          "name": "isAvailable",
+          "line": 28,
+          "isDefault": false
+        },
+        {
+          "name": "invoke",
+          "line": 40,
+          "isDefault": false
+        },
+        {
+          "name": "CustomProviderAdapter",
+          "line": 14,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "descriptor",
+          "callee": "AiProviderDescriptor",
+          "lineNumber": 20
+        },
+        {
+          "caller": "isAvailable",
+          "callee": "run",
+          "lineNumber": 30
+        },
+        {
+          "caller": "invoke",
+          "callee": "CliProviderRunner",
+          "lineNumber": 44
+        },
+        {
+          "caller": "invoke",
+          "callee": "run",
+          "lineNumber": 44
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 4,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/ai/provider/builtin/gemini.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 60,
+      "nonEmptyLines": 51,
+      "functions": [
+        {
+          "name": "GeminiProviderAdapter",
+          "startLine": 19,
+          "endLine": 20,
+          "params": [
+            "config"
+          ]
+        },
+        {
+          "name": "descriptor",
+          "startLine": 41,
+          "endLine": 41,
+          "params": []
+        },
+        {
+          "name": "isAvailable",
+          "startLine": 44,
+          "endLine": 44,
+          "params": []
+        },
+        {
+          "name": "invoke",
+          "startLine": 54,
+          "endLine": 57,
+          "params": [
+            "request",
+            "timeout"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "GeminiProviderAdapter",
+          "startLine": 18,
+          "endLine": 60,
+          "methods": [
+            "GeminiProviderAdapter",
+            "descriptor",
+            "isAvailable",
+            "invoke"
+          ],
+          "properties": [
+            "config"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "GeminiProviderAdapter",
+          "line": 19,
+          "isDefault": false
+        },
+        {
+          "name": "descriptor",
+          "line": 41,
+          "isDefault": false
+        },
+        {
+          "name": "isAvailable",
+          "line": 44,
+          "isDefault": false
+        },
+        {
+          "name": "invoke",
+          "line": 54,
+          "isDefault": false
+        },
+        {
+          "name": "GeminiProviderAdapter",
+          "line": 18,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "isAvailable",
+          "callee": "run",
+          "lineNumber": 46
+        },
+        {
+          "caller": "invoke",
+          "callee": "CliProviderRunner",
+          "lineNumber": 58
+        },
+        {
+          "caller": "invoke",
+          "callee": "run",
+          "lineNumber": 58
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 4,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/ai/provider/builtin/mock.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 141,
+      "nonEmptyLines": 128,
+      "functions": [
+        {
+          "name": "MockAiProvider",
+          "startLine": 19,
+          "endLine": 22,
+          "params": [
+            "brickRoot",
+            "mode"
+          ]
+        },
+        {
+          "name": "descriptor",
+          "startLine": 28,
+          "endLine": 28,
+          "params": []
+        },
+        {
+          "name": "isAvailable",
+          "startLine": 36,
+          "endLine": 36,
+          "params": []
+        },
+        {
+          "name": "invoke",
+          "startLine": 39,
+          "endLine": 42,
+          "params": [
+            "request",
+            "timeout"
+          ]
+        },
+        {
+          "name": "_loadFixtures",
+          "startLine": 84,
+          "endLine": 84,
+          "params": []
+        },
+        {
+          "name": "_extractTagId",
+          "startLine": 121,
+          "endLine": 121,
+          "params": [
+            "envelopeXml"
+          ]
+        },
+        {
+          "name": "_extractPrompt",
+          "startLine": 129,
+          "endLine": 129,
+          "params": [
+            "envelopeXml"
+          ]
+        },
+        {
+          "name": "_Fixture",
+          "startLine": 137,
+          "endLine": 137,
+          "params": [
+            "output",
+            "tagId",
+            "match"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "MockMode",
+          "startLine": 13,
+          "endLine": 13,
+          "methods": [],
+          "properties": [
+            "strict",
+            "lenient"
+          ]
+        },
+        {
+          "name": "MockAiProvider",
+          "startLine": 18,
+          "endLine": 134,
+          "methods": [
+            "MockAiProvider",
+            "descriptor",
+            "isAvailable",
+            "invoke",
+            "_loadFixtures",
+            "_extractTagId",
+            "_extractPrompt"
+          ],
+          "properties": [
+            "brickRoot",
+            "mode"
+          ]
+        },
+        {
+          "name": "_Fixture",
+          "startLine": 136,
+          "endLine": 141,
+          "methods": [
+            "_Fixture"
+          ],
+          "properties": [
+            "tagId",
+            "match",
+            "output"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "MockMode",
+          "line": 13,
+          "isDefault": false
+        },
+        {
+          "name": "MockAiProvider",
+          "line": 19,
+          "isDefault": false
+        },
+        {
+          "name": "descriptor",
+          "line": 28,
+          "isDefault": false
+        },
+        {
+          "name": "isAvailable",
+          "line": 36,
+          "isDefault": false
+        },
+        {
+          "name": "invoke",
+          "line": 39,
+          "isDefault": false
+        },
+        {
+          "name": "MockAiProvider",
+          "line": 18,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "descriptor",
+          "callee": "AiProviderDescriptor",
+          "lineNumber": 28
+        },
+        {
+          "caller": "invoke",
+          "callee": "_loadFixtures",
+          "lineNumber": 43
+        },
+        {
+          "caller": "invoke",
+          "callee": "Stopwatch",
+          "lineNumber": 44
+        },
+        {
+          "caller": "invoke",
+          "callee": "_extractTagId",
+          "lineNumber": 45
+        },
+        {
+          "caller": "invoke",
+          "callee": "_extractPrompt",
+          "lineNumber": 46
+        },
+        {
+          "caller": "invoke",
+          "callee": "contains",
+          "lineNumber": 56
+        },
+        {
+          "caller": "invoke",
+          "callee": "stop",
+          "lineNumber": 62
+        },
+        {
+          "caller": "invoke",
+          "callee": "AiInvocationResult",
+          "lineNumber": 64
+        },
+        {
+          "caller": "invoke",
+          "callee": "AiException",
+          "lineNumber": 71
+        },
+        {
+          "caller": "invoke",
+          "callee": "AiInvocationResult",
+          "lineNumber": 77
+        },
+        {
+          "caller": "_loadFixtures",
+          "callee": "File",
+          "lineNumber": 85
+        },
+        {
+          "caller": "_loadFixtures",
+          "callee": "join",
+          "lineNumber": 85
+        },
+        {
+          "caller": "_loadFixtures",
+          "callee": "existsSync",
+          "lineNumber": 86
+        },
+        {
+          "caller": "_loadFixtures",
+          "callee": "AiException",
+          "lineNumber": 88
+        },
+        {
+          "caller": "_loadFixtures",
+          "callee": "readAsString",
+          "lineNumber": 94
+        },
+        {
+          "caller": "_loadFixtures",
+          "callee": "loadYaml",
+          "lineNumber": 95
+        },
+        {
+          "caller": "_loadFixtures",
+          "callee": "AiException",
+          "lineNumber": 97
+        },
+        {
+          "caller": "_loadFixtures",
+          "callee": "AiException",
+          "lineNumber": 103
+        },
+        {
+          "caller": "_loadFixtures",
+          "callee": "AiException",
+          "lineNumber": 109
+        },
+        {
+          "caller": "_loadFixtures",
+          "callee": "_Fixture",
+          "lineNumber": 113
+        },
+        {
+          "caller": "_loadFixtures",
+          "callee": "toList",
+          "lineNumber": 118
+        },
+        {
+          "caller": "_extractTagId",
+          "callee": "RegExp",
+          "lineNumber": 124
+        },
+        {
+          "caller": "_extractTagId",
+          "callee": "firstMatch",
+          "lineNumber": 125
+        },
+        {
+          "caller": "_extractPrompt",
+          "callee": "RegExp",
+          "lineNumber": 130
+        },
+        {
+          "caller": "_extractPrompt",
+          "callee": "firstMatch",
+          "lineNumber": 131
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 6,
+        "functionCount": 8,
+        "classCount": 3
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/ai/provider/builtin/ollama.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 62,
+      "nonEmptyLines": 53,
+      "functions": [
+        {
+          "name": "OllamaProviderAdapter",
+          "startLine": 22,
+          "endLine": 23,
+          "params": [
+            "config"
+          ]
+        },
+        {
+          "name": "descriptor",
+          "startLine": 43,
+          "endLine": 43,
+          "params": []
+        },
+        {
+          "name": "isAvailable",
+          "startLine": 46,
+          "endLine": 46,
+          "params": []
+        },
+        {
+          "name": "invoke",
+          "startLine": 56,
+          "endLine": 59,
+          "params": [
+            "request",
+            "timeout"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "OllamaProviderAdapter",
+          "startLine": 21,
+          "endLine": 62,
+          "methods": [
+            "OllamaProviderAdapter",
+            "descriptor",
+            "isAvailable",
+            "invoke"
+          ],
+          "properties": [
+            "config"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "OllamaProviderAdapter",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "descriptor",
+          "line": 43,
+          "isDefault": false
+        },
+        {
+          "name": "isAvailable",
+          "line": 46,
+          "isDefault": false
+        },
+        {
+          "name": "invoke",
+          "line": 56,
+          "isDefault": false
+        },
+        {
+          "name": "OllamaProviderAdapter",
+          "line": 21,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "isAvailable",
+          "callee": "run",
+          "lineNumber": 48
+        },
+        {
+          "caller": "invoke",
+          "callee": "CliProviderRunner",
+          "lineNumber": 60
+        },
+        {
+          "caller": "invoke",
+          "callee": "run",
+          "lineNumber": 60
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 4,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/ai/provider/config_yaml.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 206,
+      "nonEmptyLines": 189,
+      "functions": [
+        {
+          "name": "_parsePassMode",
+          "startLine": 12,
+          "endLine": 12,
+          "params": [
+            "raw",
+            "fieldName"
+          ]
+        },
+        {
+          "name": "ProviderConfig",
+          "startLine": 29,
+          "endLine": 36,
+          "params": [
+            "id",
+            "cmd",
+            "passPrompt",
+            "timeout",
+            "passSystem",
+            "notes"
+          ]
+        },
+        {
+          "name": "toYamlMap",
+          "startLine": 45,
+          "endLine": 45,
+          "params": []
+        },
+        {
+          "name": "_modeToYaml",
+          "startLine": 53,
+          "endLine": 53,
+          "params": [
+            "m"
+          ]
+        },
+        {
+          "name": "ProvidersYaml",
+          "startLine": 57,
+          "endLine": 60,
+          "params": [
+            "defaultProvider",
+            "providers"
+          ]
+        },
+        {
+          "name": "defaultPath",
+          "startLine": 65,
+          "endLine": 65,
+          "params": []
+        },
+        {
+          "name": "load",
+          "startLine": 72,
+          "endLine": 72,
+          "params": [
+            "path"
+          ]
+        },
+        {
+          "name": "save",
+          "startLine": 116,
+          "endLine": 116,
+          "params": [
+            "path"
+          ]
+        },
+        {
+          "name": "_quoteList",
+          "startLine": 140,
+          "endLine": 140,
+          "params": [
+            "items"
+          ]
+        },
+        {
+          "name": "_quoteScalar",
+          "startLine": 143,
+          "endLine": 143,
+          "params": [
+            "s"
+          ]
+        },
+        {
+          "name": "_parseProvider",
+          "startLine": 153,
+          "endLine": 153,
+          "params": [
+            "id",
+            "node"
+          ]
+        },
+        {
+          "name": "_parseDuration",
+          "startLine": 185,
+          "endLine": 185,
+          "params": [
+            "raw",
+            "providerId"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "PassMode",
+          "startLine": 10,
+          "endLine": 10,
+          "methods": [],
+          "properties": [
+            "stdin",
+            "tmpfile",
+            "arg"
+          ]
+        },
+        {
+          "name": "ProviderConfig",
+          "startLine": 28,
+          "endLine": 54,
+          "methods": [
+            "ProviderConfig",
+            "toYamlMap",
+            "_modeToYaml"
+          ],
+          "properties": [
+            "id",
+            "cmd",
+            "passPrompt",
+            "passSystem",
+            "timeout",
+            "notes"
+          ]
+        },
+        {
+          "name": "ProvidersYaml",
+          "startLine": 56,
+          "endLine": 206,
+          "methods": [
+            "ProvidersYaml",
+            "defaultPath",
+            "load",
+            "save",
+            "_quoteList",
+            "_quoteScalar",
+            "_parseProvider",
+            "_parseDuration"
+          ],
+          "properties": [
+            "defaultProvider",
+            "providers"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "PassMode",
+          "line": 10,
+          "isDefault": false
+        },
+        {
+          "name": "ProviderConfig",
+          "line": 29,
+          "isDefault": false
+        },
+        {
+          "name": "toYamlMap",
+          "line": 45,
+          "isDefault": false
+        },
+        {
+          "name": "ProviderConfig",
+          "line": 28,
+          "isDefault": false
+        },
+        {
+          "name": "ProvidersYaml",
+          "line": 57,
+          "isDefault": false
+        },
+        {
+          "name": "defaultPath",
+          "line": 65,
+          "isDefault": false
+        },
+        {
+          "name": "load",
+          "line": 72,
+          "isDefault": false
+        },
+        {
+          "name": "save",
+          "line": 116,
+          "isDefault": false
+        },
+        {
+          "name": "ProvidersYaml",
+          "line": 56,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "_parsePassMode",
+          "callee": "AiException",
+          "lineNumber": 21
+        },
+        {
+          "caller": "toYamlMap",
+          "callee": "_modeToYaml",
+          "lineNumber": 47
+        },
+        {
+          "caller": "defaultPath",
+          "callee": "join",
+          "lineNumber": 69
+        },
+        {
+          "caller": "load",
+          "callee": "File",
+          "lineNumber": 73
+        },
+        {
+          "caller": "load",
+          "callee": "defaultPath",
+          "lineNumber": 73
+        },
+        {
+          "caller": "load",
+          "callee": "existsSync",
+          "lineNumber": 74
+        },
+        {
+          "caller": "load",
+          "callee": "readAsString",
+          "lineNumber": 75
+        },
+        {
+          "caller": "load",
+          "callee": "loadYaml",
+          "lineNumber": 76
+        },
+        {
+          "caller": "load",
+          "callee": "AiException",
+          "lineNumber": 78
+        },
+        {
+          "caller": "load",
+          "callee": "AiException",
+          "lineNumber": 84
+        },
+        {
+          "caller": "load",
+          "callee": "AiException",
+          "lineNumber": 90
+        },
+        {
+          "caller": "load",
+          "callee": "forEach",
+          "lineNumber": 95
+        },
+        {
+          "caller": "load",
+          "callee": "toString",
+          "lineNumber": 96
+        },
+        {
+          "caller": "load",
+          "callee": "AiException",
+          "lineNumber": 98
+        },
+        {
+          "caller": "load",
+          "callee": "_parseProvider",
+          "lineNumber": 102
+        },
+        {
+          "caller": "load",
+          "callee": "containsKey",
+          "lineNumber": 104
+        },
+        {
+          "caller": "load",
+          "callee": "AiException",
+          "lineNumber": 105
+        },
+        {
+          "caller": "load",
+          "callee": "ProvidersYaml",
+          "lineNumber": 110
+        },
+        {
+          "caller": "save",
+          "callee": "File",
+          "lineNumber": 117
+        },
+        {
+          "caller": "save",
+          "callee": "defaultPath",
+          "lineNumber": 117
+        },
+        {
+          "caller": "save",
+          "callee": "create",
+          "lineNumber": 118
+        },
+        {
+          "caller": "save",
+          "callee": "StringBuffer",
+          "lineNumber": 119
+        },
+        {
+          "caller": "save",
+          "callee": "forEach",
+          "lineNumber": 122
+        },
+        {
+          "caller": "save",
+          "callee": "_quoteList",
+          "lineNumber": 125
+        },
+        {
+          "caller": "save",
+          "callee": "writeln",
+          "lineNumber": 128
+        },
+        {
+          "caller": "save",
+          "callee": "_quoteList",
+          "lineNumber": 128
+        },
+        {
+          "caller": "save",
+          "callee": "writeln",
+          "lineNumber": 130
+        },
+        {
+          "caller": "save",
+          "callee": "writeln",
+          "lineNumber": 132
+        },
+        {
+          "caller": "save",
+          "callee": "writeln",
+          "lineNumber": 134
+        },
+        {
+          "caller": "save",
+          "callee": "_quoteScalar",
+          "lineNumber": 134
+        },
+        {
+          "caller": "save",
+          "callee": "writeAsString",
+          "lineNumber": 137
+        },
+        {
+          "caller": "save",
+          "callee": "toString",
+          "lineNumber": 137
+        },
+        {
+          "caller": "_quoteList",
+          "callee": "map",
+          "lineNumber": 141
+        },
+        {
+          "caller": "_quoteList",
+          "callee": "join",
+          "lineNumber": 141
+        },
+        {
+          "caller": "_quoteScalar",
+          "callee": "contains",
+          "lineNumber": 144
+        },
+        {
+          "caller": "_quoteScalar",
+          "callee": "RegExp",
+          "lineNumber": 144
+        },
+        {
+          "caller": "_quoteScalar",
+          "callee": "startsWith",
+          "lineNumber": 145
+        },
+        {
+          "caller": "_quoteScalar",
+          "callee": "contains",
+          "lineNumber": 146
+        },
+        {
+          "caller": "_quoteScalar",
+          "callee": "replaceAll",
+          "lineNumber": 147
+        },
+        {
+          "caller": "_quoteScalar",
+          "callee": "replaceAll",
+          "lineNumber": 147
+        },
+        {
+          "caller": "_parseProvider",
+          "callee": "AiException",
+          "lineNumber": 156
+        },
+        {
+          "caller": "_parseProvider",
+          "callee": "map",
+          "lineNumber": 160
+        },
+        {
+          "caller": "_parseProvider",
+          "callee": "toString",
+          "lineNumber": 160
+        },
+        {
+          "caller": "_parseProvider",
+          "callee": "toList",
+          "lineNumber": 160
+        },
+        {
+          "caller": "_parseProvider",
+          "callee": "_parsePassMode",
+          "lineNumber": 161
+        },
+        {
+          "caller": "_parseProvider",
+          "callee": "map",
+          "lineNumber": 169
+        },
+        {
+          "caller": "_parseProvider",
+          "callee": "toString",
+          "lineNumber": 169
+        },
+        {
+          "caller": "_parseProvider",
+          "callee": "toList",
+          "lineNumber": 169
+        },
+        {
+          "caller": "_parseProvider",
+          "callee": "_parseDuration",
+          "lineNumber": 171
+        },
+        {
+          "caller": "_parseProvider",
+          "callee": "ProviderConfig",
+          "lineNumber": 175
+        },
+        {
+          "caller": "_parseDuration",
+          "callee": "RegExp",
+          "lineNumber": 186
+        },
+        {
+          "caller": "_parseDuration",
+          "callee": "firstMatch",
+          "lineNumber": 186
+        },
+        {
+          "caller": "_parseDuration",
+          "callee": "AiException",
+          "lineNumber": 188
+        },
+        {
+          "caller": "_parseDuration",
+          "callee": "parse",
+          "lineNumber": 193
+        },
+        {
+          "caller": "_parseDuration",
+          "callee": "group",
+          "lineNumber": 193
+        },
+        {
+          "caller": "_parseDuration",
+          "callee": "group",
+          "lineNumber": 194
+        },
+        {
+          "caller": "_parseDuration",
+          "callee": "Duration",
+          "lineNumber": 197
+        },
+        {
+          "caller": "_parseDuration",
+          "callee": "Duration",
+          "lineNumber": 199
+        },
+        {
+          "caller": "_parseDuration",
+          "callee": "Duration",
+          "lineNumber": 201
+        },
+        {
+          "caller": "_parseDuration",
+          "callee": "Duration",
+          "lineNumber": 203
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 9,
+        "functionCount": 12,
+        "classCount": 3
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/ai/provider/descriptor.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 25,
+      "nonEmptyLines": 20,
+      "classes": [
+        {
+          "name": "AiProviderDescriptor",
+          "startLine": 5,
+          "endLine": 25,
+          "methods": [],
+          "properties": [
+            "id",
+            "displayName",
+            "requiredCommand",
+            "helpUrl",
+            "notes"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "AiProviderDescriptor",
+          "line": 5,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/ai/provider/interactive_recovery.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 50,
+      "nonEmptyLines": 45,
+      "functions": [
+        {
+          "name": "recoverFromProviderFailure",
+          "startLine": 15,
+          "endLine": 19,
+          "params": [
+            "logger",
+            "cause",
+            "configPath"
+          ]
+        },
+        {
+          "name": "_openEditor",
+          "startLine": 35,
+          "endLine": 35,
+          "params": [
+            "path",
+            "logger",
+            "i18n"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "RecoveryDecision",
+          "startLine": 11,
+          "endLine": 11,
+          "methods": [],
+          "properties": [
+            "editAndRetry",
+            "abort"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "RecoveryDecision",
+          "line": 11,
+          "isDefault": false
+        },
+        {
+          "name": "recoverFromProviderFailure",
+          "line": 15,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "recoverFromProviderFailure",
+          "callee": "fromEnv",
+          "lineNumber": 20
+        },
+        {
+          "caller": "recoverFromProviderFailure",
+          "callee": "tr",
+          "lineNumber": 22
+        },
+        {
+          "caller": "recoverFromProviderFailure",
+          "callee": "tr",
+          "lineNumber": 24
+        },
+        {
+          "caller": "recoverFromProviderFailure",
+          "callee": "tr",
+          "lineNumber": 25
+        },
+        {
+          "caller": "recoverFromProviderFailure",
+          "callee": "chooseOne",
+          "lineNumber": 26
+        },
+        {
+          "caller": "recoverFromProviderFailure",
+          "callee": "tr",
+          "lineNumber": 27
+        },
+        {
+          "caller": "recoverFromProviderFailure",
+          "callee": "_openEditor",
+          "lineNumber": 31
+        },
+        {
+          "caller": "recoverFromProviderFailure",
+          "callee": "defaultPath",
+          "lineNumber": 31
+        },
+        {
+          "caller": "_openEditor",
+          "callee": "info",
+          "lineNumber": 39
+        },
+        {
+          "caller": "_openEditor",
+          "callee": "tr",
+          "lineNumber": 39
+        },
+        {
+          "caller": "_openEditor",
+          "callee": "run",
+          "lineNumber": 41
+        },
+        {
+          "caller": "_openEditor",
+          "callee": "warn",
+          "lineNumber": 43
+        },
+        {
+          "caller": "_openEditor",
+          "callee": "tr",
+          "lineNumber": 44
+        },
+        {
+          "caller": "_openEditor",
+          "callee": "warn",
+          "lineNumber": 48
+        },
+        {
+          "caller": "_openEditor",
+          "callee": "tr",
+          "lineNumber": 48
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 2,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/ai/provider/interactive_setup.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 149,
+      "nonEmptyLines": 138,
+      "functions": [
+        {
+          "name": "runInteractiveSetup",
+          "startLine": 19,
+          "endLine": 22,
+          "params": [
+            "logger",
+            "configPath"
+          ]
+        },
+        {
+          "name": "_customWizard",
+          "startLine": 78,
+          "endLine": 78,
+          "params": [
+            "logger"
+          ]
+        },
+        {
+          "name": "_defaultConfigFor",
+          "startLine": 111,
+          "endLine": 111,
+          "params": [
+            "id"
+          ]
+        },
+        {
+          "name": "_parseDurationOrDefault",
+          "startLine": 124,
+          "endLine": 124,
+          "params": [
+            "raw"
+          ]
+        },
+        {
+          "name": "_isOnPath",
+          "startLine": 140,
+          "endLine": 140,
+          "params": [
+            "cmd"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "SetupOutcome",
+          "startLine": 11,
+          "endLine": 15,
+          "methods": [],
+          "properties": [
+            "config",
+            "providerId"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "SetupOutcome",
+          "line": 11,
+          "isDefault": false
+        },
+        {
+          "name": "runInteractiveSetup",
+          "line": 19,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "runInteractiveSetup",
+          "callee": "fromEnv",
+          "lineNumber": 23
+        },
+        {
+          "caller": "runInteractiveSetup",
+          "callee": "tr",
+          "lineNumber": 25
+        },
+        {
+          "caller": "runInteractiveSetup",
+          "callee": "tr",
+          "lineNumber": 26
+        },
+        {
+          "caller": "runInteractiveSetup",
+          "callee": "_isOnPath",
+          "lineNumber": 29
+        },
+        {
+          "caller": "runInteractiveSetup",
+          "callee": "add",
+          "lineNumber": 30
+        },
+        {
+          "caller": "runInteractiveSetup",
+          "callee": "warn",
+          "lineNumber": 34
+        },
+        {
+          "caller": "runInteractiveSetup",
+          "callee": "tr",
+          "lineNumber": 34
+        },
+        {
+          "caller": "runInteractiveSetup",
+          "callee": "info",
+          "lineNumber": 36
+        },
+        {
+          "caller": "runInteractiveSetup",
+          "callee": "tr",
+          "lineNumber": 36
+        },
+        {
+          "caller": "runInteractiveSetup",
+          "callee": "join",
+          "lineNumber": 36
+        },
+        {
+          "caller": "runInteractiveSetup",
+          "callee": "tr",
+          "lineNumber": 39
+        },
+        {
+          "caller": "runInteractiveSetup",
+          "callee": "tr",
+          "lineNumber": 40
+        },
+        {
+          "caller": "runInteractiveSetup",
+          "callee": "chooseOne",
+          "lineNumber": 46
+        },
+        {
+          "caller": "runInteractiveSetup",
+          "callee": "tr",
+          "lineNumber": 47
+        },
+        {
+          "caller": "runInteractiveSetup",
+          "callee": "_customWizard",
+          "lineNumber": 55
+        },
+        {
+          "caller": "runInteractiveSetup",
+          "callee": "_defaultConfigFor",
+          "lineNumber": 61
+        },
+        {
+          "caller": "runInteractiveSetup",
+          "callee": "ProvidersYaml",
+          "lineNumber": 64
+        },
+        {
+          "caller": "runInteractiveSetup",
+          "callee": "save",
+          "lineNumber": 68
+        },
+        {
+          "caller": "runInteractiveSetup",
+          "callee": "info",
+          "lineNumber": 69
+        },
+        {
+          "caller": "runInteractiveSetup",
+          "callee": "tr",
+          "lineNumber": 70
+        },
+        {
+          "caller": "runInteractiveSetup",
+          "callee": "defaultPath",
+          "lineNumber": 72
+        },
+        {
+          "caller": "runInteractiveSetup",
+          "callee": "SetupOutcome",
+          "lineNumber": 75
+        },
+        {
+          "caller": "_customWizard",
+          "callee": "prompt",
+          "lineNumber": 79
+        },
+        {
+          "caller": "_customWizard",
+          "callee": "trim",
+          "lineNumber": 79
+        },
+        {
+          "caller": "_customWizard",
+          "callee": "prompt",
+          "lineNumber": 82
+        },
+        {
+          "caller": "_customWizard",
+          "callee": "trim",
+          "lineNumber": 83
+        },
+        {
+          "caller": "_customWizard",
+          "callee": "split",
+          "lineNumber": 85
+        },
+        {
+          "caller": "_customWizard",
+          "callee": "RegExp",
+          "lineNumber": 85
+        },
+        {
+          "caller": "_customWizard",
+          "callee": "chooseOne",
+          "lineNumber": 86
+        },
+        {
+          "caller": "_customWizard",
+          "callee": "firstWhere",
+          "lineNumber": 90
+        },
+        {
+          "caller": "_customWizard",
+          "callee": "prompt",
+          "lineNumber": 92
+        },
+        {
+          "caller": "_customWizard",
+          "callee": "trim",
+          "lineNumber": 93
+        },
+        {
+          "caller": "_customWizard",
+          "callee": "split",
+          "lineNumber": 96
+        },
+        {
+          "caller": "_customWizard",
+          "callee": "RegExp",
+          "lineNumber": 96
+        },
+        {
+          "caller": "_customWizard",
+          "callee": "prompt",
+          "lineNumber": 97
+        },
+        {
+          "caller": "_customWizard",
+          "callee": "trim",
+          "lineNumber": 97
+        },
+        {
+          "caller": "_customWizard",
+          "callee": "Duration",
+          "lineNumber": 99
+        },
+        {
+          "caller": "_customWizard",
+          "callee": "_parseDurationOrDefault",
+          "lineNumber": 100
+        },
+        {
+          "caller": "_customWizard",
+          "callee": "ProviderConfig",
+          "lineNumber": 101
+        },
+        {
+          "caller": "_customWizard",
+          "callee": "now",
+          "lineNumber": 107
+        },
+        {
+          "caller": "_customWizard",
+          "callee": "toIso8601String",
+          "lineNumber": 107
+        },
+        {
+          "caller": "_defaultConfigFor",
+          "callee": "defaultConfigFor",
+          "lineNumber": 112
+        },
+        {
+          "caller": "_defaultConfigFor",
+          "callee": "ProviderConfig",
+          "lineNumber": 115
+        },
+        {
+          "caller": "_defaultConfigFor",
+          "callee": "Duration",
+          "lineNumber": 119
+        },
+        {
+          "caller": "_parseDurationOrDefault",
+          "callee": "RegExp",
+          "lineNumber": 125
+        },
+        {
+          "caller": "_parseDurationOrDefault",
+          "callee": "firstMatch",
+          "lineNumber": 125
+        },
+        {
+          "caller": "_parseDurationOrDefault",
+          "callee": "Duration",
+          "lineNumber": 126
+        },
+        {
+          "caller": "_parseDurationOrDefault",
+          "callee": "parse",
+          "lineNumber": 127
+        },
+        {
+          "caller": "_parseDurationOrDefault",
+          "callee": "group",
+          "lineNumber": 127
+        },
+        {
+          "caller": "_parseDurationOrDefault",
+          "callee": "group",
+          "lineNumber": 128
+        },
+        {
+          "caller": "_parseDurationOrDefault",
+          "callee": "Duration",
+          "lineNumber": 130
+        },
+        {
+          "caller": "_parseDurationOrDefault",
+          "callee": "Duration",
+          "lineNumber": 132
+        },
+        {
+          "caller": "_parseDurationOrDefault",
+          "callee": "Duration",
+          "lineNumber": 135
+        },
+        {
+          "caller": "_parseDurationOrDefault",
+          "callee": "Duration",
+          "lineNumber": 137
+        },
+        {
+          "caller": "_isOnPath",
+          "callee": "run",
+          "lineNumber": 144
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 5,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/ai/provider/invocation.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 35,
+      "nonEmptyLines": 30,
+      "classes": [
+        {
+          "name": "AiInvocation",
+          "startLine": 4,
+          "endLine": 20,
+          "methods": [],
+          "properties": [
+            "systemPrompt",
+            "userEnvelope",
+            "modelOverride",
+            "temperature",
+            "seed"
+          ]
+        },
+        {
+          "name": "AiInvocationResult",
+          "startLine": 23,
+          "endLine": 35,
+          "methods": [],
+          "properties": [
+            "stdout",
+            "duration",
+            "stderrPreview",
+            "modelReported"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "AiInvocation",
+          "line": 4,
+          "isDefault": false
+        },
+        {
+          "name": "AiInvocationResult",
+          "line": 23,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 0,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/ai/provider/registry.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 70,
+      "nonEmptyLines": 66,
+      "functions": [
+        {
+          "name": "defaultConfigFor",
+          "startLine": 28,
+          "endLine": 28,
+          "params": [
+            "id"
+          ]
+        },
+        {
+          "name": "buildAdapter",
+          "startLine": 49,
+          "endLine": 49,
+          "params": [
+            "config"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "defaultConfigFor",
+          "line": 28,
+          "isDefault": false
+        },
+        {
+          "name": "buildAdapter",
+          "line": 49,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "buildAdapter",
+          "callee": "ClaudeProviderAdapter",
+          "lineNumber": 52
+        },
+        {
+          "caller": "buildAdapter",
+          "callee": "GeminiProviderAdapter",
+          "lineNumber": 54
+        },
+        {
+          "caller": "buildAdapter",
+          "callee": "CodexProviderAdapter",
+          "lineNumber": 56
+        },
+        {
+          "caller": "buildAdapter",
+          "callee": "CursorAgentProviderAdapter",
+          "lineNumber": 58
+        },
+        {
+          "caller": "buildAdapter",
+          "callee": "AiderProviderAdapter",
+          "lineNumber": 60
+        },
+        {
+          "caller": "buildAdapter",
+          "callee": "OllamaProviderAdapter",
+          "lineNumber": 62
+        },
+        {
+          "caller": "buildAdapter",
+          "callee": "StateError",
+          "lineNumber": 64
+        },
+        {
+          "caller": "buildAdapter",
+          "callee": "CustomProviderAdapter",
+          "lineNumber": 68
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/ai/system_prompt.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 52,
+      "nonEmptyLines": 47,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/ai/system_prompt.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 37,
+      "nonEmptyLines": 33,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 0
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/ai/validation/expect.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 43,
+      "nonEmptyLines": 42,
+      "functions": [
+        {
+          "name": "expectedShapeFor",
+          "startLine": 5,
+          "endLine": 5,
+          "params": [
+            "expect",
+            "caseHint"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "expectedShapeFor",
+          "line": 5,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "expectedShapeFor",
+          "callee": "startsWith",
+          "lineNumber": 36
+        },
+        {
+          "caller": "expectedShapeFor",
+          "callee": "substring",
+          "lineNumber": 37
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/ai/validation/post_processors.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 42,
+      "nonEmptyLines": 38,
+      "functions": [
+        {
+          "name": "stripFences",
+          "startLine": 8,
+          "endLine": 8,
+          "params": [
+            "s"
+          ]
+        },
+        {
+          "name": "collapseWhitespace",
+          "startLine": 18,
+          "endLine": 18,
+          "params": [
+            "s"
+          ]
+        },
+        {
+          "name": "applyCase",
+          "startLine": 22,
+          "endLine": 22,
+          "params": [
+            "input",
+            "caseName"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "stripFences",
+          "line": 8,
+          "isDefault": false
+        },
+        {
+          "name": "collapseWhitespace",
+          "line": 18,
+          "isDefault": false
+        },
+        {
+          "name": "applyCase",
+          "line": 22,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "stripFences",
+          "callee": "trim",
+          "lineNumber": 9
+        },
+        {
+          "caller": "stripFences",
+          "callee": "RegExp",
+          "lineNumber": 10
+        },
+        {
+          "caller": "stripFences",
+          "callee": "firstMatch",
+          "lineNumber": 11
+        },
+        {
+          "caller": "stripFences",
+          "callee": "endsWith",
+          "lineNumber": 13
+        },
+        {
+          "caller": "stripFences",
+          "callee": "substring",
+          "lineNumber": 14
+        },
+        {
+          "caller": "stripFences",
+          "callee": "trimRight",
+          "lineNumber": 14
+        },
+        {
+          "caller": "collapseWhitespace",
+          "callee": "replaceAll",
+          "lineNumber": 19
+        },
+        {
+          "caller": "collapseWhitespace",
+          "callee": "RegExp",
+          "lineNumber": 19
+        },
+        {
+          "caller": "collapseWhitespace",
+          "callee": "trim",
+          "lineNumber": 19
+        },
+        {
+          "caller": "applyCase",
+          "callee": "ReCase",
+          "lineNumber": 23
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 3,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/ai/validation/validators.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 157,
+      "nonEmptyLines": 142,
+      "functions": [
+        {
+          "name": "ValidationResult.ok",
+          "startLine": 10,
+          "endLine": 10,
+          "params": [
+            "processed"
+          ]
+        },
+        {
+          "name": "ValidationResult.fail",
+          "startLine": 11,
+          "endLine": 11,
+          "params": [
+            "reason"
+          ]
+        },
+        {
+          "name": "ok",
+          "startLine": 20,
+          "endLine": 20,
+          "params": []
+        },
+        {
+          "name": "validateAiOutput",
+          "startLine": 25,
+          "endLine": 25,
+          "params": [
+            "output",
+            "filter"
+          ]
+        },
+        {
+          "name": "_validateExpect",
+          "startLine": 116,
+          "endLine": 116,
+          "params": [
+            "output",
+            "expect"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "ValidationResult",
+          "startLine": 9,
+          "endLine": 21,
+          "methods": [
+            "ValidationResult.ok",
+            "ValidationResult.fail",
+            "ok"
+          ],
+          "properties": [
+            "processed",
+            "reason"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "ValidationResult.ok",
+          "line": 10,
+          "isDefault": false
+        },
+        {
+          "name": "ValidationResult.fail",
+          "line": 11,
+          "isDefault": false
+        },
+        {
+          "name": "ok",
+          "line": 20,
+          "isDefault": false
+        },
+        {
+          "name": "ValidationResult",
+          "line": 9,
+          "isDefault": false
+        },
+        {
+          "name": "validateAiOutput",
+          "line": 25,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "validateAiOutput",
+          "callee": "split",
+          "lineNumber": 32
+        },
+        {
+          "caller": "validateAiOutput",
+          "callee": "fail",
+          "lineNumber": 34
+        },
+        {
+          "caller": "validateAiOutput",
+          "callee": "contains",
+          "lineNumber": 38
+        },
+        {
+          "caller": "validateAiOutput",
+          "callee": "fail",
+          "lineNumber": 39
+        },
+        {
+          "caller": "validateAiOutput",
+          "callee": "toSyntax",
+          "lineNumber": 40
+        },
+        {
+          "caller": "validateAiOutput",
+          "callee": "fail",
+          "lineNumber": 47
+        },
+        {
+          "caller": "validateAiOutput",
+          "callee": "fail",
+          "lineNumber": 53
+        },
+        {
+          "caller": "validateAiOutput",
+          "callee": "toRegExp",
+          "lineNumber": 60
+        },
+        {
+          "caller": "validateAiOutput",
+          "callee": "hasMatch",
+          "lineNumber": 60
+        },
+        {
+          "caller": "validateAiOutput",
+          "callee": "fail",
+          "lineNumber": 61
+        },
+        {
+          "caller": "validateAiOutput",
+          "callee": "toSyntax",
+          "lineNumber": 62
+        },
+        {
+          "caller": "validateAiOutput",
+          "callee": "RegExp",
+          "lineNumber": 65
+        },
+        {
+          "caller": "validateAiOutput",
+          "callee": "hasMatch",
+          "lineNumber": 65
+        },
+        {
+          "caller": "validateAiOutput",
+          "callee": "fail",
+          "lineNumber": 66
+        },
+        {
+          "caller": "validateAiOutput",
+          "callee": "map",
+          "lineNumber": 74
+        },
+        {
+          "caller": "validateAiOutput",
+          "callee": "toString",
+          "lineNumber": 74
+        },
+        {
+          "caller": "validateAiOutput",
+          "callee": "toSet",
+          "lineNumber": 74
+        },
+        {
+          "caller": "validateAiOutput",
+          "callee": "contains",
+          "lineNumber": 75
+        },
+        {
+          "caller": "validateAiOutput",
+          "callee": "fail",
+          "lineNumber": 76
+        },
+        {
+          "caller": "validateAiOutput",
+          "callee": "toRegExp",
+          "lineNumber": 84
+        },
+        {
+          "caller": "validateAiOutput",
+          "callee": "hasMatch",
+          "lineNumber": 84
+        },
+        {
+          "caller": "validateAiOutput",
+          "callee": "fail",
+          "lineNumber": 85
+        },
+        {
+          "caller": "validateAiOutput",
+          "callee": "toSyntax",
+          "lineNumber": 86
+        },
+        {
+          "caller": "validateAiOutput",
+          "callee": "RegExp",
+          "lineNumber": 89
+        },
+        {
+          "caller": "validateAiOutput",
+          "callee": "hasMatch",
+          "lineNumber": 89
+        },
+        {
+          "caller": "validateAiOutput",
+          "callee": "fail",
+          "lineNumber": 90
+        },
+        {
+          "caller": "validateAiOutput",
+          "callee": "map",
+          "lineNumber": 95
+        },
+        {
+          "caller": "validateAiOutput",
+          "callee": "toString",
+          "lineNumber": 95
+        },
+        {
+          "caller": "validateAiOutput",
+          "callee": "toList",
+          "lineNumber": 95
+        },
+        {
+          "caller": "validateAiOutput",
+          "callee": "firstWhere",
+          "lineNumber": 96
+        },
+        {
+          "caller": "validateAiOutput",
+          "callee": "fail",
+          "lineNumber": 101
+        },
+        {
+          "caller": "validateAiOutput",
+          "callee": "_validateExpect",
+          "lineNumber": 109
+        },
+        {
+          "caller": "validateAiOutput",
+          "callee": "ok",
+          "lineNumber": 113
+        },
+        {
+          "caller": "_validateExpect",
+          "callee": "RegExp",
+          "lineNumber": 119
+        },
+        {
+          "caller": "_validateExpect",
+          "callee": "hasMatch",
+          "lineNumber": 119
+        },
+        {
+          "caller": "_validateExpect",
+          "callee": "fail",
+          "lineNumber": 120
+        },
+        {
+          "caller": "_validateExpect",
+          "callee": "contains",
+          "lineNumber": 125
+        },
+        {
+          "caller": "_validateExpect",
+          "callee": "fail",
+          "lineNumber": 126
+        },
+        {
+          "caller": "_validateExpect",
+          "callee": "jsonDecode",
+          "lineNumber": 132
+        },
+        {
+          "caller": "_validateExpect",
+          "callee": "fail",
+          "lineNumber": 134
+        },
+        {
+          "caller": "_validateExpect",
+          "callee": "tryParse",
+          "lineNumber": 137
+        },
+        {
+          "caller": "_validateExpect",
+          "callee": "trim",
+          "lineNumber": 137
+        },
+        {
+          "caller": "_validateExpect",
+          "callee": "fail",
+          "lineNumber": 138
+        },
+        {
+          "caller": "_validateExpect",
+          "callee": "fail",
+          "lineNumber": 142
+        },
+        {
+          "caller": "_validateExpect",
+          "callee": "RegExp",
+          "lineNumber": 150
+        },
+        {
+          "caller": "_validateExpect",
+          "callee": "hasMatch",
+          "lineNumber": 150
+        },
+        {
+          "caller": "_validateExpect",
+          "callee": "fail",
+          "lineNumber": 151
+        },
+        {
+          "caller": "_validateExpect",
+          "callee": "ok",
+          "lineNumber": 156
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 5,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/annotations.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 34,
+      "nonEmptyLines": 29,
+      "classes": [
+        {
+          "name": "GenerateBefore",
+          "startLine": 5,
+          "endLine": 11,
+          "methods": [],
+          "properties": [
+            "id"
+          ]
+        },
+        {
+          "name": "GenerateAfter",
+          "startLine": 17,
+          "endLine": 23,
+          "methods": [],
+          "properties": [
+            "id"
+          ]
+        },
+        {
+          "name": "GenerationMerge",
+          "startLine": 28,
+          "endLine": 34,
+          "methods": [],
+          "properties": [
+            "id"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "GenerateBefore",
+          "line": 5,
+          "isDefault": false
+        },
+        {
+          "name": "GenerateAfter",
+          "line": 17,
+          "isDefault": false
+        },
+        {
+          "name": "GenerationMerge",
+          "line": 28,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 0,
+        "classCount": 3
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/brick_compatibility.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 12,
+      "nonEmptyLines": 10,
+      "functions": [
+        {
+          "name": "isBrickCompatibleWithMasonex",
+          "startLine": 5,
+          "endLine": 5,
+          "params": [
+            "brickYaml"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "isBrickCompatibleWithMasonex",
+          "line": 5,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "isBrickCompatibleWithMasonex",
+          "callee": "parse",
+          "lineNumber": 6
+        },
+        {
+          "caller": "isBrickCompatibleWithMasonex",
+          "callee": "parse",
+          "lineNumber": 7
+        },
+        {
+          "caller": "isBrickCompatibleWithMasonex",
+          "callee": "allows",
+          "lineNumber": 11
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "packages/masonex/lib/src/brick_yaml.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 363,
+      "nonEmptyLines": 311,
+      "functions": [
+        {
+          "name": "BrickYaml.fromJson",
+          "startLine": 29,
+          "endLine": 29,
+          "params": [
+            "json"
+          ]
+        },
+        {
+          "name": "toJson",
+          "startLine": 33,
+          "endLine": 33,
+          "params": []
+        },
+        {
+          "name": "copyWith",
+          "startLine": 84,
+          "endLine": 87,
+          "params": [
+            "path",
+            "inFileGenerations"
+          ]
+        },
+        {
+          "name": "hashCode",
+          "startLine": 108,
+          "endLine": 108,
+          "params": []
+        },
+        {
+          "name": "BrickVariableProperties.fromJson",
+          "startLine": 250,
+          "endLine": 250,
+          "params": [
+            "json"
+          ]
+        },
+        {
+          "name": "toJson",
+          "startLine": 254,
+          "endLine": 254,
+          "params": []
+        },
+        {
+          "name": "toJson",
+          "startLine": 293,
+          "endLine": 293,
+          "params": [
+            "value"
+          ]
+        },
+        {
+          "name": "fromJson",
+          "startLine": 298,
+          "endLine": 298,
+          "params": [
+            "value"
+          ]
+        },
+        {
+          "name": "BrickEnvironment.fromJson",
+          "startLine": 330,
+          "endLine": 330,
+          "params": [
+            "json"
+          ]
+        },
+        {
+          "name": "toJson",
+          "startLine": 341,
+          "endLine": 341,
+          "params": []
+        },
+        {
+          "name": "fromJson",
+          "startLine": 355,
+          "endLine": 355,
+          "params": [
+            "json"
+          ]
+        },
+        {
+          "name": "toJson",
+          "startLine": 360,
+          "endLine": 360,
+          "params": [
+            "environment"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "BrickYaml",
+          "startLine": 14,
+          "endLine": 109,
+          "methods": [
+            "BrickYaml.fromJson",
+            "toJson",
+            "copyWith",
+            "hashCode"
+          ],
+          "properties": [
+            "name",
+            "description",
+            "version",
+            "environment",
+            "repository",
+            "publishTo",
+            "vars",
+            "inFileGenerations",
+            "path"
+          ]
+        },
+        {
+          "name": "BrickVariableType",
+          "startLine": 112,
+          "endLine": 135,
+          "methods": [],
+          "properties": [
+            "array",
+            "number",
+            "string",
+            "boolean",
+            "enumeration",
+            "list"
+          ]
+        },
+        {
+          "name": "BrickVariableProperties",
+          "startLine": 142,
+          "endLine": 282,
+          "methods": [
+            "BrickVariableProperties.fromJson",
+            "toJson"
+          ],
+          "properties": [
+            "type",
+            "description",
+            "defaultValue",
+            "defaultValues",
+            "prompt",
+            "values",
+            "separator"
+          ]
+        },
+        {
+          "name": "VarsConverter",
+          "startLine": 287,
+          "endLine": 318,
+          "methods": [
+            "toJson",
+            "fromJson"
+          ],
+          "properties": []
+        },
+        {
+          "name": "BrickEnvironment",
+          "startLine": 325,
+          "endLine": 346,
+          "methods": [
+            "BrickEnvironment.fromJson",
+            "toJson"
+          ],
+          "properties": [
+            "masonex"
+          ]
+        },
+        {
+          "name": "BrickEnvironmentConverter",
+          "startLine": 349,
+          "endLine": 363,
+          "methods": [
+            "fromJson",
+            "toJson"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "BrickYaml.fromJson",
+          "line": 29,
+          "isDefault": false
+        },
+        {
+          "name": "toJson",
+          "line": 33,
+          "isDefault": false
+        },
+        {
+          "name": "copyWith",
+          "line": 84,
+          "isDefault": false
+        },
+        {
+          "name": "hashCode",
+          "line": 108,
+          "isDefault": false
+        },
+        {
+          "name": "BrickYaml",
+          "line": 14,
+          "isDefault": false
+        },
+        {
+          "name": "BrickVariableType",
+          "line": 112,
+          "isDefault": false
+        },
+        {
+          "name": "BrickVariableProperties.fromJson",
+          "line": 250,
+          "isDefault": false
+        },
+        {
+          "name": "toJson",
+          "line": 254,
+          "isDefault": false
+        },
+        {
+          "name": "BrickVariableProperties",
+          "line": 142,
+          "isDefault": false
+        },
+        {
+          "name": "toJson",
+          "line": 293,
+          "isDefault": false
+        },
+        {
+          "name": "fromJson",
+          "line": 298,
+          "isDefault": false
+        },
+        {
+          "name": "VarsConverter",
+          "line": 287,
+          "isDefault": false
+        },
+        {
+          "name": "BrickEnvironment.fromJson",
+          "line": 330,
+          "isDefault": false
+        },
+        {
+          "name": "toJson",
+          "line": 341,
+          "isDefault": false
+        },
+        {
+          "name": "BrickEnvironment",
+          "line": 325,
+          "isDefault": false
+        },
+        {
+          "name": "fromJson",
+          "line": 355,
+          "isDefault": false
+        },
+        {
+          "name": "toJson",
+          "line": 360,
+          "isDefault": false
+        },
+        {
+          "name": "BrickEnvironmentConverter",
+          "line": 349,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "BrickYaml.fromJson",
+          "callee": "_$BrickYamlFromJson",
+          "lineNumber": 30
+        },
+        {
+          "caller": "toJson",
+          "callee": "_$BrickYamlToJson",
+          "lineNumber": 33
+        },
+        {
+          "caller": "copyWith",
+          "callee": "BrickYaml",
+          "lineNumber": 88
+        },
+        {
+          "caller": "BrickVariableProperties.fromJson",
+          "callee": "_$BrickVariablePropertiesFromJson",
+          "lineNumber": 251
+        },
+        {
+          "caller": "toJson",
+          "callee": "_$BrickVariablePropertiesToJson",
+          "lineNumber": 254
+        },
+        {
+          "caller": "toJson",
+          "callee": "map",
+          "lineNumber": 294
+        },
+        {
+          "caller": "toJson",
+          "callee": "MapEntry",
+          "lineNumber": 294
+        },
+        {
+          "caller": "toJson",
+          "callee": "toJson",
+          "lineNumber": 294
+        },
+        {
+          "caller": "fromJson",
+          "callee": "decode",
+          "lineNumber": 299
+        },
+        {
+          "caller": "fromJson",
+          "callee": "BrickVariableProperties",
+          "lineNumber": 303
+        },
+        {
+          "caller": "fromJson",
+          "callee": "map",
+          "lineNumber": 307
+        },
+        {
+          "caller": "fromJson",
+          "callee": "MapEntry",
+          "lineNumber": 308
+        },
+        {
+          "caller": "fromJson",
+          "callee": "fromJson",
+          "lineNumber": 310
+        },
+        {
+          "caller": "fromJson",
+          "callee": "FormatException",
+          "lineNumber": 316
+        },
+        {
+          "caller": "BrickEnvironment.fromJson",
+          "callee": "BrickEnvironment",
+          "lineNumber": 333
+        },
+        {
+          "caller": "BrickEnvironment.fromJson",
+          "callee": "BrickEnvironment",
+          "lineNumber": 337
+        },
+        {
+          "caller": "toJson",
+          "callee": "_$BrickEnvironmentToJson",
+          "lineNumber": 341
+        },
+        {
+          "caller": "fromJson",
+          "callee": "fromJson",
+          "lineNumber": 356
+        },
+        {
+          "caller": "toJson",
+          "callee": "toJson",
+          "lineNumber": 361
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 18,
+        "functionCount": 12,
+        "classCount": 6
+      }
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 6,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "packages/masonex/doc/ai/providers/aider.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 32,
+      "nonEmptyLines": 23,
+      "sections": [
+        {
+          "heading": "Provider: `aider`",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Requirements",
+          "level": 2,
+          "line": 3
+        },
+        {
+          "heading": "Default invocation",
+          "level": 2,
+          "line": 8
+        },
+        {
+          "heading": "Notes",
+          "level": 2,
+          "line": 21
+        },
+        {
+          "heading": "Verifying",
+          "level": 2,
+          "line": 28
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 5
+      }
+    },
+    {
+      "path": "packages/masonex/doc/ai/providers/claude.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 49,
+      "nonEmptyLines": 36,
+      "sections": [
+        {
+          "heading": "Provider: `claude` (Anthropic Claude Code CLI)",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Requirements",
+          "level": 2,
+          "line": 3
+        },
+        {
+          "heading": "Default invocation",
+          "level": 2,
+          "line": 8
+        },
+        {
+          "heading": "Verifying the wiring",
+          "level": 2,
+          "line": 21
+        },
+        {
+          "heading": "Common errors",
+          "level": 2,
+          "line": 35
+        },
+        {
+          "heading": "Notes",
+          "level": 2,
+          "line": 43
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 6
+      }
+    },
+    {
+      "path": "packages/masonex/doc/ai/providers/codex.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 30,
+      "nonEmptyLines": 21,
+      "sections": [
+        {
+          "heading": "Provider: `codex` (OpenAI Codex CLI)",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Requirements",
+          "level": 2,
+          "line": 3
+        },
+        {
+          "heading": "Default invocation",
+          "level": 2,
+          "line": 8
+        },
+        {
+          "heading": "Verifying",
+          "level": 2,
+          "line": 21
+        },
+        {
+          "heading": "Notes",
+          "level": 2,
+          "line": 27
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 5
+      }
+    },
+    {
+      "path": "packages/masonex/doc/ai/providers/cursor-agent.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 25,
+      "nonEmptyLines": 18,
+      "sections": [
+        {
+          "heading": "Provider: `cursor-agent` (Cursor agent CLI)",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Requirements",
+          "level": 2,
+          "line": 3
+        },
+        {
+          "heading": "Default invocation",
+          "level": 2,
+          "line": 7
+        },
+        {
+          "heading": "Verifying",
+          "level": 2,
+          "line": 21
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 4
+      }
+    },
+    {
+      "path": "packages/masonex/doc/ai/providers/gemini.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 34,
+      "nonEmptyLines": 25,
+      "sections": [
+        {
+          "heading": "Provider: `gemini` (Google Gemini CLI)",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Requirements",
+          "level": 2,
+          "line": 3
+        },
+        {
+          "heading": "Default invocation",
+          "level": 2,
+          "line": 8
+        },
+        {
+          "heading": "Verifying",
+          "level": 2,
+          "line": 22
+        },
+        {
+          "heading": "Common errors",
+          "level": 2,
+          "line": 28
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 5
+      }
+    },
+    {
+      "path": "packages/masonex/doc/ai/providers/ollama.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 45,
+      "nonEmptyLines": 32,
+      "sections": [
+        {
+          "heading": "Provider: `ollama` (local)",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Requirements",
+          "level": 2,
+          "line": 3
+        },
+        {
+          "heading": "Default invocation",
+          "level": 2,
+          "line": 8
+        },
+        {
+          "heading": "Customising the model",
+          "level": 2,
+          "line": 20
+        },
+        {
+          "heading": "Notes",
+          "level": 2,
+          "line": 31
+        },
+        {
+          "heading": "Verifying",
+          "level": 2,
+          "line": 41
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 6
+      }
+    }
+  ]
+}

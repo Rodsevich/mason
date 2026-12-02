@@ -20,7 +20,9 @@ class TaskRegistry {
     // @GenerateAfter('plugin_register'): '{{new_plugin_id}}',
   ];
 
+  // ignore: lines_longer_than_80_chars
   // @GenerationMerge('plugin_factories'): '{{factory_id}}': () => {{factory_class}}(),
+  /// Registered plugin factories, keyed by plugin id.
   static final factories = <String, dynamic Function()>{
     'core': () => const Object(),
   };

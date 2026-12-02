@@ -1,0 +1,54 @@
+{
+  "nodes": [
+    {
+      "id": "document:packages/masonex/test/fixtures/make/hooks/basic/.pre_gen.txt",
+      "type": "document",
+      "name": ".pre_gen.txt",
+      "filePath": "packages/masonex/test/fixtures/make/hooks/basic/.pre_gen.txt",
+      "summary": "Fixture de salida esperada que captura el resultado del hook pre-generación (`pre_gen: dash`) en las pruebas del comando make de masonex; verifica que el hook se ejecuta antes de generar el brick y recibe la variable `name` resuelta a `dash`.",
+      "tags": ["test", "fixture", "hooks", "pre-gen", "expected-output"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/test/fixtures/make/hooks/basic/.post_gen.txt",
+      "type": "document",
+      "name": ".post_gen.txt",
+      "filePath": "packages/masonex/test/fixtures/make/hooks/basic/.post_gen.txt",
+      "summary": "Fixture de salida esperada que captura el resultado del hook post-generación (`post_gen: dash`) en las pruebas del comando make de masonex; verifica que el hook se ejecuta tras generar el brick con la variable `name` resuelta a `dash`.",
+      "tags": ["test", "fixture", "hooks", "post-gen", "expected-output"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/test/fixtures/make/hooks/basic/hooks.md",
+      "type": "document",
+      "name": "hooks.md",
+      "filePath": "packages/masonex/test/fixtures/make/hooks/basic/hooks.md",
+      "summary": "Fixture de salida esperada del archivo de plantilla renderizado por el brick `basic` con hooks; el contenido `Hi dash!` confirma que la sustitución de la variable mustache se aplicó correctamente durante la generación.",
+      "tags": ["test", "fixture", "hooks", "template-output", "expected-output"],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "document:packages/masonex/test/fixtures/make/hooks/basic/.pre_gen.txt",
+      "target": "document:packages/masonex/test/fixtures/make/hooks/basic/.post_gen.txt",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/test/fixtures/make/hooks/basic/.post_gen.txt",
+      "target": "document:packages/masonex/test/fixtures/make/hooks/basic/hooks.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/test/fixtures/make/hooks/basic/hooks.md",
+      "target": "document:packages/masonex/test/fixtures/make/hooks/basic/.pre_gen.txt",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

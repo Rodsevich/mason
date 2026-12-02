@@ -1,0 +1,13 @@
+{
+  "projectRoot": "/Users/nicolas.rodsevich/src/mason",
+  "batchFiles": [
+    {"path": "packages/mcp_masonex/README.md", "language": "markdown", "sizeLines": 146, "fileCategory": "docs"},
+    {"path": "packages/mcp_masonex/analysis_options.yaml", "language": "yaml", "sizeLines": 12, "fileCategory": "config"},
+    {"path": "packages/mcp_masonex/pubspec.yaml", "language": "yaml", "sizeLines": 25, "fileCategory": "config"}
+  ],
+  "batchImportData": {
+    "packages/mcp_masonex/README.md": [],
+    "packages/mcp_masonex/analysis_options.yaml": [],
+    "packages/mcp_masonex/pubspec.yaml": []
+  }
+}

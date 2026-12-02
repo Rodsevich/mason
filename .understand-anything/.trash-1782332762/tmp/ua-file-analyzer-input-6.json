@@ -1,0 +1,31 @@
+{
+  "projectRoot": "/Users/nicolas.rodsevich/src/mason",
+  "batchFiles": [
+    {"path": ".github/ISSUE_TEMPLATE/bug_report.md", "language": "markdown", "sizeLines": 29, "fileCategory": "docs"},
+    {"path": ".github/ISSUE_TEMPLATE/build.md", "language": "markdown", "sizeLines": 14, "fileCategory": "docs"},
+    {"path": ".github/ISSUE_TEMPLATE/chore.md", "language": "markdown", "sizeLines": 14, "fileCategory": "docs"},
+    {"path": ".github/ISSUE_TEMPLATE/ci.md", "language": "markdown", "sizeLines": 14, "fileCategory": "docs"},
+    {"path": ".github/ISSUE_TEMPLATE/config.yml", "language": "yaml", "sizeLines": 0, "fileCategory": "config"},
+    {"path": ".github/ISSUE_TEMPLATE/documentation.md", "language": "markdown", "sizeLines": 14, "fileCategory": "docs"},
+    {"path": ".github/ISSUE_TEMPLATE/feature_request.md", "language": "markdown", "sizeLines": 18, "fileCategory": "docs"},
+    {"path": ".github/ISSUE_TEMPLATE/performance.md", "language": "markdown", "sizeLines": 14, "fileCategory": "docs"},
+    {"path": ".github/ISSUE_TEMPLATE/refactor.md", "language": "markdown", "sizeLines": 14, "fileCategory": "docs"},
+    {"path": ".github/ISSUE_TEMPLATE/revert.md", "language": "markdown", "sizeLines": 16, "fileCategory": "docs"},
+    {"path": ".github/ISSUE_TEMPLATE/style.md", "language": "markdown", "sizeLines": 14, "fileCategory": "docs"},
+    {"path": ".github/ISSUE_TEMPLATE/test.md", "language": "markdown", "sizeLines": 14, "fileCategory": "docs"}
+  ],
+  "batchImportData": {
+    ".github/ISSUE_TEMPLATE/bug_report.md": [],
+    ".github/ISSUE_TEMPLATE/build.md": [],
+    ".github/ISSUE_TEMPLATE/chore.md": [],
+    ".github/ISSUE_TEMPLATE/ci.md": [],
+    ".github/ISSUE_TEMPLATE/config.yml": [],
+    ".github/ISSUE_TEMPLATE/documentation.md": [],
+    ".github/ISSUE_TEMPLATE/feature_request.md": [],
+    ".github/ISSUE_TEMPLATE/performance.md": [],
+    ".github/ISSUE_TEMPLATE/refactor.md": [],
+    ".github/ISSUE_TEMPLATE/revert.md": [],
+    ".github/ISSUE_TEMPLATE/style.md": [],
+    ".github/ISSUE_TEMPLATE/test.md": []
+  }
+}

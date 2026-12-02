@@ -1,0 +1,241 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 4,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "extensions/vscode/CHANGELOG.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 66,
+      "nonEmptyLines": 41,
+      "sections": [
+        {
+          "heading": "0.1.12",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "0.1.11",
+          "level": 1,
+          "line": 6
+        },
+        {
+          "heading": "0.1.10",
+          "level": 1,
+          "line": 11
+        },
+        {
+          "heading": "0.1.9",
+          "level": 1,
+          "line": 16
+        },
+        {
+          "heading": "0.1.8",
+          "level": 1,
+          "line": 21
+        },
+        {
+          "heading": "0.1.7",
+          "level": 1,
+          "line": 25
+        },
+        {
+          "heading": "0.1.6",
+          "level": 1,
+          "line": 30
+        },
+        {
+          "heading": "0.1.5",
+          "level": 1,
+          "line": 35
+        },
+        {
+          "heading": "0.1.4",
+          "level": 1,
+          "line": 39
+        },
+        {
+          "heading": "0.1.3",
+          "level": 1,
+          "line": 43
+        },
+        {
+          "heading": "0.1.2",
+          "level": 1,
+          "line": 47
+        },
+        {
+          "heading": "0.1.1",
+          "level": 1,
+          "line": 53
+        },
+        {
+          "heading": "0.1.0",
+          "level": 1,
+          "line": 62
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 13
+      }
+    },
+    {
+      "path": "extensions/vscode/README.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 17,
+      "nonEmptyLines": 14,
+      "sections": [
+        {
+          "heading": "Features",
+          "level": 2,
+          "line": 3
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 1
+      }
+    },
+    {
+      "path": "extensions/vscode/package.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 130,
+      "nonEmptyLines": 130,
+      "sections": [
+        {
+          "heading": "name",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "displayName",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "description",
+          "level": 1,
+          "line": 4
+        },
+        {
+          "heading": "version",
+          "level": 1,
+          "line": 5
+        },
+        {
+          "heading": "publisher",
+          "level": 1,
+          "line": 6
+        },
+        {
+          "heading": "repository",
+          "level": 1,
+          "line": 7
+        },
+        {
+          "heading": "bugs",
+          "level": 1,
+          "line": 11
+        },
+        {
+          "heading": "homepage",
+          "level": 1,
+          "line": 15
+        },
+        {
+          "heading": "engines",
+          "level": 1,
+          "line": 16
+        },
+        {
+          "heading": "categories",
+          "level": 1,
+          "line": 19
+        },
+        {
+          "heading": "keywords",
+          "level": 1,
+          "line": 22
+        },
+        {
+          "heading": "icon",
+          "level": 1,
+          "line": 30
+        },
+        {
+          "heading": "activationEvents",
+          "level": 1,
+          "line": 31
+        },
+        {
+          "heading": "main",
+          "level": 1,
+          "line": 35
+        },
+        {
+          "heading": "extensionDependencies",
+          "level": 1,
+          "line": 36
+        },
+        {
+          "heading": "contributes",
+          "level": 1,
+          "line": 39
+        },
+        {
+          "heading": "scripts",
+          "level": 1,
+          "line": 104
+        },
+        {
+          "heading": "devDependencies",
+          "level": 1,
+          "line": 112
+        },
+        {
+          "heading": "dependencies",
+          "level": 1,
+          "line": 126
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 19
+      }
+    },
+    {
+      "path": "extensions/vscode/tsconfig.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 13,
+      "nonEmptyLines": 13,
+      "sections": [
+        {
+          "heading": "compilerOptions",
+          "level": 1,
+          "line": 2
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 1
+      }
+    }
+  ]
+}

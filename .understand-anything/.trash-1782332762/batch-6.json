@@ -1,0 +1,129 @@
+{
+  "nodes": [
+    {
+      "id": "document:.github/ISSUE_TEMPLATE/bug_report.md",
+      "type": "document",
+      "name": "bug_report.md",
+      "filePath": ".github/ISSUE_TEMPLATE/bug_report.md",
+      "summary": "Plantilla de issue de GitHub para reportar errores; estructura el reporte en descripcion, pasos para reproducir, comportamiento esperado, capturas y contexto adicional, con prefijo de titulo 'fix:' y etiqueta 'bug'.",
+      "tags": ["documentation", "issue-template", "github", "bug-report"],
+      "complexity": "simple",
+      "languageNotes": "Usa front matter YAML para configurar el nombre, titulo predefinido y etiquetas del issue, siguiendo la convencion de Conventional Commits."
+    },
+    {
+      "id": "document:.github/ISSUE_TEMPLATE/build.md",
+      "type": "document",
+      "name": "build.md",
+      "filePath": ".github/ISSUE_TEMPLATE/build.md",
+      "summary": "Plantilla de issue de GitHub para cambios que afectan el sistema de build o dependencias externas; con prefijo de titulo 'build:' y etiqueta 'build'.",
+      "tags": ["documentation", "issue-template", "github", "build-system"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:.github/ISSUE_TEMPLATE/chore.md",
+      "type": "document",
+      "name": "chore.md",
+      "filePath": ".github/ISSUE_TEMPLATE/chore.md",
+      "summary": "Plantilla de issue de GitHub para tareas de mantenimiento (chores) que no modifican el codigo de produccion; con prefijo de titulo 'chore:' y etiqueta 'chore'.",
+      "tags": ["documentation", "issue-template", "github", "maintenance"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:.github/ISSUE_TEMPLATE/ci.md",
+      "type": "document",
+      "name": "ci.md",
+      "filePath": ".github/ISSUE_TEMPLATE/ci.md",
+      "summary": "Plantilla de issue de GitHub para cambios en la configuracion de integracion continua (CI); con prefijo de titulo 'ci:' y etiqueta 'ci'.",
+      "tags": ["documentation", "issue-template", "github", "ci-cd"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:.github/ISSUE_TEMPLATE/config.yml",
+      "type": "config",
+      "name": "config.yml",
+      "filePath": ".github/ISSUE_TEMPLATE/config.yml",
+      "summary": "Configuracion del selector de plantillas de issues de GitHub; deshabilita la creacion de issues en blanco para forzar el uso de una de las plantillas predefinidas.",
+      "tags": ["configuration", "issue-template", "github", "yaml"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:.github/ISSUE_TEMPLATE/documentation.md",
+      "type": "document",
+      "name": "documentation.md",
+      "filePath": ".github/ISSUE_TEMPLATE/documentation.md",
+      "summary": "Plantilla de issue de GitHub para cambios o mejoras en la documentacion; con prefijo de titulo 'docs:' y etiqueta 'documentation'.",
+      "tags": ["documentation", "issue-template", "github", "docs"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:.github/ISSUE_TEMPLATE/feature_request.md",
+      "type": "document",
+      "name": "feature_request.md",
+      "filePath": ".github/ISSUE_TEMPLATE/feature_request.md",
+      "summary": "Plantilla de issue de GitHub para solicitar nuevas funcionalidades; estructura la propuesta en descripcion, checklist de requisitos y contexto adicional, con prefijo de titulo 'feat:' y etiqueta 'feature'.",
+      "tags": ["documentation", "issue-template", "github", "feature-request"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:.github/ISSUE_TEMPLATE/performance.md",
+      "type": "document",
+      "name": "performance.md",
+      "filePath": ".github/ISSUE_TEMPLATE/performance.md",
+      "summary": "Plantilla de issue de GitHub para mejoras de rendimiento; con prefijo de titulo 'perf:' y etiqueta 'performance'.",
+      "tags": ["documentation", "issue-template", "github", "performance"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:.github/ISSUE_TEMPLATE/refactor.md",
+      "type": "document",
+      "name": "refactor.md",
+      "filePath": ".github/ISSUE_TEMPLATE/refactor.md",
+      "summary": "Plantilla de issue de GitHub para refactorizaciones de codigo que no alteran su comportamiento externo; con prefijo de titulo 'refactor:' y etiqueta 'refactor'.",
+      "tags": ["documentation", "issue-template", "github", "refactor"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:.github/ISSUE_TEMPLATE/revert.md",
+      "type": "document",
+      "name": "revert.md",
+      "filePath": ".github/ISSUE_TEMPLATE/revert.md",
+      "summary": "Plantilla de issue de GitHub para revertir un commit previo; incluye checklist de requisitos como mantener la cobertura de tests y crear un ticket de seguimiento, con prefijo de titulo 'revert:' y etiqueta 'revert'.",
+      "tags": ["documentation", "issue-template", "github", "revert"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:.github/ISSUE_TEMPLATE/style.md",
+      "type": "document",
+      "name": "style.md",
+      "filePath": ".github/ISSUE_TEMPLATE/style.md",
+      "summary": "Plantilla de issue de GitHub para cambios de estilo y formato que no afectan la logica del codigo; con prefijo de titulo 'style:' y etiqueta 'style'.",
+      "tags": ["documentation", "issue-template", "github", "code-style"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:.github/ISSUE_TEMPLATE/test.md",
+      "type": "document",
+      "name": "test.md",
+      "filePath": ".github/ISSUE_TEMPLATE/test.md",
+      "summary": "Plantilla de issue de GitHub para anadir o corregir tests; con prefijo de titulo 'test:' y etiqueta 'test'.",
+      "tags": ["documentation", "issue-template", "github", "test"],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "config:.github/ISSUE_TEMPLATE/config.yml",
+      "target": "document:.github/ISSUE_TEMPLATE/bug_report.md",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:.github/ISSUE_TEMPLATE/config.yml",
+      "target": "document:.github/ISSUE_TEMPLATE/feature_request.md",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

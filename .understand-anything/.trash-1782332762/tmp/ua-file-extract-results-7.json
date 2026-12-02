@@ -1,0 +1,156 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 4,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "README.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 83,
+      "nonEmptyLines": 57,
+      "sections": [
+        {
+          "heading": "Masonex File Generation",
+          "level": 2,
+          "line": 20
+        },
+        {
+          "heading": "Key Features",
+          "level": 3,
+          "line": 24
+        },
+        {
+          "heading": "Packages",
+          "level": 2,
+          "line": 35
+        },
+        {
+          "heading": "Quick Start",
+          "level": 2,
+          "line": 44
+        },
+        {
+          "heading": "Documentation",
+          "level": 2,
+          "line": 60
+        },
+        {
+          "heading": "Video Tutorials",
+          "level": 2,
+          "line": 64
+        },
+        {
+          "heading": "Badge",
+          "level": 2,
+          "line": 76
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 7
+      }
+    },
+    {
+      "path": "analysis_options.yaml",
+      "language": "yaml",
+      "fileCategory": "config",
+      "totalLines": 222,
+      "nonEmptyLines": 219,
+      "sections": [
+        {
+          "heading": "analyzer",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "linter",
+          "level": 1,
+          "line": 18
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 2
+      }
+    },
+    {
+      "path": "cspell.config.yaml",
+      "language": "yaml",
+      "fileCategory": "config",
+      "totalLines": 44,
+      "nonEmptyLines": 44,
+      "sections": [
+        {
+          "heading": "$schema",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "version",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "ignorePaths",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "words",
+          "level": 1,
+          "line": 5
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 4
+      }
+    },
+    {
+      "path": "pubspec.yaml",
+      "language": "yaml",
+      "fileCategory": "config",
+      "totalLines": 15,
+      "nonEmptyLines": 13,
+      "sections": [
+        {
+          "heading": "name",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "environment",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "dev_dependencies",
+          "level": 1,
+          "line": 4
+        },
+        {
+          "heading": "melos",
+          "level": 1,
+          "line": 7
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 4
+      }
+    }
+  ]
+}

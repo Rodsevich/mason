@@ -72,7 +72,9 @@ class JsonMerger extends Merger {
     if (existing is List && incoming is List) {
       final merged = [...existing];
       for (final item in incoming) {
-        if (!merged.any((e) => const DeepCollectionEquality().equals(e, item))) {
+        if (!merged.any(
+          (e) => const DeepCollectionEquality().equals(e, item),
+        )) {
           merged.add(item);
         }
       }
@@ -141,13 +143,14 @@ class YamlMerger extends Merger {
         try {
           final existing = _getNestedValue(editor, currentPath);
           if (existing is YamlList) {
-            final mergedList = [...existing.nodes];
+            // Union of both lists, de-duplicated by scalar value so merging a
+            // `>>>` file that re-declares an already-present entry (e.g. a
+            // `workspace:` path) doesn't produce duplicates — pub rejects a
+            // workspace that lists the same package twice.
+            final mergedList = <YamlNode>[...existing.nodes];
+            final seen = existing.nodes.map(_listEntryKey).toSet();
             for (final node in valueNode.nodes) {
-              final exists = existing.nodes.any((existingNode) =>
-                  const DeepCollectionEquality().equals(existingNode.value, node.value));
-              if (!exists) {
-                mergedList.add(node);
-              }
+              if (seen.add(_listEntryKey(node))) mergedList.add(node);
             }
             editor.update(currentPath, _toYamlNode(mergedList));
             continue;
@@ -159,6 +162,13 @@ class YamlMerger extends Merger {
 
       editor.update(currentPath, _toYamlNode(valueNode));
     }
+  }
+
+  /// Stable comparison key for list de-duplication. Scalars compare by their
+  /// value; richer nodes (maps/lists) fall back to their string form.
+  Object _listEntryKey(YamlNode node) {
+    if (node is YamlScalar) return node.value as Object? ?? node.toString();
+    return node.toString();
   }
 
   dynamic _getNestedValue(YamlEditor editor, List<Object> path) {
@@ -227,11 +237,11 @@ class YamlMerger extends Merger {
       return merged;
     }
     if (existing is List && incoming is List) {
+      // Union without duplicates (e.g. workspace paths) — pub rejects a
+      // workspace that lists the same package twice.
       final merged = [...existing];
       for (final item in incoming) {
-        if (!merged.any((e) => const DeepCollectionEquality().equals(e, item))) {
-          merged.add(item);
-        }
+        if (!merged.contains(item)) merged.add(item);
       }
       return merged;
     }

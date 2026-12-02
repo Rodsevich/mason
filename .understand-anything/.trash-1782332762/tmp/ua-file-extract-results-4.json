@@ -1,0 +1,259 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 7,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": ".github/workflows/ci.yaml",
+      "language": "yaml",
+      "fileCategory": "infra",
+      "totalLines": 20,
+      "nonEmptyLines": 16,
+      "sections": [
+        {
+          "heading": "name",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "concurrency",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "on",
+          "level": 1,
+          "line": 7
+        },
+        {
+          "heading": "jobs",
+          "level": 1,
+          "line": 12
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 4
+      }
+    },
+    {
+      "path": ".github/workflows/mason_api.yaml",
+      "language": "yaml",
+      "fileCategory": "infra",
+      "totalLines": 70,
+      "nonEmptyLines": 54,
+      "sections": [
+        {
+          "heading": "name",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "concurrency",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "on",
+          "level": 1,
+          "line": 7
+        },
+        {
+          "heading": "jobs",
+          "level": 1,
+          "line": 22
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 4
+      }
+    },
+    {
+      "path": ".github/workflows/mason_cli.yaml",
+      "language": "yaml",
+      "fileCategory": "infra",
+      "totalLines": 100,
+      "nonEmptyLines": 77,
+      "sections": [
+        {
+          "heading": "name",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "concurrency",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "on",
+          "level": 1,
+          "line": 7
+        },
+        {
+          "heading": "jobs",
+          "level": 1,
+          "line": 28
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 4
+      }
+    },
+    {
+      "path": ".github/workflows/mason_logger.yaml",
+      "language": "yaml",
+      "fileCategory": "infra",
+      "totalLines": 96,
+      "nonEmptyLines": 75,
+      "sections": [
+        {
+          "heading": "name",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "concurrency",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "on",
+          "level": 1,
+          "line": 7
+        },
+        {
+          "heading": "jobs",
+          "level": 1,
+          "line": 22
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 4
+      }
+    },
+    {
+      "path": ".github/workflows/mason.yaml",
+      "language": "yaml",
+      "fileCategory": "infra",
+      "totalLines": 93,
+      "nonEmptyLines": 71,
+      "sections": [
+        {
+          "heading": "name",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "concurrency",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "on",
+          "level": 1,
+          "line": 7
+        },
+        {
+          "heading": "jobs",
+          "level": 1,
+          "line": 24
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 4
+      }
+    },
+    {
+      "path": ".github/workflows/masonex.yaml",
+      "language": "yaml",
+      "fileCategory": "infra",
+      "totalLines": 81,
+      "nonEmptyLines": 63,
+      "sections": [
+        {
+          "heading": "name",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "concurrency",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "on",
+          "level": 1,
+          "line": 7
+        },
+        {
+          "heading": "jobs",
+          "level": 1,
+          "line": 28
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 4
+      }
+    },
+    {
+      "path": ".github/workflows/vscode.yaml",
+      "language": "yaml",
+      "fileCategory": "infra",
+      "totalLines": 43,
+      "nonEmptyLines": 33,
+      "sections": [
+        {
+          "heading": "name",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "concurrency",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "on",
+          "level": 1,
+          "line": 7
+        },
+        {
+          "heading": "jobs",
+          "level": 1,
+          "line": 22
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 4
+      }
+    }
+  ]
+}

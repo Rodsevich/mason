@@ -1,0 +1,88 @@
+{
+  "nodes": [
+    {
+      "id": "document:apps/example/03_file_prefixes/__brick__/<<HEADER.md",
+      "type": "document",
+      "name": "<<HEADER.md",
+      "filePath": "apps/example/03_file_prefixes/__brick__/<<HEADER.md",
+      "summary": "Plantilla de brick que demuestra el prefijo `<<` de masonex: su contenido se antepone (prepend) al inicio de HEADER.md en cada ejecución, haciendo que los encabezados más nuevos floten al tope. Usa interpolación mustache con `projectName.titleCase()` y `plugins.length`.",
+      "tags": ["brick-template", "file-prefix", "mustache", "documentation", "example"],
+      "complexity": "simple",
+      "languageNotes": "Markdown con plantillas mustachex; el prefijo `<<` en el nombre de archivo es sintaxis extendida de masonex para fusión por anteposición."
+    },
+    {
+      "id": "document:apps/example/03_file_prefixes/__brick__/>>CHANGELOG.md",
+      "type": "document",
+      "name": ">>CHANGELOG.md",
+      "filePath": "apps/example/03_file_prefixes/__brick__/>>CHANGELOG.md",
+      "summary": "Plantilla de brick que demuestra el prefijo `>>` de masonex: su contenido se agrega (append) al final de CHANGELOG.md en cada regeneración, apilando entradas en ejecuciones sucesivas. Itera sobre `plugins` y expone `withReminders` mediante secciones mustache.",
+      "tags": ["brick-template", "file-prefix", "mustache", "documentation", "example"],
+      "complexity": "simple",
+      "languageNotes": "El prefijo `>>` en el nombre de archivo indica fusión por anexado (append) en lugar de sobrescritura."
+    },
+    {
+      "id": "document:apps/example/03_file_prefixes/__brick__/>README.md",
+      "type": "document",
+      "name": ">README.md",
+      "filePath": "apps/example/03_file_prefixes/__brick__/>README.md",
+      "summary": "Plantilla de brick que demuestra el prefijo `>` de masonex: el README se sobrescribe siempre al ejecutar el brick, sin importar la configuración de resolución de conflictos, modelando archivos de propiedad exclusiva del brick.",
+      "tags": ["brick-template", "file-prefix", "mustache", "documentation", "example"],
+      "complexity": "simple",
+      "languageNotes": "El prefijo `>` fuerza la sobrescritura incondicional del archivo destino."
+    },
+    {
+      "id": "document:apps/example/03_file_prefixes/__brick__/~build_marker.txt",
+      "type": "document",
+      "name": "~build_marker.txt",
+      "filePath": "apps/example/03_file_prefixes/__brick__/~build_marker.txt",
+      "summary": "Plantilla de brick que demuestra el prefijo `~` de masonex: el archivo se escribe y se elimina de inmediato tras la generación, útil para disparar hooks (p. ej. un post_gen.dart que vigila un marcador). Nunca debe aparecer en el directorio de salida.",
+      "tags": ["brick-template", "file-prefix", "hook-trigger", "documentation", "example"],
+      "complexity": "simple",
+      "languageNotes": "El prefijo `~` marca un archivo efímero: masonex lo crea y luego lo borra, dejando solo el efecto secundario de su escritura."
+    }
+  ],
+  "edges": [
+    {
+      "source": "document:apps/example/03_file_prefixes/__brick__/<<HEADER.md",
+      "target": "document:apps/example/03_file_prefixes/__brick__/>>CHANGELOG.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:apps/example/03_file_prefixes/__brick__/<<HEADER.md",
+      "target": "document:apps/example/03_file_prefixes/__brick__/>README.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:apps/example/03_file_prefixes/__brick__/<<HEADER.md",
+      "target": "document:apps/example/03_file_prefixes/__brick__/~build_marker.txt",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:apps/example/03_file_prefixes/__brick__/>>CHANGELOG.md",
+      "target": "document:apps/example/03_file_prefixes/__brick__/>README.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:apps/example/03_file_prefixes/__brick__/>>CHANGELOG.md",
+      "target": "document:apps/example/03_file_prefixes/__brick__/~build_marker.txt",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:apps/example/03_file_prefixes/__brick__/>README.md",
+      "target": "document:apps/example/03_file_prefixes/__brick__/~build_marker.txt",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

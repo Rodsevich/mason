@@ -1,7 +1,9 @@
+import 'dart:convert';
 import 'dart:io';
 import 'package:masonex/masonex.dart';
 import 'package:path/path.dart' as path;
 import 'package:test/test.dart';
+import 'package:yaml/yaml.dart';
 
 void main() {
   group('Merger', () {
@@ -414,6 +416,39 @@ class MyClass {
       expect(
         content,
         contains("static var list = ['class_naranja', 'class_banana']"),
+      );
+    });
+
+    test('YamlMerger de-duplicates overlapping list entries', () {
+      final existing = utf8.encode('''
+workspace:
+  - packages/client
+  - apps/flutter
+  - apps/server
+''');
+      final incoming = utf8.encode('''
+workspace:
+  - apps/server
+  - apps/flutter
+  - packages/client
+  - packages/models
+''');
+
+      final merged = utf8.decode(YamlMerger().merge(existing, incoming));
+      final workspace = (loadYaml(merged) as YamlMap)['workspace'] as YamlList;
+      final entries = workspace.map((e) => e as String).toList();
+
+      // Each package appears exactly once — pub rejects duplicate workspace
+      // entries with "Packages can only be included in the workspace once".
+      expect(entries.length, equals(entries.toSet().length));
+      expect(
+        entries,
+        unorderedEquals([
+          'packages/client',
+          'apps/flutter',
+          'apps/server',
+          'packages/models',
+        ]),
       );
     });
   });

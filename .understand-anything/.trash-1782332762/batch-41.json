@@ -1,0 +1,283 @@
+{
+  "nodes": [
+    {
+      "id": "document:packages/masonex/test/fixtures/make/todos/todos/Eat/developers/Sam/info.md",
+      "type": "document",
+      "name": "info.md",
+      "filePath": "packages/masonex/test/fixtures/make/todos/todos/Eat/developers/Sam/info.md",
+      "summary": "Archivo de salida esperado del fixture 'todos' que verifica la generación anidada con secciones e iteración: contiene el encabezado del desarrollador Sam y la tarea 'Eat'.",
+      "tags": ["test-fixture", "documentation", "expected-output", "brick"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/test/fixtures/make/todos/todos/Sleep/developers/Alex/info.md",
+      "type": "document",
+      "name": "info.md",
+      "filePath": "packages/masonex/test/fixtures/make/todos/todos/Sleep/developers/Alex/info.md",
+      "summary": "Archivo de salida esperado del fixture 'todos' para el desarrollador Alex con la tarea 'Sleep', usado para validar la generación de plantillas anidadas en los tests de make.",
+      "tags": ["test-fixture", "documentation", "expected-output", "brick"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/test/fixtures/make/todos/todos/Sleep/developers/Jen/info.md",
+      "type": "document",
+      "name": "info.md",
+      "filePath": "packages/masonex/test/fixtures/make/todos/todos/Sleep/developers/Jen/info.md",
+      "summary": "Archivo de salida esperado del fixture 'todos' para el desarrollador Jen con la tarea 'Sleep', empleado en la verificación de la generación anidada de bricks.",
+      "tags": ["test-fixture", "documentation", "expected-output", "brick"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/test/fixtures/make/todos/todos/Sleep/developers/Sam/info.md",
+      "type": "document",
+      "name": "info.md",
+      "filePath": "packages/masonex/test/fixtures/make/todos/todos/Sleep/developers/Sam/info.md",
+      "summary": "Archivo de salida esperado del fixture 'todos' para el desarrollador Sam con la tarea 'Sleep', usado para comprobar la iteración de secciones durante la generación.",
+      "tags": ["test-fixture", "documentation", "expected-output", "brick"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/test/fixtures/make/widget/my_widget.dart",
+      "type": "file",
+      "name": "my_widget.dart",
+      "filePath": "packages/masonex/test/fixtures/make/widget/my_widget.dart",
+      "summary": "Fixture de salida esperada del brick 'widget' que define una clase MyWidget mínima; sirve para validar la generación de archivos Dart con sustitución de nombre en los tests de make.",
+      "tags": ["test-fixture", "expected-output", "component", "brick"],
+      "complexity": "simple",
+      "languageNotes": "Clase Dart estilo widget con un único método build que retorna un SizedBox."
+    },
+    {
+      "id": "class:packages/masonex/test/fixtures/make/widget/my_widget.dart:MyWidget",
+      "type": "class",
+      "name": "MyWidget",
+      "filePath": "packages/masonex/test/fixtures/make/widget/my_widget.dart",
+      "lineRange": [3, 10],
+      "summary": "Clase widget de ejemplo generada por el brick 'widget', con un método build que construye un SizedBox; usada como salida esperada en los tests.",
+      "tags": ["component", "test-fixture", "data-model"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/test/fixtures/malformed_pubspec/__brick__/.gitkeep",
+      "type": "file",
+      "name": ".gitkeep",
+      "filePath": "packages/masonex/test/fixtures/malformed_pubspec/__brick__/.gitkeep",
+      "summary": "Marcador vacío que conserva el directorio __brick__ del fixture 'malformed_pubspec' bajo control de versiones.",
+      "tags": ["test-fixture", "placeholder", "brick"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:packages/masonex/test/fixtures/malformed_pubspec/brick.yaml",
+      "type": "config",
+      "name": "brick.yaml",
+      "filePath": "packages/masonex/test/fixtures/malformed_pubspec/brick.yaml",
+      "summary": "Manifiesto del brick 'malformed_pubspec' (name, description, version) usado para probar el manejo de un pubspec.yaml de hooks malformado.",
+      "tags": ["configuration", "brick", "test-fixture"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/test/fixtures/malformed_pubspec/hooks/pre_gen.dart",
+      "type": "file",
+      "name": "pre_gen.dart",
+      "filePath": "packages/masonex/test/fixtures/malformed_pubspec/hooks/pre_gen.dart",
+      "summary": "Hook pre_gen mínimo del fixture 'malformed_pubspec'; existe para forzar la compilación de hooks frente a un pubspec.yaml inválido durante los tests.",
+      "tags": ["test-fixture", "hook", "brick"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:packages/masonex/test/fixtures/malformed_pubspec/hooks/pubspec.yaml",
+      "type": "config",
+      "name": "pubspec.yaml",
+      "filePath": "packages/masonex/test/fixtures/malformed_pubspec/hooks/pubspec.yaml",
+      "summary": "pubspec.yaml deliberadamente malformado (solo una clave 'name') que provoca un fallo de instalación de dependencias para verificar el manejo de errores en la compilación de hooks.",
+      "tags": ["configuration", "test-fixture", "hook", "malformed"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/test/fixtures/missing_run/__brick__/.gitkeep",
+      "type": "file",
+      "name": ".gitkeep",
+      "filePath": "packages/masonex/test/fixtures/missing_run/__brick__/.gitkeep",
+      "summary": "Marcador vacío que conserva el directorio __brick__ del fixture 'missing_run' bajo control de versiones.",
+      "tags": ["test-fixture", "placeholder", "brick"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:packages/masonex/test/fixtures/missing_run/brick.yaml",
+      "type": "config",
+      "name": "brick.yaml",
+      "filePath": "packages/masonex/test/fixtures/missing_run/brick.yaml",
+      "summary": "Manifiesto del brick 'missing_run' (name, description, version) usado para probar el error cuando un hook carece de la función run requerida.",
+      "tags": ["configuration", "brick", "test-fixture"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/test/fixtures/missing_run/hooks/pre_gen.dart",
+      "type": "file",
+      "name": "pre_gen.dart",
+      "filePath": "packages/masonex/test/fixtures/missing_run/hooks/pre_gen.dart",
+      "summary": "Hook pre_gen que expone una función main en lugar de la esperada run, usado para verificar la excepción HookMissingRunException.",
+      "tags": ["test-fixture", "hook", "brick", "error-case"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:packages/masonex/test/fixtures/missing_run/hooks/pubspec.yaml",
+      "type": "config",
+      "name": "pubspec.yaml",
+      "filePath": "packages/masonex/test/fixtures/missing_run/hooks/pubspec.yaml",
+      "summary": "pubspec.yaml válido del hook del fixture 'missing_run' con entorno, dependencias y dependency_overrides para compilar los hooks de prueba.",
+      "tags": ["configuration", "test-fixture", "hook", "dependencies"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/test/fixtures/new/custom/bricks/hello_world/__brick__/HELLO.md",
+      "type": "document",
+      "name": "HELLO.md",
+      "filePath": "packages/masonex/test/fixtures/new/custom/bricks/hello_world/__brick__/HELLO.md",
+      "summary": "Plantilla mínima del brick 'hello_world' personalizado usada por los tests del comando 'new' para verificar la creación de bricks en una ruta custom.",
+      "tags": ["test-fixture", "documentation", "template", "brick"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/test/fixtures/new/hooks/__brick__/HELLO.md",
+      "type": "document",
+      "name": "HELLO.md",
+      "filePath": "packages/masonex/test/fixtures/new/hooks/__brick__/HELLO.md",
+      "summary": "Plantilla mínima del brick con hooks usada por los tests del comando 'new' para verificar la generación junto con scripts pre_gen y post_gen.",
+      "tags": ["test-fixture", "documentation", "template", "brick"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/test/fixtures/new/hooks/hooks/post_gen.dart",
+      "type": "file",
+      "name": "post_gen.dart",
+      "filePath": "packages/masonex/test/fixtures/new/hooks/hooks/post_gen.dart",
+      "summary": "Hook post_gen mínimo del fixture de hooks usado por los tests del comando 'new' para comprobar la ejecución de scripts tras la generación.",
+      "tags": ["test-fixture", "hook", "brick"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/test/fixtures/new/hooks/hooks/pre_gen.dart",
+      "type": "file",
+      "name": "pre_gen.dart",
+      "filePath": "packages/masonex/test/fixtures/new/hooks/hooks/pre_gen.dart",
+      "summary": "Hook pre_gen mínimo del fixture de hooks usado por los tests del comando 'new' para comprobar la ejecución de scripts antes de la generación.",
+      "tags": ["test-fixture", "hook", "brick"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:packages/masonex/test/fixtures/new/hooks/hooks/pubspec.yaml",
+      "type": "config",
+      "name": "pubspec.yaml",
+      "filePath": "packages/masonex/test/fixtures/new/hooks/hooks/pubspec.yaml",
+      "summary": "pubspec.yaml del hook del fixture 'new/hooks' con entorno y dependencias, necesario para compilar los hooks pre_gen y post_gen de prueba.",
+      "tags": ["configuration", "test-fixture", "hook", "dependencies"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/test/fixtures/new/simple/hello_world/__brick__/HELLO.md",
+      "type": "document",
+      "name": "HELLO.md",
+      "filePath": "packages/masonex/test/fixtures/new/simple/hello_world/__brick__/HELLO.md",
+      "summary": "Plantilla mínima del brick 'hello_world' simple usada por los tests del comando 'new' para verificar la creación básica de un brick.",
+      "tags": ["test-fixture", "documentation", "template", "brick"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/test/fixtures/programmatic_usage/main.dart",
+      "type": "file",
+      "name": "main.dart",
+      "filePath": "packages/masonex/test/fixtures/programmatic_usage/main.dart",
+      "summary": "Fixture ejecutable que demuestra el uso programático de la API de masonex: carga un brick, ejecuta los hooks pre_gen y post_gen y genera archivos en un directorio destino.",
+      "tags": ["test-fixture", "entry-point", "programmatic-api", "brick"],
+      "complexity": "simple",
+      "languageNotes": "Usa MasonexGenerator.fromBrick y DirectoryGeneratorTarget para orquestar generación con hooks desde código Dart."
+    },
+    {
+      "id": "function:packages/masonex/test/fixtures/programmatic_usage/main.dart:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "packages/masonex/test/fixtures/programmatic_usage/main.dart",
+      "lineRange": [6, 16],
+      "summary": "Punto de entrada que recibe el directorio de trabajo y un nombre, construye un MasonexGenerator desde un brick y ejecuta el ciclo completo de generación (pre_gen, generate, post_gen).",
+      "tags": ["entry-point", "programmatic-api", "generation", "brick"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/test/fixtures/relative_imports/__brick__/.gitkeep",
+      "type": "file",
+      "name": ".gitkeep",
+      "filePath": "packages/masonex/test/fixtures/relative_imports/__brick__/.gitkeep",
+      "summary": "Marcador vacío que conserva el directorio __brick__ del fixture 'relative_imports' bajo control de versiones.",
+      "tags": ["test-fixture", "placeholder", "brick"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:packages/masonex/test/fixtures/relative_imports/brick.yaml",
+      "type": "config",
+      "name": "brick.yaml",
+      "filePath": "packages/masonex/test/fixtures/relative_imports/brick.yaml",
+      "summary": "Manifiesto del brick 'relative_imports' (name, description, version) usado para probar hooks que dependen de imports relativos de archivos Dart vecinos.",
+      "tags": ["configuration", "brick", "test-fixture"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/test/fixtures/relative_imports/hooks/legacy/post_gen.dill",
+      "type": "file",
+      "name": "post_gen.dill",
+      "filePath": "packages/masonex/test/fixtures/relative_imports/hooks/legacy/post_gen.dill",
+      "summary": "Kernel Dart (.dill) compilado precompilado del hook post_gen legacy, incluido como fixture binario para probar la ejecución de hooks previamente compilados; contenido binario no analizable.",
+      "tags": ["test-fixture", "compiled-bytecode", "hook", "binary"],
+      "complexity": "complex",
+      "languageNotes": "Archivo .dill: kernel binario de Dart, no es código fuente legible; se usa como artefacto precompilado en el fixture."
+    },
+    {
+      "id": "file:packages/masonex/test/fixtures/relative_imports/hooks/legacy/pre_gen.dill",
+      "type": "file",
+      "name": "pre_gen.dill",
+      "filePath": "packages/masonex/test/fixtures/relative_imports/hooks/legacy/pre_gen.dill",
+      "summary": "Kernel Dart (.dill) compilado precompilado del hook pre_gen legacy, incluido como fixture binario para probar la ejecución de hooks previamente compilados; contenido binario no analizable.",
+      "tags": ["test-fixture", "compiled-bytecode", "hook", "binary"],
+      "complexity": "complex",
+      "languageNotes": "Archivo .dill: kernel binario de Dart, no es código fuente legible; se usa como artefacto precompilado en el fixture."
+    },
+    {
+      "id": "file:packages/masonex/test/fixtures/relative_imports/hooks/post_gen.dart",
+      "type": "file",
+      "name": "post_gen.dart",
+      "filePath": "packages/masonex/test/fixtures/relative_imports/hooks/post_gen.dart",
+      "summary": "Hook post_gen del fixture 'relative_imports' que delega en una función postGen importada de un archivo Dart vecino, validando el soporte de imports relativos en hooks.",
+      "tags": ["test-fixture", "hook", "brick", "relative-import"],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:packages/masonex/test/fixtures/make/widget/my_widget.dart",
+      "target": "class:packages/masonex/test/fixtures/make/widget/my_widget.dart:MyWidget",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/test/fixtures/make/widget/my_widget.dart",
+      "target": "class:packages/masonex/test/fixtures/make/widget/my_widget.dart:MyWidget",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/test/fixtures/programmatic_usage/main.dart",
+      "target": "function:packages/masonex/test/fixtures/programmatic_usage/main.dart:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/test/fixtures/programmatic_usage/main.dart",
+      "target": "function:packages/masonex/test/fixtures/programmatic_usage/main.dart:main",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "projectRoot": "/Users/nicolas.rodsevich/src/mason",
+  "batchFiles": [
+    {"path": ".github/workflows/ci.yaml", "language": "yaml", "sizeLines": 19, "fileCategory": "infra"},
+    {"path": ".github/workflows/mason_api.yaml", "language": "yaml", "sizeLines": 70, "fileCategory": "infra"},
+    {"path": ".github/workflows/mason_cli.yaml", "language": "yaml", "sizeLines": 100, "fileCategory": "infra"},
+    {"path": ".github/workflows/mason_logger.yaml", "language": "yaml", "sizeLines": 96, "fileCategory": "infra"},
+    {"path": ".github/workflows/mason.yaml", "language": "yaml", "sizeLines": 93, "fileCategory": "infra"},
+    {"path": ".github/workflows/masonex.yaml", "language": "yaml", "sizeLines": 81, "fileCategory": "infra"},
+    {"path": ".github/workflows/vscode.yaml", "language": "yaml", "sizeLines": 43, "fileCategory": "infra"}
+  ],
+  "batchImportData": {
+    ".github/workflows/ci.yaml": [],
+    ".github/workflows/mason_api.yaml": [],
+    ".github/workflows/mason_cli.yaml": [],
+    ".github/workflows/mason_logger.yaml": [],
+    ".github/workflows/mason.yaml": [],
+    ".github/workflows/masonex.yaml": [],
+    ".github/workflows/vscode.yaml": []
+  }
+}

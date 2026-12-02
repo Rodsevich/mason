@@ -1,0 +1,1230 @@
+{
+  "nodes": [
+    {
+      "id": "file:packages/masonex/lib/src/cli/commands/placeholder.dart",
+      "type": "file",
+      "name": "placeholder.dart",
+      "filePath": "packages/masonex/lib/src/cli/commands/placeholder.dart",
+      "summary": "Define los comandos CLI `placeholder render` y `placeholder check`, que preprocesan archivos Dart con sintaxis de placeholders para validarlos o reescribirlos.",
+      "tags": [
+        "cli",
+        "api-handler",
+        "command",
+        "placeholder"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/cli/commands/provider.dart",
+      "type": "file",
+      "name": "provider.dart",
+      "filePath": "packages/masonex/lib/src/cli/commands/provider.dart",
+      "summary": "Agrupa los subcomandos CLI del proveedor de IA (`show`, `edit`, `test`, `reset`, `setup`) para gestionar la configuración del proveedor de IA usado en la generación de bricks.",
+      "tags": [
+        "cli",
+        "api-handler",
+        "command",
+        "ai-provider"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/cli/commands/publish.dart",
+      "type": "file",
+      "name": "publish.dart",
+      "filePath": "packages/masonex/lib/src/cli/commands/publish.dart",
+      "summary": "Implementa el comando `publish` que empaqueta un brick en un bundle universal y lo publica en un registro hospedado mediante la Mason API, con validaciones de tamaño y confirmación interactiva.",
+      "tags": [
+        "cli",
+        "api-handler",
+        "command",
+        "publishing"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/cli/commands/remove.dart",
+      "type": "file",
+      "name": "remove.dart",
+      "filePath": "packages/masonex/lib/src/cli/commands/remove.dart",
+      "summary": "Implementa el comando `remove` que elimina un brick del archivo masonex.yaml (o del scope global) y actualiza el lockfile correspondiente.",
+      "tags": [
+        "cli",
+        "api-handler",
+        "command",
+        "brick-management"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/cli/commands/search.dart",
+      "type": "file",
+      "name": "search.dart",
+      "filePath": "packages/masonex/lib/src/cli/commands/search.dart",
+      "summary": "Implementa el comando `search` que consulta el registro hospedado vía Mason API y muestra los bricks coincidentes con su descripción y enlace.",
+      "tags": [
+        "cli",
+        "api-handler",
+        "command",
+        "search"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/cli/commands/unbundle.dart",
+      "type": "file",
+      "name": "unbundle.dart",
+      "filePath": "packages/masonex/lib/src/cli/commands/unbundle.dart",
+      "summary": "Implementa el comando `unbundle` que descompone un bundle (formato Dart o universal) de vuelta en la estructura de directorios de un brick.",
+      "tags": [
+        "cli",
+        "api-handler",
+        "command",
+        "bundle"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/cli/commands/update.dart",
+      "type": "file",
+      "name": "update.dart",
+      "filePath": "packages/masonex/lib/src/cli/commands/update.dart",
+      "summary": "Implementa el comando `update` que comprueba y aplica nuevas versiones del CLI masonex mediante pub_updater.",
+      "tags": [
+        "cli",
+        "api-handler",
+        "command",
+        "self-update"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/cli/commands/upgrade.dart",
+      "type": "file",
+      "name": "upgrade.dart",
+      "filePath": "packages/masonex/lib/src/cli/commands/upgrade.dart",
+      "summary": "Implementa el comando `upgrade` que reinstala todos los bricks declarados resolviendo sus últimas versiones disponibles.",
+      "tags": [
+        "cli",
+        "api-handler",
+        "command",
+        "brick-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/cli/install_brick.dart",
+      "type": "file",
+      "name": "install_brick.dart",
+      "filePath": "packages/masonex/lib/src/cli/install_brick.dart",
+      "summary": "Mixin compartido por comandos CLI que resuelve, descarga y compila los bricks declarados en masonex.yaml, escribiendo el lockfile resultante.",
+      "tags": [
+        "cli",
+        "mixin",
+        "brick-installation",
+        "service"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/exception.dart",
+      "type": "file",
+      "name": "exception.dart",
+      "filePath": "packages/masonex/lib/src/exception.dart",
+      "summary": "Define la jerarquía base de excepciones de masonex (`MasonexException` y `BrickNotFoundException`).",
+      "tags": [
+        "exception",
+        "type-definition",
+        "error-handling"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/generator.dart",
+      "type": "file",
+      "name": "generator.dart",
+      "filePath": "packages/masonex/lib/src/generator.dart",
+      "summary": "Núcleo del motor de generación: convierte bricks/bundles en `MasonexGenerator`, renderiza archivos de plantilla con mustachex, resuelve conflictos de archivos y gestiona reglas de sobrescritura y fusión.",
+      "tags": [
+        "generator",
+        "template-engine",
+        "core",
+        "service"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Usa `part 'hooks.dart'` para dividir la librería; soporta múltiples reglas de overwrite/merge y generación de permutaciones."
+    },
+    {
+      "id": "file:packages/masonex/lib/src/git.dart",
+      "type": "file",
+      "name": "git.dart",
+      "filePath": "packages/masonex/lib/src/git.dart",
+      "summary": "Envoltorio fino sobre el binario `git` que ejecuta comandos de proceso y lanza excepciones cuando fallan.",
+      "tags": [
+        "utility",
+        "git",
+        "process-wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/hooks.dart",
+      "type": "file",
+      "name": "hooks.dart",
+      "filePath": "packages/masonex/lib/src/hooks.dart",
+      "summary": "Implementa el ciclo de vida de los hooks pre/post generación: compila los hooks Dart, instala dependencias y los ejecuta en isolates aislados, capturando errores y cambios de variables.",
+      "tags": [
+        "hooks",
+        "isolate",
+        "compilation",
+        "service"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Archivo `part of 'generator.dart'`; genera y compila código de hook dinámicamente y lo ejecuta vía `Isolate.spawnUri`."
+    },
+    {
+      "id": "class:packages/masonex/lib/src/cli/commands/placeholder.dart:PlaceholderRenderCommand",
+      "type": "class",
+      "name": "PlaceholderRenderCommand",
+      "filePath": "packages/masonex/lib/src/cli/commands/placeholder.dart",
+      "summary": "Subcomando que preprocesa un archivo Dart de placeholder y escribe el resultado renderizable.",
+      "tags": [
+        "command",
+        "placeholder",
+        "api-handler"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        29,
+        64
+      ]
+    },
+    {
+      "id": "class:packages/masonex/lib/src/cli/commands/placeholder.dart:PlaceholderCheckCommand",
+      "type": "class",
+      "name": "PlaceholderCheckCommand",
+      "filePath": "packages/masonex/lib/src/cli/commands/placeholder.dart",
+      "summary": "Subcomando que valida recursivamente los archivos de placeholder de un directorio y reporta los errores de parseo.",
+      "tags": [
+        "command",
+        "placeholder",
+        "validation"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        68,
+        122
+      ]
+    },
+    {
+      "id": "class:packages/masonex/lib/src/cli/commands/provider.dart:_ProviderShowCommand",
+      "type": "class",
+      "name": "_ProviderShowCommand",
+      "filePath": "packages/masonex/lib/src/cli/commands/provider.dart",
+      "summary": "Subcomando que muestra la configuración actual del proveedor de IA y sus rutas de archivo.",
+      "tags": [
+        "command",
+        "ai-provider"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        28,
+        60
+      ]
+    },
+    {
+      "id": "class:packages/masonex/lib/src/cli/commands/provider.dart:_ProviderTestCommand",
+      "type": "class",
+      "name": "_ProviderTestCommand",
+      "filePath": "packages/masonex/lib/src/cli/commands/provider.dart",
+      "summary": "Subcomando que invoca al proveedor de IA con un prompt de prueba para validar su configuración.",
+      "tags": [
+        "command",
+        "ai-provider",
+        "validation"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        87,
+        137
+      ]
+    },
+    {
+      "id": "class:packages/masonex/lib/src/cli/commands/provider.dart:_ProviderResetCommand",
+      "type": "class",
+      "name": "_ProviderResetCommand",
+      "filePath": "packages/masonex/lib/src/cli/commands/provider.dart",
+      "summary": "Subcomando que elimina, previa confirmación, el archivo de configuración del proveedor de IA.",
+      "tags": [
+        "command",
+        "ai-provider"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        139,
+        164
+      ]
+    },
+    {
+      "id": "class:packages/masonex/lib/src/cli/commands/publish.dart:PublishCommand",
+      "type": "class",
+      "name": "PublishCommand",
+      "filePath": "packages/masonex/lib/src/cli/commands/publish.dart",
+      "summary": "Comando que valida, empaqueta y publica un brick en un registro hospedado mediante la Mason API.",
+      "tags": [
+        "command",
+        "publishing",
+        "api-handler"
+      ],
+      "complexity": "complex",
+      "lineRange": [
+        18,
+        180
+      ]
+    },
+    {
+      "id": "class:packages/masonex/lib/src/cli/commands/remove.dart:RemoveCommand",
+      "type": "class",
+      "name": "RemoveCommand",
+      "filePath": "packages/masonex/lib/src/cli/commands/remove.dart",
+      "summary": "Comando que elimina un brick del masonex.yaml y actualiza el lockfile.",
+      "tags": [
+        "command",
+        "brick-management"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        9,
+        74
+      ]
+    },
+    {
+      "id": "class:packages/masonex/lib/src/cli/commands/search.dart:SearchCommand",
+      "type": "class",
+      "name": "SearchCommand",
+      "filePath": "packages/masonex/lib/src/cli/commands/search.dart",
+      "summary": "Comando que busca bricks en el registro hospedado y muestra los resultados.",
+      "tags": [
+        "command",
+        "search",
+        "api-handler"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        12,
+        70
+      ]
+    },
+    {
+      "id": "class:packages/masonex/lib/src/cli/commands/unbundle.dart:UnbundleCommand",
+      "type": "class",
+      "name": "UnbundleCommand",
+      "filePath": "packages/masonex/lib/src/cli/commands/unbundle.dart",
+      "summary": "Comando que desempaqueta un bundle Dart o universal en la estructura de directorios de un brick.",
+      "tags": [
+        "command",
+        "bundle"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        12,
+        72
+      ]
+    },
+    {
+      "id": "class:packages/masonex/lib/src/cli/commands/update.dart:UpdateCommand",
+      "type": "class",
+      "name": "UpdateCommand",
+      "filePath": "packages/masonex/lib/src/cli/commands/update.dart",
+      "summary": "Comando que comprueba y aplica actualizaciones del CLI masonex mediante pub_updater.",
+      "tags": [
+        "command",
+        "self-update"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        11,
+        66
+      ]
+    },
+    {
+      "id": "class:packages/masonex/lib/src/cli/commands/upgrade.dart:UpgradeCommand",
+      "type": "class",
+      "name": "UpgradeCommand",
+      "filePath": "packages/masonex/lib/src/cli/commands/upgrade.dart",
+      "summary": "Comando que reinstala todos los bricks resolviendo sus últimas versiones.",
+      "tags": [
+        "command",
+        "brick-management"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        8,
+        37
+      ]
+    },
+    {
+      "id": "class:packages/masonex/lib/src/cli/install_brick.dart:InstallBrickMixin",
+      "type": "class",
+      "name": "InstallBrickMixin",
+      "filePath": "packages/masonex/lib/src/cli/install_brick.dart",
+      "summary": "Mixin que resuelve las ubicaciones de los bricks, los descarga/compila y persiste el lockfile.",
+      "tags": [
+        "mixin",
+        "brick-installation",
+        "service"
+      ],
+      "complexity": "complex",
+      "lineRange": [
+        8,
+        93
+      ]
+    },
+    {
+      "id": "function:packages/masonex/lib/src/cli/install_brick.dart:getBricks",
+      "type": "function",
+      "name": "getBricks",
+      "filePath": "packages/masonex/lib/src/cli/install_brick.dart",
+      "summary": "Resuelve e instala todos los bricks declarados en masonex.yaml, compilándolos y actualizando el lockfile.",
+      "tags": [
+        "brick-installation",
+        "service"
+      ],
+      "complexity": "complex",
+      "lineRange": [
+        12,
+        93
+      ]
+    },
+    {
+      "id": "function:packages/masonex/lib/src/cli/install_brick.dart:resolveBrickLocation",
+      "type": "function",
+      "name": "resolveBrickLocation",
+      "filePath": "packages/masonex/lib/src/cli/install_brick.dart",
+      "summary": "Determina la ubicación efectiva de un brick combinando la declaración del yaml con la entrada bloqueada del lockfile y las restricciones de versión.",
+      "tags": [
+        "brick-installation",
+        "version-resolution"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        97,
+        116
+      ]
+    },
+    {
+      "id": "class:packages/masonex/lib/src/cli/install_brick.dart:_BrickEntries",
+      "type": "class",
+      "name": "_BrickEntries",
+      "filePath": "packages/masonex/lib/src/cli/install_brick.dart",
+      "summary": "Agrupa las entradas de bricks del lockfile separando las de git de las no-git para su persistencia ordenada.",
+      "tags": [
+        "data-model",
+        "lockfile"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        133,
+        166
+      ]
+    },
+    {
+      "id": "class:packages/masonex/lib/src/exception.dart:MasonexException",
+      "type": "class",
+      "name": "MasonexException",
+      "filePath": "packages/masonex/lib/src/exception.dart",
+      "summary": "Excepción base de masonex que envuelve un mensaje de error.",
+      "tags": [
+        "exception",
+        "type-definition"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        4,
+        13
+      ]
+    },
+    {
+      "id": "class:packages/masonex/lib/src/generator.dart:MasonexGenerator",
+      "type": "class",
+      "name": "MasonexGenerator",
+      "filePath": "packages/masonex/lib/src/generator.dart",
+      "summary": "Generador concreto que construye un `Generator` a partir de un bundle o de un brick en disco, leyendo el brick.yaml y sus archivos de plantilla.",
+      "tags": [
+        "generator",
+        "factory",
+        "core"
+      ],
+      "complexity": "complex",
+      "lineRange": [
+        67,
+        149
+      ]
+    },
+    {
+      "id": "class:packages/masonex/lib/src/generator.dart:Generator",
+      "type": "class",
+      "name": "Generator",
+      "filePath": "packages/masonex/lib/src/generator.dart",
+      "summary": "Generador base que mantiene los archivos de plantilla y los hooks, y orquesta la generación de archivos sobre un target con resolución de conflictos.",
+      "tags": [
+        "generator",
+        "core",
+        "service"
+      ],
+      "complexity": "complex",
+      "lineRange": [
+        235,
+        550
+      ]
+    },
+    {
+      "id": "function:packages/masonex/lib/src/generator.dart:generate",
+      "type": "function",
+      "name": "generate",
+      "filePath": "packages/masonex/lib/src/generator.dart",
+      "summary": "Renderiza todos los archivos de plantilla del brick contra las variables dadas, aplicando loops, condicionales y reglas de sobrescritura sobre el target de salida.",
+      "tags": [
+        "generator",
+        "template-engine",
+        "rendering"
+      ],
+      "complexity": "complex",
+      "lineRange": [
+        276,
+        528
+      ]
+    },
+    {
+      "id": "class:packages/masonex/lib/src/generator.dart:DirectoryGeneratorTarget",
+      "type": "class",
+      "name": "DirectoryGeneratorTarget",
+      "filePath": "packages/masonex/lib/src/generator.dart",
+      "summary": "Target de generación que escribe los archivos resultantes en un directorio del sistema de archivos resolviendo conflictos (sobrescribir, omitir, anexar, fusionar).",
+      "tags": [
+        "generator",
+        "filesystem",
+        "conflict-resolution"
+      ],
+      "complexity": "complex",
+      "lineRange": [
+        610,
+        748
+      ]
+    },
+    {
+      "id": "class:packages/masonex/lib/src/generator.dart:TemplateFile",
+      "type": "class",
+      "name": "TemplateFile",
+      "filePath": "packages/masonex/lib/src/generator.dart",
+      "summary": "Representa un archivo de plantilla y ejecuta la sustitución de variables y loops produciendo los `FileContents` renderizados.",
+      "tags": [
+        "template-engine",
+        "rendering"
+      ],
+      "complexity": "complex",
+      "lineRange": [
+        773,
+        894
+      ]
+    },
+    {
+      "id": "function:packages/masonex/lib/src/generator.dart:runSubstitution",
+      "type": "function",
+      "name": "runSubstitution",
+      "filePath": "packages/masonex/lib/src/generator.dart",
+      "summary": "Expande los loops de la plantilla, arma los parámetros y renderiza el contenido del archivo para cada permutación de variables.",
+      "tags": [
+        "template-engine",
+        "rendering"
+      ],
+      "complexity": "complex",
+      "lineRange": [
+        788,
+        866
+      ]
+    },
+    {
+      "id": "class:packages/masonex/lib/src/generator.dart:OverwriteRule",
+      "type": "class",
+      "name": "OverwriteRule",
+      "filePath": "packages/masonex/lib/src/generator.dart",
+      "summary": "Enumera las reglas de resolución de conflictos de archivos disponibles (sobrescribir, omitir, anexar, anteponer, fusionar, etc.).",
+      "tags": [
+        "enum",
+        "conflict-resolution",
+        "type-definition"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        569,
+        605
+      ]
+    },
+    {
+      "id": "class:packages/masonex/lib/src/hooks.dart:GeneratorHooks",
+      "type": "class",
+      "name": "GeneratorHooks",
+      "filePath": "packages/masonex/lib/src/hooks.dart",
+      "summary": "Conjunto de hooks pre/post generación de un brick: los compila, instala sus dependencias y los ejecuta en isolates.",
+      "tags": [
+        "hooks",
+        "isolate",
+        "service"
+      ],
+      "complexity": "complex",
+      "lineRange": [
+        79,
+        381
+      ]
+    },
+    {
+      "id": "function:packages/masonex/lib/src/hooks.dart:fromBrickYaml",
+      "type": "function",
+      "name": "fromBrickYaml",
+      "filePath": "packages/masonex/lib/src/hooks.dart",
+      "summary": "Construye los `GeneratorHooks` leyendo los archivos de hook del directorio del brick y calculando su checksum.",
+      "tags": [
+        "hooks",
+        "factory"
+      ],
+      "complexity": "complex",
+      "lineRange": [
+        89,
+        131
+      ]
+    },
+    {
+      "id": "function:packages/masonex/lib/src/hooks.dart:_runHook",
+      "type": "function",
+      "name": "_runHook",
+      "filePath": "packages/masonex/lib/src/hooks.dart",
+      "summary": "Ejecuta un hook en un isolate aislado, gestionando recompilación bajo demanda, captura de errores y propagación de cambios de variables.",
+      "tags": [
+        "hooks",
+        "isolate",
+        "execution"
+      ],
+      "complexity": "complex",
+      "lineRange": [
+        265,
+        381
+      ]
+    },
+    {
+      "id": "function:packages/masonex/lib/src/hooks.dart:_compile",
+      "type": "function",
+      "name": "_compile",
+      "filePath": "packages/masonex/lib/src/hooks.dart",
+      "summary": "Compila un archivo de hook Dart a un módulo ejecutable, manejando errores de compilación.",
+      "tags": [
+        "hooks",
+        "compilation"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        239,
+        262
+      ]
+    },
+    {
+      "id": "class:packages/masonex/lib/src/hooks.dart:HookContext",
+      "type": "class",
+      "name": "HookContext",
+      "filePath": "packages/masonex/lib/src/hooks.dart",
+      "summary": "Contexto pasado a los hooks que expone las variables mutables y el logger.",
+      "tags": [
+        "hooks",
+        "context"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        419,
+        428
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/placeholder.dart",
+      "target": "class:packages/masonex/lib/src/cli/commands/placeholder.dart:PlaceholderRenderCommand",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/placeholder.dart",
+      "target": "class:packages/masonex/lib/src/cli/commands/placeholder.dart:PlaceholderRenderCommand",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/placeholder.dart",
+      "target": "class:packages/masonex/lib/src/cli/commands/placeholder.dart:PlaceholderCheckCommand",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/placeholder.dart",
+      "target": "class:packages/masonex/lib/src/cli/commands/placeholder.dart:PlaceholderCheckCommand",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/provider.dart",
+      "target": "class:packages/masonex/lib/src/cli/commands/provider.dart:_ProviderShowCommand",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/provider.dart",
+      "target": "class:packages/masonex/lib/src/cli/commands/provider.dart:_ProviderTestCommand",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/provider.dart",
+      "target": "class:packages/masonex/lib/src/cli/commands/provider.dart:_ProviderResetCommand",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/publish.dart",
+      "target": "class:packages/masonex/lib/src/cli/commands/publish.dart:PublishCommand",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/publish.dart",
+      "target": "class:packages/masonex/lib/src/cli/commands/publish.dart:PublishCommand",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/remove.dart",
+      "target": "class:packages/masonex/lib/src/cli/commands/remove.dart:RemoveCommand",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/remove.dart",
+      "target": "class:packages/masonex/lib/src/cli/commands/remove.dart:RemoveCommand",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/search.dart",
+      "target": "class:packages/masonex/lib/src/cli/commands/search.dart:SearchCommand",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/search.dart",
+      "target": "class:packages/masonex/lib/src/cli/commands/search.dart:SearchCommand",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/unbundle.dart",
+      "target": "class:packages/masonex/lib/src/cli/commands/unbundle.dart:UnbundleCommand",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/unbundle.dart",
+      "target": "class:packages/masonex/lib/src/cli/commands/unbundle.dart:UnbundleCommand",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/update.dart",
+      "target": "class:packages/masonex/lib/src/cli/commands/update.dart:UpdateCommand",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/update.dart",
+      "target": "class:packages/masonex/lib/src/cli/commands/update.dart:UpdateCommand",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/upgrade.dart",
+      "target": "class:packages/masonex/lib/src/cli/commands/upgrade.dart:UpgradeCommand",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/upgrade.dart",
+      "target": "class:packages/masonex/lib/src/cli/commands/upgrade.dart:UpgradeCommand",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/install_brick.dart",
+      "target": "class:packages/masonex/lib/src/cli/install_brick.dart:InstallBrickMixin",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/install_brick.dart",
+      "target": "class:packages/masonex/lib/src/cli/install_brick.dart:InstallBrickMixin",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/install_brick.dart",
+      "target": "function:packages/masonex/lib/src/cli/install_brick.dart:getBricks",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/install_brick.dart",
+      "target": "function:packages/masonex/lib/src/cli/install_brick.dart:getBricks",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/install_brick.dart",
+      "target": "function:packages/masonex/lib/src/cli/install_brick.dart:resolveBrickLocation",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/install_brick.dart",
+      "target": "function:packages/masonex/lib/src/cli/install_brick.dart:resolveBrickLocation",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/install_brick.dart",
+      "target": "class:packages/masonex/lib/src/cli/install_brick.dart:_BrickEntries",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/exception.dart",
+      "target": "class:packages/masonex/lib/src/exception.dart:MasonexException",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/exception.dart",
+      "target": "class:packages/masonex/lib/src/exception.dart:MasonexException",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/generator.dart",
+      "target": "class:packages/masonex/lib/src/generator.dart:MasonexGenerator",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/generator.dart",
+      "target": "class:packages/masonex/lib/src/generator.dart:MasonexGenerator",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/generator.dart",
+      "target": "class:packages/masonex/lib/src/generator.dart:Generator",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/generator.dart",
+      "target": "class:packages/masonex/lib/src/generator.dart:Generator",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/generator.dart",
+      "target": "function:packages/masonex/lib/src/generator.dart:generate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/generator.dart",
+      "target": "function:packages/masonex/lib/src/generator.dart:generate",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/generator.dart",
+      "target": "class:packages/masonex/lib/src/generator.dart:DirectoryGeneratorTarget",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/generator.dart",
+      "target": "class:packages/masonex/lib/src/generator.dart:DirectoryGeneratorTarget",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/generator.dart",
+      "target": "class:packages/masonex/lib/src/generator.dart:TemplateFile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/generator.dart",
+      "target": "class:packages/masonex/lib/src/generator.dart:TemplateFile",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/generator.dart",
+      "target": "function:packages/masonex/lib/src/generator.dart:runSubstitution",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/generator.dart",
+      "target": "function:packages/masonex/lib/src/generator.dart:runSubstitution",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/generator.dart",
+      "target": "class:packages/masonex/lib/src/generator.dart:OverwriteRule",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/generator.dart",
+      "target": "class:packages/masonex/lib/src/generator.dart:OverwriteRule",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/hooks.dart",
+      "target": "class:packages/masonex/lib/src/hooks.dart:GeneratorHooks",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/hooks.dart",
+      "target": "class:packages/masonex/lib/src/hooks.dart:GeneratorHooks",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/hooks.dart",
+      "target": "function:packages/masonex/lib/src/hooks.dart:fromBrickYaml",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/hooks.dart",
+      "target": "function:packages/masonex/lib/src/hooks.dart:fromBrickYaml",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/hooks.dart",
+      "target": "function:packages/masonex/lib/src/hooks.dart:_runHook",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/hooks.dart",
+      "target": "function:packages/masonex/lib/src/hooks.dart:_compile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/hooks.dart",
+      "target": "class:packages/masonex/lib/src/hooks.dart:HookContext",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/hooks.dart",
+      "target": "class:packages/masonex/lib/src/hooks.dart:HookContext",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/placeholder.dart",
+      "target": "file:packages/masonex/lib/masonex.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/placeholder.dart",
+      "target": "file:packages/masonex/lib/src/cli/command.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/placeholder.dart",
+      "target": "file:packages/masonex/lib/src/placeholder/errors.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/placeholder.dart",
+      "target": "file:packages/masonex/lib/src/placeholder/preprocessor.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/provider.dart",
+      "target": "file:packages/masonex/lib/masonex.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/provider.dart",
+      "target": "file:packages/masonex/lib/src/ai/ai.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/provider.dart",
+      "target": "file:packages/masonex/lib/src/ai/provider/interactive_setup.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/provider.dart",
+      "target": "file:packages/masonex/lib/src/cli/command.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/publish.dart",
+      "target": "file:packages/masonex/lib/masonex.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/publish.dart",
+      "target": "file:packages/masonex/lib/src/cli/command.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/publish.dart",
+      "target": "file:packages/masonex/lib/src/cli/command_runner.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/remove.dart",
+      "target": "file:packages/masonex/lib/masonex.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/remove.dart",
+      "target": "file:packages/masonex/lib/src/cli/command.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/search.dart",
+      "target": "file:packages/masonex/lib/masonex.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/search.dart",
+      "target": "file:packages/masonex/lib/src/cli/command.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/search.dart",
+      "target": "file:packages/masonex/lib/src/cli/command_runner.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/unbundle.dart",
+      "target": "file:packages/masonex/lib/masonex.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/unbundle.dart",
+      "target": "file:packages/masonex/lib/src/cli/command.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/unbundle.dart",
+      "target": "file:packages/masonex/lib/src/cli/commands/bundle.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/update.dart",
+      "target": "file:packages/masonex/lib/masonex.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/update.dart",
+      "target": "file:packages/masonex/lib/src/cli/command.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/update.dart",
+      "target": "file:packages/masonex/lib/src/cli/command_runner.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/upgrade.dart",
+      "target": "file:packages/masonex/lib/masonex.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/upgrade.dart",
+      "target": "file:packages/masonex/lib/src/cli/command.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/upgrade.dart",
+      "target": "file:packages/masonex/lib/src/cli/install_brick.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/install_brick.dart",
+      "target": "file:packages/masonex/lib/masonex.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/install_brick.dart",
+      "target": "file:packages/masonex/lib/src/cli/command.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/generator.dart",
+      "target": "file:packages/masonex/lib/masonex.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/generator.dart",
+      "target": "file:packages/masonex/lib/src/ai/integration.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/generator.dart",
+      "target": "file:packages/masonex/lib/src/placeholder/preprocessor.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/generator.dart",
+      "target": "file:packages/masonex/lib/src/hooks.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/masonex/lib/src/hooks.dart",
+      "target": "file:packages/masonex/lib/src/generator.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/masonex/lib/src/hooks.dart",
+      "target": "file:packages/masonex/lib/masonex.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

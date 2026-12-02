@@ -1,0 +1,935 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 25,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "apps/example/06_ai_filter/__brick__/lib/{{taskName.snakeCase()}}.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 22,
+      "nonEmptyLines": 18,
+      "classes": [
+        {
+          "name": "Task",
+          "startLine": 7,
+          "endLine": 22,
+          "methods": [],
+          "properties": [
+            "id",
+            "title"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "Task",
+          "line": 7,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "apps/example/06_ai_filter/brick_test/ai_fixtures.yaml",
+      "language": "yaml",
+      "fileCategory": "config",
+      "totalLines": 12,
+      "nonEmptyLines": 12,
+      "sections": [
+        {
+          "heading": "fixtures",
+          "level": 1,
+          "line": 4
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 1
+      }
+    },
+    {
+      "path": "apps/example/06_ai_filter/brick.yaml",
+      "language": "yaml",
+      "fileCategory": "config",
+      "totalLines": 22,
+      "nonEmptyLines": 20,
+      "sections": [
+        {
+          "heading": "name",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "description",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "version",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "environment",
+          "level": 1,
+          "line": 5
+        },
+        {
+          "heading": "vars",
+          "level": 1,
+          "line": 8
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 5
+      }
+    },
+    {
+      "path": "apps/example/06_ai_filter/README.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 54,
+      "nonEmptyLines": 42,
+      "sections": [
+        {
+          "heading": "06 — Filtro `| ai(...)`",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Funcionalidades que muestra",
+          "level": 2,
+          "line": 6
+        },
+        {
+          "heading": "Cómo correrlo",
+          "level": 2,
+          "line": 18
+        },
+        {
+          "heading": "Sin red (mock fixtures)",
+          "level": 3,
+          "line": 20
+        },
+        {
+          "heading": "Contra un proveedor real",
+          "level": 3,
+          "line": 29
+        },
+        {
+          "heading": "Comandos relacionados (sin invocar al modelo)",
+          "level": 3,
+          "line": 42
+        },
+        {
+          "heading": "Qué deberías ver",
+          "level": 2,
+          "line": 51
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 7
+      }
+    },
+    {
+      "path": "apps/example/07_workspace/bricks/task/__brick__/lib/{{name.snakeCase()}}.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 11,
+      "nonEmptyLines": 10,
+      "classes": [
+        {
+          "name": "Task",
+          "startLine": 7,
+          "endLine": 11,
+          "methods": [],
+          "properties": [
+            "id",
+            "title"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "Task",
+          "line": 7,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "apps/example/07_workspace/bricks/task/brick.yaml",
+      "language": "yaml",
+      "fileCategory": "config",
+      "totalLines": 13,
+      "nonEmptyLines": 11,
+      "sections": [
+        {
+          "heading": "name",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "description",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "version",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "environment",
+          "level": 1,
+          "line": 5
+        },
+        {
+          "heading": "vars",
+          "level": 1,
+          "line": 8
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 5
+      }
+    },
+    {
+      "path": "apps/example/07_workspace/masonex.yaml",
+      "language": "yaml",
+      "fileCategory": "config",
+      "totalLines": 15,
+      "nonEmptyLines": 13,
+      "sections": [
+        {
+          "heading": "bricks",
+          "level": 1,
+          "line": 3
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 1
+      }
+    },
+    {
+      "path": "apps/example/07_workspace/README.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 46,
+      "nonEmptyLines": 34,
+      "sections": [
+        {
+          "heading": "07 — Workspace con `masonex.yaml`",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Funcionalidades que muestra",
+          "level": 2,
+          "line": 8
+        },
+        {
+          "heading": "Estructura",
+          "level": 2,
+          "line": 21
+        },
+        {
+          "heading": "Cómo correrlo",
+          "level": 2,
+          "line": 26
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 4
+      }
+    },
+    {
+      "path": "apps/example/08_programmatic_api/bin/render.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 45,
+      "nonEmptyLines": 39,
+      "functions": [
+        {
+          "name": "main",
+          "startLine": 9,
+          "endLine": 9,
+          "params": [
+            "args"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "main",
+          "line": 9,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "main",
+          "callee": "Directory",
+          "lineNumber": 10
+        },
+        {
+          "caller": "main",
+          "callee": "createSync",
+          "lineNumber": 11
+        },
+        {
+          "caller": "main",
+          "callee": "path",
+          "lineNumber": 16
+        },
+        {
+          "caller": "main",
+          "callee": "fromBrick",
+          "lineNumber": 32
+        },
+        {
+          "caller": "main",
+          "callee": "DirectoryGeneratorTarget",
+          "lineNumber": 33
+        },
+        {
+          "caller": "main",
+          "callee": "generate",
+          "lineNumber": 35
+        },
+        {
+          "caller": "main",
+          "callee": "writeln",
+          "lineNumber": 41
+        },
+        {
+          "caller": "main",
+          "callee": "writeln",
+          "lineNumber": 43
+        },
+        {
+          "caller": "main",
+          "callee": "padRight",
+          "lineNumber": 43
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "apps/example/08_programmatic_api/pubspec.yaml",
+      "language": "yaml",
+      "fileCategory": "config",
+      "totalLines": 20,
+      "nonEmptyLines": 17,
+      "sections": [
+        {
+          "heading": "name",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "description",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "publish_to",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "version",
+          "level": 1,
+          "line": 4
+        },
+        {
+          "heading": "environment",
+          "level": 1,
+          "line": 6
+        },
+        {
+          "heading": "dependencies",
+          "level": 1,
+          "line": 9
+        },
+        {
+          "heading": "dependency_overrides",
+          "level": 1,
+          "line": 12
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 7
+      }
+    },
+    {
+      "path": "apps/example/08_programmatic_api/README.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 33,
+      "nonEmptyLines": 25,
+      "sections": [
+        {
+          "heading": "08 — API programática",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Funcionalidades que muestra",
+          "level": 2,
+          "line": 10
+        },
+        {
+          "heading": "Cómo correrlo",
+          "level": 2,
+          "line": 22
+        },
+        {
+          "heading": "Qué deberías ver",
+          "level": 2,
+          "line": 30
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 4
+      }
+    },
+    {
+      "path": "apps/example/09_bundles/README.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 52,
+      "nonEmptyLines": 41,
+      "sections": [
+        {
+          "heading": "09 — Bundles (`masonex bundle` / `unbundle`)",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Funcionalidades que muestra",
+          "level": 2,
+          "line": 7
+        },
+        {
+          "heading": "Cómo correrlo",
+          "level": 2,
+          "line": 18
+        },
+        {
+          "heading": "Qué deberías ver",
+          "level": 2,
+          "line": 45
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 4
+      }
+    },
+    {
+      "path": "apps/example/10_cli_quickstart/README.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 84,
+      "nonEmptyLines": 65,
+      "sections": [
+        {
+          "heading": "10 — CLI quickstart",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Crear y operar bricks",
+          "level": 2,
+          "line": 6
+        },
+        {
+          "heading": "Workspace (`masonex.yaml`)",
+          "level": 2,
+          "line": 14
+        },
+        {
+          "heading": "Distribución",
+          "level": 2,
+          "line": 28
+        },
+        {
+          "heading": "Build / in-file generation",
+          "level": 2,
+          "line": 41
+        },
+        {
+          "heading": "AI",
+          "level": 2,
+          "line": 49
+        },
+        {
+          "heading": "Misceláneo",
+          "level": 2,
+          "line": 63
+        },
+        {
+          "heading": "Flags transversales útiles en `masonex make`",
+          "level": 2,
+          "line": 71
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 8
+      }
+    },
+    {
+      "path": "apps/example/11_provider_setup/providers.example.yaml",
+      "language": "yaml",
+      "fileCategory": "config",
+      "totalLines": 39,
+      "nonEmptyLines": 34,
+      "sections": [
+        {
+          "heading": "default",
+          "level": 1,
+          "line": 7
+        },
+        {
+          "heading": "providers",
+          "level": 1,
+          "line": 9
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 2
+      }
+    },
+    {
+      "path": "apps/example/11_provider_setup/README.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 59,
+      "nonEmptyLines": 47,
+      "sections": [
+        {
+          "heading": "11 — Configurar proveedores de IA",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Funcionalidades que muestra",
+          "level": 2,
+          "line": 8
+        },
+        {
+          "heading": "Comandos del grupo",
+          "level": 2,
+          "line": 20
+        },
+        {
+          "heading": "El archivo (ejemplo)",
+          "level": 2,
+          "line": 30
+        },
+        {
+          "heading": "Cómo se conecta con un brick",
+          "level": 2,
+          "line": 36
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 5
+      }
+    },
+    {
+      "path": "apps/example/README.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 74,
+      "nonEmptyLines": 59,
+      "sections": [
+        {
+          "heading": "Ejemplos de masonex — dominio `taskflow`",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Índice",
+          "level": 2,
+          "line": 13
+        },
+        {
+          "heading": "Cómo se relacionan",
+          "level": 2,
+          "line": 29
+        },
+        {
+          "heading": "Cómo correrlos",
+          "level": 2,
+          "line": 43
+        },
+        {
+          "heading": "No cubierto explícitamente",
+          "level": 2,
+          "line": 62
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 5
+      }
+    },
+    {
+      "path": "bricks/ai_agent_configs/__brick__/.agent/>>>rules.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 17,
+      "nonEmptyLines": 14,
+      "sections": [
+        {
+          "heading": "AI Agent Rules",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Antigravity Rules",
+          "level": 2,
+          "line": 4
+        },
+        {
+          "heading": "Kilo Code Rules",
+          "level": 2,
+          "line": 10
+        },
+        {
+          "heading": "General Brick Execution Rules",
+          "level": 2,
+          "line": 15
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 4
+      }
+    },
+    {
+      "path": "bricks/ai_agent_configs/__brick__/.agent/>>>skills.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 19,
+      "nonEmptyLines": 15,
+      "sections": [
+        {
+          "heading": "AI Agent Skills",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "run_brick",
+          "level": 2,
+          "line": 3
+        },
+        {
+          "heading": "Usage",
+          "level": 3,
+          "line": 6
+        },
+        {
+          "heading": "Antigravity Skills",
+          "level": 2,
+          "line": 12
+        },
+        {
+          "heading": "Kilo Code Skills",
+          "level": 2,
+          "line": 17
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 5
+      }
+    },
+    {
+      "path": "bricks/ai_agent_configs/brick.yaml",
+      "language": "yaml",
+      "fileCategory": "config",
+      "totalLines": 18,
+      "nonEmptyLines": 16,
+      "sections": [
+        {
+          "heading": "name",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "description",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "version",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "environment",
+          "level": 1,
+          "line": 5
+        },
+        {
+          "heading": "vars",
+          "level": 1,
+          "line": 8
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 5
+      }
+    },
+    {
+      "path": "bricks/ai_codegen_example/__brick__/lib/{{className.snakeCase()}}.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 15,
+      "nonEmptyLines": 13,
+      "classes": [
+        {
+          "name": "FooRepository",
+          "startLine": 7,
+          "endLine": 15,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "FooRepository",
+          "line": 7,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "bricks/ai_codegen_example/brick_test/ai_fixtures.yaml",
+      "language": "yaml",
+      "fileCategory": "config",
+      "totalLines": 9,
+      "nonEmptyLines": 9,
+      "sections": [
+        {
+          "heading": "fixtures",
+          "level": 1,
+          "line": 1
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 1
+      }
+    },
+    {
+      "path": "bricks/ai_codegen_example/brick.yaml",
+      "language": "yaml",
+      "fileCategory": "config",
+      "totalLines": 21,
+      "nonEmptyLines": 19,
+      "sections": [
+        {
+          "heading": "name",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "description",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "version",
+          "level": 1,
+          "line": 6
+        },
+        {
+          "heading": "environment",
+          "level": 1,
+          "line": 8
+        },
+        {
+          "heading": "vars",
+          "level": 1,
+          "line": 11
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 5
+      }
+    },
+    {
+      "path": "bricks/ai_codegen_example/README.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 40,
+      "nonEmptyLines": 28,
+      "sections": [
+        {
+          "heading": "`ai_codegen_example`",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Run with mock fixtures (no network)",
+          "level": 2,
+          "line": 11
+        },
+        {
+          "heading": "Run with a real provider",
+          "level": 2,
+          "line": 22
+        },
+        {
+          "heading": "What the brick generates",
+          "level": 2,
+          "line": 30
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 4
+      }
+    },
+    {
+      "path": "bricks/app_icon/__brick__/{{% url %}}",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 1,
+      "nonEmptyLines": 0,
+      "metrics": {}
+    },
+    {
+      "path": "bricks/app_icon/brick.yaml",
+      "language": "yaml",
+      "fileCategory": "config",
+      "totalLines": 8,
+      "nonEmptyLines": 8,
+      "sections": [
+        {
+          "heading": "name",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "description",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "version",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "vars",
+          "level": 1,
+          "line": 4
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 4
+      }
+    }
+  ]
+}

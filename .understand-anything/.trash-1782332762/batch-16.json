@@ -1,0 +1,397 @@
+{
+  "nodes": [
+    {
+      "id": "document:packages/masonex/doc/ai/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "packages/masonex/doc/ai/README.md",
+      "summary": "Punto de entrada del subsistema de IA de masonex: explica el filtro `| ai` y ofrece un índice que enlaza a toda la documentación, además de un quickstart de 30 segundos.",
+      "tags": ["documentation", "entry-point", "overview", "ai-subsystem"],
+      "complexity": "simple",
+      "languageNotes": "Documento índice (barrel de documentación) cuya tabla enlaza a cada doc temático del directorio."
+    },
+    {
+      "id": "document:packages/masonex/doc/ai/architecture.md",
+      "type": "document",
+      "name": "architecture.md",
+      "filePath": "packages/masonex/doc/ai/architecture.md",
+      "summary": "Describe la arquitectura del subsistema de IA: el mapa de módulos involucrados y la superficie de CLI que expone el filtro `| ai`.",
+      "tags": ["documentation", "architecture", "ai-subsystem", "module-map"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:packages/masonex/doc/ai/atomicity.md",
+      "type": "document",
+      "name": "atomicity.md",
+      "filePath": "packages/masonex/doc/ai/atomicity.md",
+      "summary": "Documenta las garantías de atomicidad del render en dos pasadas: la IA se pre-resuelve en memoria y no se escribe ningún archivo si algo falla.",
+      "tags": ["documentation", "atomicity", "ai-subsystem", "rendering"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/doc/ai/cache-and-trace.md",
+      "type": "document",
+      "name": "cache-and-trace.md",
+      "filePath": "packages/masonex/doc/ai/cache-and-trace.md",
+      "summary": "Detalla el layout de la cache, la clave de cache, las políticas, el formato del trace JSONL y los comandos para inspeccionar las llamadas a IA.",
+      "tags": ["documentation", "cache", "tracing", "ai-subsystem"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:packages/masonex/doc/ai/cli.md",
+      "type": "document",
+      "name": "cli.md",
+      "filePath": "packages/masonex/doc/ai/cli.md",
+      "summary": "Referencia de la superficie de CLI del subsistema de IA: nuevos flags en los comandos de render y los subcomandos añadidos.",
+      "tags": ["documentation", "cli", "ai-subsystem", "reference"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/doc/ai/envelope.md",
+      "type": "document",
+      "name": "envelope.md",
+      "filePath": "packages/masonex/doc/ai/envelope.md",
+      "summary": "Documenta el envelope XML que masonex envía como user prompt al proveedor de IA, incluyendo su estructura y campos.",
+      "tags": ["documentation", "envelope", "prompt", "ai-subsystem"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/doc/ai/f4-f7-backlog.md",
+      "type": "document",
+      "name": "f4-f7-backlog.md",
+      "filePath": "packages/masonex/doc/ai/f4-f7-backlog.md",
+      "summary": "Backlog de las fases F4–F7 aún no entregadas (adapters, pulido de UX, recipes y hardening) junto con ideas para v2/v3 y los no-objetivos explícitos.",
+      "tags": ["documentation", "backlog", "roadmap", "ai-subsystem"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:packages/masonex/doc/ai/migration.md",
+      "type": "document",
+      "name": "migration.md",
+      "filePath": "packages/masonex/doc/ai/migration.md",
+      "summary": "Guía paso a paso para adoptar el filtro `| ai` en un brick existente, con matriz de compatibilidad, configuración de proveedor y errores comunes.",
+      "tags": ["documentation", "migration", "guide", "ai-subsystem"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:packages/masonex/doc/ai/parameters.md",
+      "type": "document",
+      "name": "parameters.md",
+      "filePath": "packages/masonex/doc/ai/parameters.md",
+      "summary": "Catálogo de todos los parámetros soportados por `ai(...)`: forma de salida, validación, estilo, provider/modelo, contexto, cache y mecánica.",
+      "tags": ["documentation", "parameters", "reference", "ai-subsystem"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:packages/masonex/doc/ai/providers.md",
+      "type": "document",
+      "name": "providers.md",
+      "filePath": "packages/masonex/doc/ai/providers.md",
+      "summary": "Explica la configuración de proveedores de IA, el archivo `~/.masonex/providers.yaml`, el setup inicial, los comandos diarios y los adapters integrados.",
+      "tags": ["documentation", "providers", "configuration", "ai-subsystem"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:packages/masonex/doc/ai/recipes.md",
+      "type": "document",
+      "name": "recipes.md",
+      "filePath": "packages/masonex/doc/ai/recipes.md",
+      "summary": "Colección de 10 recetas prácticas que muestran patrones de uso del filtro `| ai` (docstrings, ids kebab-case, blurbs, bloques JSON, identificadores, enumeraciones, cache compartida, auditoría, etc.).",
+      "tags": ["documentation", "recipes", "examples", "ai-subsystem"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:packages/masonex/doc/ai/rfc.md",
+      "type": "document",
+      "name": "rfc.md",
+      "filePath": "packages/masonex/doc/ai/rfc.md",
+      "summary": "RFC fuente de verdad del filtro `| ai`: cubre motivación, sintaxis, catálogo de parámetros, system prompt, envelope, providers, cache/trace, atomicidad, CLI, cambios en mustachex/masonex, testing, fases y riesgos.",
+      "tags": ["documentation", "rfc", "specification", "ai-subsystem"],
+      "complexity": "complex",
+      "languageNotes": "Documento extenso (898 líneas, 71 secciones) escrito mayormente en español; es la especificación canónica de la que derivan los demás docs temáticos."
+    },
+    {
+      "id": "document:packages/masonex/doc/ai/security.md",
+      "type": "document",
+      "name": "security.md",
+      "filePath": "packages/masonex/doc/ai/security.md",
+      "summary": "Cubre seguridad y privacidad del filtro `| ai`: qué datos se envían a la IA, dónde terminan y recomendaciones para proteger información sensible.",
+      "tags": ["documentation", "security", "privacy", "ai-subsystem"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/doc/ai/syntax.md",
+      "type": "document",
+      "name": "syntax.md",
+      "filePath": "packages/masonex/doc/ai/syntax.md",
+      "summary": "Referencia de la sintaxis del filtro: gramática informal del pipeline, resolución del head, notaciones equivalentes, Mustache en prompts literales y tipos de argumentos.",
+      "tags": ["documentation", "syntax", "reference", "ai-subsystem"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:packages/masonex/doc/ai/system-prompt.md",
+      "type": "document",
+      "name": "system-prompt.md",
+      "filePath": "packages/masonex/doc/ai/system-prompt.md",
+      "summary": "Reproduce el system prompt fijo que masonex envía al modelo para explicarle su rol y las reglas de generación del filtro `| ai`.",
+      "tags": ["documentation", "system-prompt", "ai-subsystem", "reference"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/doc/ai/testing.md",
+      "type": "document",
+      "name": "testing.md",
+      "filePath": "packages/masonex/doc/ai/testing.md",
+      "summary": "Explica cómo testear bricks que usan `| ai` mediante un mock provider y el archivo `brick_test/ai_fixtures.yaml`, con modos estricto/laxo y cableado en un test de Dart.",
+      "tags": ["documentation", "testing", "mocking", "ai-subsystem"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/doc/ai/troubleshooting.md",
+      "type": "document",
+      "name": "troubleshooting.md",
+      "filePath": "packages/masonex/doc/ai/troubleshooting.md",
+      "summary": "Lista los errores comunes del subsistema de IA (proveedor no configurado, no autenticado, envelope demasiado grande, fixtures faltantes, etc.) y sus soluciones.",
+      "tags": ["documentation", "troubleshooting", "errors", "ai-subsystem"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/doc/ai/tutorial.md",
+      "type": "document",
+      "name": "tutorial.md",
+      "filePath": "packages/masonex/doc/ai/tutorial.md",
+      "summary": "Tutorial guiado de 7 pasos para crear tu primer brick con `| ai`: configurar el proveedor, crear el brick, validar offline, renderizar con mock y luego con el proveedor real, inspeccionar y estimar costo.",
+      "tags": ["documentation", "tutorial", "guide", "ai-subsystem"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:packages/masonex/doc/ai/v2-rfc.md",
+      "type": "document",
+      "name": "v2-rfc.md",
+      "filePath": "packages/masonex/doc/ai/v2-rfc.md",
+      "summary": "RFC v2 que propone mover el pipeline de filtros a mustachex mediante un registro nativo (`MustachexFilter`), con nueva API, flujo de render, plan de migración y criterios de aceptación.",
+      "tags": ["documentation", "rfc", "specification", "ai-subsystem"],
+      "complexity": "complex",
+      "languageNotes": "RFC de diseño (325 líneas) que define la API de un registro de filtros nativo en mustachex contra el que masonex registra su AiFilter."
+    }
+  ],
+  "edges": [
+    {
+      "source": "document:packages/masonex/doc/ai/README.md",
+      "target": "document:packages/masonex/doc/ai/rfc.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/doc/ai/README.md",
+      "target": "document:packages/masonex/doc/ai/syntax.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/doc/ai/README.md",
+      "target": "document:packages/masonex/doc/ai/parameters.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/doc/ai/README.md",
+      "target": "document:packages/masonex/doc/ai/envelope.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/doc/ai/README.md",
+      "target": "document:packages/masonex/doc/ai/system-prompt.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/doc/ai/README.md",
+      "target": "document:packages/masonex/doc/ai/providers.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/doc/ai/README.md",
+      "target": "document:packages/masonex/doc/ai/cache-and-trace.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/doc/ai/README.md",
+      "target": "document:packages/masonex/doc/ai/atomicity.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/doc/ai/README.md",
+      "target": "document:packages/masonex/doc/ai/security.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/doc/ai/README.md",
+      "target": "document:packages/masonex/doc/ai/testing.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/doc/ai/README.md",
+      "target": "document:packages/masonex/doc/ai/cli.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/doc/ai/README.md",
+      "target": "document:packages/masonex/doc/ai/troubleshooting.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/doc/ai/README.md",
+      "target": "document:packages/masonex/doc/ai/f4-f7-backlog.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/doc/ai/README.md",
+      "target": "document:packages/masonex/doc/ai/v2-rfc.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/doc/ai/syntax.md",
+      "target": "document:packages/masonex/doc/ai/rfc.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/doc/ai/parameters.md",
+      "target": "document:packages/masonex/doc/ai/rfc.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/doc/ai/envelope.md",
+      "target": "document:packages/masonex/doc/ai/rfc.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/doc/ai/system-prompt.md",
+      "target": "document:packages/masonex/doc/ai/rfc.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/doc/ai/providers.md",
+      "target": "document:packages/masonex/doc/ai/rfc.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/doc/ai/cache-and-trace.md",
+      "target": "document:packages/masonex/doc/ai/rfc.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/doc/ai/atomicity.md",
+      "target": "document:packages/masonex/doc/ai/rfc.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/doc/ai/cli.md",
+      "target": "document:packages/masonex/doc/ai/rfc.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/doc/ai/testing.md",
+      "target": "document:packages/masonex/doc/ai/rfc.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/doc/ai/architecture.md",
+      "target": "document:packages/masonex/doc/ai/rfc.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/doc/ai/migration.md",
+      "target": "document:packages/masonex/doc/ai/providers.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/doc/ai/migration.md",
+      "target": "document:packages/masonex/doc/ai/syntax.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/doc/ai/tutorial.md",
+      "target": "document:packages/masonex/doc/ai/providers.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/doc/ai/tutorial.md",
+      "target": "document:packages/masonex/doc/ai/testing.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/doc/ai/recipes.md",
+      "target": "document:packages/masonex/doc/ai/parameters.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/doc/ai/troubleshooting.md",
+      "target": "document:packages/masonex/doc/ai/providers.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/doc/ai/v2-rfc.md",
+      "target": "document:packages/masonex/doc/ai/rfc.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

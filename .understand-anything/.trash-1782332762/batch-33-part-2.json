@@ -1,0 +1,908 @@
+{
+  "nodes": [
+    {
+      "id": "file:packages/masonex/lib/src/cli/commands/audit_ai.dart",
+      "type": "file",
+      "name": "audit_ai.dart",
+      "filePath": "packages/masonex/lib/src/cli/commands/audit_ai.dart",
+      "summary": "Implementa el comando 'audit-ai' que recorre los archivos de un brick e inventaria los tags AI presentes, mostrando su sintaxis para auditoria.",
+      "tags": [
+        "cli",
+        "command",
+        "ai",
+        "audit"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/cli/commands/build.dart",
+      "type": "file",
+      "name": "build.dart",
+      "filePath": "packages/masonex/lib/src/cli/commands/build.dart",
+      "summary": "Implementa el comando 'build' que ejecuta build_runner para regenerar el codigo generado del proyecto.",
+      "tags": [
+        "cli",
+        "command",
+        "build-system"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/cli/commands/bundle.dart",
+      "type": "file",
+      "name": "bundle.dart",
+      "filePath": "packages/masonex/lib/src/cli/commands/bundle.dart",
+      "summary": "Implementa el comando 'bundle' que empaqueta un brick en un bundle dart o universal, con generadores especificos para cada formato de salida.",
+      "tags": [
+        "cli",
+        "command",
+        "bundle",
+        "factory"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Define un enum BundleType y una jerarquia de generadores privados (_BrickDartBundleGenerator, _BrickUniversalBundleGenerator) que extienden un generador base abstracto."
+    },
+    {
+      "id": "file:packages/masonex/lib/src/cli/commands/cache.dart",
+      "type": "file",
+      "name": "cache.dart",
+      "filePath": "packages/masonex/lib/src/cli/commands/cache.dart",
+      "summary": "Implementa el comando 'cache' con el subcomando 'clear' para borrar el directorio de cache de bricks.",
+      "tags": [
+        "cli",
+        "command",
+        "cache"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/cli/commands/commands.dart",
+      "type": "file",
+      "name": "commands.dart",
+      "filePath": "packages/masonex/lib/src/cli/commands/commands.dart",
+      "summary": "Archivo barrel que reexporta todos los comandos de la CLI para facilitar su importacion desde el command runner.",
+      "tags": [
+        "barrel",
+        "entry-point",
+        "cli"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Barrel de Dart compuesto unicamente por directivas export."
+    },
+    {
+      "id": "file:packages/masonex/lib/src/cli/commands/get.dart",
+      "type": "file",
+      "name": "get.dart",
+      "filePath": "packages/masonex/lib/src/cli/commands/get.dart",
+      "summary": "Implementa el comando 'get' que descarga e instala todos los bricks declarados en masonex.yaml.",
+      "tags": [
+        "cli",
+        "command",
+        "brick"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/cli/commands/init.dart",
+      "type": "file",
+      "name": "init.dart",
+      "filePath": "packages/masonex/lib/src/cli/commands/init.dart",
+      "summary": "Implementa el comando 'init' que inicializa masonex en el directorio actual generando un archivo masonex.yaml base.",
+      "tags": [
+        "cli",
+        "command",
+        "factory"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Define un MasonGenerator privado en memoria (_MasonexYamlGenerator) para emitir el masonex.yaml inicial."
+    },
+    {
+      "id": "file:packages/masonex/lib/src/cli/commands/list.dart",
+      "type": "file",
+      "name": "list.dart",
+      "filePath": "packages/masonex/lib/src/cli/commands/list.dart",
+      "summary": "Implementa el comando 'list' (alias 'ls') que enumera los bricks instalados localmente o globalmente con una representacion legible.",
+      "tags": [
+        "cli",
+        "command",
+        "brick"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Usa una extension on BrickYaml (prettyPrint) para formatear la salida de cada brick."
+    },
+    {
+      "id": "file:packages/masonex/lib/src/cli/commands/login.dart",
+      "type": "file",
+      "name": "login.dart",
+      "filePath": "packages/masonex/lib/src/cli/commands/login.dart",
+      "summary": "Implementa el comando 'login' que autentica al usuario contra la API de mason solicitando email y contrasena.",
+      "tags": [
+        "cli",
+        "command",
+        "security",
+        "authentication"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/cli/commands/logout.dart",
+      "type": "file",
+      "name": "logout.dart",
+      "filePath": "packages/masonex/lib/src/cli/commands/logout.dart",
+      "summary": "Implementa el comando 'logout' que cierra la sesion del usuario contra la API de mason y limpia las credenciales.",
+      "tags": [
+        "cli",
+        "command",
+        "security",
+        "authentication"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/lib/src/cli/commands/make.dart",
+      "type": "file",
+      "name": "make.dart",
+      "filePath": "packages/masonex/lib/src/cli/commands/make.dart",
+      "summary": "Implementa el comando 'make' que genera la salida de un brick: resuelve variables de las opciones o prompts, ejecuta hooks pre/post y escribe los archivos resolviendo conflictos, con soporte para renderizado AI y modo watch.",
+      "tags": [
+        "cli",
+        "command",
+        "api-handler",
+        "code-generation"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Usa multiples extensiones (on ArgParser, on GeneratedFile, on BrickVariableType, etc.) y un _NullGeneratorTarget para el modo dry-run; integra opciones de renderizado AI."
+    },
+    {
+      "id": "file:packages/masonex/lib/src/cli/commands/new.dart",
+      "type": "file",
+      "name": "new.dart",
+      "filePath": "packages/masonex/lib/src/cli/commands/new.dart",
+      "summary": "Implementa el comando 'new' que crea un nuevo brick desde cero, generando la estructura de directorios, brick.yaml, README y, opcionalmente, hooks.",
+      "tags": [
+        "cli",
+        "command",
+        "factory",
+        "code-generation"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Define un MasonGenerator privado (_BrickGenerator) con plantillas embebidas para brick.yaml, README y pubspec de hooks."
+    },
+    {
+      "id": "class:packages/masonex/lib/src/cli/commands/audit_ai.dart:AuditAiCommand",
+      "type": "class",
+      "name": "AuditAiCommand",
+      "filePath": "packages/masonex/lib/src/cli/commands/audit_ai.dart",
+      "lineRange": [
+        13,
+        78
+      ],
+      "summary": "Comando 'audit-ai' que inventaria todos los tags AI presentes en los archivos de un brick para auditoria.",
+      "tags": [
+        "cli",
+        "command",
+        "ai",
+        "audit"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:packages/masonex/lib/src/cli/commands/build.dart:BuildCommand",
+      "type": "class",
+      "name": "BuildCommand",
+      "filePath": "packages/masonex/lib/src/cli/commands/build.dart",
+      "lineRange": [
+        8,
+        40
+      ],
+      "summary": "Comando 'build' que ejecuta build_runner para regenerar el codigo generado del proyecto.",
+      "tags": [
+        "cli",
+        "command",
+        "build-system"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/masonex/lib/src/cli/commands/bundle.dart:BundleCommand",
+      "type": "class",
+      "name": "BundleCommand",
+      "filePath": "packages/masonex/lib/src/cli/commands/bundle.dart",
+      "lineRange": [
+        21,
+        178
+      ],
+      "summary": "Comando 'bundle' que empaqueta un brick en formato dart o universal seleccionando el generador adecuado.",
+      "tags": [
+        "cli",
+        "command",
+        "bundle"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:packages/masonex/lib/src/cli/commands/cache.dart:CacheCommand",
+      "type": "class",
+      "name": "CacheCommand",
+      "filePath": "packages/masonex/lib/src/cli/commands/cache.dart",
+      "lineRange": [
+        7,
+        18
+      ],
+      "summary": "Comando padre 'cache' que agrupa el subcomando 'clear' para gestionar la cache de bricks.",
+      "tags": [
+        "cli",
+        "command",
+        "cache"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/masonex/lib/src/cli/commands/get.dart:GetCommand",
+      "type": "class",
+      "name": "GetCommand",
+      "filePath": "packages/masonex/lib/src/cli/commands/get.dart",
+      "lineRange": [
+        8,
+        30
+      ],
+      "summary": "Comando 'get' que descarga e instala todos los bricks declarados en masonex.yaml.",
+      "tags": [
+        "cli",
+        "command",
+        "brick"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/masonex/lib/src/cli/commands/init.dart:InitCommand",
+      "type": "class",
+      "name": "InitCommand",
+      "filePath": "packages/masonex/lib/src/cli/commands/init.dart",
+      "lineRange": [
+        11,
+        42
+      ],
+      "summary": "Comando 'init' que inicializa masonex en el directorio actual generando un masonex.yaml base.",
+      "tags": [
+        "cli",
+        "command",
+        "factory"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:packages/masonex/lib/src/cli/commands/list.dart:ListCommand",
+      "type": "class",
+      "name": "ListCommand",
+      "filePath": "packages/masonex/lib/src/cli/commands/list.dart",
+      "lineRange": [
+        10,
+        52
+      ],
+      "summary": "Comando 'list' (alias 'ls') que enumera los bricks instalados local o globalmente.",
+      "tags": [
+        "cli",
+        "command",
+        "brick"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:packages/masonex/lib/src/cli/commands/login.dart:LoginCommand",
+      "type": "class",
+      "name": "LoginCommand",
+      "filePath": "packages/masonex/lib/src/cli/commands/login.dart",
+      "lineRange": [
+        9,
+        50
+      ],
+      "summary": "Comando 'login' que autentica al usuario contra la API de mason con email y contrasena.",
+      "tags": [
+        "cli",
+        "command",
+        "authentication"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/masonex/lib/src/cli/commands/logout.dart:LogoutCommand",
+      "type": "class",
+      "name": "LogoutCommand",
+      "filePath": "packages/masonex/lib/src/cli/commands/logout.dart",
+      "lineRange": [
+        9,
+        45
+      ],
+      "summary": "Comando 'logout' que cierra la sesion del usuario contra la API de mason y limpia las credenciales.",
+      "tags": [
+        "cli",
+        "command",
+        "authentication"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/masonex/lib/src/cli/commands/make.dart:MakeCommand",
+      "type": "class",
+      "name": "MakeCommand",
+      "filePath": "packages/masonex/lib/src/cli/commands/make.dart",
+      "lineRange": [
+        14,
+        50
+      ],
+      "summary": "Comando padre 'make' que registra dinamicamente un subcomando por cada brick disponible para generar su salida.",
+      "tags": [
+        "cli",
+        "command",
+        "api-handler"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:packages/masonex/lib/src/cli/commands/new.dart:NewCommand",
+      "type": "class",
+      "name": "NewCommand",
+      "filePath": "packages/masonex/lib/src/cli/commands/new.dart",
+      "lineRange": [
+        10,
+        70
+      ],
+      "summary": "Comando 'new' que crea un nuevo brick desde cero con su estructura de directorios, brick.yaml, README y hooks opcionales.",
+      "tags": [
+        "cli",
+        "command",
+        "factory"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/audit_ai.dart",
+      "target": "file:packages/masonex/lib/masonex.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/audit_ai.dart",
+      "target": "file:packages/masonex/lib/src/ai/ai.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/audit_ai.dart",
+      "target": "file:packages/masonex/lib/src/cli/command.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/audit_ai.dart",
+      "target": "class:packages/masonex/lib/src/cli/commands/audit_ai.dart:AuditAiCommand",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/audit_ai.dart",
+      "target": "class:packages/masonex/lib/src/cli/commands/audit_ai.dart:AuditAiCommand",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/audit_ai.dart",
+      "target": "class:packages/masonex/lib/src/cli/command.dart:MasonexCommand",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/build.dart",
+      "target": "file:packages/masonex/lib/src/cli/command.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/build.dart",
+      "target": "class:packages/masonex/lib/src/cli/commands/build.dart:BuildCommand",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/build.dart",
+      "target": "class:packages/masonex/lib/src/cli/commands/build.dart:BuildCommand",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/build.dart",
+      "target": "class:packages/masonex/lib/src/cli/command.dart:MasonexCommand",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/bundle.dart",
+      "target": "file:packages/masonex/lib/masonex.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/bundle.dart",
+      "target": "file:packages/masonex/lib/src/cli/command.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/bundle.dart",
+      "target": "class:packages/masonex/lib/src/cli/commands/bundle.dart:BundleCommand",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/bundle.dart",
+      "target": "class:packages/masonex/lib/src/cli/commands/bundle.dart:BundleCommand",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/bundle.dart",
+      "target": "class:packages/masonex/lib/src/cli/command.dart:MasonexCommand",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/bundle.dart",
+      "target": "function:packages/masonex/lib/src/bundler.dart:createBundle",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/cache.dart",
+      "target": "file:packages/masonex/lib/masonex.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/cache.dart",
+      "target": "file:packages/masonex/lib/src/cli/command.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/cache.dart",
+      "target": "class:packages/masonex/lib/src/cli/commands/cache.dart:CacheCommand",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/cache.dart",
+      "target": "class:packages/masonex/lib/src/cli/commands/cache.dart:CacheCommand",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/cache.dart",
+      "target": "class:packages/masonex/lib/src/cli/command.dart:MasonexCommand",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/commands.dart",
+      "target": "file:packages/masonex/lib/src/cli/commands/add.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/commands.dart",
+      "target": "file:packages/masonex/lib/src/cli/commands/ai_budget.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/commands.dart",
+      "target": "file:packages/masonex/lib/src/cli/commands/ai_cache.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/commands.dart",
+      "target": "file:packages/masonex/lib/src/cli/commands/ai_context_preview.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/commands.dart",
+      "target": "file:packages/masonex/lib/src/cli/commands/ai_trace.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/commands.dart",
+      "target": "file:packages/masonex/lib/src/cli/commands/ai_validate.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/commands.dart",
+      "target": "file:packages/masonex/lib/src/cli/commands/audit_ai.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/commands.dart",
+      "target": "file:packages/masonex/lib/src/cli/commands/build.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/commands.dart",
+      "target": "file:packages/masonex/lib/src/cli/commands/bundle.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/commands.dart",
+      "target": "file:packages/masonex/lib/src/cli/commands/cache.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/commands.dart",
+      "target": "file:packages/masonex/lib/src/cli/commands/get.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/commands.dart",
+      "target": "file:packages/masonex/lib/src/cli/commands/init.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/commands.dart",
+      "target": "file:packages/masonex/lib/src/cli/commands/list.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/commands.dart",
+      "target": "file:packages/masonex/lib/src/cli/commands/login.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/commands.dart",
+      "target": "file:packages/masonex/lib/src/cli/commands/logout.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/commands.dart",
+      "target": "file:packages/masonex/lib/src/cli/commands/make.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/commands.dart",
+      "target": "file:packages/masonex/lib/src/cli/commands/new.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/get.dart",
+      "target": "file:packages/masonex/lib/masonex.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/get.dart",
+      "target": "file:packages/masonex/lib/src/cli/command.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/get.dart",
+      "target": "file:packages/masonex/lib/src/cli/install_brick.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/get.dart",
+      "target": "class:packages/masonex/lib/src/cli/commands/get.dart:GetCommand",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/get.dart",
+      "target": "class:packages/masonex/lib/src/cli/commands/get.dart:GetCommand",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/get.dart",
+      "target": "class:packages/masonex/lib/src/cli/command.dart:MasonexCommand",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/init.dart",
+      "target": "file:packages/masonex/lib/masonex.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/init.dart",
+      "target": "file:packages/masonex/lib/src/cli/command.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/init.dart",
+      "target": "file:packages/masonex/lib/src/cli/install_brick.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/init.dart",
+      "target": "class:packages/masonex/lib/src/cli/commands/init.dart:InitCommand",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/init.dart",
+      "target": "class:packages/masonex/lib/src/cli/commands/init.dart:InitCommand",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/init.dart",
+      "target": "class:packages/masonex/lib/src/cli/command.dart:MasonexCommand",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/list.dart",
+      "target": "file:packages/masonex/lib/masonex.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/list.dart",
+      "target": "file:packages/masonex/lib/src/cli/command.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/list.dart",
+      "target": "class:packages/masonex/lib/src/cli/commands/list.dart:ListCommand",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/list.dart",
+      "target": "class:packages/masonex/lib/src/cli/commands/list.dart:ListCommand",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/list.dart",
+      "target": "class:packages/masonex/lib/src/cli/command.dart:MasonexCommand",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/login.dart",
+      "target": "file:packages/masonex/lib/masonex.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/login.dart",
+      "target": "file:packages/masonex/lib/src/cli/command.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/login.dart",
+      "target": "file:packages/masonex/lib/src/cli/command_runner.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/login.dart",
+      "target": "class:packages/masonex/lib/src/cli/commands/login.dart:LoginCommand",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/login.dart",
+      "target": "class:packages/masonex/lib/src/cli/commands/login.dart:LoginCommand",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/login.dart",
+      "target": "class:packages/masonex/lib/src/cli/command.dart:MasonexCommand",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/logout.dart",
+      "target": "file:packages/masonex/lib/masonex.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/logout.dart",
+      "target": "file:packages/masonex/lib/src/cli/command.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/logout.dart",
+      "target": "file:packages/masonex/lib/src/cli/command_runner.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/logout.dart",
+      "target": "class:packages/masonex/lib/src/cli/commands/logout.dart:LogoutCommand",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/logout.dart",
+      "target": "class:packages/masonex/lib/src/cli/commands/logout.dart:LogoutCommand",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/logout.dart",
+      "target": "class:packages/masonex/lib/src/cli/command.dart:MasonexCommand",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/make.dart",
+      "target": "file:packages/masonex/lib/masonex.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/make.dart",
+      "target": "file:packages/masonex/lib/src/ai/integration.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/make.dart",
+      "target": "file:packages/masonex/lib/src/cli/command.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/make.dart",
+      "target": "class:packages/masonex/lib/src/cli/commands/make.dart:MakeCommand",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/make.dart",
+      "target": "class:packages/masonex/lib/src/cli/commands/make.dart:MakeCommand",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/make.dart",
+      "target": "class:packages/masonex/lib/src/cli/command.dart:MasonexCommand",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/new.dart",
+      "target": "file:packages/masonex/lib/masonex.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/new.dart",
+      "target": "file:packages/masonex/lib/src/cli/command.dart",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/new.dart",
+      "target": "class:packages/masonex/lib/src/cli/commands/new.dart:NewCommand",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/new.dart",
+      "target": "class:packages/masonex/lib/src/cli/commands/new.dart:NewCommand",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/lib/src/cli/commands/new.dart",
+      "target": "class:packages/masonex/lib/src/cli/command.dart:MasonexCommand",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    }
+  ]
+}

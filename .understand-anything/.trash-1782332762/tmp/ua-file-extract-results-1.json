@@ -1,0 +1,358 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 5,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "extensions/vscode/src/commands/add-brick.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 49,
+      "nonEmptyLines": 41,
+      "functions": [
+        {
+          "name": "addLocalBrick",
+          "startLine": 6,
+          "endLine": 28,
+          "params": []
+        },
+        {
+          "name": "addGlobalBrick",
+          "startLine": 30,
+          "endLine": 42,
+          "params": []
+        },
+        {
+          "name": "promptForBrickName",
+          "startLine": 44,
+          "endLine": 49,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "addLocalBrick",
+          "line": 6,
+          "isDefault": false
+        },
+        {
+          "name": "addGlobalBrick",
+          "line": 30,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "addLocalBrick",
+          "callee": "isNil",
+          "lineNumber": 8
+        },
+        {
+          "caller": "addLocalBrick",
+          "callee": "path.join",
+          "lineNumber": 13
+        },
+        {
+          "caller": "addLocalBrick",
+          "callee": "vscode.workspace.fs.stat",
+          "lineNumber": 14
+        },
+        {
+          "caller": "addLocalBrick",
+          "callee": "vscode.Uri.file",
+          "lineNumber": 14
+        },
+        {
+          "caller": "addLocalBrick",
+          "callee": "vscode.window.showErrorMessage",
+          "lineNumber": 16
+        },
+        {
+          "caller": "addLocalBrick",
+          "callee": "promptForBrickName",
+          "lineNumber": 22
+        },
+        {
+          "caller": "addLocalBrick",
+          "callee": "isNil",
+          "lineNumber": 23
+        },
+        {
+          "caller": "addLocalBrick",
+          "callee": "masonAdd",
+          "lineNumber": 27
+        },
+        {
+          "caller": "addGlobalBrick",
+          "callee": "isNil",
+          "lineNumber": 32
+        },
+        {
+          "caller": "addGlobalBrick",
+          "callee": "promptForBrickName",
+          "lineNumber": 36
+        },
+        {
+          "caller": "addGlobalBrick",
+          "callee": "isNil",
+          "lineNumber": 37
+        },
+        {
+          "caller": "addGlobalBrick",
+          "callee": "masonAdd",
+          "lineNumber": 41
+        },
+        {
+          "caller": "promptForBrickName",
+          "callee": "vscode.window.showInputBox",
+          "lineNumber": 45
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 2,
+        "functionCount": 3,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "extensions/vscode/src/commands/init.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 22,
+      "nonEmptyLines": 19,
+      "functions": [
+        {
+          "name": "init",
+          "startLine": 6,
+          "endLine": 22,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "init",
+          "line": 6,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "init",
+          "callee": "isNil",
+          "lineNumber": 8
+        },
+        {
+          "caller": "init",
+          "callee": "path.join",
+          "lineNumber": 13
+        },
+        {
+          "caller": "init",
+          "callee": "vscode.workspace.fs.stat",
+          "lineNumber": 14
+        },
+        {
+          "caller": "init",
+          "callee": "vscode.Uri.file",
+          "lineNumber": 14
+        },
+        {
+          "caller": "init",
+          "callee": "vscode.window.showErrorMessage",
+          "lineNumber": 15
+        },
+        {
+          "caller": "init",
+          "callee": "masonInit",
+          "lineNumber": 21
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "extensions/vscode/src/commands/remove-brick.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 49,
+      "nonEmptyLines": 41,
+      "functions": [
+        {
+          "name": "removeLocalBrick",
+          "startLine": 6,
+          "endLine": 28,
+          "params": []
+        },
+        {
+          "name": "removeGlobalBrick",
+          "startLine": 30,
+          "endLine": 42,
+          "params": []
+        },
+        {
+          "name": "promptForBrickName",
+          "startLine": 44,
+          "endLine": 49,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "removeLocalBrick",
+          "line": 6,
+          "isDefault": false
+        },
+        {
+          "name": "removeGlobalBrick",
+          "line": 30,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "removeLocalBrick",
+          "callee": "isNil",
+          "lineNumber": 8
+        },
+        {
+          "caller": "removeLocalBrick",
+          "callee": "path.join",
+          "lineNumber": 13
+        },
+        {
+          "caller": "removeLocalBrick",
+          "callee": "vscode.workspace.fs.stat",
+          "lineNumber": 14
+        },
+        {
+          "caller": "removeLocalBrick",
+          "callee": "vscode.Uri.file",
+          "lineNumber": 14
+        },
+        {
+          "caller": "removeLocalBrick",
+          "callee": "vscode.window.showErrorMessage",
+          "lineNumber": 16
+        },
+        {
+          "caller": "removeLocalBrick",
+          "callee": "promptForBrickName",
+          "lineNumber": 22
+        },
+        {
+          "caller": "removeLocalBrick",
+          "callee": "isNil",
+          "lineNumber": 23
+        },
+        {
+          "caller": "removeLocalBrick",
+          "callee": "masonRemove",
+          "lineNumber": 27
+        },
+        {
+          "caller": "removeGlobalBrick",
+          "callee": "isNil",
+          "lineNumber": 32
+        },
+        {
+          "caller": "removeGlobalBrick",
+          "callee": "promptForBrickName",
+          "lineNumber": 36
+        },
+        {
+          "caller": "removeGlobalBrick",
+          "callee": "isNil",
+          "lineNumber": 37
+        },
+        {
+          "caller": "removeGlobalBrick",
+          "callee": "masonRemove",
+          "lineNumber": 41
+        },
+        {
+          "caller": "promptForBrickName",
+          "callee": "vscode.window.showInputBox",
+          "lineNumber": 45
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 2,
+        "functionCount": 3,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "extensions/vscode/src/events/on-file-saved.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 10,
+      "nonEmptyLines": 9,
+      "functions": [
+        {
+          "name": "onFileSaved",
+          "startLine": 5,
+          "endLine": 10,
+          "params": [
+            "document"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "onFileSaved",
+          "line": 5,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "onFileSaved",
+          "callee": "path.basename",
+          "lineNumber": 6
+        },
+        {
+          "caller": "onFileSaved",
+          "callee": "masonGet",
+          "lineNumber": 9
+        },
+        {
+          "caller": "onFileSaved",
+          "callee": "path.join",
+          "lineNumber": 9
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "extensions/vscode/src/mason/index.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 11,
+      "nonEmptyLines": 10,
+      "exports": [
+        {
+          "name": "statusBarTimeout",
+          "line": 11,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    }
+  ]
+}

@@ -10,3 +10,6 @@ build/
 
 # IntelliJ and Android Studio
 .idea/
+
+# Gradle build caches (aparecen al correr los tests de fixtures de plugin)
+.gradle/

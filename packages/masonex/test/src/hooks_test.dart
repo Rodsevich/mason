@@ -21,6 +21,31 @@ void main() {
       expect(generator.hooks.preGen(), completes);
     });
 
+    test('preserves binary (Uint8List) vars across the hook bridge', () async {
+      final brick = Brick.path(getFixturePath(['binary_hook']));
+      final generator = await MasonexGenerator.fromBrick(brick);
+
+      Map<String, dynamic>? captured;
+      await generator.hooks.preGen(
+        onVarsChanged: (vars) => captured = vars,
+      );
+
+      expect(captured, isNotNull);
+      final bin = captured!['bin'];
+      // The bridge must send the map directly over the SendPort so binary
+      // values survive as bytes. A JSON round-trip would yield a
+      // List<dynamic> (not a List<int>) and stringify to "[137, 80, ...]".
+      expect(
+        bin,
+        isA<List<int>>(),
+        reason: 'binary var must survive as bytes, not a JSON List<dynamic>',
+      );
+      expect(
+        List<int>.from(bin as List),
+        equals(<int>[0x89, 0x50, 0x4E, 0x47, 1, 2, 3, 255, 254]),
+      );
+    });
+
     group('supports programmatic usage', () {
       const name = 'dash';
       final program = getFixturePath(['programmatic_usage', 'main.dart']);

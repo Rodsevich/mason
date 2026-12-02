@@ -272,6 +272,18 @@ void main() {
         expect(result, equals(binaryData));
       });
 
+      test('large binary payload is emitted verbatim (no string pass blow-up)',
+          () async {
+        // Regression: the string-gathering pass must not stringify a large
+        // binary var (that produced a giant `[137, 80, ...]` string and
+        // exhausted the heap). The bytes must come out byte-identical.
+        final binaryData =
+            Uint8List.fromList(List<int>.generate(700000, (i) => i % 256));
+        var p = MustachexProcessor(initialVariables: {'img': binaryData});
+        var result = await p.processBytes('{{{img}}}');
+        expect(result, equals(binaryData));
+      });
+
       test('processBytes with only text returns UTF-8 encoded string',
           () async {
         var p = MustachexProcessor(initialVariables: {'name': 'hello'});

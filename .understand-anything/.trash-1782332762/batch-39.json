@@ -1,0 +1,289 @@
+{
+  "nodes": [
+    {
+      "id": "config:packages/masonex/test/fixtures/hooks/hooks/pubspec.yaml",
+      "type": "config",
+      "name": "pubspec.yaml",
+      "filePath": "packages/masonex/test/fixtures/hooks/hooks/pubspec.yaml",
+      "summary": "Pubspec del paquete de hooks usado como fixture de prueba, declarando el SDK de Dart y las dependencias mínimas para ejecutar los scripts pre/post generación del brick 'hooks'.",
+      "tags": ["test-fixture", "configuration", "dart", "hooks"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:packages/masonex/test/fixtures/init/masonex.yaml",
+      "type": "config",
+      "name": "masonex.yaml",
+      "filePath": "packages/masonex/test/fixtures/init/masonex.yaml",
+      "summary": "Fixture del manifiesto masonex.yaml generado por el comando 'init', que registra los bricks disponibles bajo la clave 'bricks' para validar la inicialización de un proyecto.",
+      "tags": ["test-fixture", "configuration", "masonex", "init"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/test/fixtures/install/greeting/GREETINGS.md",
+      "type": "document",
+      "name": "GREETINGS.md",
+      "filePath": "packages/masonex/test/fixtures/install/greeting/GREETINGS.md",
+      "summary": "Salida esperada del brick 'greeting' tras instalarlo, usada como fixture para verificar el resultado del comando de instalación.",
+      "tags": ["test-fixture", "documentation", "expected-output", "install"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/test/fixtures/install/widget/cat.dart",
+      "type": "file",
+      "name": "cat.dart",
+      "filePath": "packages/masonex/test/fixtures/install/widget/cat.dart",
+      "summary": "Fixture Dart con un widget 'Cat' generado a partir del brick 'widget', usado para comprobar la salida renderizada del comando de instalación.",
+      "tags": ["test-fixture", "dart", "widget", "expected-output"],
+      "complexity": "simple",
+      "languageNotes": "Define un StatelessWidget mínimo con un método build que retorna un Container."
+    },
+    {
+      "id": "file:packages/masonex/test/fixtures/long_run/__brick__/.gitkeep",
+      "type": "file",
+      "name": ".gitkeep",
+      "filePath": "packages/masonex/test/fixtures/long_run/__brick__/.gitkeep",
+      "summary": "Marcador vacío que conserva el directorio __brick__ del fixture 'long_run' en el control de versiones, asegurando que la plantilla del brick exista aunque no tenga archivos.",
+      "tags": ["test-fixture", "placeholder", "brick-template", "version-control"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:packages/masonex/test/fixtures/long_run/brick.yaml",
+      "type": "config",
+      "name": "brick.yaml",
+      "filePath": "packages/masonex/test/fixtures/long_run/brick.yaml",
+      "summary": "Manifiesto del brick 'long_run' (nombre, descripción y versión) usado como fixture para probar generaciones de larga duración.",
+      "tags": ["test-fixture", "configuration", "brick-manifest", "masonex"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/test/fixtures/long_run/hooks/pre_gen.dart",
+      "type": "file",
+      "name": "pre_gen.dart",
+      "filePath": "packages/masonex/test/fixtures/long_run/hooks/pre_gen.dart",
+      "summary": "Hook de pre-generación del brick 'long_run' que define una función 'run' vacía con un parámetro de nombre largo, usado para ejercitar la ejecución de hooks durante las pruebas.",
+      "tags": ["test-fixture", "dart", "hook", "pre-gen"],
+      "complexity": "simple",
+      "languageNotes": "Importa 'package:masonex/masonex.dart' y expone la firma estándar de hook run(HookContext context)."
+    },
+    {
+      "id": "config:packages/masonex/test/fixtures/long_run/hooks/pubspec.yaml",
+      "type": "config",
+      "name": "pubspec.yaml",
+      "filePath": "packages/masonex/test/fixtures/long_run/hooks/pubspec.yaml",
+      "summary": "Pubspec del paquete de hooks del brick 'long_run', con dependencias y dependency_overrides para resolver masonex localmente al ejecutar el hook de prueba.",
+      "tags": ["test-fixture", "configuration", "dart", "hooks"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/test/fixtures/make/bio/ABOUT.md",
+      "type": "document",
+      "name": "ABOUT.md",
+      "filePath": "packages/masonex/test/fixtures/make/bio/ABOUT.md",
+      "summary": "Salida esperada del brick 'bio' para el comando 'make', usada como fixture para verificar el contenido renderizado de la sección 'About'.",
+      "tags": ["test-fixture", "documentation", "expected-output", "make"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/test/fixtures/make/documentation/CHANGELOG.md",
+      "type": "document",
+      "name": "CHANGELOG.md",
+      "filePath": "packages/masonex/test/fixtures/make/documentation/CHANGELOG.md",
+      "summary": "Changelog generado por el brick 'documentation', usado como fixture para comprobar la salida del comando 'make'.",
+      "tags": ["test-fixture", "documentation", "expected-output", "changelog"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/test/fixtures/make/documentation/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "packages/masonex/test/fixtures/make/documentation/README.md",
+      "summary": "README renderizado por el brick 'documentation' con secciones de título y uso, usado como fixture de salida esperada del comando 'make'.",
+      "tags": ["test-fixture", "documentation", "expected-output", "make"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/test/fixtures/make/favorite_color/color.md",
+      "type": "document",
+      "name": "color.md",
+      "filePath": "packages/masonex/test/fixtures/make/favorite_color/color.md",
+      "summary": "Salida esperada del brick 'favorite_color' que interpola la variable de color elegida, usada como fixture del comando 'make'.",
+      "tags": ["test-fixture", "documentation", "expected-output", "make"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/test/fixtures/make/favorite_languages/languages.md",
+      "type": "document",
+      "name": "languages.md",
+      "filePath": "packages/masonex/test/fixtures/make/favorite_languages/languages.md",
+      "summary": "Salida esperada del brick que itera sobre una lista de lenguajes favoritos, usada como fixture para validar el renderizado de listas en el comando 'make'.",
+      "tags": ["test-fixture", "documentation", "expected-output", "make"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/test/fixtures/make/flavors/main_development.dart",
+      "type": "file",
+      "name": "main_development.dart",
+      "filePath": "packages/masonex/test/fixtures/make/flavors/main_development.dart",
+      "summary": "Fixture Dart generado por el brick 'flavors' para el flavor de desarrollo, con una función 'main' que imprime el entorno seleccionado.",
+      "tags": ["test-fixture", "dart", "expected-output", "flavors"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/test/fixtures/make/flavors/main_production.dart",
+      "type": "file",
+      "name": "main_production.dart",
+      "filePath": "packages/masonex/test/fixtures/make/flavors/main_production.dart",
+      "summary": "Fixture Dart generado por el brick 'flavors' para el flavor de producción, con una función 'main' que imprime el entorno seleccionado.",
+      "tags": ["test-fixture", "dart", "expected-output", "flavors"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/test/fixtures/make/flavors/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "packages/masonex/test/fixtures/make/flavors/README.md",
+      "summary": "Documentación de salida del brick 'flavors', usada como fixture para verificar el resultado del comando 'make' al generar múltiples flavors.",
+      "tags": ["test-fixture", "documentation", "expected-output", "flavors"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/test/fixtures/make/greeting/GREETINGS.md",
+      "type": "document",
+      "name": "GREETINGS.md",
+      "filePath": "packages/masonex/test/fixtures/make/greeting/GREETINGS.md",
+      "summary": "Salida esperada del brick 'greeting' para el comando 'make', usada como fixture para verificar el saludo renderizado.",
+      "tags": ["test-fixture", "documentation", "expected-output", "make"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/test/fixtures/make/hello_world/HELLO.md",
+      "type": "document",
+      "name": "HELLO.md",
+      "filePath": "packages/masonex/test/fixtures/make/hello_world/HELLO.md",
+      "summary": "Salida esperada del brick 'hello_world' con la sección de título 'dash', usada como fixture para validar el renderizado del comando 'make'.",
+      "tags": ["test-fixture", "documentation", "expected-output", "make"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/test/fixtures/make/hooks/no_hooks/hooks.md",
+      "type": "document",
+      "name": "hooks.md",
+      "filePath": "packages/masonex/test/fixtures/make/hooks/no_hooks/hooks.md",
+      "summary": "Salida esperada del brick 'hooks' cuando se ejecuta sin hooks activos, usada como fixture para validar el escenario 'no_hooks' del comando 'make'.",
+      "tags": ["test-fixture", "documentation", "expected-output", "hooks"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:packages/masonex/test/fixtures/make/masonex.yaml",
+      "type": "config",
+      "name": "masonex.yaml",
+      "filePath": "packages/masonex/test/fixtures/make/masonex.yaml",
+      "summary": "Manifiesto masonex.yaml del fixture 'make' que registra todos los bricks disponibles mediante rutas relativas, sirviendo de base para las pruebas del comando 'make'.",
+      "tags": ["test-fixture", "configuration", "masonex", "brick-registry"],
+      "complexity": "simple",
+      "languageNotes": "Cada brick se resuelve por ruta relativa hacia el directorio bricks/ del repositorio."
+    },
+    {
+      "id": "document:packages/masonex/test/fixtures/make/output_dir/dir/GREETINGS.md",
+      "type": "document",
+      "name": "GREETINGS.md",
+      "filePath": "packages/masonex/test/fixtures/make/output_dir/dir/GREETINGS.md",
+      "summary": "Salida esperada del brick 'greeting' generada dentro de un subdirectorio, usada como fixture para verificar la opción de directorio de salida del comando 'make'.",
+      "tags": ["test-fixture", "documentation", "expected-output", "output-dir"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/test/fixtures/make/plugin/android_ios/android/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "packages/masonex/test/fixtures/make/plugin/android_ios/android/README.md",
+      "summary": "Documentación del componente Android generada por el brick 'plugin', usada como fixture para validar la salida multiplataforma del comando 'make'.",
+      "tags": ["test-fixture", "documentation", "expected-output", "plugin"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:packages/masonex/test/fixtures/make/plugin/android_ios/build.gradle",
+      "type": "config",
+      "name": "build.gradle",
+      "filePath": "packages/masonex/test/fixtures/make/plugin/android_ios/build.gradle",
+      "summary": "Archivo build.gradle generado por el brick 'plugin' para la plataforma Android, usado como fixture (vacío) para verificar la creación de archivos de build en la salida.",
+      "tags": ["test-fixture", "configuration", "gradle", "plugin"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/test/fixtures/make/plugin/android_ios/example/android.dart",
+      "type": "file",
+      "name": "android.dart",
+      "filePath": "packages/masonex/test/fixtures/make/plugin/android_ios/example/android.dart",
+      "summary": "Fixture Dart de ejemplo generado por el brick 'plugin' para la plataforma Android, con una función 'main' que imprime un mensaje de la plataforma.",
+      "tags": ["test-fixture", "dart", "expected-output", "plugin"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/test/fixtures/make/plugin/android_ios/example/ios.dart",
+      "type": "file",
+      "name": "ios.dart",
+      "filePath": "packages/masonex/test/fixtures/make/plugin/android_ios/example/ios.dart",
+      "summary": "Fixture Dart de ejemplo generado por el brick 'plugin' para la plataforma iOS, con una función 'main' que imprime un mensaje de la plataforma.",
+      "tags": ["test-fixture", "dart", "expected-output", "plugin"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/masonex/test/fixtures/install/widget/cat.dart:Cat",
+      "type": "class",
+      "name": "Cat",
+      "filePath": "packages/masonex/test/fixtures/install/widget/cat.dart",
+      "lineRange": [3, 10],
+      "summary": "Widget 'Cat' del fixture, expone un método build que retorna un Container; representa la salida renderizada esperada del brick 'widget'.",
+      "tags": ["test-fixture", "widget", "dart", "component"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:packages/masonex/test/fixtures/long_run/hooks/pre_gen.dart:run",
+      "type": "function",
+      "name": "run",
+      "filePath": "packages/masonex/test/fixtures/long_run/hooks/pre_gen.dart",
+      "lineRange": [3, 6],
+      "summary": "Punto de entrada del hook de pre-generación del brick 'long_run'; recibe un HookContext y un parámetro opcional de nombre largo, con cuerpo vacío para no alterar la generación durante las pruebas.",
+      "tags": ["test-fixture", "hook", "pre-gen", "dart"],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:packages/masonex/test/fixtures/install/widget/cat.dart",
+      "target": "class:packages/masonex/test/fixtures/install/widget/cat.dart:Cat",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/test/fixtures/install/widget/cat.dart",
+      "target": "class:packages/masonex/test/fixtures/install/widget/cat.dart:Cat",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/test/fixtures/long_run/hooks/pre_gen.dart",
+      "target": "function:packages/masonex/test/fixtures/long_run/hooks/pre_gen.dart:run",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/test/fixtures/long_run/hooks/pre_gen.dart",
+      "target": "function:packages/masonex/test/fixtures/long_run/hooks/pre_gen.dart:run",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/test/fixtures/long_run/hooks/pre_gen.dart",
+      "target": "file:packages/masonex/lib/masonex.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

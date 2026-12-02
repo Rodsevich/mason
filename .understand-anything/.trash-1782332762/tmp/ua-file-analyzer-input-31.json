@@ -1,0 +1,31 @@
+{
+  "projectRoot": "/Users/nicolas.rodsevich/src/mason",
+  "batchFiles": [
+    {"path": "packages/masonex/greeting.bundle", "language": "bundle", "sizeLines": 4, "fileCategory": "code"},
+    {"path": "packages/masonex/hooks.bundle", "language": "bundle", "sizeLines": 2, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/builders.dart", "language": "dart", "sizeLines": 6, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/inFileGenerations.json", "language": "json", "sizeLines": 0, "fileCategory": "config"},
+    {"path": "packages/masonex/lib/masonex.dart", "language": "dart", "sizeLines": 52, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/ai/ai_filter.dart", "language": "dart", "sizeLines": 151, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/ai/ai.dart", "language": "dart", "sizeLines": 53, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/ai/cache/cache.dart", "language": "dart", "sizeLines": 86, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/ai/cache/keys.dart", "language": "dart", "sizeLines": 34, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/ai/cache/trace.dart", "language": "dart", "sizeLines": 86, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/ai/compat_filters.dart", "language": "dart", "sizeLines": 113, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/ai/envelope/envelope_builder.dart", "language": "dart", "sizeLines": 154, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/ai/envelope/envelope_serializer.dart", "language": "dart", "sizeLines": 171, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/ai/envelope/envelope.dart", "language": "dart", "sizeLines": 96, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/ai/envelope/inline_detector.dart", "language": "dart", "sizeLines": 75, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/ai/envelope/privacy.dart", "language": "dart", "sizeLines": 58, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/ai/errors.dart", "language": "dart", "sizeLines": 119, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/ai/filter_registry/builtin_filters.dart", "language": "dart", "sizeLines": 30, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/ai/filter_registry/filter_registry.dart", "language": "dart", "sizeLines": 28, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/ai/i18n.dart", "language": "dart", "sizeLines": 73, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/ai/integration.dart", "language": "dart", "sizeLines": 265, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/ai/orchestrator/orchestrator.dart", "language": "dart", "sizeLines": 333, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/ai/pipeline/ai_tag_request.dart", "language": "dart", "sizeLines": 66, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/ai/pipeline/parser.dart", "language": "dart", "sizeLines": 534, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/ai/pipeline/pipeline_node.dart", "language": "dart", "sizeLines": 201, "fileCategory": "code"}
+  ],
+  "batchImportData": {}
+}

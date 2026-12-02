@@ -1,0 +1,13 @@
+{
+  "projectRoot": "/Users/nicolas.rodsevich/src/mason",
+  "batchFiles": [
+    {"path": "packages/masonex/test/fixtures/make/hooks/basic/.post_gen.txt", "language": "txt", "sizeLines": 0, "fileCategory": "docs"},
+    {"path": "packages/masonex/test/fixtures/make/hooks/basic/.pre_gen.txt", "language": "txt", "sizeLines": 0, "fileCategory": "docs"},
+    {"path": "packages/masonex/test/fixtures/make/hooks/basic/hooks.md", "language": "markdown", "sizeLines": 0, "fileCategory": "docs"}
+  ],
+  "batchImportData": {
+    "packages/masonex/test/fixtures/make/hooks/basic/.post_gen.txt": [],
+    "packages/masonex/test/fixtures/make/hooks/basic/.pre_gen.txt": [],
+    "packages/masonex/test/fixtures/make/hooks/basic/hooks.md": []
+  }
+}

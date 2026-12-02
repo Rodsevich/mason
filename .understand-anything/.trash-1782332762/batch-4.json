@@ -1,0 +1,343 @@
+{
+  "nodes": [
+    {
+      "id": "pipeline:.github/workflows/ci.yaml",
+      "type": "pipeline",
+      "name": "ci.yaml",
+      "filePath": ".github/workflows/ci.yaml",
+      "summary": "Workflow de validacion de pull requests que verifica el formato de commit semantico mediante el workflow reutilizable de Very Good Open Source y ejecuta un job placeholder de pana.",
+      "tags": ["ci-cd", "infrastructure", "pull-request", "semantic-pr"],
+      "complexity": "simple",
+      "languageNotes": "Usa un reusable workflow externo (VeryGoodOpenSource/very_good_workflows) en el job build en lugar de pasos propios."
+    },
+    {
+      "id": "step:.github/workflows/ci.yaml:build",
+      "type": "step",
+      "name": "build",
+      "summary": "Job que delega en el workflow reutilizable semantic_pull_request.yml de Very Good Open Source para validar el titulo del PR.",
+      "tags": ["ci-cd", "job", "semantic-pr"],
+      "complexity": "simple"
+    },
+    {
+      "id": "pipeline:.github/workflows/mason_api.yaml",
+      "type": "pipeline",
+      "name": "mason_api.yaml",
+      "filePath": ".github/workflows/mason_api.yaml",
+      "summary": "Pipeline de CI del paquete mason_api que ejecuta formato, analisis estatico, tests con cobertura y verificacion del pub score, disparado por cambios en packages/mason_api.",
+      "tags": ["ci-cd", "infrastructure", "dart", "test-coverage", "package-mason-api"],
+      "complexity": "moderate",
+      "languageNotes": "Usa filtros de paths para disparar el workflow solo ante cambios relevantes y working-directory por defecto para fijar el paquete."
+    },
+    {
+      "id": "step:.github/workflows/mason_api.yaml:build",
+      "type": "step",
+      "name": "build",
+      "summary": "Job que instala dependencias, valida formato, ejecuta dart analyze, corre los tests con cobertura y verifica el umbral de cobertura del paquete mason_api.",
+      "tags": ["ci-cd", "job", "test-coverage", "dart-analyze"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "step:.github/workflows/mason_api.yaml:pana",
+      "type": "step",
+      "name": "pana",
+      "summary": "Job que activa pana y ejecuta el script verify_pub_score.sh para asegurar la calidad del paquete publicado en pub.dev.",
+      "tags": ["ci-cd", "job", "pub-score", "quality"],
+      "complexity": "simple"
+    },
+    {
+      "id": "pipeline:.github/workflows/mason_cli.yaml",
+      "type": "pipeline",
+      "name": "mason_cli.yaml",
+      "filePath": ".github/workflows/mason_cli.yaml",
+      "summary": "Pipeline de CI del paquete mason_cli que orquesta setup (formato/analisis/ensure build), build matricial en macOS/Windows/Ubuntu con cobertura y verificacion de pub score.",
+      "tags": ["ci-cd", "infrastructure", "dart", "matrix-build", "package-mason-cli"],
+      "complexity": "complex",
+      "languageNotes": "Emplea una matriz de sistemas operativos con fail-fast deshabilitado y dependencia entre jobs via needs: setup."
+    },
+    {
+      "id": "step:.github/workflows/mason_cli.yaml:setup",
+      "type": "step",
+      "name": "setup",
+      "summary": "Job inicial que instala dependencias, valida formato, ejecuta dart analyze y corre el ensure build (tests pull-request-only) del paquete mason_cli.",
+      "tags": ["ci-cd", "job", "dart-analyze", "ensure-build"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "step:.github/workflows/mason_cli.yaml:build",
+      "type": "step",
+      "name": "build",
+      "summary": "Job matricial dependiente de setup que ejecuta los tests con cobertura en tres sistemas operativos y verifica el umbral de cobertura del paquete mason_cli.",
+      "tags": ["ci-cd", "job", "matrix-build", "test-coverage"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "step:.github/workflows/mason_cli.yaml:pana",
+      "type": "step",
+      "name": "pana",
+      "summary": "Job que activa pana y ejecuta verify_pub_score.sh con umbral 150 para validar la puntuacion del paquete mason_cli.",
+      "tags": ["ci-cd", "job", "pub-score", "quality"],
+      "complexity": "simple"
+    },
+    {
+      "id": "pipeline:.github/workflows/mason_logger.yaml",
+      "type": "pipeline",
+      "name": "mason_logger.yaml",
+      "filePath": ".github/workflows/mason_logger.yaml",
+      "summary": "Pipeline de CI del paquete mason_logger que ejecuta build con cobertura, un job e2e que compara la salida de CI con un fixture en macOS, y verificacion de pub score.",
+      "tags": ["ci-cd", "infrastructure", "dart", "e2e-test", "package-mason-logger"],
+      "complexity": "complex",
+      "languageNotes": "El job e2e ejecuta test/ci.dart y compara su salida con un fixture esperado usando cmp para detectar regresiones en el comportamiento del logger."
+    },
+    {
+      "id": "step:.github/workflows/mason_logger.yaml:build",
+      "type": "step",
+      "name": "build",
+      "summary": "Job que instala dependencias, valida formato, ejecuta dart analyze, corre tests con cobertura y verifica el umbral de cobertura del paquete mason_logger.",
+      "tags": ["ci-cd", "job", "test-coverage", "dart-analyze"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "step:.github/workflows/mason_logger.yaml:e2e",
+      "type": "step",
+      "name": "e2e",
+      "summary": "Job end-to-end en macOS que ejecuta test/ci.dart y compara su salida con el fixture test/fixtures/ci.txt para verificar el comportamiento de CI del logger.",
+      "tags": ["ci-cd", "job", "e2e-test", "fixture-comparison"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "step:.github/workflows/mason_logger.yaml:pana",
+      "type": "step",
+      "name": "pana",
+      "summary": "Job que activa pana y ejecuta verify_pub_score.sh para validar la puntuacion del paquete mason_logger en pub.dev.",
+      "tags": ["ci-cd", "job", "pub-score", "quality"],
+      "complexity": "simple"
+    },
+    {
+      "id": "pipeline:.github/workflows/mason.yaml",
+      "type": "pipeline",
+      "name": "mason.yaml",
+      "filePath": ".github/workflows/mason.yaml",
+      "summary": "Pipeline de CI del paquete mason que separa setup (formato/analisis), build matricial multiplataforma con cobertura y verificacion de pub score.",
+      "tags": ["ci-cd", "infrastructure", "dart", "matrix-build", "package-mason"],
+      "complexity": "complex",
+      "languageNotes": "Encadena jobs con needs: setup y usa matriz de SO sin fail-fast para validar el paquete en macOS, Windows y Ubuntu."
+    },
+    {
+      "id": "step:.github/workflows/mason.yaml:setup",
+      "type": "step",
+      "name": "setup",
+      "summary": "Job inicial que instala dependencias, valida formato y ejecuta dart analyze del paquete mason.",
+      "tags": ["ci-cd", "job", "dart-analyze", "format"],
+      "complexity": "simple"
+    },
+    {
+      "id": "step:.github/workflows/mason.yaml:build",
+      "type": "step",
+      "name": "build",
+      "summary": "Job matricial dependiente de setup que ejecuta los tests con cobertura en tres sistemas operativos y verifica el umbral de cobertura del paquete mason.",
+      "tags": ["ci-cd", "job", "matrix-build", "test-coverage"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "step:.github/workflows/mason.yaml:pana",
+      "type": "step",
+      "name": "pana",
+      "summary": "Job que activa pana y ejecuta verify_pub_score.sh con umbral 150 para validar la puntuacion del paquete mason.",
+      "tags": ["ci-cd", "job", "pub-score", "quality"],
+      "complexity": "simple"
+    },
+    {
+      "id": "pipeline:.github/workflows/masonex.yaml",
+      "type": "pipeline",
+      "name": "masonex.yaml",
+      "filePath": ".github/workflows/masonex.yaml",
+      "summary": "Pipeline de CI del paquete masonex (fork principal) que ejecuta setup con ensure build y un build matricial multiplataforma con cobertura, disparado por cambios en masonex, mustachex, mason_api o mason_logger.",
+      "tags": ["ci-cd", "infrastructure", "dart", "matrix-build", "package-masonex"],
+      "complexity": "complex",
+      "languageNotes": "Vigila multiples paquetes dependientes (mustachex, mason_api, mason_logger) ademas de masonex; no incluye job de pana a diferencia de los demas paquetes."
+    },
+    {
+      "id": "step:.github/workflows/masonex.yaml:setup",
+      "type": "step",
+      "name": "setup",
+      "summary": "Job inicial que instala dependencias, valida formato, ejecuta dart analyze y corre el ensure build (tests pull-request-only) del paquete masonex.",
+      "tags": ["ci-cd", "job", "dart-analyze", "ensure-build"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "step:.github/workflows/masonex.yaml:build",
+      "type": "step",
+      "name": "build",
+      "summary": "Job matricial dependiente de setup que ejecuta los tests con cobertura en macOS, Windows y Ubuntu y verifica el umbral de cobertura del paquete masonex.",
+      "tags": ["ci-cd", "job", "matrix-build", "test-coverage"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "pipeline:.github/workflows/vscode.yaml",
+      "type": "pipeline",
+      "name": "vscode.yaml",
+      "filePath": ".github/workflows/vscode.yaml",
+      "summary": "Pipeline de CI de la extension de VS Code que instala dependencias npm, verifica formato y compila el codigo TypeScript, disparado por cambios en extensions/vscode.",
+      "tags": ["ci-cd", "infrastructure", "typescript", "vscode-extension", "build-system"],
+      "complexity": "simple",
+      "languageNotes": "A diferencia de los pipelines Dart, usa Node.js (actions/setup-node) y scripts npm para format:check y compile."
+    },
+    {
+      "id": "step:.github/workflows/vscode.yaml:build",
+      "type": "step",
+      "name": "build",
+      "summary": "Job que configura Node.js, instala dependencias npm, verifica el formato y compila la extension de VS Code.",
+      "tags": ["ci-cd", "job", "typescript", "npm-build"],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "pipeline:.github/workflows/ci.yaml",
+      "target": "step:.github/workflows/ci.yaml:build",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "pipeline:.github/workflows/mason_api.yaml",
+      "target": "step:.github/workflows/mason_api.yaml:build",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "pipeline:.github/workflows/mason_api.yaml",
+      "target": "step:.github/workflows/mason_api.yaml:pana",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "pipeline:.github/workflows/mason_api.yaml",
+      "target": "file:packages/mason_api/lib/mason_api.dart",
+      "type": "triggers",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "pipeline:.github/workflows/mason_cli.yaml",
+      "target": "step:.github/workflows/mason_cli.yaml:setup",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "pipeline:.github/workflows/mason_cli.yaml",
+      "target": "step:.github/workflows/mason_cli.yaml:build",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "pipeline:.github/workflows/mason_cli.yaml",
+      "target": "step:.github/workflows/mason_cli.yaml:pana",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "pipeline:.github/workflows/mason_logger.yaml",
+      "target": "step:.github/workflows/mason_logger.yaml:build",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "pipeline:.github/workflows/mason_logger.yaml",
+      "target": "step:.github/workflows/mason_logger.yaml:e2e",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "pipeline:.github/workflows/mason_logger.yaml",
+      "target": "step:.github/workflows/mason_logger.yaml:pana",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "pipeline:.github/workflows/mason_logger.yaml",
+      "target": "file:packages/mason_logger/lib/mason_logger.dart",
+      "type": "triggers",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "step:.github/workflows/mason_logger.yaml:e2e",
+      "target": "file:packages/mason_logger/test/ci.dart",
+      "type": "triggers",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "pipeline:.github/workflows/mason.yaml",
+      "target": "step:.github/workflows/mason.yaml:setup",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "pipeline:.github/workflows/mason.yaml",
+      "target": "step:.github/workflows/mason.yaml:build",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "pipeline:.github/workflows/mason.yaml",
+      "target": "step:.github/workflows/mason.yaml:pana",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "pipeline:.github/workflows/masonex.yaml",
+      "target": "step:.github/workflows/masonex.yaml:setup",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "pipeline:.github/workflows/masonex.yaml",
+      "target": "step:.github/workflows/masonex.yaml:build",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "pipeline:.github/workflows/masonex.yaml",
+      "target": "file:packages/masonex/lib/masonex.dart",
+      "type": "triggers",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "pipeline:.github/workflows/masonex.yaml",
+      "target": "file:packages/mustachex/lib/mustachex.dart",
+      "type": "triggers",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "pipeline:.github/workflows/vscode.yaml",
+      "target": "step:.github/workflows/vscode.yaml:build",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "pipeline:.github/workflows/vscode.yaml",
+      "target": "file:extensions/vscode/src/extension.ts",
+      "type": "triggers",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

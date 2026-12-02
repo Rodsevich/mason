@@ -5,6 +5,7 @@ import 'dart:typed_data';
 import 'package:args/args.dart';
 import 'package:checked_yaml/checked_yaml.dart';
 import 'package:mason_api/mason_api.dart';
+import 'package:mason_logger/mason_logger.dart' as ansi;
 import 'package:masonex/masonex.dart';
 import 'package:masonex/src/cli/command.dart';
 import 'package:masonex/src/cli/command_runner.dart';
@@ -128,13 +129,13 @@ class PublishCommand extends MasonexCommand {
       return ExitCode.success.code;
     }
 
-    final policyLink = styleUnderlined.wrap(
+    final policyLink = ansi.styleUnderlined.wrap(
       link(uri: Uri.parse('https://brickhub.dev/policy')),
     );
     logger
       ..info(
-        lightCyan.wrap(
-          styleBold.wrap(
+        ansi.lightCyan.wrap(
+          ansi.styleBold.wrap(
             '\nPublishing is forever; bricks cannot be unpublished.',
           ),
         ),

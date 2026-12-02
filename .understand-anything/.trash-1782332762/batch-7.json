@@ -1,0 +1,59 @@
+{
+  "nodes": [
+    {
+      "id": "document:README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "README.md",
+      "summary": "Documento principal del proyecto masonex, un fork de mason que describe sus características avanzadas (protección de datos binarios, sintaxis extendida y motor mustachex), enumera los paquetes publicables y ofrece una guía de inicio rápido con la CLI.",
+      "tags": ["documentation", "entry-point", "overview"],
+      "complexity": "moderate",
+      "languageNotes": "README de monorepo que enlaza los paquetes individuales (mason, mason_api, mason_cli, mason_logger) y documenta las extensiones propias de masonex respecto a mason original."
+    },
+    {
+      "id": "config:analysis_options.yaml",
+      "type": "config",
+      "name": "analysis_options.yaml",
+      "filePath": "analysis_options.yaml",
+      "summary": "Configuración del analizador estático de Dart para todo el monorepo, definiendo opciones del analyzer y un extenso conjunto de reglas del linter que se aplican a todo el código fuente del proyecto.",
+      "tags": ["configuration", "dart", "linting", "build-system"],
+      "complexity": "moderate",
+      "languageNotes": "Archivo de 222 líneas con dos secciones de nivel raíz (analyzer y linter); el bloque linter habilita un amplio catálogo de reglas de estilo y calidad para el código Dart."
+    },
+    {
+      "id": "config:cspell.config.yaml",
+      "type": "config",
+      "name": "cspell.config.yaml",
+      "filePath": "cspell.config.yaml",
+      "summary": "Configuración del corrector ortográfico cspell, con rutas ignoradas y un diccionario de palabras personalizadas específicas del dominio del proyecto (términos técnicos y nombres propios).",
+      "tags": ["configuration", "spell-check", "tooling", "developer-experience"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:pubspec.yaml",
+      "type": "config",
+      "name": "pubspec.yaml",
+      "filePath": "pubspec.yaml",
+      "summary": "Manifiesto raíz del monorepo masonex que declara la restricción de SDK de Dart, la dependencia de desarrollo melos y la configuración de melos (paquetes bajo packages/* y un script de publicación para masonex y mustachex).",
+      "tags": ["configuration", "dart", "monorepo", "build-system", "melos"],
+      "complexity": "simple",
+      "languageNotes": "Usa melos para gestionar el monorepo; el script publish:masonex ejecuta una publicación en seco acotada a los paquetes masonex y mustachex."
+    }
+  ],
+  "edges": [
+    {
+      "source": "document:README.md",
+      "target": "config:pubspec.yaml",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "config:pubspec.yaml",
+      "target": "config:analysis_options.yaml",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

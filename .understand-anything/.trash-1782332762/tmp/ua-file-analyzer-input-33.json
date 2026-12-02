@@ -1,0 +1,31 @@
+{
+  "projectRoot": "/Users/nicolas.rodsevich/src/mason",
+  "batchFiles": [
+    {"path": "packages/masonex/lib/src/brick_yaml.g.dart", "language": "dart", "sizeLines": 90, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/brick.dart", "language": "dart", "sizeLines": 28, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/bricks_json.dart", "language": "dart", "sizeLines": 483, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/builders/in_file_generation_builder.dart", "language": "dart", "sizeLines": 49, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/bundler.dart", "language": "dart", "sizeLines": 124, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/cli/command_runner.dart", "language": "dart", "sizeLines": 135, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/cli/command.dart", "language": "dart", "sizeLines": 258, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/cli/commands/add.dart", "language": "dart", "sizeLines": 181, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/cli/commands/ai_budget.dart", "language": "dart", "sizeLines": 113, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/cli/commands/ai_cache.dart", "language": "dart", "sizeLines": 66, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/cli/commands/ai_context_preview.dart", "language": "dart", "sizeLines": 124, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/cli/commands/ai_trace.dart", "language": "dart", "sizeLines": 62, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/cli/commands/ai_validate.dart", "language": "dart", "sizeLines": 95, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/cli/commands/audit_ai.dart", "language": "dart", "sizeLines": 78, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/cli/commands/build.dart", "language": "dart", "sizeLines": 40, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/cli/commands/bundle.dart", "language": "dart", "sizeLines": 262, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/cli/commands/cache.dart", "language": "dart", "sizeLines": 45, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/cli/commands/commands.dart", "language": "dart", "sizeLines": 25, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/cli/commands/get.dart", "language": "dart", "sizeLines": 30, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/cli/commands/init.dart", "language": "dart", "sizeLines": 67, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/cli/commands/list.dart", "language": "dart", "sizeLines": 79, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/cli/commands/login.dart", "language": "dart", "sizeLines": 50, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/cli/commands/logout.dart", "language": "dart", "sizeLines": 45, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/cli/commands/make.dart", "language": "dart", "sizeLines": 482, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/cli/commands/new.dart", "language": "dart", "sizeLines": 233, "fileCategory": "code"}
+  ],
+  "batchImportData": {}
+}

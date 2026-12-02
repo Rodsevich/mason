@@ -1,0 +1,335 @@
+{
+  "nodes": [
+    {
+      "id": "file:packages/mustachex/test/filters/section_iteration_test.dart",
+      "type": "file",
+      "name": "section_iteration_test.dart",
+      "filePath": "packages/mustachex/test/filters/section_iteration_test.dart",
+      "summary": "Suite de tests que verifica el comportamiento de los filtros de iteración sobre secciones de mustachex, usando un responder diferido grabado (_RecordingDeferred) para capturar las llamadas deferidas durante el render.",
+      "tags": ["test", "filtros", "iteracion-secciones", "mustachex"],
+      "complexity": "moderate",
+      "languageNotes": "Usa un patrón de objeto espía (_RecordingDeferred) para inspeccionar las llamadas deferidas que ocurren al renderizar secciones."
+    },
+    {
+      "id": "class:packages/mustachex/test/filters/section_iteration_test.dart:_RecordingDeferred",
+      "type": "class",
+      "name": "_RecordingDeferred",
+      "filePath": "packages/mustachex/test/filters/section_iteration_test.dart",
+      "lineRange": [6, 19],
+      "summary": "Doble de prueba que graba las llamadas deferidas (nombre y responder) realizadas durante el render de una sección, permitiendo aserciones sobre el orden y contenido de la iteración.",
+      "tags": ["test-double", "spy", "deferred", "test"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/mustachex/test/mustache_template/all.dart",
+      "type": "file",
+      "name": "all.dart",
+      "filePath": "packages/mustachex/test/mustache_template/all.dart",
+      "summary": "Punto de entrada agregador que invoca los main() de las suites de tests del motor mustache (parser, mustache y specs) para ejecutarlas en conjunto.",
+      "tags": ["test", "entry-point", "barrel", "aggregator"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/mustachex/test/mustache_template/download-spec.sh",
+      "type": "file",
+      "name": "download-spec.sh",
+      "filePath": "packages/mustachex/test/mustache_template/download-spec.sh",
+      "summary": "Script de una línea que clona el repositorio oficial de specs de mustache (mustache/spec) para obtener los casos de conformidad usados por mustache_specs.dart.",
+      "tags": ["script", "test-fixtures", "spec", "shell"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/mustachex/test/mustache_template/mustache_specs.dart",
+      "type": "file",
+      "name": "mustache_specs.dart",
+      "filePath": "packages/mustachex/test/mustache_template/mustache_specs.dart",
+      "summary": "Runner de conformidad que descubre los archivos JSON de la spec oficial de mustache, genera dinámicamente grupos de tests por archivo y verifica que mustachex renderice cada caso (incluyendo lambdas y partials) según lo esperado.",
+      "tags": ["test", "spec-runner", "conformance", "mustachex"],
+      "complexity": "moderate",
+      "languageNotes": "Genera tests dinámicamente leyendo archivos del directorio de la spec con dart:io y decodificando JSON en tiempo de ejecución."
+    },
+    {
+      "id": "function:packages/mustachex/test/mustache_template/mustache_specs.dart:_defineGroupFromFile",
+      "type": "function",
+      "name": "_defineGroupFromFile",
+      "filePath": "packages/mustachex/test/mustache_template/mustache_specs.dart",
+      "lineRange": [43, 82],
+      "summary": "Decodifica un archivo de spec JSON y define un grupo de tests, creando un caso por cada escenario que renderiza la plantilla con sus datos y partials y compara contra la salida esperada.",
+      "tags": ["spec-runner", "test-generation", "json", "test"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:packages/mustachex/test/mustache_template/mustache_specs.dart:render",
+      "type": "function",
+      "name": "render",
+      "filePath": "packages/mustachex/test/mustache_template/mustache_specs.dart",
+      "lineRange": [15, 24],
+      "summary": "Helper que construye un Template de mustachex a partir de un source (resolviendo partials cuando existen) y devuelve la cadena renderizada con los valores dados.",
+      "tags": ["helper", "render", "partials", "test"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/mustachex/test/mustache_template/mustache_test.dart",
+      "type": "file",
+      "name": "mustache_test.dart",
+      "filePath": "packages/mustachex/test/mustache_template/mustache_test.dart",
+      "summary": "Suite de tests exhaustiva del motor mustache de mustachex: cubre variables, secciones, secciones invertidas, partials, lambdas, escapado HTML, delimitadores personalizados y los errores de parseo/render esperados.",
+      "tags": ["test", "mustache-engine", "rendering", "mustachex"],
+      "complexity": "complex",
+      "languageNotes": "Define varias clases de apoyo (NestedVarClass, SectionClass, etc.) para ejercitar el render reflexivo sobre objetos Dart."
+    },
+    {
+      "id": "function:packages/mustachex/test/mustache_template/mustache_test.dart:renderFail",
+      "type": "function",
+      "name": "renderFail",
+      "filePath": "packages/mustachex/test/mustache_template/mustache_test.dart",
+      "lineRange": [751, 759],
+      "summary": "Helper que renderiza un source que se espera que falle y devuelve la TemplateException capturada para que los tests verifiquen línea, columna y mensaje.",
+      "tags": ["helper", "error-handling", "test"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:packages/mustachex/test/mustache_template/mustache_test.dart:expectFail",
+      "type": "function",
+      "name": "expectFail",
+      "filePath": "packages/mustachex/test/mustache_template/mustache_test.dart",
+      "lineRange": [760, 765],
+      "summary": "Helper de aserción que valida que una TemplateException tenga la línea, columna y prefijo de mensaje esperados.",
+      "tags": ["helper", "assertion", "error-handling", "test"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/mustachex/test/mustache_template/no_spec/whitespace.js",
+      "type": "file",
+      "name": "whitespace.js",
+      "filePath": "packages/mustachex/test/mustache_template/no_spec/whitespace.js",
+      "summary": "Fixture de referencia en JavaScript que documenta, vía mustache.js, el comportamiento esperado de casos límite de espacios en blanco dentro de los tags, no cubiertos por la spec oficial.",
+      "tags": ["test-fixture", "reference", "whitespace", "mustache"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/mustachex/test/mustache_template/no_spec/whitespace.py",
+      "type": "file",
+      "name": "whitespace.py",
+      "filePath": "packages/mustachex/test/mustache_template/no_spec/whitespace.py",
+      "summary": "Fixture de referencia en Python que usa pystache para documentar el comportamiento esperado de casos de espacios en blanco en tags no cubiertos por la spec oficial.",
+      "tags": ["test-fixture", "reference", "whitespace", "mustache"],
+      "complexity": "simple",
+      "languageNotes": "Usa sintaxis de Python 2 (print como sentencia), por lo que es material de referencia y no código ejecutable en la suite."
+    },
+    {
+      "id": "file:packages/mustachex/test/mustache_template/parser_test.dart",
+      "type": "file",
+      "name": "parser_test.dart",
+      "filePath": "packages/mustachex/test/mustache_template/parser_test.dart",
+      "summary": "Suite de tests del scanner y parser del motor mustache: verifica la tokenización del source y el árbol de nodos resultante, incluyendo delimitadores, comentarios y manejo de errores.",
+      "tags": ["test", "parser", "scanner", "tokenization"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:packages/mustachex/test/mustache_template/parser_test.dart:expectNodes",
+      "type": "function",
+      "name": "expectNodes",
+      "filePath": "packages/mustachex/test/mustache_template/parser_test.dart",
+      "lineRange": [429, 434],
+      "summary": "Helper de aserción que compara la lista de nodos producida por el parser contra una lista esperada usando comparación nodo a nodo.",
+      "tags": ["helper", "assertion", "parser", "test"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:packages/mustachex/test/mustache_template/parser_test.dart:expectTokens",
+      "type": "function",
+      "name": "expectTokens",
+      "filePath": "packages/mustachex/test/mustache_template/parser_test.dart",
+      "lineRange": [422, 428],
+      "summary": "Helper de aserción que compara la lista de tokens producida por el scanner contra una lista esperada usando comparación token a token.",
+      "tags": ["helper", "assertion", "scanner", "test"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:packages/mustachex/test/mustache_template/parser_test.dart:nodeEqual",
+      "type": "function",
+      "name": "nodeEqual",
+      "filePath": "packages/mustachex/test/mustache_template/parser_test.dart",
+      "lineRange": [391, 414],
+      "summary": "Comparador estructural de nodos del árbol mustache que verifica tipo, valor y atributos recursivamente para las aserciones del parser.",
+      "tags": ["helper", "comparator", "parser", "test"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/mustachex/test/mustachex_test.dart",
+      "type": "file",
+      "name": "mustachex_test.dart",
+      "filePath": "packages/mustachex/test/mustachex_test.dart",
+      "summary": "Suite de tests de las extensiones de mustachex sobre mustache: guards (hasFoo/hasBar), modificadores de caso (pascalCase, _pc) y resolución de variables faltantes mediante una función de cumplimiento (MissingVariableException).",
+      "tags": ["test", "mustachex-extensions", "variable-resolution", "rendering"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:tool/verify_pub_score.sh",
+      "type": "file",
+      "name": "verify_pub_score.sh",
+      "filePath": "tool/verify_pub_score.sh",
+      "summary": "Script de utilidad que ejecuta `pana` sobre el paquete y verifica que el puntaje de pub.dev alcance al menos el mínimo deseado (por defecto el puntaje perfecto), fallando si no se cumple.",
+      "tags": ["script", "ci-cd", "pub-score", "quality-gate"],
+      "complexity": "simple",
+      "languageNotes": "Parsea la salida de pana con sed para extraer el puntaje y compararlo contra el umbral mínimo."
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:packages/mustachex/test/filters/section_iteration_test.dart",
+      "target": "class:packages/mustachex/test/filters/section_iteration_test.dart:_RecordingDeferred",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/mustachex/test/mustache_template/mustache_specs.dart",
+      "target": "function:packages/mustachex/test/mustache_template/mustache_specs.dart:_defineGroupFromFile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/mustachex/test/mustache_template/mustache_specs.dart",
+      "target": "function:packages/mustachex/test/mustache_template/mustache_specs.dart:render",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/mustachex/test/mustache_template/mustache_specs.dart",
+      "target": "function:packages/mustachex/test/mustache_template/mustache_specs.dart:render",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mustachex/test/mustache_template/mustache_test.dart",
+      "target": "function:packages/mustachex/test/mustache_template/mustache_test.dart:renderFail",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/mustachex/test/mustache_template/mustache_test.dart",
+      "target": "function:packages/mustachex/test/mustache_template/mustache_test.dart:expectFail",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/mustachex/test/mustache_template/parser_test.dart",
+      "target": "function:packages/mustachex/test/mustache_template/parser_test.dart:expectNodes",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/mustachex/test/mustache_template/parser_test.dart",
+      "target": "function:packages/mustachex/test/mustache_template/parser_test.dart:expectTokens",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/mustachex/test/mustache_template/parser_test.dart",
+      "target": "function:packages/mustachex/test/mustache_template/parser_test.dart:nodeEqual",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/mustachex/test/mustache_template/all.dart",
+      "target": "file:packages/mustachex/test/mustache_template/parser_test.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/mustachex/test/mustache_template/all.dart",
+      "target": "file:packages/mustachex/test/mustache_template/mustache_test.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/mustachex/test/mustache_template/all.dart",
+      "target": "file:packages/mustachex/test/mustache_template/mustache_specs.dart",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:packages/mustachex/test/mustache_template/download-spec.sh",
+      "target": "file:packages/mustachex/test/mustache_template/mustache_specs.dart",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/mustachex/lib/mustachex.dart",
+      "target": "file:packages/mustachex/test/mustachex_test.dart",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/mustachex/lib/mustache.dart",
+      "target": "file:packages/mustachex/test/mustache_template/mustache_test.dart",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/mustachex/lib/mustache.dart",
+      "target": "file:packages/mustachex/test/mustache_template/mustache_specs.dart",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/lambda_context.dart",
+      "target": "file:packages/mustachex/test/filters/section_iteration_test.dart",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/parser.dart",
+      "target": "file:packages/mustachex/test/mustache_template/parser_test.dart",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/scanner.dart",
+      "target": "file:packages/mustachex/test/mustache_template/parser_test.dart",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/node.dart",
+      "target": "file:packages/mustachex/test/mustache_template/parser_test.dart",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/token.dart",
+      "target": "file:packages/mustachex/test/mustache_template/parser_test.dart",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/mustachex/lib/src/mustache_template/template_exception.dart",
+      "target": "file:packages/mustachex/test/mustache_template/parser_test.dart",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

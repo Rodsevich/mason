@@ -1,0 +1,48 @@
+{
+  "nodes": [
+    {
+      "id": "config:packages/masonex/test/fixtures/new/simple/hello_world/brick.yaml",
+      "type": "config",
+      "name": "brick.yaml",
+      "filePath": "packages/masonex/test/fixtures/new/simple/hello_world/brick.yaml",
+      "summary": "Fixture de prueba que define el manifiesto del brick 'hello_world' generado por defecto con `masonex new`: nombre, descripción, versión, entorno requerido y una variable 'name' de tipo string con valor por defecto 'Dash'.",
+      "tags": ["configuration", "test-fixture", "brick-manifest", "scaffold"],
+      "complexity": "simple",
+      "languageNotes": "Manifiesto canónico de un brick de Masonex; la sección `vars` declara las variables de plantilla con tipo, descripción, valor por defecto y prompt usados durante la generación."
+    },
+    {
+      "id": "document:packages/masonex/test/fixtures/new/simple/hello_world/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "packages/masonex/test/fixtures/new/simple/hello_world/README.md",
+      "summary": "Fixture de prueba con el README por defecto del brick 'hello_world' generado por `masonex new`, incluyendo la insignia 'Powered by Masonex', una sección 'Getting Started' y enlaces a recursos de la documentación.",
+      "tags": ["documentation", "test-fixture", "scaffold", "entry-point"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/test/fixtures/new/simple/hello_world/CHANGELOG.md",
+      "type": "document",
+      "name": "CHANGELOG.md",
+      "filePath": "packages/masonex/test/fixtures/new/simple/hello_world/CHANGELOG.md",
+      "summary": "Fixture de prueba con el CHANGELOG inicial del brick 'hello_world', con una única entrada de versión 0.1.0+1 y un marcador TODO para describir la versión inicial.",
+      "tags": ["documentation", "test-fixture", "changelog", "scaffold"],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "document:packages/masonex/test/fixtures/new/simple/hello_world/README.md",
+      "target": "config:packages/masonex/test/fixtures/new/simple/hello_world/brick.yaml",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/test/fixtures/new/simple/hello_world/CHANGELOG.md",
+      "target": "config:packages/masonex/test/fixtures/new/simple/hello_world/brick.yaml",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

@@ -1,0 +1,684 @@
+{
+  "nodes": [
+    {
+      "id": "file:packages/mason_api/test/src/mason_api_test.dart",
+      "type": "file",
+      "name": "mason_api_test.dart",
+      "filePath": "packages/mason_api/test/src/mason_api_test.dart",
+      "summary": "Suite de pruebas exhaustiva para el cliente MasonApi, cubriendo autenticación, login/logout, refresco de tokens y manejo de errores mediante un cliente HTTP mockeado.",
+      "tags": ["test", "api-handler", "authentication", "mocking"],
+      "complexity": "complex",
+      "languageNotes": "Usa mocktail con _MockHttpClient y una subclase TestMasonApiException para verificar el comportamiento del cliente sin red real."
+    },
+    {
+      "id": "file:packages/mason_logger/example/main.dart",
+      "type": "file",
+      "name": "main.dart",
+      "filePath": "packages/mason_logger/example/main.dart",
+      "summary": "Ejemplo ejecutable que demuestra las capacidades de mason_logger: niveles de log, progress spinners, prompts y selección de opciones.",
+      "tags": ["example", "entry-point", "demo", "logging"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/mason_logger/lib/mason_logger.dart",
+      "type": "file",
+      "name": "mason_logger.dart",
+      "filePath": "packages/mason_logger/lib/mason_logger.dart",
+      "summary": "Barrel file público de la librería mason_logger que reexporta los módulos internos (ansi, io, level, link, mason_logger) conformando la superficie de API del paquete.",
+      "tags": ["barrel", "entry-point", "exports", "logging"],
+      "complexity": "simple",
+      "languageNotes": "Usa directivas export con cláusulas show/hide para controlar qué símbolos internos quedan expuestos públicamente."
+    },
+    {
+      "id": "file:packages/mason_logger/lib/src/ansi.dart",
+      "type": "file",
+      "name": "ansi.dart",
+      "filePath": "packages/mason_logger/lib/src/ansi.dart",
+      "summary": "Reexporta utilidades de códigos de escape ANSI desde package:io y define helpers de estilo de terminal usados por el logger.",
+      "tags": ["barrel", "terminal", "ansi", "logging"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/mason_logger/lib/src/ffi/terminal.dart",
+      "type": "file",
+      "name": "terminal.dart",
+      "filePath": "packages/mason_logger/lib/src/ffi/terminal.dart",
+      "summary": "Define la interfaz abstracta Terminal con operaciones de modo raw (enableRawMode/disableRawMode) implementada por los backends Unix y Windows vía FFI.",
+      "tags": ["type-definition", "terminal", "ffi", "abstraction"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/mason_logger/lib/src/ffi/unix_terminal.dart",
+      "type": "file",
+      "name": "unix_terminal.dart",
+      "filePath": "packages/mason_logger/lib/src/ffi/unix_terminal.dart",
+      "summary": "Implementación FFI del terminal para sistemas Unix que manipula termios mediante llamadas nativas a tcgetattr/tcsetattr para activar y restaurar el modo raw.",
+      "tags": ["ffi", "terminal", "unix", "native-bindings"],
+      "complexity": "moderate",
+      "languageNotes": "Usa dart:ffi para enlazar funciones de libc y gestionar punteros a la estructura termios original."
+    },
+    {
+      "id": "file:packages/mason_logger/lib/src/ffi/windows_terminal.dart",
+      "type": "file",
+      "name": "windows_terminal.dart",
+      "filePath": "packages/mason_logger/lib/src/ffi/windows_terminal.dart",
+      "summary": "Implementación FFI del terminal para Windows que ajusta los modos de consola mediante los handles de entrada y salida del sistema operativo.",
+      "tags": ["ffi", "terminal", "windows", "native-bindings"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/mason_logger/lib/src/io.dart",
+      "type": "file",
+      "name": "io.dart",
+      "filePath": "packages/mason_logger/lib/src/io.dart",
+      "summary": "Define la lectura de pulsaciones de teclado en terminal: el enum ControlCharacter, la clase KeyStroke y la función readKey para capturar entrada interactiva carácter a carácter.",
+      "tags": ["terminal", "input", "keyboard", "io"],
+      "complexity": "complex",
+      "languageNotes": "ControlCharacter enumera un amplio conjunto de teclas de control y de navegación para el manejo de entrada interactiva."
+    },
+    {
+      "id": "file:packages/mason_logger/lib/src/level.dart",
+      "type": "file",
+      "name": "level.dart",
+      "filePath": "packages/mason_logger/lib/src/level.dart",
+      "summary": "Define el enum Level con los niveles de severidad del logger (verbose, debug, info, warning, error, critical, quiet).",
+      "tags": ["type-definition", "logging", "enum", "configuration"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/mason_logger/lib/src/link.dart",
+      "type": "file",
+      "name": "link.dart",
+      "filePath": "packages/mason_logger/lib/src/link.dart",
+      "summary": "Proporciona la función link que genera hipervínculos de terminal usando secuencias de escape OSC 8 a partir de un URI y un mensaje opcional.",
+      "tags": ["utility", "terminal", "hyperlink", "formatting"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/mason_logger/lib/src/mason_logger.dart",
+      "type": "file",
+      "name": "mason_logger.dart",
+      "filePath": "packages/mason_logger/lib/src/mason_logger.dart",
+      "summary": "Núcleo de la librería: define la clase Logger con métodos de logging por nivel (info, err, warn, success, detail, alert), prompts interactivos (prompt, confirm, chooseOne, chooseAny) y gestión de progress.",
+      "tags": ["service", "logging", "cli", "interactive-prompt"],
+      "complexity": "complex",
+      "languageNotes": "Incluye extension methods sobre bool y String (toYesNo, toBoolean) y usa TerminalOverrides para inyectar dependencias en pruebas."
+    },
+    {
+      "id": "file:packages/mason_logger/lib/src/progress.dart",
+      "type": "file",
+      "name": "progress.dart",
+      "filePath": "packages/mason_logger/lib/src/progress.dart",
+      "summary": "Define la clase Progress y sus opciones de animación (ProgressOptions, ProgressAnimation) para mostrar spinners animados con tiempo transcurrido en la terminal, con métodos complete, fail, update y cancel.",
+      "tags": ["service", "terminal", "animation", "progress-indicator"],
+      "complexity": "moderate",
+      "languageNotes": "Usa Timer.periodic para animar los frames y manipula el wrap de la terminal mediante secuencias ANSI."
+    },
+    {
+      "id": "file:packages/mason_logger/lib/src/terminal_overrides.dart",
+      "type": "file",
+      "name": "terminal_overrides.dart",
+      "filePath": "packages/mason_logger/lib/src/terminal_overrides.dart",
+      "summary": "Mecanismo de inyección de dependencias basado en Zones que permite sobreescribir readKey, createTerminal y exit, facilitando el testeo determinista del logger.",
+      "tags": ["service", "dependency-injection", "testing-support", "terminal"],
+      "complexity": "moderate",
+      "languageNotes": "Aprovecha runZoned y Zone.current para propagar overrides de terminal de forma ámbito-local sin variables globales."
+    },
+    {
+      "id": "file:packages/mason_logger/test/ci.dart",
+      "type": "file",
+      "name": "ci.dart",
+      "filePath": "packages/mason_logger/test/ci.dart",
+      "summary": "Script auxiliar para CI que ejercita la animación de progress del logger con varias actualizaciones de mensaje seguidas de complete, usado para capturar la salida esperada en entornos sin TTY.",
+      "tags": ["test", "ci-cd", "fixture-generator", "progress-indicator"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/mason_logger/test/fixtures/ci.txt",
+      "type": "document",
+      "name": "ci.txt",
+      "filePath": "packages/mason_logger/test/fixtures/ci.txt",
+      "summary": "Fixture de texto que contiene la salida esperada del logger en un entorno de CI sin terminal interactiva, usado como referencia en las pruebas.",
+      "tags": ["fixture", "test-data", "documentation"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/mason_logger/test/src/io_test.dart",
+      "type": "file",
+      "name": "io_test.dart",
+      "filePath": "packages/mason_logger/test/src/io_test.dart",
+      "summary": "Pruebas para el módulo io que verifican la lectura de pulsaciones de teclado, el enum ControlCharacter y el comportamiento de readKey con un _MockStdin.",
+      "tags": ["test", "io", "keyboard", "mocking"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:packages/mason_logger/test/src/link_test.dart",
+      "type": "file",
+      "name": "link_test.dart",
+      "filePath": "packages/mason_logger/test/src/link_test.dart",
+      "summary": "Pruebas para la función link que validan la generación correcta de hipervínculos de terminal con secuencias de escape OSC 8 usando un _MockStdout.",
+      "tags": ["test", "terminal", "hyperlink", "mocking"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/mason_logger/test/src/mason_logger_test.dart",
+      "type": "file",
+      "name": "mason_logger_test.dart",
+      "filePath": "packages/mason_logger/test/src/mason_logger_test.dart",
+      "summary": "Suite de pruebas extensa para la clase Logger que cubre todos los métodos de logging por nivel, prompts interactivos, confirmaciones y selección de opciones mediante mocks de stdin/stdout.",
+      "tags": ["test", "logging", "interactive-prompt", "mocking"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:packages/mason_logger/test/src/progress_test.dart",
+      "type": "file",
+      "name": "progress_test.dart",
+      "filePath": "packages/mason_logger/test/src/progress_test.dart",
+      "summary": "Pruebas para la clase Progress que verifican la animación de spinners, los métodos complete/fail/update/cancel y la salida en entornos con y sin terminal mediante zonas controladas.",
+      "tags": ["test", "progress-indicator", "animation", "mocking"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:packages/mason_logger/test/src/terminal_overrides_test.dart",
+      "type": "file",
+      "name": "terminal_overrides_test.dart",
+      "filePath": "packages/mason_logger/test/src/terminal_overrides_test.dart",
+      "summary": "Pruebas para TerminalOverrides que verifican la correcta propagación e inyección de readKey, createTerminal y exit a través de zonas usando un _MockTerminal.",
+      "tags": ["test", "dependency-injection", "terminal", "mocking"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:packages/masonex/bin/masonex.dart",
+      "type": "file",
+      "name": "masonex.dart",
+      "filePath": "packages/masonex/bin/masonex.dart",
+      "summary": "Punto de entrada del ejecutable de la CLI masonex que delega en MasonexCommandRunner y vacía stdout/stderr antes de salir con el código de estado resultante.",
+      "tags": ["entry-point", "cli", "executable", "bootstrap"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/debug_paths.dart",
+      "type": "file",
+      "name": "debug_paths.dart",
+      "filePath": "packages/masonex/debug_paths.dart",
+      "summary": "Script de depuración que imprime las rutas resueltas de los bricks hello_world y todos usando el helper getBrickPath de las pruebas.",
+      "tags": ["script", "debug", "utility"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/doc/brick-authoring/placeholder-mode-rfc.md",
+      "type": "document",
+      "name": "placeholder-mode-rfc.md",
+      "filePath": "packages/masonex/doc/brick-authoring/placeholder-mode-rfc.md",
+      "summary": "RFC en borrador (35 secciones) que propone un modo placeholder para bricks Dart en masonex, permitiendo editar plantillas como Dart válido (formas inline con comentarios de bloque y pragmas) mientras se conservan las sustituciones e iteraciones de Mustache en tiempo de render.",
+      "tags": ["documentation", "rfc", "brick-authoring", "design"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:packages/masonex/example/main.dart",
+      "type": "file",
+      "name": "main.dart",
+      "filePath": "packages/masonex/example/main.dart",
+      "summary": "Ejemplo ejecutable que demuestra el uso de la API de masonex: obtiene un brick desde un repositorio Git y genera código en el directorio actual con variables proporcionadas.",
+      "tags": ["example", "entry-point", "demo", "code-generation"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:packages/masonex/greeting_bundle.dart",
+      "type": "file",
+      "name": "greeting_bundle.dart",
+      "filePath": "packages/masonex/greeting_bundle.dart",
+      "summary": "Código generado que contiene el bundle serializado del brick greeting (un MasonexBundle.fromJson) con archivos, variables y metadatos embebidos en base64 para uso en ejemplos y pruebas.",
+      "tags": ["data-model", "generated-code", "brick-bundle", "serialization"],
+      "complexity": "simple",
+      "languageNotes": "Archivo autogenerado (GENERATED CODE - DO NOT MODIFY BY HAND) con contenido de archivos codificado en base64."
+    },
+    {
+      "id": "class:packages/mason_api/test/src/mason_api_test.dart:TestMasonApiException",
+      "type": "class",
+      "name": "TestMasonApiException",
+      "filePath": "packages/mason_api/test/src/mason_api_test.dart",
+      "lineRange": [21, 23],
+      "summary": "Subclase de prueba de MasonApiException usada para verificar el manejo y propagación de excepciones de la API en los tests.",
+      "tags": ["test", "exception", "test-double"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/mason_logger/lib/src/io.dart:ControlCharacter",
+      "type": "class",
+      "name": "ControlCharacter",
+      "filePath": "packages/mason_logger/lib/src/io.dart",
+      "lineRange": [7, 149],
+      "summary": "Enum que enumera caracteres de control y teclas de navegación (Ctrl+letras, flechas, Home/End, función F1-F4, etc.) reconocidos al leer entrada de terminal.",
+      "tags": ["type-definition", "enum", "keyboard", "terminal"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:packages/mason_logger/lib/src/io.dart:KeyStroke",
+      "type": "class",
+      "name": "KeyStroke",
+      "filePath": "packages/mason_logger/lib/src/io.dart",
+      "lineRange": [154, 180],
+      "summary": "Representa una pulsación de teclado leída de la terminal, mediante los constructores KeyStroke.char (caracter normal) y KeyStroke.control (carácter de control).",
+      "tags": ["data-model", "keyboard", "terminal", "input"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:packages/mason_logger/lib/src/io.dart:readKey",
+      "type": "function",
+      "name": "readKey",
+      "filePath": "packages/mason_logger/lib/src/io.dart",
+      "lineRange": [183, 318],
+      "summary": "Lee una única pulsación de teclado de la entrada estándar, decodificando secuencias de escape para devolver el KeyStroke correspondiente.",
+      "tags": ["utility", "keyboard", "input", "terminal"],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:packages/mason_logger/lib/src/level.dart:Level",
+      "type": "class",
+      "name": "Level",
+      "filePath": "packages/mason_logger/lib/src/level.dart",
+      "lineRange": [2, 23],
+      "summary": "Enum con los niveles de severidad del logger ordenados de verbose a quiet, usado para filtrar qué mensajes se emiten.",
+      "tags": ["type-definition", "enum", "logging", "configuration"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:packages/mason_logger/lib/src/link.dart:link",
+      "type": "function",
+      "name": "link",
+      "filePath": "packages/mason_logger/lib/src/link.dart",
+      "lineRange": [14, 23],
+      "summary": "Genera un hipervínculo de terminal usando secuencias de escape OSC 8 a partir de un URI y un mensaje de texto opcional.",
+      "tags": ["utility", "terminal", "hyperlink", "formatting"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/mason_logger/lib/src/mason_logger.dart:Logger",
+      "type": "class",
+      "name": "Logger",
+      "filePath": "packages/mason_logger/lib/src/mason_logger.dart",
+      "lineRange": [72, 533],
+      "summary": "Clase central del logger con métodos de salida por nivel (info, err, warn, success, detail, alert), prompts interactivos (prompt, confirm, chooseOne, chooseAny) y creación de indicadores de progreso.",
+      "tags": ["service", "logging", "cli", "interactive-prompt"],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:packages/mason_logger/lib/src/mason_logger.dart:LogTheme",
+      "type": "class",
+      "name": "LogTheme",
+      "filePath": "packages/mason_logger/lib/src/mason_logger.dart",
+      "lineRange": [34, 67],
+      "summary": "Define el tema de estilos del logger agrupando las funciones de formato para cada tipo de mensaje (detail, info, err, warn, alert, success).",
+      "tags": ["data-model", "logging", "theming", "configuration"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/mason_logger/lib/src/mason_logger.dart:NoTerminalAttachedError",
+      "type": "class",
+      "name": "NoTerminalAttachedError",
+      "filePath": "packages/mason_logger/lib/src/mason_logger.dart",
+      "lineRange": [539, 545],
+      "summary": "Error lanzado cuando se intenta una operación que requiere terminal interactiva pero no hay ninguna conectada.",
+      "tags": ["exception", "error-handling", "terminal"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/mason_logger/lib/src/progress.dart:Progress",
+      "type": "class",
+      "name": "Progress",
+      "filePath": "packages/mason_logger/lib/src/progress.dart",
+      "lineRange": [59, 195],
+      "summary": "Gestiona un indicador de progreso animado en la terminal con frames giratorios y tiempo transcurrido, ofreciendo métodos complete, fail, update y cancel.",
+      "tags": ["service", "progress-indicator", "animation", "terminal"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:packages/mason_logger/lib/src/progress.dart:ProgressAnimation",
+      "type": "class",
+      "name": "ProgressAnimation",
+      "filePath": "packages/mason_logger/lib/src/progress.dart",
+      "lineRange": [25, 54],
+      "summary": "Configura la animación de un Progress definiendo los frames a mostrar y el intervalo de actualización entre ellos.",
+      "tags": ["data-model", "animation", "configuration", "progress-indicator"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:packages/mason_logger/lib/src/terminal_overrides.dart:TerminalOverrides",
+      "type": "class",
+      "name": "TerminalOverrides",
+      "filePath": "packages/mason_logger/lib/src/terminal_overrides.dart",
+      "lineRange": [11, 46],
+      "summary": "Permite sobreescribir mediante Zones las dependencias de terminal (readKey, createTerminal, exit) para facilitar pruebas deterministas, exponiendo current y runZoned.",
+      "tags": ["service", "dependency-injection", "testing-support", "terminal"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:packages/masonex/bin/masonex.dart:flushThenExit",
+      "type": "function",
+      "name": "flushThenExit",
+      "filePath": "packages/masonex/bin/masonex.dart",
+      "lineRange": [15, 20],
+      "summary": "Cierra los streams stdout y stderr y luego termina el programa con el código de estado dado, devolviendo un Future que nunca completa.",
+      "tags": ["utility", "cli", "process-exit", "io"],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:packages/mason_api/test/src/mason_api_test.dart",
+      "target": "class:packages/mason_api/test/src/mason_api_test.dart:TestMasonApiException",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/mason_logger/lib/src/io.dart",
+      "target": "class:packages/mason_logger/lib/src/io.dart:ControlCharacter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/mason_logger/lib/src/io.dart",
+      "target": "class:packages/mason_logger/lib/src/io.dart:ControlCharacter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mason_logger/lib/src/io.dart",
+      "target": "class:packages/mason_logger/lib/src/io.dart:KeyStroke",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/mason_logger/lib/src/io.dart",
+      "target": "class:packages/mason_logger/lib/src/io.dart:KeyStroke",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mason_logger/lib/src/io.dart",
+      "target": "function:packages/mason_logger/lib/src/io.dart:readKey",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/mason_logger/lib/src/io.dart",
+      "target": "function:packages/mason_logger/lib/src/io.dart:readKey",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mason_logger/lib/src/level.dart",
+      "target": "class:packages/mason_logger/lib/src/level.dart:Level",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/mason_logger/lib/src/level.dart",
+      "target": "class:packages/mason_logger/lib/src/level.dart:Level",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mason_logger/lib/src/link.dart",
+      "target": "function:packages/mason_logger/lib/src/link.dart:link",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/mason_logger/lib/src/link.dart",
+      "target": "function:packages/mason_logger/lib/src/link.dart:link",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mason_logger/lib/src/mason_logger.dart",
+      "target": "class:packages/mason_logger/lib/src/mason_logger.dart:Logger",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/mason_logger/lib/src/mason_logger.dart",
+      "target": "class:packages/mason_logger/lib/src/mason_logger.dart:Logger",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mason_logger/lib/src/mason_logger.dart",
+      "target": "class:packages/mason_logger/lib/src/mason_logger.dart:LogTheme",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/mason_logger/lib/src/mason_logger.dart",
+      "target": "class:packages/mason_logger/lib/src/mason_logger.dart:LogTheme",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mason_logger/lib/src/mason_logger.dart",
+      "target": "class:packages/mason_logger/lib/src/mason_logger.dart:NoTerminalAttachedError",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/mason_logger/lib/src/progress.dart",
+      "target": "class:packages/mason_logger/lib/src/progress.dart:Progress",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/mason_logger/lib/src/progress.dart",
+      "target": "class:packages/mason_logger/lib/src/progress.dart:Progress",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mason_logger/lib/src/progress.dart",
+      "target": "class:packages/mason_logger/lib/src/progress.dart:ProgressAnimation",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/mason_logger/lib/src/progress.dart",
+      "target": "class:packages/mason_logger/lib/src/progress.dart:ProgressAnimation",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mason_logger/lib/src/terminal_overrides.dart",
+      "target": "class:packages/mason_logger/lib/src/terminal_overrides.dart:TerminalOverrides",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/mason_logger/lib/src/terminal_overrides.dart",
+      "target": "class:packages/mason_logger/lib/src/terminal_overrides.dart:TerminalOverrides",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/masonex/bin/masonex.dart",
+      "target": "function:packages/masonex/bin/masonex.dart:flushThenExit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:packages/masonex/bin/masonex.dart",
+      "target": "function:packages/masonex/bin/masonex.dart:flushThenExit",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:packages/mason_logger/lib/mason_logger.dart",
+      "target": "file:packages/mason_logger/lib/src/ansi.dart",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/mason_logger/lib/mason_logger.dart",
+      "target": "file:packages/mason_logger/lib/src/io.dart",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/mason_logger/lib/mason_logger.dart",
+      "target": "file:packages/mason_logger/lib/src/level.dart",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/mason_logger/lib/mason_logger.dart",
+      "target": "file:packages/mason_logger/lib/src/link.dart",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/mason_logger/lib/mason_logger.dart",
+      "target": "file:packages/mason_logger/lib/src/mason_logger.dart",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/mason_logger/lib/src/mason_logger.dart",
+      "target": "file:packages/mason_logger/lib/src/progress.dart",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/mason_logger/lib/src/mason_logger.dart",
+      "target": "file:packages/mason_logger/lib/src/terminal_overrides.dart",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/mason_logger/lib/src/mason_logger.dart",
+      "target": "file:packages/mason_logger/lib/src/io.dart",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/mason_logger/lib/src/mason_logger.dart",
+      "target": "file:packages/mason_logger/lib/src/level.dart",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/mason_logger/lib/src/ffi/unix_terminal.dart",
+      "target": "file:packages/mason_logger/lib/src/ffi/terminal.dart",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/mason_logger/lib/src/ffi/windows_terminal.dart",
+      "target": "file:packages/mason_logger/lib/src/ffi/terminal.dart",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/mason_logger/lib/src/progress.dart",
+      "target": "file:packages/mason_logger/lib/src/ansi.dart",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/mason_logger/lib/src/io.dart",
+      "target": "file:packages/mason_logger/test/src/io_test.dart",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/mason_logger/lib/src/link.dart",
+      "target": "file:packages/mason_logger/test/src/link_test.dart",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/mason_logger/lib/src/mason_logger.dart",
+      "target": "file:packages/mason_logger/test/src/mason_logger_test.dart",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/mason_logger/lib/src/progress.dart",
+      "target": "file:packages/mason_logger/test/src/progress_test.dart",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/mason_logger/lib/src/terminal_overrides.dart",
+      "target": "file:packages/mason_logger/test/src/terminal_overrides_test.dart",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/mason_logger/example/main.dart",
+      "target": "file:packages/mason_logger/lib/mason_logger.dart",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:packages/mason_logger/test/ci.dart",
+      "target": "file:packages/mason_logger/lib/mason_logger.dart",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/mason_logger/test/fixtures/ci.txt",
+      "target": "file:packages/mason_logger/test/ci.dart",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/doc/brick-authoring/placeholder-mode-rfc.md",
+      "target": "file:packages/masonex/bin/masonex.dart",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

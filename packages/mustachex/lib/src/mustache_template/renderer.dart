@@ -142,6 +142,12 @@ class Renderer extends Visitor {
       if (!lenient) {
         throw error('Value was missing for variable tag: ${node.name}.', node);
       }
+    } else if (value is Uint8List || value is List<int>) {
+      // Binary values have no meaningful string representation; emitting the
+      // array's `toString()` would be huge and is never wanted. BinaryRenderer
+      // writes the raw bytes during the binary pass, so the string pass skips
+      // them entirely.
+      return;
     } else {
       var valueString = (value == null) ? '' : value.toString();
       var output = !node.escape || !htmlEscapeValues

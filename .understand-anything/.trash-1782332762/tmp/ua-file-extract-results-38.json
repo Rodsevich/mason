@@ -1,0 +1,1204 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 25,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "packages/masonex/test/cli/src/command_test.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 70,
+      "nonEmptyLines": 60,
+      "functions": [
+        {
+          "name": "main",
+          "startLine": 15,
+          "endLine": 15,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "_MockLogger",
+          "startLine": 11,
+          "endLine": 11,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "_MockProgress",
+          "startLine": 13,
+          "endLine": 13,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "main",
+          "line": 15,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "main",
+          "callee": "group",
+          "lineNumber": 16
+        },
+        {
+          "caller": "main",
+          "callee": "tearDown",
+          "lineNumber": 19
+        },
+        {
+          "caller": "main",
+          "callee": "group",
+          "lineNumber": 23
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 24
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 27
+        },
+        {
+          "caller": "main",
+          "callee": "MasonexYamlNotFoundException",
+          "lineNumber": 27
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 27
+        },
+        {
+          "caller": "main",
+          "callee": "group",
+          "lineNumber": 31
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 32
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 34
+        },
+        {
+          "caller": "main",
+          "callee": "BrickYamlParseException",
+          "lineNumber": 34
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 34
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 37
+        },
+        {
+          "caller": "main",
+          "callee": "createTempSync",
+          "lineNumber": 38
+        },
+        {
+          "caller": "main",
+          "callee": "Directory",
+          "lineNumber": 39
+        },
+        {
+          "caller": "main",
+          "callee": "join",
+          "lineNumber": 39
+        },
+        {
+          "caller": "main",
+          "callee": "File",
+          "lineNumber": 41
+        },
+        {
+          "caller": "main",
+          "callee": "join",
+          "lineNumber": 41
+        },
+        {
+          "caller": "main",
+          "callee": "File",
+          "lineNumber": 47
+        },
+        {
+          "caller": "main",
+          "callee": "join",
+          "lineNumber": 47
+        },
+        {
+          "caller": "main",
+          "callee": "writeAsStringSync",
+          "lineNumber": 47
+        },
+        {
+          "caller": "main",
+          "callee": "_MockLogger",
+          "lineNumber": 54
+        },
+        {
+          "caller": "main",
+          "callee": "when",
+          "lineNumber": 55
+        },
+        {
+          "caller": "main",
+          "callee": "progress",
+          "lineNumber": 55
+        },
+        {
+          "caller": "main",
+          "callee": "any",
+          "lineNumber": 55
+        },
+        {
+          "caller": "main",
+          "callee": "thenReturn",
+          "lineNumber": 55
+        },
+        {
+          "caller": "main",
+          "callee": "_MockProgress",
+          "lineNumber": 55
+        },
+        {
+          "caller": "main",
+          "callee": "GetCommand",
+          "lineNumber": 56
+        },
+        {
+          "caller": "main",
+          "callee": "run",
+          "lineNumber": 57
+        },
+        {
+          "caller": "main",
+          "callee": "writeAsStringSync",
+          "lineNumber": 58
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 59
+        },
+        {
+          "caller": "main",
+          "callee": "throwsA",
+          "lineNumber": 59
+        },
+        {
+          "caller": "main",
+          "callee": "isA",
+          "lineNumber": 59
+        },
+        {
+          "caller": "main",
+          "callee": "group",
+          "lineNumber": 63
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 64
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 66
+        },
+        {
+          "caller": "main",
+          "callee": "MasonexYamlParseException",
+          "lineNumber": 66
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 66
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "packages/masonex/test/cli/src/install_brick_test.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 127,
+      "nonEmptyLines": 118,
+      "functions": [
+        {
+          "name": "main",
+          "startLine": 7,
+          "endLine": 7,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "main",
+          "line": 7,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "main",
+          "callee": "group",
+          "lineNumber": 8
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 9
+        },
+        {
+          "caller": "main",
+          "callee": "BrickLocation",
+          "lineNumber": 10
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 11
+        },
+        {
+          "caller": "main",
+          "callee": "resolveBrickLocation",
+          "lineNumber": 12
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 13
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 17
+        },
+        {
+          "caller": "main",
+          "callee": "BrickLocation",
+          "lineNumber": 18
+        },
+        {
+          "caller": "main",
+          "callee": "BrickLocation",
+          "lineNumber": 19
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 20
+        },
+        {
+          "caller": "main",
+          "callee": "resolveBrickLocation",
+          "lineNumber": 21
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 25
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 29
+        },
+        {
+          "caller": "main",
+          "callee": "BrickLocation",
+          "lineNumber": 30
+        },
+        {
+          "caller": "main",
+          "callee": "GitPath",
+          "lineNumber": 31
+        },
+        {
+          "caller": "main",
+          "callee": "BrickLocation",
+          "lineNumber": 33
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 34
+        },
+        {
+          "caller": "main",
+          "callee": "resolveBrickLocation",
+          "lineNumber": 35
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 39
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 43
+        },
+        {
+          "caller": "main",
+          "callee": "BrickLocation",
+          "lineNumber": 46
+        },
+        {
+          "caller": "main",
+          "callee": "GitPath",
+          "lineNumber": 47
+        },
+        {
+          "caller": "main",
+          "callee": "BrickLocation",
+          "lineNumber": 52
+        },
+        {
+          "caller": "main",
+          "callee": "GitPath",
+          "lineNumber": 53
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 58
+        },
+        {
+          "caller": "main",
+          "callee": "resolveBrickLocation",
+          "lineNumber": 59
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 63
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 68
+        },
+        {
+          "caller": "main",
+          "callee": "BrickLocation",
+          "lineNumber": 69
+        },
+        {
+          "caller": "main",
+          "callee": "GitPath",
+          "lineNumber": 70
+        },
+        {
+          "caller": "main",
+          "callee": "BrickLocation",
+          "lineNumber": 72
+        },
+        {
+          "caller": "main",
+          "callee": "GitPath",
+          "lineNumber": 73
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 79
+        },
+        {
+          "caller": "main",
+          "callee": "resolveBrickLocation",
+          "lineNumber": 80
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 84
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 88
+        },
+        {
+          "caller": "main",
+          "callee": "BrickLocation",
+          "lineNumber": 91
+        },
+        {
+          "caller": "main",
+          "callee": "BrickLocation",
+          "lineNumber": 92
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 93
+        },
+        {
+          "caller": "main",
+          "callee": "resolveBrickLocation",
+          "lineNumber": 94
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 98
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 103
+        },
+        {
+          "caller": "main",
+          "callee": "BrickLocation",
+          "lineNumber": 104
+        },
+        {
+          "caller": "main",
+          "callee": "BrickLocation",
+          "lineNumber": 105
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 106
+        },
+        {
+          "caller": "main",
+          "callee": "resolveBrickLocation",
+          "lineNumber": 107
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 111
+        },
+        {
+          "caller": "main",
+          "callee": "test",
+          "lineNumber": 115
+        },
+        {
+          "caller": "main",
+          "callee": "BrickLocation",
+          "lineNumber": 116
+        },
+        {
+          "caller": "main",
+          "callee": "BrickLocation",
+          "lineNumber": 117
+        },
+        {
+          "caller": "main",
+          "callee": "expect",
+          "lineNumber": 118
+        },
+        {
+          "caller": "main",
+          "callee": "resolveBrickLocation",
+          "lineNumber": 119
+        },
+        {
+          "caller": "main",
+          "callee": "equals",
+          "lineNumber": 123
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "packages/masonex/test/fixtures/add/greeting/GREETINGS.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 1,
+      "nonEmptyLines": 1,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 0
+      }
+    },
+    {
+      "path": "packages/masonex/test/fixtures/add/widget/cat.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 10,
+      "nonEmptyLines": 8,
+      "functions": [
+        {
+          "name": "build",
+          "startLine": 7,
+          "endLine": 7,
+          "params": [
+            "context"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "Cat",
+          "startLine": 3,
+          "endLine": 10,
+          "methods": [
+            "build"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "build",
+          "line": 7,
+          "isDefault": false
+        },
+        {
+          "name": "Cat",
+          "line": 3,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "build",
+          "callee": "SizedBox",
+          "lineNumber": 8
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 1,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "packages/masonex/test/fixtures/basic/__brick__/.gitkeep",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 1,
+      "nonEmptyLines": 0,
+      "metrics": {}
+    },
+    {
+      "path": "packages/masonex/test/fixtures/basic/brick.yaml",
+      "language": "yaml",
+      "fileCategory": "config",
+      "totalLines": 3,
+      "nonEmptyLines": 3,
+      "sections": [
+        {
+          "heading": "name",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "description",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "version",
+          "level": 1,
+          "line": 3
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 3
+      }
+    },
+    {
+      "path": "packages/masonex/test/fixtures/basic/hooks/post_gen.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 3,
+      "nonEmptyLines": 2,
+      "functions": [
+        {
+          "name": "run",
+          "startLine": 3,
+          "endLine": 3,
+          "params": [
+            "context"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "run",
+          "line": 3,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "packages/masonex/test/fixtures/basic/hooks/pre_gen.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 3,
+      "nonEmptyLines": 2,
+      "functions": [
+        {
+          "name": "run",
+          "startLine": 3,
+          "endLine": 3,
+          "params": [
+            "context"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "run",
+          "line": 3,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "packages/masonex/test/fixtures/basic/hooks/pubspec.yaml",
+      "language": "yaml",
+      "fileCategory": "config",
+      "totalLines": 14,
+      "nonEmptyLines": 11,
+      "sections": [
+        {
+          "heading": "name",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "environment",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "dependencies",
+          "level": 1,
+          "line": 6
+        },
+        {
+          "heading": "dependency_overrides",
+          "level": 1,
+          "line": 10
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 4
+      }
+    },
+    {
+      "path": "packages/masonex/test/fixtures/compile_exception/brick.yaml",
+      "language": "yaml",
+      "fileCategory": "config",
+      "totalLines": 3,
+      "nonEmptyLines": 3,
+      "sections": [
+        {
+          "heading": "name",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "description",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "version",
+          "level": 1,
+          "line": 3
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 3
+      }
+    },
+    {
+      "path": "packages/masonex/test/fixtures/compile_exception/hooks/pre_gen.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 1,
+      "nonEmptyLines": 1,
+      "functions": [
+        {
+          "name": "run",
+          "startLine": 1,
+          "endLine": 1,
+          "params": [
+            "context"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "run",
+          "line": 1,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "packages/masonex/test/fixtures/compile_exception/hooks/pubspec.yaml",
+      "language": "yaml",
+      "fileCategory": "config",
+      "totalLines": 4,
+      "nonEmptyLines": 3,
+      "sections": [
+        {
+          "heading": "name",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "environment",
+          "level": 1,
+          "line": 3
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 2
+      }
+    },
+    {
+      "path": "packages/masonex/test/fixtures/dependency_install_failure/__brick__/.gitkeep",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 1,
+      "nonEmptyLines": 0,
+      "metrics": {}
+    },
+    {
+      "path": "packages/masonex/test/fixtures/dependency_install_failure/brick.yaml",
+      "language": "yaml",
+      "fileCategory": "config",
+      "totalLines": 3,
+      "nonEmptyLines": 3,
+      "sections": [
+        {
+          "heading": "name",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "description",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "version",
+          "level": 1,
+          "line": 3
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 3
+      }
+    },
+    {
+      "path": "packages/masonex/test/fixtures/dependency_install_failure/hooks/pre_gen.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 3,
+      "nonEmptyLines": 2,
+      "functions": [
+        {
+          "name": "run",
+          "startLine": 3,
+          "endLine": 3,
+          "params": [
+            "context"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "run",
+          "line": 3,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "packages/masonex/test/fixtures/dependency_install_failure/hooks/pubspec.yaml",
+      "language": "yaml",
+      "fileCategory": "config",
+      "totalLines": 16,
+      "nonEmptyLines": 13,
+      "sections": [
+        {
+          "heading": "name",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "environment",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "dependencies",
+          "level": 1,
+          "line": 6
+        },
+        {
+          "heading": "dependency_overrides",
+          "level": 1,
+          "line": 12
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 4
+      }
+    },
+    {
+      "path": "packages/masonex/test/fixtures/empty/brick.yaml",
+      "language": "yaml",
+      "fileCategory": "config",
+      "totalLines": 3,
+      "nonEmptyLines": 3,
+      "sections": [
+        {
+          "heading": "name",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "description",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "version",
+          "level": 1,
+          "line": 3
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 3
+      }
+    },
+    {
+      "path": "packages/masonex/test/fixtures/execution_exception/__brick__/.gitkeep",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 1,
+      "nonEmptyLines": 0,
+      "metrics": {}
+    },
+    {
+      "path": "packages/masonex/test/fixtures/execution_exception/brick.yaml",
+      "language": "yaml",
+      "fileCategory": "config",
+      "totalLines": 3,
+      "nonEmptyLines": 3,
+      "sections": [
+        {
+          "heading": "name",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "description",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "version",
+          "level": 1,
+          "line": 3
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 3
+      }
+    },
+    {
+      "path": "packages/masonex/test/fixtures/execution_exception/hooks/pre_gen.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 5,
+      "nonEmptyLines": 4,
+      "functions": [
+        {
+          "name": "run",
+          "startLine": 3,
+          "endLine": 3,
+          "params": [
+            "context"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "run",
+          "line": 3,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "run",
+          "callee": "Exception",
+          "lineNumber": 4
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "packages/masonex/test/fixtures/execution_exception/hooks/pubspec.yaml",
+      "language": "yaml",
+      "fileCategory": "config",
+      "totalLines": 14,
+      "nonEmptyLines": 11,
+      "sections": [
+        {
+          "heading": "name",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "environment",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "dependencies",
+          "level": 1,
+          "line": 6
+        },
+        {
+          "heading": "dependency_overrides",
+          "level": 1,
+          "line": 10
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 4
+      }
+    },
+    {
+      "path": "packages/masonex/test/fixtures/hooks/__brick__/hooks.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 1,
+      "nonEmptyLines": 1,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 0
+      }
+    },
+    {
+      "path": "packages/masonex/test/fixtures/hooks/brick.yaml",
+      "language": "yaml",
+      "fileCategory": "config",
+      "totalLines": 3,
+      "nonEmptyLines": 3,
+      "sections": [
+        {
+          "heading": "name",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "description",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "version",
+          "level": 1,
+          "line": 3
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 3
+      }
+    },
+    {
+      "path": "packages/masonex/test/fixtures/hooks/hooks/post_gen.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 7,
+      "nonEmptyLines": 6,
+      "functions": [
+        {
+          "name": "run",
+          "startLine": 4,
+          "endLine": 4,
+          "params": [
+            "context"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "run",
+          "line": 4,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "run",
+          "callee": "File",
+          "lineNumber": 5
+        },
+        {
+          "caller": "run",
+          "callee": "writeAsStringSync",
+          "lineNumber": 6
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "packages/masonex/test/fixtures/hooks/hooks/pre_gen.dart",
+      "language": "dart",
+      "fileCategory": "code",
+      "totalLines": 7,
+      "nonEmptyLines": 6,
+      "functions": [
+        {
+          "name": "run",
+          "startLine": 4,
+          "endLine": 4,
+          "params": [
+            "context"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "run",
+          "line": 4,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "run",
+          "callee": "File",
+          "lineNumber": 5
+        },
+        {
+          "caller": "run",
+          "callee": "writeAsStringSync",
+          "lineNumber": 6
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    }
+  ]
+}

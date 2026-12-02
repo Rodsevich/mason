@@ -1,0 +1,31 @@
+{
+  "projectRoot": "/Users/nicolas.rodsevich/src/mason",
+  "batchFiles": [
+    {"path": "packages/masonex/lib/src/placeholder/preprocessor.dart", "language": "dart", "sizeLines": 83, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/recase.dart", "language": "dart", "sizeLines": 117, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/render.dart", "language": "dart", "sizeLines": 260, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/string_case_extensions.dart", "language": "dart", "sizeLines": 46, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/version.dart", "language": "dart", "sizeLines": 2, "fileCategory": "code"},
+    {"path": "packages/masonex/lib/src/yaml_encode.dart", "language": "dart", "sizeLines": 77, "fileCategory": "code"},
+    {"path": "packages/masonex/test/ai/generator_aioptions_test.dart", "language": "dart", "sizeLines": 80, "fileCategory": "code"},
+    {"path": "packages/masonex/test/ai/integration_test.dart", "language": "dart", "sizeLines": 130, "fileCategory": "code"},
+    {"path": "packages/masonex/test/ai/pipeline_parser_test.dart", "language": "dart", "sizeLines": 137, "fileCategory": "code"},
+    {"path": "packages/masonex/test/ai/reference_brick_test.dart", "language": "dart", "sizeLines": 78, "fileCategory": "code"},
+    {"path": "packages/masonex/test/ai/section_iteration_with_ai_test.dart", "language": "dart", "sizeLines": 180, "fileCategory": "code"},
+    {"path": "packages/masonex/test/ai/tag_finder_test.dart", "language": "dart", "sizeLines": 37, "fileCategory": "code"},
+    {"path": "packages/masonex/test/ai/validators_test.dart", "language": "dart", "sizeLines": 92, "fileCategory": "code"},
+    {"path": "packages/masonex/test/bricks/array_no_choices/__brick__/.gitkeep", "language": "unknown", "sizeLines": 0, "fileCategory": "code"},
+    {"path": "packages/masonex/test/bricks/array_no_choices/brick.yaml", "language": "yaml", "sizeLines": 14, "fileCategory": "config"},
+    {"path": "packages/masonex/test/bricks/compilation_error/__brick__/.gitkeep", "language": "unknown", "sizeLines": 0, "fileCategory": "code"},
+    {"path": "packages/masonex/test/bricks/compilation_error/brick.yaml", "language": "yaml", "sizeLines": 3, "fileCategory": "config"},
+    {"path": "packages/masonex/test/bricks/compilation_error/hooks/pre_gen.dart", "language": "dart", "sizeLines": 4, "fileCategory": "code"},
+    {"path": "packages/masonex/test/bricks/compilation_error/hooks/pubspec.yaml", "language": "yaml", "sizeLines": 10, "fileCategory": "config"},
+    {"path": "packages/masonex/test/bricks/custom_registry/brick.yaml", "language": "yaml", "sizeLines": 4, "fileCategory": "config"},
+    {"path": "packages/masonex/test/bricks/enum_no_choices/__brick__/.gitkeep", "language": "unknown", "sizeLines": 0, "fileCategory": "code"},
+    {"path": "packages/masonex/test/bricks/enum_no_choices/brick.yaml", "language": "yaml", "sizeLines": 14, "fileCategory": "config"},
+    {"path": "packages/masonex/test/bricks/invalid_registry/brick.yaml", "language": "yaml", "sizeLines": 4, "fileCategory": "config"},
+    {"path": "packages/masonex/test/bricks/loop/__brick__/main_{{#values}}{{{.}}}{{/values}}.txt", "language": "txt", "sizeLines": 0, "fileCategory": "docs"},
+    {"path": "packages/masonex/test/bricks/loop/brick.yaml", "language": "yaml", "sizeLines": 15, "fileCategory": "config"}
+  ],
+  "batchImportData": {}
+}

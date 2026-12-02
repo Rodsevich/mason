@@ -1,5 +1,6 @@
 import 'dart:io';
 
+import 'package:mason_logger/mason_logger.dart' as ansi;
 import 'package:masonex/masonex.dart';
 import 'package:masonex/src/cli/command.dart';
 import 'package:masonex/src/cli/command_runner.dart';
@@ -101,13 +102,13 @@ void main() {
       var result = await commandRunner.run(['add', 'greeting']);
       expect(result, equals(ExitCode.success.code));
       verifyNever(
-        () => logger.confirm(lightYellow.wrap('Overwrite greeting?')),
+        () => logger.confirm(ansi.lightYellow.wrap('Overwrite greeting?')),
       );
       when(() => logger.confirm(any())).thenReturn(false);
       result = await commandRunner.run(['add', 'greeting']);
       expect(result, equals(ExitCode.success.code));
       verify(
-        () => logger.confirm(lightYellow.wrap('Overwrite greeting?')),
+        () => logger.confirm(ansi.lightYellow.wrap('Overwrite greeting?')),
       ).called(1);
     });
 
@@ -356,7 +357,7 @@ void main() {
             () => logger.info(
               any(
                 that: contains(
-                  '''${styleBold.wrap('greeting')} 0.1.0+1 -> registry.brickhub.dev''',
+                  '''${ansi.styleBold.wrap('greeting')} 0.1.0+1 -> registry.brickhub.dev''',
                 ),
               ),
             ),
@@ -567,7 +568,7 @@ void main() {
             () => logger.info(
               any(
                 that: contains(
-                  '''${styleBold.wrap('greeting')} 0.1.0+1 -> registry.brickhub.dev''',
+                  '''${ansi.styleBold.wrap('greeting')} 0.1.0+1 -> registry.brickhub.dev''',
                 ),
               ),
             ),

@@ -1,0 +1,115 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 3,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "extensions/vscode/src/commands/index.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 5,
+      "nonEmptyLines": 5,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "extensions/vscode/src/events/index.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 1,
+      "nonEmptyLines": 1,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "extensions/vscode/src/extension.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 32,
+      "nonEmptyLines": 31,
+      "functions": [
+        {
+          "name": "activate",
+          "startLine": 14,
+          "endLine": 32,
+          "params": [
+            "context"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "activate",
+          "line": 14,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "activate",
+          "callee": "context.subscriptions.push",
+          "lineNumber": 15
+        },
+        {
+          "caller": "activate",
+          "callee": "vscode.workspace.onDidSaveTextDocument",
+          "lineNumber": 16
+        },
+        {
+          "caller": "activate",
+          "callee": "vscode.commands.registerCommand",
+          "lineNumber": 17
+        },
+        {
+          "caller": "activate",
+          "callee": "vscode.commands.registerCommand",
+          "lineNumber": 18
+        },
+        {
+          "caller": "activate",
+          "callee": "vscode.commands.registerCommand",
+          "lineNumber": 19
+        },
+        {
+          "caller": "activate",
+          "callee": "vscode.commands.registerCommand",
+          "lineNumber": 20
+        },
+        {
+          "caller": "activate",
+          "callee": "vscode.commands.registerCommand",
+          "lineNumber": 21
+        },
+        {
+          "caller": "activate",
+          "callee": "vscode.commands.registerCommand",
+          "lineNumber": 22
+        },
+        {
+          "caller": "activate",
+          "callee": "vscode.commands.registerCommand",
+          "lineNumber": 23
+        },
+        {
+          "caller": "activate",
+          "callee": "vscode.commands.registerCommand",
+          "lineNumber": 27
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    }
+  ]
+}

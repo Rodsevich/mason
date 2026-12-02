@@ -2,6 +2,7 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:args/args.dart';
+import 'package:mason_logger/mason_logger.dart' as ansi;
 import 'package:masonex/masonex.dart';
 import 'package:masonex/src/ai/integration.dart';
 import 'package:masonex/src/cli/command.dart';
@@ -123,7 +124,7 @@ class _MakeCommand extends MasonexCommand {
           vars.addAll(<String, dynamic>{variable: _maybeDecode(arg)});
         } else {
           final prompt =
-              '''${styleBold.wrap(lightGreen.wrap('?'))} ${properties.prompt ?? variable}''';
+              '''${ansi.styleBold.wrap(ansi.lightGreen.wrap('?'))} ${properties.prompt ?? variable}''';
           late final dynamic response;
           switch (properties.type) {
             case BrickVariableType.string:
@@ -205,7 +206,7 @@ class _MakeCommand extends MasonexCommand {
         );
 
         if (!quietMode) {
-          logger.flush((message) => logger.info(darkGray.wrap(message)));
+          logger.flush((message) => logger.info(ansi.darkGray.wrap(message)));
         }
 
         if (!disableHooks) {
@@ -420,7 +421,7 @@ class _NullGeneratorTarget extends GeneratorTarget {
     Logger? logger,
     OverwriteRule? overwriteRule,
   }) async {
-    logger?.info(darkGray.wrap('[dry-run] would create $path '
+    logger?.info(ansi.darkGray.wrap('[dry-run] would create $path '
         '(${contents.length} bytes)'));
     return GeneratedFile.created(path: path);
   }
@@ -474,9 +475,11 @@ extension on String {
 
 extension on Logger {
   void logFilesChanged(int fileCount) {
-    if (fileCount == 0) return info('${lightGreen.wrap('✓')} 0 files changed');
+    if (fileCount == 0) {
+      return info('${ansi.lightGreen.wrap('✓')} 0 files changed');
+    }
     return fileCount == 1
-        ? err('${lightRed.wrap('✗')} $fileCount file changed')
-        : err('${lightRed.wrap('✗')} $fileCount files changed');
+        ? err('${ansi.lightRed.wrap('✗')} $fileCount file changed')
+        : err('${ansi.lightRed.wrap('✗')} $fileCount files changed');
   }
 }

@@ -1,0 +1,1261 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 19,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "packages/masonex/doc/ai/README.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 41,
+      "nonEmptyLines": 32,
+      "sections": [
+        {
+          "heading": "masonex AI subsystem",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Index",
+          "level": 2,
+          "line": 7
+        },
+        {
+          "heading": "30-second quickstart",
+          "level": 2,
+          "line": 26
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 3
+      }
+    },
+    {
+      "path": "packages/masonex/doc/ai/architecture.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 111,
+      "nonEmptyLines": 98,
+      "sections": [
+        {
+          "heading": "Architecture",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Module map",
+          "level": 2,
+          "line": 43
+        },
+        {
+          "heading": "CLI surface",
+          "level": 2,
+          "line": 100
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 3
+      }
+    },
+    {
+      "path": "packages/masonex/doc/ai/atomicity.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 43,
+      "nonEmptyLines": 34,
+      "sections": [
+        {
+          "heading": "Atomicity guarantees",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Pass 1 — Pre-resolution (in memory)",
+          "level": 2,
+          "line": 6
+        },
+        {
+          "heading": "Pass 2 — Mustache rendering",
+          "level": 2,
+          "line": 18
+        },
+        {
+          "heading": "Guarantees",
+          "level": 2,
+          "line": 25
+        },
+        {
+          "heading": "What fails the render",
+          "level": 2,
+          "line": 34
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 5
+      }
+    },
+    {
+      "path": "packages/masonex/doc/ai/cache-and-trace.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 69,
+      "nonEmptyLines": 55,
+      "sections": [
+        {
+          "heading": "Cache and trace",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Layout",
+          "level": 2,
+          "line": 3
+        },
+        {
+          "heading": "Cache key",
+          "level": 2,
+          "line": 14
+        },
+        {
+          "heading": "Cache policies",
+          "level": 2,
+          "line": 25
+        },
+        {
+          "heading": "Trace format",
+          "level": 2,
+          "line": 40
+        },
+        {
+          "heading": "Inspect",
+          "level": 2,
+          "line": 62
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 6
+      }
+    },
+    {
+      "path": "packages/masonex/doc/ai/cli.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 36,
+      "nonEmptyLines": 31,
+      "sections": [
+        {
+          "heading": "CLI surface",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "New flags on render commands",
+          "level": 2,
+          "line": 3
+        },
+        {
+          "heading": "New subcommands",
+          "level": 2,
+          "line": 22
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 3
+      }
+    },
+    {
+      "path": "packages/masonex/doc/ai/envelope.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 58,
+      "nonEmptyLines": 48,
+      "sections": [
+        {
+          "heading": "The envelope",
+          "level": 1,
+          "line": 1
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 1
+      }
+    },
+    {
+      "path": "packages/masonex/doc/ai/f4-f7-backlog.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 100,
+      "nonEmptyLines": 80,
+      "sections": [
+        {
+          "heading": "F4–F7 backlog",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "F2g — CLI flags on `mason make` itself",
+          "level": 2,
+          "line": 7
+        },
+        {
+          "heading": "F4 — Adapters",
+          "level": 2,
+          "line": 20
+        },
+        {
+          "heading": "F5 — UX polish",
+          "level": 2,
+          "line": 33
+        },
+        {
+          "heading": "F6 — Reference brick + tutorial + recipes",
+          "level": 2,
+          "line": 44
+        },
+        {
+          "heading": "F7 — Hardening",
+          "level": 2,
+          "line": 51
+        },
+        {
+          "heading": "v2 ideas",
+          "level": 2,
+          "line": 60
+        },
+        {
+          "heading": "v3 ideas",
+          "level": 2,
+          "line": 72
+        },
+        {
+          "heading": "Non-goals (do not implement)",
+          "level": 2,
+          "line": 96
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 9
+      }
+    },
+    {
+      "path": "packages/masonex/doc/ai/migration.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 121,
+      "nonEmptyLines": 84,
+      "sections": [
+        {
+          "heading": "Migration: adopting `| ai` in an existing brick",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Compatibility matrix",
+          "level": 2,
+          "line": 8
+        },
+        {
+          "heading": "Step 1 — Bump dependencies",
+          "level": 2,
+          "line": 21
+        },
+        {
+          "heading": "Step 2 — Configure a provider once per machine",
+          "level": 2,
+          "line": 36
+        },
+        {
+          "heading": "Step 3 — Add your first `| ai` tag",
+          "level": 2,
+          "line": 45
+        },
+        {
+          "heading": "Step 4 — Make CI deterministic",
+          "level": 2,
+          "line": 56
+        },
+        {
+          "heading": "Step 5 — Audit before publishing",
+          "level": 2,
+          "line": 75
+        },
+        {
+          "heading": "Common pitfalls",
+          "level": 2,
+          "line": 86
+        },
+        {
+          "heading": "`_transpileMasonSyntax` and `| ai` both touch the tag",
+          "level": 3,
+          "line": 88
+        },
+        {
+          "heading": "Existing tests break because the AI runs in CI",
+          "level": 3,
+          "line": 94
+        },
+        {
+          "heading": "The brick has variables that change naming",
+          "level": 3,
+          "line": 104
+        },
+        {
+          "heading": "Coexistence with `ai_agent_configs`",
+          "level": 2,
+          "line": 115
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 12
+      }
+    },
+    {
+      "path": "packages/masonex/doc/ai/parameters.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 69,
+      "nonEmptyLines": 54,
+      "sections": [
+        {
+          "heading": "`ai(...)` parameters",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Output shape",
+          "level": 2,
+          "line": 7
+        },
+        {
+          "heading": "Validation",
+          "level": 2,
+          "line": 18
+        },
+        {
+          "heading": "Style",
+          "level": 2,
+          "line": 28
+        },
+        {
+          "heading": "Provider / model",
+          "level": 2,
+          "line": 36
+        },
+        {
+          "heading": "Context",
+          "level": 2,
+          "line": 45
+        },
+        {
+          "heading": "Cache / identity",
+          "level": 2,
+          "line": 54
+        },
+        {
+          "heading": "Mechanics",
+          "level": 2,
+          "line": 62
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 8
+      }
+    },
+    {
+      "path": "packages/masonex/doc/ai/providers.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 88,
+      "nonEmptyLines": 66,
+      "sections": [
+        {
+          "heading": "AI providers",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Configuration file",
+          "level": 2,
+          "line": 7
+        },
+        {
+          "heading": "First-time setup",
+          "level": 2,
+          "line": 40
+        },
+        {
+          "heading": "Day-to-day commands",
+          "level": 2,
+          "line": 48
+        },
+        {
+          "heading": "Built-in providers",
+          "level": 2,
+          "line": 58
+        },
+        {
+          "heading": "Failure recovery",
+          "level": 2,
+          "line": 72
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 6
+      }
+    },
+    {
+      "path": "packages/masonex/doc/ai/recipes.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 109,
+      "nonEmptyLines": 77,
+      "sections": [
+        {
+          "heading": "Recipes",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "1. One-line docstring",
+          "level": 2,
+          "line": 5
+        },
+        {
+          "heading": "2. Kebab-case fixture id",
+          "level": 2,
+          "line": 14
+        },
+        {
+          "heading": "3. Multi-line marketing blurb",
+          "level": 2,
+          "line": 24
+        },
+        {
+          "heading": "4. JSON config block",
+          "level": 2,
+          "line": 33
+        },
+        {
+          "heading": "5. Style-consistent identifier",
+          "level": 2,
+          "line": 42
+        },
+        {
+          "heading": "6. Localised string",
+          "level": 2,
+          "line": 54
+        },
+        {
+          "heading": "7. Restricted enumeration",
+          "level": 2,
+          "line": 64
+        },
+        {
+          "heading": "8. Recurring prompt with shared cache key",
+          "level": 2,
+          "line": 73
+        },
+        {
+          "heading": "9. Brick-author note",
+          "level": 2,
+          "line": 88
+        },
+        {
+          "heading": "10. Audit before render",
+          "level": 2,
+          "line": 97
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 11
+      }
+    },
+    {
+      "path": "packages/masonex/doc/ai/rfc.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 898,
+      "nonEmptyLines": 717,
+      "sections": [
+        {
+          "heading": "RFC: AI-assisted templating en masonex (`| ai` filter)",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "1. Motivación",
+          "level": 2,
+          "line": 17
+        },
+        {
+          "heading": "2. Goals / Non-goals",
+          "level": 2,
+          "line": 30
+        },
+        {
+          "heading": "Goals",
+          "level": 3,
+          "line": 32
+        },
+        {
+          "heading": "Non-goals (v1)",
+          "level": 3,
+          "line": 47
+        },
+        {
+          "heading": "3. Glosario",
+          "level": 2,
+          "line": 56
+        },
+        {
+          "heading": "4. Decisiones confirmadas (anclas del diseño)",
+          "level": 2,
+          "line": 74
+        },
+        {
+          "heading": "5. Sintaxis del filtro",
+          "level": 2,
+          "line": 94
+        },
+        {
+          "heading": "5.1. Resolución del head",
+          "level": 3,
+          "line": 96
+        },
+        {
+          "heading": "5.2. Pre-render Mustache del head literal",
+          "level": 3,
+          "line": 110
+        },
+        {
+          "heading": "5.3. Equivalencia entre notaciones",
+          "level": 3,
+          "line": 122
+        },
+        {
+          "heading": "5.4. Argumentos del filtro",
+          "level": 3,
+          "line": 138
+        },
+        {
+          "heading": "5.5. Restricciones",
+          "level": 3,
+          "line": 153
+        },
+        {
+          "heading": "6. Catálogo de parámetros",
+          "level": 2,
+          "line": 161
+        },
+        {
+          "heading": "6.1. Forma de salida",
+          "level": 3,
+          "line": 165
+        },
+        {
+          "heading": "6.2. Validación",
+          "level": 3,
+          "line": 176
+        },
+        {
+          "heading": "6.3. Estilo",
+          "level": 3,
+          "line": 186
+        },
+        {
+          "heading": "6.4. Provider y modelo",
+          "level": 3,
+          "line": 194
+        },
+        {
+          "heading": "6.5. Contexto",
+          "level": 3,
+          "line": 203
+        },
+        {
+          "heading": "6.6. Identidad y cache",
+          "level": 3,
+          "line": 212
+        },
+        {
+          "heading": "6.7. Mecánica",
+          "level": 3,
+          "line": 220
+        },
+        {
+          "heading": "6.8. v2 (no implementar en F1-F7)",
+          "level": 3,
+          "line": 229
+        },
+        {
+          "heading": "7. System prompt",
+          "level": 2,
+          "line": 237
+        },
+        {
+          "heading": "8. Envelope (user prompt)",
+          "level": 2,
+          "line": 280
+        },
+        {
+          "heading": "9. Provider — adapter, persistencia y flujo",
+          "level": 2,
+          "line": 344
+        },
+        {
+          "heading": "9.1. Interfaz",
+          "level": 3,
+          "line": 346
+        },
+        {
+          "heading": "9.2. Adapters built-in (F3-F4)",
+          "level": 3,
+          "line": 374
+        },
+        {
+          "heading": "9.3. Configuración persistida",
+          "level": 3,
+          "line": 386
+        },
+        {
+          "heading": "9.4. Flujo de selección — primera corrida sin config",
+          "level": 3,
+          "line": 408
+        },
+        {
+          "heading": "9.5. Flujo en runtime — provider falla",
+          "level": 3,
+          "line": 427
+        },
+        {
+          "heading": "9.6. Modo no-interactivo",
+          "level": 3,
+          "line": 443
+        },
+        {
+          "heading": "9.7. Subcomandos `masonex provider`",
+          "level": 3,
+          "line": 451
+        },
+        {
+          "heading": "10. Cache + trace",
+          "level": 2,
+          "line": 461
+        },
+        {
+          "heading": "10.1. Layout",
+          "level": 3,
+          "line": 463
+        },
+        {
+          "heading": "10.2. Cache key",
+          "level": 3,
+          "line": 475
+        },
+        {
+          "heading": "10.3. Política `cache`",
+          "level": 3,
+          "line": 488
+        },
+        {
+          "heading": "10.4. Trace `trace.jsonl`",
+          "level": 3,
+          "line": 501
+        },
+        {
+          "heading": "11. Atomicidad — render en dos pasadas",
+          "level": 2,
+          "line": 523
+        },
+        {
+          "heading": "11.1. Pasada 1 — Pre-resolución de IA",
+          "level": 3,
+          "line": 525
+        },
+        {
+          "heading": "11.2. Pasada 2 — Render Mustache normal",
+          "level": 3,
+          "line": 538
+        },
+        {
+          "heading": "11.3. Garantías",
+          "level": 3,
+          "line": 546
+        },
+        {
+          "heading": "12. Validación, errores, retries",
+          "level": 2,
+          "line": 555
+        },
+        {
+          "heading": "12.1. Errores",
+          "level": 3,
+          "line": 557
+        },
+        {
+          "heading": "12.2. Retries con feedback",
+          "level": 3,
+          "line": 581
+        },
+        {
+          "heading": "13. CLI surface",
+          "level": 2,
+          "line": 596
+        },
+        {
+          "heading": "13.1. Flags nuevos en `mason make`-equivalente de masonex",
+          "level": 3,
+          "line": 598
+        },
+        {
+          "heading": "13.2. Subcomandos nuevos",
+          "level": 3,
+          "line": 612
+        },
+        {
+          "heading": "14. Cambios requeridos en `mustachex`",
+          "level": 2,
+          "line": 623
+        },
+        {
+          "heading": "14.1. Scanner",
+          "level": 3,
+          "line": 625
+        },
+        {
+          "heading": "14.2. Parser",
+          "level": 3,
+          "line": 631
+        },
+        {
+          "heading": "14.3. Renderer",
+          "level": 3,
+          "line": 639
+        },
+        {
+          "heading": "14.4. Resolver",
+          "level": 3,
+          "line": 647
+        },
+        {
+          "heading": "14.5. API pública nueva",
+          "level": 3,
+          "line": 653
+        },
+        {
+          "heading": "14.6. Tests legacy",
+          "level": 3,
+          "line": 672
+        },
+        {
+          "heading": "14.7. Versión / breaking changes",
+          "level": 3,
+          "line": 677
+        },
+        {
+          "heading": "15. Cambios requeridos en `masonex`",
+          "level": 2,
+          "line": 682
+        },
+        {
+          "heading": "15.1. Estructura nueva",
+          "level": 3,
+          "line": 684
+        },
+        {
+          "heading": "15.2. Cambios en archivos existentes",
+          "level": 3,
+          "line": 743
+        },
+        {
+          "heading": "15.3. Compat",
+          "level": 3,
+          "line": 754
+        },
+        {
+          "heading": "16. Testing",
+          "level": 2,
+          "line": 759
+        },
+        {
+          "heading": "16.1. Pirámide",
+          "level": 3,
+          "line": 761
+        },
+        {
+          "heading": "16.2. Mock provider",
+          "level": 3,
+          "line": 769
+        },
+        {
+          "heading": "16.3. CLI faked",
+          "level": 3,
+          "line": 786
+        },
+        {
+          "heading": "16.4. Goldens",
+          "level": 3,
+          "line": 792
+        },
+        {
+          "heading": "16.5. Atomicidad",
+          "level": 3,
+          "line": 798
+        },
+        {
+          "heading": "17. Documentación — entregables y owners",
+          "level": 2,
+          "line": 807
+        },
+        {
+          "heading": "18. Phasing",
+          "level": 2,
+          "line": 839
+        },
+        {
+          "heading": "19. Riesgos y mitigaciones",
+          "level": 2,
+          "line": 854
+        },
+        {
+          "heading": "20. Decisiones rechazadas",
+          "level": 2,
+          "line": 868
+        },
+        {
+          "heading": "21. Open questions (no bloquean F0)",
+          "level": 2,
+          "line": 882
+        },
+        {
+          "heading": "22. Referencias",
+          "level": 2,
+          "line": 893
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 71
+      }
+    },
+    {
+      "path": "packages/masonex/doc/ai/security.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 49,
+      "nonEmptyLines": 39,
+      "sections": [
+        {
+          "heading": "Security and privacy",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "What ends up where",
+          "level": 2,
+          "line": 32
+        },
+        {
+          "heading": "Recommendations",
+          "level": 2,
+          "line": 41
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 3
+      }
+    },
+    {
+      "path": "packages/masonex/doc/ai/syntax.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 90,
+      "nonEmptyLines": 69,
+      "sections": [
+        {
+          "heading": "Filter syntax",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Pipeline grammar (informal)",
+          "level": 2,
+          "line": 6
+        },
+        {
+          "heading": "Head resolution",
+          "level": 2,
+          "line": 20
+        },
+        {
+          "heading": "Equivalent notations",
+          "level": 2,
+          "line": 30
+        },
+        {
+          "heading": "Mustache inside literal prompts",
+          "level": 2,
+          "line": 46
+        },
+        {
+          "heading": "Argument value types",
+          "level": 2,
+          "line": 56
+        },
+        {
+          "heading": "Restrictions",
+          "level": 2,
+          "line": 70
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 7
+      }
+    },
+    {
+      "path": "packages/masonex/doc/ai/system-prompt.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 50,
+      "nonEmptyLines": 43,
+      "sections": [
+        {
+          "heading": "System prompt",
+          "level": 1,
+          "line": 1
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 1
+      }
+    },
+    {
+      "path": "packages/masonex/doc/ai/testing.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 49,
+      "nonEmptyLines": 38,
+      "sections": [
+        {
+          "heading": "Testing bricks that use `| ai`",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Fixtures format",
+          "level": 2,
+          "line": 10
+        },
+        {
+          "heading": "Strict vs lenient",
+          "level": 2,
+          "line": 22
+        },
+        {
+          "heading": "Wiring in a Dart test",
+          "level": 2,
+          "line": 32
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 4
+      }
+    },
+    {
+      "path": "packages/masonex/doc/ai/troubleshooting.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 54,
+      "nonEmptyLines": 35,
+      "sections": [
+        {
+          "heading": "Troubleshooting",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "\"No AI provider configured\"",
+          "level": 2,
+          "line": 3
+        },
+        {
+          "heading": "\"Configured AI provider \\\"claude\\\" is unavailable\"",
+          "level": 2,
+          "line": 7
+        },
+        {
+          "heading": "\"AI provider \\\"claude\\\" not authenticated\"",
+          "level": 2,
+          "line": 16
+        },
+        {
+          "heading": "\"AI envelope for tag … is too large\"",
+          "level": 2,
+          "line": 21
+        },
+        {
+          "heading": "Render produced an unexpected value",
+          "level": 2,
+          "line": 30
+        },
+        {
+          "heading": "Tests fail with \"MockAiProvider: missing fixture\"",
+          "level": 2,
+          "line": 40
+        },
+        {
+          "heading": "\"AI filter is not allowed in paths\"",
+          "level": 2,
+          "line": 45
+        },
+        {
+          "heading": "`MASONEX_ERROR:` in output",
+          "level": 2,
+          "line": 50
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 9
+      }
+    },
+    {
+      "path": "packages/masonex/doc/ai/tutorial.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 129,
+      "nonEmptyLines": 94,
+      "sections": [
+        {
+          "heading": "Tutorial: your first brick with `| ai`",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Prerequisites",
+          "level": 2,
+          "line": 12
+        },
+        {
+          "heading": "Step 1 — Configure the AI provider (once)",
+          "level": 2,
+          "line": 28
+        },
+        {
+          "heading": "Step 2 — Create the brick",
+          "level": 2,
+          "line": 38
+        },
+        {
+          "heading": "Step 3 — Validate offline",
+          "level": 2,
+          "line": 60
+        },
+        {
+          "heading": "Step 4 — Render with mock fixtures",
+          "level": 2,
+          "line": 71
+        },
+        {
+          "heading": "Step 5 — Render with the real provider",
+          "level": 2,
+          "line": 92
+        },
+        {
+          "heading": "Step 6 — Inspect what happened",
+          "level": 2,
+          "line": 102
+        },
+        {
+          "heading": "Step 7 — Estimate cost before scaling",
+          "level": 2,
+          "line": 113
+        },
+        {
+          "heading": "Where to go next",
+          "level": 2,
+          "line": 122
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 10
+      }
+    },
+    {
+      "path": "packages/masonex/doc/ai/v2-rfc.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 325,
+      "nonEmptyLines": 276,
+      "sections": [
+        {
+          "heading": "RFC v2: Native filter registry in mustachex",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "1. Motivation",
+          "level": 2,
+          "line": 21
+        },
+        {
+          "heading": "2. Goals",
+          "level": 2,
+          "line": 42
+        },
+        {
+          "heading": "3. Non-goals (v2.0)",
+          "level": 2,
+          "line": 57
+        },
+        {
+          "heading": "4. New mustachex API",
+          "level": 2,
+          "line": 67
+        },
+        {
+          "heading": "4.1. `MustachexFilter`",
+          "level": 3,
+          "line": 69
+        },
+        {
+          "heading": "4.2. Supporting types",
+          "level": 3,
+          "line": 94
+        },
+        {
+          "heading": "4.3. Template / Processor surface",
+          "level": 3,
+          "line": 148
+        },
+        {
+          "heading": "5. Pipeline grammar (no changes from v1)",
+          "level": 2,
+          "line": 181
+        },
+        {
+          "heading": "6. Render flow",
+          "level": 2,
+          "line": 198
+        },
+        {
+          "heading": "7. Equivalence to v1",
+          "level": 2,
+          "line": 224
+        },
+        {
+          "heading": "8. Migration plan",
+          "level": 2,
+          "line": 238
+        },
+        {
+          "heading": "8.1. PR 1 — mustachex v2.0 (additive)",
+          "level": 3,
+          "line": 240
+        },
+        {
+          "heading": "8.2. PR 2 — masonex 0.3.0",
+          "level": 3,
+          "line": 256
+        },
+        {
+          "heading": "9. Risks & mitigations",
+          "level": 2,
+          "line": 273
+        },
+        {
+          "heading": "10. Open questions (resolve before 2.0 GA)",
+          "level": 2,
+          "line": 283
+        },
+        {
+          "heading": "11. Acceptance criteria",
+          "level": 2,
+          "line": 303
+        },
+        {
+          "heading": "12. Out of scope but tracked",
+          "level": 2,
+          "line": 318
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 18
+      }
+    }
+  ]
+}

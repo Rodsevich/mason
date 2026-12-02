@@ -1,0 +1,72 @@
+{
+  "nodes": [
+    {
+      "id": "document:packages/mason_logger/CHANGELOG.md",
+      "type": "document",
+      "name": "CHANGELOG.md",
+      "filePath": "packages/mason_logger/CHANGELOG.md",
+      "summary": "Registro histórico de cambios del paquete mason_logger, con 40 entradas de versión desde 0.1.0-dev.1 hasta 0.3.3 que documentan nuevas características, correcciones y mejoras del logger.",
+      "tags": ["documentation", "changelog", "versioning"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:packages/mason_logger/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "packages/mason_logger/README.md",
+      "summary": "Documentación de inicio del paquete mason_logger, con un ejemplo en Dart que muestra la API del Logger: niveles de log, estilos y temas personalizados, prompts interactivos (prompt, chooseOne, chooseAny, confirm), indicadores de progreso e hipervínculos.",
+      "tags": ["documentation", "entry-point", "overview", "cli"],
+      "complexity": "simple",
+      "languageNotes": "El ejemplo ilustra el patrón de cascada (..) de Dart para encadenar invocaciones sobre la instancia Logger."
+    },
+    {
+      "id": "config:packages/mason_logger/analysis_options.yaml",
+      "type": "config",
+      "name": "analysis_options.yaml",
+      "filePath": "packages/mason_logger/analysis_options.yaml",
+      "summary": "Configuración del analizador estático de Dart para mason_logger, que hereda las reglas de lint compartidas del monorepo mediante una directiva include.",
+      "tags": ["configuration", "linting", "dart", "static-analysis"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:packages/mason_logger/pubspec.yaml",
+      "type": "config",
+      "name": "pubspec.yaml",
+      "filePath": "packages/mason_logger/pubspec.yaml",
+      "summary": "Manifiesto del paquete mason_logger (v0.3.3) que declara metadatos de publicación, plataformas soportadas, el rango de SDK de Dart (>=3.5.0 <4.0.0) y dependencias como ffi, io y win32 para el manejo de terminal multiplataforma.",
+      "tags": ["configuration", "dart", "package-manifest", "dependencies"],
+      "complexity": "simple",
+      "languageNotes": "Las dependencias ffi y win32 indican interoperabilidad nativa con la API de consola de Windows para el control de la terminal."
+    }
+  ],
+  "edges": [
+    {
+      "source": "document:packages/mason_logger/README.md",
+      "target": "file:packages/mason_logger/lib/mason_logger.dart",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "config:packages/mason_logger/pubspec.yaml",
+      "target": "file:packages/mason_logger/lib/mason_logger.dart",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:packages/mason_logger/analysis_options.yaml",
+      "target": "file:packages/mason_logger/lib/mason_logger.dart",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "document:packages/mason_logger/CHANGELOG.md",
+      "target": "config:packages/mason_logger/pubspec.yaml",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

@@ -3,6 +3,7 @@ import 'dart:io';
 import 'package:args/args.dart';
 import 'package:args/command_runner.dart';
 import 'package:mason_api/mason_api.dart';
+import 'package:mason_logger/mason_logger.dart' as ansi;
 import 'package:masonex/masonex.dart';
 import 'package:masonex/src/cli/commands/commands.dart';
 import 'package:mocktail/mocktail.dart';
@@ -211,7 +212,7 @@ Please change or remove the "publish_to" field in the brick.yaml before publishi
     });
 
     test('exits with code 70 when publish is aborted', () async {
-      final policyLink = styleUnderlined.wrap(
+      final policyLink = ansi.styleUnderlined.wrap(
         link(uri: Uri.parse('https://brickhub.dev/policy')),
       );
       final user = _MockUser();
@@ -224,8 +225,8 @@ Please change or remove the "publish_to" field in the brick.yaml before publishi
       verify(() => logger.progress('Bundling greeting')).called(1);
       verify(() {
         logger.info(
-          lightCyan.wrap(
-            styleBold.wrap(
+          ansi.lightCyan.wrap(
+            ansi.styleBold.wrap(
               '\nPublishing is forever; bricks cannot be unpublished.',
             ),
           ),

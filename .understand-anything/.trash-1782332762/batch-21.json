@@ -1,0 +1,48 @@
+{
+  "nodes": [
+    {
+      "id": "document:packages/masonex/test/fixtures/new/hooks/CHANGELOG.md",
+      "type": "document",
+      "name": "CHANGELOG.md",
+      "filePath": "packages/masonex/test/fixtures/new/hooks/CHANGELOG.md",
+      "summary": "Changelog mínimo del fixture de prueba del brick 'hooks', con una única entrada para la versión inicial 0.1.0+1.",
+      "tags": ["documentation", "test-fixture", "changelog", "brick"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:packages/masonex/test/fixtures/new/hooks/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "packages/masonex/test/fixtures/new/hooks/README.md",
+      "summary": "README de plantilla generado por la CLI de Masonex para el brick de prueba 'hooks', con una sección de inicio rápido y enlaces a la documentación oficial. Sirve como fixture para validar la generación de bricks nuevos.",
+      "tags": ["documentation", "test-fixture", "brick", "getting-started"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:packages/masonex/test/fixtures/new/hooks/brick.yaml",
+      "type": "config",
+      "name": "brick.yaml",
+      "filePath": "packages/masonex/test/fixtures/new/hooks/brick.yaml",
+      "summary": "Manifiesto del brick de prueba 'hooks' que declara nombre, descripción, versión, el entorno de masonex requerido (^0.0.1) y una variable 'name' de tipo string con valor por defecto y prompt. Es el fixture central que ejercita el parsing del brick.yaml generado.",
+      "tags": ["configuration", "test-fixture", "brick", "manifest", "yaml"],
+      "complexity": "simple",
+      "languageNotes": "El brick.yaml es el manifiesto declarativo de Masonex/Mason; la sección 'vars' define variables tipadas con metadatos (type, description, default, prompt) usadas durante la generación de plantillas."
+    }
+  ],
+  "edges": [
+    {
+      "source": "document:packages/masonex/test/fixtures/new/hooks/README.md",
+      "target": "config:packages/masonex/test/fixtures/new/hooks/brick.yaml",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:packages/masonex/test/fixtures/new/hooks/CHANGELOG.md",
+      "target": "config:packages/masonex/test/fixtures/new/hooks/brick.yaml",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

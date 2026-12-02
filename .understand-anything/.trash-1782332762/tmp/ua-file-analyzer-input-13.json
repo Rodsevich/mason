@@ -1,0 +1,17 @@
+{
+  "projectRoot": "/Users/nicolas.rodsevich/src/mason",
+  "batchFiles": [
+    {"path": "packages/mason_api/CHANGELOG.md", "language": "markdown", "sizeLines": 65, "fileCategory": "docs"},
+    {"path": "packages/mason_api/README.md", "language": "markdown", "sizeLines": 27, "fileCategory": "docs"},
+    {"path": "packages/mason_api/analysis_options.yaml", "language": "yaml", "sizeLines": 6, "fileCategory": "config"},
+    {"path": "packages/mason_api/build.yaml", "language": "yaml", "sizeLines": 14, "fileCategory": "config"},
+    {"path": "packages/mason_api/pubspec.yaml", "language": "yaml", "sizeLines": 26, "fileCategory": "config"}
+  ],
+  "batchImportData": {
+    "packages/mason_api/CHANGELOG.md": [],
+    "packages/mason_api/README.md": [],
+    "packages/mason_api/analysis_options.yaml": [],
+    "packages/mason_api/build.yaml": [],
+    "packages/mason_api/pubspec.yaml": []
+  }
+}

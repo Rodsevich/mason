@@ -1,0 +1,15 @@
+{
+  "projectRoot": "/Users/nicolas.rodsevich/src/mason",
+  "batchFiles": [
+    {"path": "apps/example/03_file_prefixes/__brick__/<<HEADER.md", "language": "markdown", "sizeLines": 5, "fileCategory": "docs"},
+    {"path": "apps/example/03_file_prefixes/__brick__/>>CHANGELOG.md", "language": "markdown", "sizeLines": 9, "fileCategory": "docs"},
+    {"path": "apps/example/03_file_prefixes/__brick__/>README.md", "language": "markdown", "sizeLines": 7, "fileCategory": "docs"},
+    {"path": "apps/example/03_file_prefixes/__brick__/~build_marker.txt", "language": "txt", "sizeLines": 3, "fileCategory": "docs"}
+  ],
+  "batchImportData": {
+    "apps/example/03_file_prefixes/__brick__/<<HEADER.md": [],
+    "apps/example/03_file_prefixes/__brick__/>>CHANGELOG.md": [],
+    "apps/example/03_file_prefixes/__brick__/>README.md": [],
+    "apps/example/03_file_prefixes/__brick__/~build_marker.txt": []
+  }
+}
