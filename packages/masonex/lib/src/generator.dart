@@ -355,6 +355,40 @@ abstract class Generator implements Comparable<Generator> {
           var fileName = p.basename(file.path);
           var rule = overwriteRule;
 
+          // Handle conditional directory segments: ?variable?/dir/
+          // Each path segment may carry a conditional prefix; if any
+          // condition is not met the whole file is skipped.
+          final dirSegments = p.split(p.dirname(file.path));
+          var conditionMet = true;
+          final strippedDirSegments = <String>[];
+          for (final segment in dirSegments) {
+            var strippedSegment = segment;
+            while (strippedSegment.startsWith('?')) {
+              final parts = strippedSegment.split('?');
+              if (parts.length < 3) break;
+              final variableName = parts[1];
+              final value = fileVars[variableName];
+              final isTrue =
+                  value == true ||
+                  (value is Iterable && value.isNotEmpty) ||
+                  (value is String && value.isNotEmpty && value != 'false');
+              if (!isTrue) {
+                conditionMet = false;
+                break;
+              }
+              strippedSegment = parts.sublist(2).join('?');
+            }
+            if (!conditionMet) break;
+            strippedDirSegments.add(strippedSegment);
+          }
+          if (!conditionMet) {
+            generatedFiles.add(
+              GeneratedFile.conditionNotMet(path: file.path),
+            );
+            return;
+          }
+          final strippedDirPath = p.joinAll(strippedDirSegments);
+
           // Handle prefixes: *iterator*, ?conditional?, >>>overwrite rules
           while (true) {
             // Handle iterators: *variable*
@@ -487,7 +521,7 @@ abstract class Generator implements Comparable<Generator> {
             continue;
           }
 
-          final finalPath = p.normalize(p.join(p.dirname(file.path), fileName));
+          final finalPath = p.normalize(p.join(strippedDirPath, fileName));
           final templateFile = TemplateFile.fromBytes(finalPath, file.content);
           final substitutedFiles = await templateFile.runSubstitution(
             Map<String, dynamic>.of(fileVars),
